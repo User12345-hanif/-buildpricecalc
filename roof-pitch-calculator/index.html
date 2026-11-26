@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Roof Pitch Calculator — turn rise and run into pitch (x/12), angle in degrees, slope %, slope factor and common rafter length. Live roof diagram, full 1/12 to 24/12 pitch chart, and which roofing materials your pitch allows." />
+<link rel="canonical" href="https://buildpricecalc.us/roof-pitch-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BuildPriceCalc" />
+<meta property="og:title" content="Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)" />
+<meta property="og:description" content="Roof Pitch Calculator — turn rise and run into pitch (x/12), angle in degrees, slope %, slope factor and common rafter length. Live roof diagram, full 1/12 to 24/12 pitch chart, and which roofing materials your pitch allows." />
+<meta property="og:url" content="https://buildpricecalc.us/roof-pitch-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)" />
+<meta name="twitter:description" content="Roof Pitch Calculator — turn rise and run into pitch (x/12), angle in degrees, slope %, slope factor and common rafter length. Live roof diagram, full 1/12 to 24/12 pitch chart, and which roofing materials your pitch allows." />
+<link rel="icon" href="data:," />
+<title>Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F2EFE9; --bg2:#E9E5DB;
+  --surface:#FFFFFF; --surface2:#F7F4EE; --surface3:#EDE9DF;
+  --ink:#20242B; --ink2:#565D68; --ink3:#8A8A7E;
+  --line:#DCD6C8; --line2:#C6BFA9;
+  --chalk:#E4571D; --chalk2:#C74312; --chalk-soft:#FBE9DF; --chalk-ring:rgba(228,87,29,.18);
+  --steel:#2F6DB3; --steel2:#245A94; --steel-soft:#E3EDF8;
+  --asphalt:#1D2026; --asphalt2:#262A32; --asphalt3:#31363F; --asphalt-line:rgba(255,255,255,.13); --asphalt-mut:#A9A294;
+  --good:#177245; --good-soft:#E2F1E6;
+  --warn:#9A6A00; --warn-soft:#FAF0D2;
+  --radius:16px; --radius-sm:10px;
+  --shadow-sm:0 1px 2px rgba(32,36,43,.05),0 4px 14px rgba(32,36,43,.05);
+  --shadow:0 2px 4px rgba(32,36,43,.05),0 16px 38px -12px rgba(32,36,43,.16);
+  --shadow-lg:0 26px 60px -18px rgba(29,32,38,.36),0 4px 16px rgba(32,36,43,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#111317; --bg2:#15181D;
+    --surface:#1C1F25; --surface2:#23262D; --surface3:#2B2F37;
+    --ink:#F0EDE6; --ink2:#B3AEA2; --ink3:#7E7A6E;
+    --line:#2D3038; --line2:#3E424C;
+    --chalk:#FF7A3C; --chalk2:#FF9A66; --chalk-soft:#33200F; --chalk-ring:rgba(255,122,60,.26);
+    --steel:#6FA8DC; --steel2:#93BEEA; --steel-soft:#16283D;
+    --asphalt:#0A0B0D; --asphalt2:#121317; --asphalt3:#1B1D22;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --warn:#E8B93E; --warn-soft:#2E2410;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2{font-family:"Barlow Condensed","Barlow",sans-serif;line-height:.98;margin:0;letter-spacing:.005em;font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(3rem,7.5vw,5.2rem)}
+h2{font-size:clamp(2rem,4.2vw,2.9rem)}
+h3{font-size:1.08rem;font-weight:700;margin:0;line-height:1.25}
+p{margin:0 0 1rem}
+a{color:var(--steel2);text-underline-offset:3px;font-weight:600}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--chalk);color:#fff}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+
+/* ---------- Header (brand — shared across BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;font-family:"Barlow",sans-serif;text-transform:none}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--asphalt);display:grid;place-items:center;flex:none}
+@media (prefers-color-scheme: dark){.brand-mark{background:var(--chalk)}}
+.brand b span{color:var(--chalk)}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.sitebar nav a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- Hero — asphalt shingle field, chalk line ---------- */
+.hero{background:var(--asphalt);color:#F4F1EA;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(0deg,transparent 0 34px,rgba(255,255,255,.05) 34px 36px),
+  repeating-linear-gradient(90deg,transparent 0 118px,rgba(255,255,255,.035) 118px 120px);
+  pointer-events:none}
+.hero .wrap{padding-top:54px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:end}
+.tagrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--asphalt-line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 14px 7px 9px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D8D2C4;margin-bottom:22px}
+.tagrow .sq{width:20px;height:20px;border-radius:50%;background:rgba(76,192,126,.16);display:grid;place-items:center}
+.tagrow .sq i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
+.hero h1 em{font-style:normal;color:var(--chalk)}
+@media (prefers-color-scheme: dark){.hero h1 em{color:#FF7A3C}}
+.lede{font-size:1.13rem;line-height:1.65;color:#CFC9BB;max-width:34rem;margin-top:18px}
+.lede strong{color:#fff;font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:42px}
+.btn-chalk{display:inline-flex;align-items:center;gap:9px;background:var(--chalk);color:#fff;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;transition:transform .15s,background .15s;font-family:"Barlow",sans-serif}
+.btn-chalk:hover{background:var(--chalk2);color:#fff;transform:translateY(-1px)}
+@media (prefers-color-scheme: dark){.btn-chalk{background:#FF7A3C;color:#1D2026}.btn-chalk:hover{background:#FF9A66;color:#1D2026}}
+.btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F4F1EA;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:#fff;color:#fff}
+.hero-eq{border:1px solid var(--asphalt-line);border-radius:14px;background:rgba(255,255,255,.03);margin-bottom:42px;overflow:hidden}
+.hero-eq .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 18px;border-bottom:1px solid var(--asphalt-line)}
+.hero-eq .row:last-child{border-bottom:0}
+.hero-eq .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--asphalt-mut)}
+.hero-eq .v{font-weight:700;font-size:1rem;text-align:right;font-family:"IBM Plex Mono",monospace}
+.hero-eq .v em{font-style:normal;color:#FF8A50}
+.chalkline{height:3px;background:repeating-linear-gradient(90deg,var(--chalk) 0 26px,transparent 26px 34px);opacity:.85;margin:0 0 -1px}
+@media (prefers-color-scheme: dark){.chalkline{background:repeating-linear-gradient(90deg,#FF7A3C 0 26px,transparent 26px 34px)}}
+
+/* ---------- Tool layout ---------- */
+.tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.form{padding:26px 26px 20px;position:sticky;top:88px}
+.form h2{font-size:1.7rem}
+.form .sub{color:var(--ink2);font-size:.92rem;margin:6px 0 4px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
+fieldset:first-of-type{border-top:0}
+legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk2);padding:0;margin-bottom:12px;float:left;width:100%}
+@media (prefers-color-scheme: dark){legend{color:var(--chalk)}}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
+.field{margin-bottom:11px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.78rem}
+input[type=number],select{width:100%;min-height:48px;padding:10px 13px;font:inherit;font-size:.99rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);appearance:none}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--chalk);background:var(--surface);box-shadow:0 0 0 4px var(--chalk-ring)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--surface3);border-radius:11px;padding:5px;clear:both}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;font-size:.85rem;color:var(--ink2);border-radius:8px;padding:10px 6px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.modepane{clear:both}
+.chips{display:flex;flex-wrap:wrap;gap:6px;clear:both}
+.chips button{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink2);font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;border-radius:999px;padding:8px 12px;cursor:pointer;min-height:40px}
+.chips button:hover{border-color:var(--line2);color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--chalk);border-color:var(--chalk);color:#fff}
+.note{font-size:.85rem;color:var(--ink2);background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;margin-top:6px}
+.note strong{color:var(--ink)}
+
+/* ---------- Diagram + results ---------- */
+.stage{display:flex;flex-direction:column;gap:22px;min-width:0}
+.diagram{padding:22px 24px 14px}
+.diagram-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.diagram-head h3{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.diagram-head .cat{font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:700;color:var(--steel2)}
+.diagram svg{width:100%;height:auto;display:block}
+.results{background:var(--asphalt);color:#F4F1EA;border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:28px 28px 24px;position:relative;overflow:hidden}
+.results::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(255,255,255,.04) 34px 36px);pointer-events:none}
+.results>*{position:relative}
+.res-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.res-label{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--asphalt-mut)}
+.big-pitch{font-family:"Barlow Condensed",sans-serif;font-size:clamp(3.6rem,8vw,5.4rem);font-weight:700;line-height:.95;letter-spacing:.01em}
+.big-pitch em{font-style:normal;color:#FF8A50}
+.big-sub{color:#CFC9BB;font-size:.98rem;margin-top:6px;max-width:26rem}
+.cat-chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--asphalt-line);background:rgba(255,255,255,.06);border-radius:999px;padding:9px 15px;font-weight:700;font-size:.9rem;white-space:nowrap}
+.cat-chip i{width:9px;height:9px;border-radius:50%;background:#FF8A50;display:block;flex:none}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--asphalt-line);border:1px solid var(--asphalt-line);border-radius:12px;overflow:hidden;margin-top:22px}
+.res-cell{background:var(--asphalt2);padding:15px 17px}
+.res-cell .k{font-family:"IBM Plex Mono",monospace;font-size:.64rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--asphalt-mut);display:block;margin-bottom:4px}
+.res-cell .v{font-family:"IBM Plex Mono",monospace;font-size:1.28rem;font-weight:700;line-height:1.15}
+.res-cell .v small{font-size:.78rem;color:#CFC9BB;font-weight:500}
+.res-cell .d{font-size:.8rem;color:#B9B2A2;margin-top:3px;line-height:1.4}
+.verdict{margin-top:18px;border-left:3px solid #FF8A50;background:rgba(255,255,255,.045);border-radius:0 10px 10px 0;padding:13px 16px;font-size:.95rem;color:#E8E3D6}
+.verdict strong{color:#fff}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn-copy{display:inline-flex;align-items:center;gap:9px;background:#FF8A50;color:#1D2026;border:0;font:inherit;font-weight:800;font-size:.93rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn-copy:hover{background:#FFA26E}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F4F1EA;border:1px solid rgba(255,255,255,.3);font:inherit;font-weight:700;font-size:.93rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:48px;text-decoration:none}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* ---------- Sections ---------- */
+section.block{padding:52px 0 6px}
+.sec-head{max-width:44rem;margin-bottom:26px}
+.sec-head .kick{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--chalk2);display:block;margin-bottom:10px}
+@media (prefers-color-scheme: dark){.sec-head .kick{color:var(--chalk)}}
+.sec-head p{color:var(--ink2);font-size:1.05rem;margin-top:12px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);font-size:.97rem}
+caption{text-align:left;font-weight:700;padding:0 0 12px;font-size:1.02rem}
+th,td{padding:12px 16px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--asphalt);color:#F4F1EA;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-bottom:0}
+tbody tr:last-child td{border-bottom:0}
+tbody td{font-family:"IBM Plex Mono",monospace;font-weight:600}
+tbody td:first-child{font-family:"Barlow",sans-serif;font-weight:700}
+.cat-inline{display:none}
+tbody tr.hl td{background:var(--chalk-soft)}
+tbody tr.hl td:first-child{color:var(--chalk2)}
+@media (prefers-color-scheme: dark){tbody tr.hl td:first-child{color:var(--chalk)}}
+.table-scroll{overflow-x:auto;border-radius:var(--radius)}
+.table-scroll table{border-radius:0;box-shadow:none;border:0}
+.table-frame{border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px}
+.card .num{font-family:"Barlow Condensed",sans-serif;font-size:2rem;font-weight:700;color:var(--chalk);line-height:1;display:block;margin-bottom:10px}
+@media (prefers-color-scheme: dark){.card .num{color:#FF7A3C}}
+.card p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+.card p strong{color:var(--ink)}
+.formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.formula{background:var(--asphalt);color:#E8E3D6;border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+.formula .fk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--asphalt-mut);display:block;margin-bottom:10px}
+.formula .fx{font-family:"IBM Plex Mono",monospace;font-size:1.06rem;font-weight:600;color:#fff;line-height:1.55}
+.formula .fx em{font-style:normal;color:#FF8A50}
+.formula p{color:#B9B2A2;font-size:.9rem;margin:10px 0 0}
+.example{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+.example .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.example .step .sk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--steel2);display:block;margin-bottom:6px}
+.example .step .sv{font-family:"IBM Plex Mono",monospace;font-size:1.3rem;font-weight:700}
+.example .step p{color:var(--ink2);font-size:.88rem;margin:5px 0 0}
+.trap-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm)}
+.trap h3{display:flex;gap:10px;align-items:baseline}
+.trap h3 .x{color:var(--chalk2);font-family:"IBM Plex Mono",monospace;font-weight:700}
+@media (prefers-color-scheme: dark){.trap h3 .x{color:var(--chalk)}}
+.trap p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:10px;box-shadow:var(--shadow-sm)}
+details summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--chalk2);flex:none}
+details[open ] summary::after{content:"–"}
+@media (prefers-color-scheme: dark){details summary::after{color:var(--chalk)}}
+details .ans{padding:0 20px 18px;color:var(--ink2);font-size:.98rem}
+details .ans strong{color:var(--ink)}
+.fineprint{color:var(--ink3);font-size:.85rem;margin-top:14px}
+
+/* ---------- Footer (brand — shared across BuildPriceCalc) ---------- */
+footer{background:var(--asphalt);color:#CFC9BB;margin-top:64px}
+footer .wrap{padding-top:38px;padding-bottom:34px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer .brand{color:#F4F1EA}
+footer .brand small{color:var(--asphalt-mut)}
+footer p{font-size:.9rem;color:var(--asphalt-mut)}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem;font-family:"Barlow",sans-serif;text-transform:none;letter-spacing:0}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+footer ul a{color:#CFC9BB;text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;display:inline-block;min-height:36px}
+footer ul a:hover{color:#fff}
+.foot-base{border-top:1px solid var(--asphalt-line)}
+.foot-base .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:18px;font-size:.84rem;color:var(--asphalt-mut)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .tool{grid-template-columns:1fr}
+  .form{position:static}
+  .cards3{grid-template-columns:1fr 1fr}
+  .example .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .hero .wrap{padding-top:40px}
+  .res-grid{grid-template-columns:1fr 1fr}
+  .formula-grid,.trap-grid{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  /* Chart table: tighten, and fold Category into the Pitch cell so all data fits */
+  #pitchTable th,#pitchTable td{padding:10px 8px;font-size:.82rem}
+  #pitchTable th:first-child,#pitchTable td:first-child{padding-left:12px}
+  #pitchTable th:last-child,#pitchTable td:last-child{padding-right:12px}
+  #pitchTable th:nth-child(6),#pitchTable td:nth-child(6){display:none}
+  #pitchTable .cat-inline{display:block;font-size:.68rem;font-weight:600;color:var(--ink3)}
+  /* Materials table: stack each row into a labelled card */
+  .stack-table thead{display:none}
+  .stack-table,.stack-table tbody,.stack-table tr,.stack-table td{display:block;width:100%}
+  .stack-table tr{padding:14px 16px 6px;border-bottom:1px solid var(--line)}
+  .stack-table tr:last-child{border-bottom:0}
+  .stack-table td{border-bottom:0;padding:0 0 10px;text-align:left!important}
+  .stack-table td::before{content:attr(data-label);display:block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);margin-bottom:3px}
+  .stack-table td:first-child{font-size:1.05rem}
+}
+@media (max-width:560px){
+  .cards3{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+  .example .steps{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr}
+  .sitebar nav a{padding:9px 9px;font-size:.86rem}
+  .wrap{padding:0 16px}
+  .form{padding:22px 18px 16px}
+  .results{padding:24px 18px 20px}
+  .diagram{padding:18px 14px 8px}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="BuildPriceCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
+    </a>
+    <nav aria-label="Calculators">
+      <a href="#">Deck Cost</a>
+      <a href="#">Fence</a>
+      <a href="#">Deck Material</a>
+      <a href="#" aria-current="page">Roof Pitch</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Pitch · Angle · Rafter — Updated 2026</span>
+        <h1>Roof Pitch<br />Calculator</h1>
+        <p class="lede">Use this roof pitch calculator to turn rise and run into your pitch in <strong>x/12, degrees, slope % and slope factor</strong>, plus the common rafter length for your span — every format a roofer, framer or shingle warranty might ask for. Not the price, not the area — just the <strong>slope itself</strong>.</p>
+        <div class="hero-actions">
+          <a class="btn-chalk" href="#tool">Find my pitch
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="btn-line" href="#chart">See the pitch chart</a>
+        </div>
+      </div>
+      <div class="hero-eq" aria-label="The same roof, four ways of saying it">
+        <div class="row"><span class="k">One roof…</span><span class="v">9 in rise / 12 in run</span></div>
+        <div class="row"><span class="k">As pitch</span><span class="v"><em>9/12</em></span></div>
+        <div class="row"><span class="k">As angle</span><span class="v"><em>36.9°</em></span></div>
+        <div class="row"><span class="k">As slope</span><span class="v"><em>75%</em> · factor <em>×1.250</em></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="chalkline" aria-hidden="true"></div>
+</section>
+
+<main class="wrap">
+
+  <div class="tool" id="tool">
+    <!-- ================= FORM ================= -->
+    <form class="panel form" id="calcForm" novalidate>
+      <div class="form-head">
+        <div>
+          <h2>Your roof slope</h2>
+          <p class="sub">Results update as you type — no button to press.</p>
+        </div>
+        <span class="live-tag"><i></i>LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend>A · Enter it your way</legend>
+        <div class="seg" role="group" aria-label="Input method">
+          <button type="button" id="modeRR" aria-pressed="true">Rise &amp; run</button>
+          <button type="button" id="modeAng" aria-pressed="false">Angle °</button>
+          <button type="button" id="modePitch" aria-pressed="false">Pitch x/12</button>
+        </div>
+
+        <div class="modepane" id="paneRR" style="margin-top:14px">
+          <div class="grid2">
+            <div class="field">
+              <label for="rise">Rise <span class="hint">(vertical)</span></label>
+              <input type="number" id="rise" value="9" min="0" max="1000" step="0.25" inputmode="decimal" />
+            </div>
+            <div class="field">
+              <label for="run">Run <span class="hint">(horizontal)</span></label>
+              <input type="number" id="run" value="12" min="0.1" max="1000" step="0.25" inputmode="decimal" />
+            </div>
+          </div>
+          <p class="note" style="margin-bottom:4px">Units don't matter — <strong>9 in over 12 in</strong>, 9 ft over 12 ft and 22.5 cm over 30 cm are all the same 9/12 pitch. Only the ratio counts.</p>
+        </div>
+
+        <div class="modepane" id="paneAng" style="margin-top:14px" hidden>
+          <div class="field">
+            <label for="angleIn">Roof angle <span class="hint">(degrees from horizontal)</span></label>
+            <input type="number" id="angleIn" value="36.87" min="0" max="89" step="0.1" inputmode="decimal" />
+          </div>
+          <p class="note" style="margin-bottom:4px">Read it off a speed square, inclinometer or phone level app, and convert it to the x/12 pitch roofers actually order by.</p>
+        </div>
+
+        <div class="modepane" id="panePitch" style="margin-top:14px" hidden>
+          <div class="field">
+            <label for="pitchIn">Rise per 12 of run <span class="hint">(the “x” in x/12)</span></label>
+            <input type="number" id="pitchIn" value="9" min="0" max="36" step="0.25" inputmode="decimal" />
+          </div>
+          <p class="note" style="margin-bottom:4px">Already know it's a 9/12? Enter the 9 and get the angle, slope % and rafter maths that go with it.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>B · Quick-pick a pitch</legend>
+        <div class="chips" id="pitchChips" role="group" aria-label="Common pitches"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>C · Rafter length (optional)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="span">Building width <span class="hint">(ft, wall to wall)</span></label>
+            <input type="number" id="span" value="26" min="1" max="200" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="overhang">Eave overhang <span class="hint">(in, horizontal)</span></label>
+            <input type="number" id="overhang" value="12" min="0" max="48" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note" style="margin-bottom:4px">For a gable roof, each common rafter covers <strong>half the building width plus the overhang</strong>. Ridge board thickness and birdsmouth cuts come off this theoretical length — your framer makes those deductions.</p>
+      </fieldset>
+    </form>
+
+    <!-- ================= STAGE ================= -->
+    <div class="stage">
+      <div class="panel diagram">
+        <div class="diagram-head">
+          <h3>Roof cross-section — drawn to your numbers</h3>
+          <span class="cat" id="diagCat">Standard pitch</span>
+        </div>
+        <svg id="roofSvg" viewBox="0 0 600 350" role="img" aria-label="Diagram of roof rise, run and rafter">
+          <!-- ground hatch -->
+          <g id="hatch" stroke="var(--line2)" stroke-width="1.4"></g>
+          <line x1="30" y1="292" x2="570" y2="292" stroke="var(--line2)" stroke-width="1.6" />
+          <!-- rise dashed -->
+          <line id="riseLine" x1="347" y1="292" x2="347" y2="84" stroke="var(--steel)" stroke-width="1.6" stroke-dasharray="5 5" />
+          <!-- run line -->
+          <line id="runLine" x1="70" y1="292" x2="347" y2="292" stroke="var(--ink2)" stroke-width="1.6" />
+          <!-- rafter -->
+          <line id="deckLine" x1="70" y1="301" x2="347" y2="93" stroke="var(--ink)" stroke-width="2" opacity=".28" />
+          <line id="raftLine" x1="70" y1="292" x2="347" y2="84" stroke="var(--chalk)" stroke-width="5" stroke-linecap="round" />
+          <!-- angle arc -->
+          <path id="arcPath" d="" fill="none" stroke="var(--steel)" stroke-width="2" />
+          <!-- points -->
+          <circle id="eavePt" cx="70" cy="292" r="5" fill="var(--surface)" stroke="var(--ink)" stroke-width="2" />
+          <circle id="ridgePt" cx="347" cy="84" r="5" fill="var(--surface)" stroke="var(--chalk)" stroke-width="2.5" />
+          <!-- labels -->
+          <text id="runLbl" x="209" y="322" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="var(--ink2)">RUN 12</text>
+          <text id="riseLbl" x="361" y="193" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="var(--steel2)">RISE 9</text>
+          <text id="angLbl" x="146" y="284" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="700" fill="var(--steel2)">36.9°</text>
+          <text id="pitchLbl" x="175" y="151" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="var(--chalk2)">9/12</text>
+        </svg>
+      </div>
+
+      <div class="results" aria-live="polite">
+        <div class="res-top">
+          <div>
+            <span class="res-label">Your roof pitch</span>
+            <div class="big-pitch"><span id="bigPitch">9<em>/12</em></span></div>
+            <p class="big-sub" id="bigSub">For every 12 inches the roof runs horizontally, it rises 9 inches.</p>
+          </div>
+          <span class="cat-chip"><i></i><span id="catChip">Standard pitch · 4/12 to 9/12</span></span>
+        </div>
+
+        <div class="res-grid">
+          <div class="res-cell"><span class="k">Angle</span><span class="v" id="rAngle">36.9°</span><div class="d">Degrees from horizontal — what a speed square reads.</div></div>
+          <div class="res-cell"><span class="k">Slope</span><span class="v" id="rSlope">75%</span><div class="d">Rise as a % of run — the “grade” engineers use.</div></div>
+          <div class="res-cell"><span class="k">Slope factor</span><span class="v" id="rFactor">×1.250</span><div class="d">Run × this factor = true rafter length along the slope.</div></div>
+          <div class="res-cell"><span class="k">Rafter per ft of run</span><span class="v" id="rPerFt">15.00 <small>in</small></span><div class="d">Inches of rafter for every 12 in of horizontal run.</div></div>
+          <div class="res-cell"><span class="k">Common rafter length</span><span class="v" id="rRafter">17.50 <small>ft</small></span><div class="d" id="rRafterD">17 ft 6.0 in — half span + overhang, before cuts.</div></div>
+          <div class="res-cell"><span class="k">Rise over half span</span><span class="v" id="rHalfRise">9.75 <small>ft</small></span><div class="d">Height from wall top plate to ridge, on your span.</div></div>
+        </div>
+
+        <div class="verdict" id="verdict"><strong>Shingles are fine here.</strong> A 9/12 sits at the top of the standard range — asphalt shingles, metal, tile and slate all work with normal installation rules.</div>
+
+        <div class="res-actions">
+          <button type="button" class="btn-copy" id="copyBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyLbl">Copy results</span>
+          </button>
+          <a class="btn-ghost" href="#materials">What can I roof it with?</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CHART ================= -->
+  <section class="block" id="chart">
+    <div class="sec-head">
+      <span class="kick">Reference chart</span>
+      <h2>Roof pitch chart: 1/12 to 24/12</h2>
+      <p>Every standard pitch converted to angle, slope % and slope factor, plus the 18/12 and 24/12 rows for steep mansard and A-frame roofs. The row nearest your pitch is highlighted as you use the calculator — screenshot this chart and you can convert any pitch on a job site without the tool.</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table id="pitchTable">
+          <thead><tr><th>Pitch</th><th>Angle</th><th>Slope</th><th>Slope factor</th><th>Rafter per 12″ run</th><th>Category</th></tr></thead>
+          <tbody>
+            <tr data-pitch="1"><td>1/12<span class="cat-inline">Nearly flat</span></td><td>4.76°</td><td>8%</td><td>×1.003</td><td>12.04 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Nearly flat</td></tr>
+            <tr data-pitch="2"><td>2/12<span class="cat-inline">Low slope</span></td><td>9.46°</td><td>17%</td><td>×1.014</td><td>12.17 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Low slope</td></tr>
+            <tr data-pitch="3"><td>3/12<span class="cat-inline">Low slope</span></td><td>14.04°</td><td>25%</td><td>×1.031</td><td>12.37 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Low slope</td></tr>
+            <tr data-pitch="4"><td>4/12<span class="cat-inline">Standard pitch</span></td><td>18.43°</td><td>33%</td><td>×1.054</td><td>12.65 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="5"><td>5/12<span class="cat-inline">Standard pitch</span></td><td>22.62°</td><td>42%</td><td>×1.083</td><td>13.00 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="6"><td>6/12<span class="cat-inline">Standard pitch</span></td><td>26.57°</td><td>50%</td><td>×1.118</td><td>13.42 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="7"><td>7/12<span class="cat-inline">Standard pitch</span></td><td>30.26°</td><td>58%</td><td>×1.158</td><td>13.89 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="8"><td>8/12<span class="cat-inline">Standard pitch</span></td><td>33.69°</td><td>67%</td><td>×1.202</td><td>14.42 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="9"><td>9/12<span class="cat-inline">Standard pitch</span></td><td>36.87°</td><td>75%</td><td>×1.250</td><td>15.00 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Standard pitch</td></tr>
+            <tr data-pitch="10"><td>10/12<span class="cat-inline">Steep pitch</span></td><td>39.81°</td><td>83%</td><td>×1.302</td><td>15.62 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Steep pitch</td></tr>
+            <tr data-pitch="11"><td>11/12<span class="cat-inline">Steep pitch</span></td><td>42.51°</td><td>92%</td><td>×1.357</td><td>16.28 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Steep pitch</td></tr>
+            <tr data-pitch="12"><td>12/12<span class="cat-inline">Steep pitch</span></td><td>45.00°</td><td>100%</td><td>×1.414</td><td>16.97 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Steep pitch</td></tr>
+            <tr data-pitch="18"><td>18/12<span class="cat-inline">Very steep</span></td><td>56.31°</td><td>150%</td><td>×1.803</td><td>21.63 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Very steep</td></tr>
+            <tr data-pitch="24"><td>24/12<span class="cat-inline">Very steep</span></td><td>63.43°</td><td>200%</td><td>×2.236</td><td>26.83 in</td><td style="font-family:Barlow,sans-serif;font-weight:600">Very steep</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="fineprint">Slope factor (also called the pitch multiplier) converts a horizontal run into the length measured along the slope: 14 ft of run under a 9/12 roof needs 14 × 1.250 = 17.50 ft of rafter. The rafter column is that same hypotenuse over a 12-inch run, before ridge and birdsmouth deductions.</p>
+  </section>
+
+  <!-- ================= MATERIALS ================= -->
+  <section class="block" id="materials">
+    <div class="sec-head">
+      <span class="kick">Why pitch matters</span>
+      <h2>Which roofing materials your pitch allows</h2>
+      <p>Pitch is not a style choice — it decides what can legally and safely go on the roof. Shingles shed water by overlap, not by being waterproof, so below certain pitches water backs up under them. Check your pitch against this table, then against the IRC R905 minimums by covering in the next section.</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table class="stack-table">
+          <thead><tr><th>Pitch range</th><th>Category</th><th>Works well</th><th>Watch out</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Pitch range">0.25/12 – 2/12</td><td data-label="Category">Nearly flat</td><td data-label="Works well" style="font-family:Barlow,sans-serif;font-weight:500">Membrane (TPO / EPDM), modified bitumen, built-up roofing, standing-seam metal rated for low slope</td><td data-label="Watch out" style="font-family:Barlow,sans-serif;font-weight:500">Asphalt shingles are not allowed — water ponds and migrates under laps</td></tr>
+            <tr><td data-label="Pitch range">2/12 – 4/12</td><td data-label="Category">Low slope</td><td data-label="Works well" style="font-family:Barlow,sans-serif;font-weight:500">Metal panels, rolled roofing; shingles only with full ice-and-water shield or double underlayment</td><td data-label="Watch out" style="font-family:Barlow,sans-serif;font-weight:500">Standard single-underlayment shingle jobs fail early here — and most warranties exclude them</td></tr>
+            <tr><td data-label="Pitch range">4/12 – 9/12</td><td data-label="Category">Standard</td><td data-label="Works well" style="font-family:Barlow,sans-serif;font-weight:500">Asphalt shingles, metal, concrete/clay tile, slate, cedar shake — the full menu</td><td data-label="Watch out" style="font-family:Barlow,sans-serif;font-weight:500">Tile and slate are heavy: confirm the framing is rated for the load</td></tr>
+            <tr><td data-label="Pitch range">9/12 – 12/12</td><td data-label="Category">Steep</td><td data-label="Works well" style="font-family:Barlow,sans-serif;font-weight:500">Shingles with 6 nails per shingle, metal, slate with extra fastening</td><td data-label="Watch out" style="font-family:Barlow,sans-serif;font-weight:500">Not walkable without roof jacks and harnesses — plan access and fall protection before anyone goes up</td></tr>
+            <tr><td data-label="Pitch range">Over 12/12</td><td data-label="Category">Very steep</td><td data-label="Works well" style="font-family:Barlow,sans-serif;font-weight:500">Siding-style applications, mansard cladding, standing seam</td><td data-label="Watch out" style="font-family:Barlow,sans-serif;font-weight:500">Snow and ice shed fast and land hard — plan gutters and snow guards</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="fineprint">The code minimum for each covering is listed in the IRC R905 table below (asphalt shingles: 2/12 absolute minimum with double underlayment, 4/12 for standard application). A manufacturer's installation manual can require a steeper pitch than code — where the two differ, the steeper figure governs.</p>
+  </section>
+
+  <!-- ================= IRC R905 ================= -->
+  <section class="block" id="irc">
+    <div class="sec-head">
+      <span class="kick">Code minimums — IRC R905</span>
+      <h2>Minimum roof pitch by covering: IRC R905</h2>
+      <p>Section R905 of the International Residential Code (Roof Assemblies) sets the shallowest slope each covering may be installed on. Find your pitch in the calculator above, then check it against the covering you want — if your pitch is below the covering's minimum, that covering is not a code-compliant option on your roof.</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table class="stack-table">
+          <thead><tr><th>Roof covering</th><th>IRC section</th><th>Minimum pitch</th><th>Conditions</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Roof covering">Asphalt shingles</td><td data-label="IRC section">R905.2</td><td data-label="Minimum pitch">2/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">From 2/12 to under 4/12, double underlayment is required (R905.1.1). At 4/12 and over, standard single-underlayment application applies.</td></tr>
+            <tr><td data-label="Roof covering">Clay &amp; concrete tile</td><td data-label="IRC section">R905.3</td><td data-label="Minimum pitch">2½/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">From 2½/12 to under 4/12, double underlayment is required (R905.1.1).</td></tr>
+            <tr><td data-label="Roof covering">Metal roof shingles</td><td data-label="IRC section">R905.4</td><td data-label="Minimum pitch">3/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Installed over solid sheathing with underlayment per R905.1.1.</td></tr>
+            <tr><td data-label="Roof covering">Mineral-surfaced roll roofing</td><td data-label="IRC section">R905.5</td><td data-label="Minimum pitch">1/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Laps cemented and fastened per the manufacturer's instructions.</td></tr>
+            <tr><td data-label="Roof covering">Slate shingles</td><td data-label="IRC section">R905.6</td><td data-label="Minimum pitch">4/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Steepest shingle-type minimum in R905 — slate relies on slope to shed water.</td></tr>
+            <tr><td data-label="Roof covering">Wood shingles</td><td data-label="IRC section">R905.7</td><td data-label="Minimum pitch">3/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Solid or spaced sheathing; exposure limits tighten as pitch drops.</td></tr>
+            <tr><td data-label="Roof covering">Wood shakes</td><td data-label="IRC section">R905.8</td><td data-label="Minimum pitch">3/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Interlayment felt required between courses.</td></tr>
+            <tr><td data-label="Roof covering">Built-up roofing</td><td data-label="IRC section">R905.9</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Coal-tar built-up roofs are the one exception, permitted down to ⅛/12.</td></tr>
+            <tr><td data-label="Roof covering">Metal panels — standing seam</td><td data-label="IRC section">R905.10</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">The sealed seam is what allows panel metal to run this shallow.</td></tr>
+            <tr><td data-label="Roof covering">Metal panels — lapped, with sealant</td><td data-label="IRC section">R905.10</td><td data-label="Minimum pitch">½/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Lapped, non-soldered seams with lap sealant applied.</td></tr>
+            <tr><td data-label="Roof covering">Metal panels — lapped, no sealant</td><td data-label="IRC section">R905.10</td><td data-label="Minimum pitch">3/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Without sealant the lap alone must shed water, so the minimum jumps to 3/12.</td></tr>
+            <tr><td data-label="Roof covering">Modified bitumen</td><td data-label="IRC section">R905.11</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Membrane system — positive drainage still required.</td></tr>
+            <tr><td data-label="Roof covering">Thermoset single-ply (EPDM)</td><td data-label="IRC section">R905.12</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Membrane system — positive drainage still required.</td></tr>
+            <tr><td data-label="Roof covering">Thermoplastic single-ply (TPO / PVC)</td><td data-label="IRC section">R905.13</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Membrane system — positive drainage still required.</td></tr>
+            <tr><td data-label="Roof covering">Sprayed polyurethane foam</td><td data-label="IRC section">R905.14</td><td data-label="Minimum pitch">¼/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Foam plus protective coating, applied to a sloped deck.</td></tr>
+            <tr><td data-label="Roof covering">Photovoltaic shingles</td><td data-label="IRC section">R905.17</td><td data-label="Minimum pitch">2/12</td><td data-label="Conditions" style="font-family:Barlow,sans-serif;font-weight:500">Same floor as the asphalt shingles they replace.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="fineprint">Source: International Residential Code, §R905 (Roof Assemblies) and §R905.1.1 (underlayment). These are code minimums, not recommendations — a manufacturer's installation instructions can require a steeper pitch, and local amendments vary, so confirm with your building department before ordering a covering.</p>
+  </section>
+
+  <!-- ================= MEASURE ================= -->
+  <section class="block" id="measure">
+    <div class="sec-head">
+      <span class="kick">Get the numbers</span>
+      <h2>How to measure a roof pitch you already have</h2>
+      <p>You don't need to climb anything to get an accurate rise and run. All three methods measure the same triangle — pick the one that matches what you can safely reach.</p>
+    </div>
+    <div class="cards3">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>From the attic — most accurate</h3>
+        <p>Hold a <strong>level</strong> against the underside of a rafter and mark <strong>12 inches</strong> along it from where it meets the rafter. Measure straight down from that mark to the rafter — that vertical distance is your <strong>rise</strong>. No weather, no shingle thickness, no guessing.</p>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>With a speed square — on the roof</h3>
+        <p>Hook the square's lip over the top edge of a rafter tail or the ridge, let the pivot point settle, and read the <strong>“common” scale</strong> where the edge crosses. That number is the x in x/12 directly. Only do this if you can already work on the roof safely.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Phone level — from the ground</h3>
+        <p>Stand at the <strong>gable end</strong>, hold your phone's edge along the rake (the sloped trim board) and read the angle from an inclinometer app. Enter it under <strong>Angle °</strong> above. Accurate to about half a pitch step — good enough to identify the roof and check it against the R905 minimums.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FORMULAS ================= -->
+  <section class="block" id="formulas">
+    <div class="sec-head">
+      <span class="kick">The maths, in the open</span>
+      <h2>Roof pitch formulas</h2>
+      <p>Nothing here is a black box — this roof pitch calculator runs on one right triangle, rise, run and rafter, and every number on this page comes from these four formulas.</p>
+    </div>
+    <div class="formula-grid">
+      <div class="formula">
+        <span class="fk">Pitch</span>
+        <div class="fx">pitch = (<em>rise ÷ run</em>) × 12</div>
+        <p>A 5-inch rise over a 12-inch run is a 5/12. Measured over any other run, scale it: 10 inches of rise over 24 of run is the same 5/12.</p>
+      </div>
+      <div class="formula">
+        <span class="fk">Angle</span>
+        <div class="fx">angle = arctan(<em>rise ÷ run</em>)</div>
+        <p>Arctan converts the ratio into degrees. 9/12 → arctan(0.75) = 36.87°. This is the number a speed square, saw bevel and inclinometer all speak.</p>
+      </div>
+      <div class="formula">
+        <span class="fk">Slope factor</span>
+        <div class="fx">factor = √(1 + (<em>rise ÷ run</em>)²)</div>
+        <p>Pythagoras in disguise: the rafter length over a 1-unit run. Multiply a horizontal run by it to get the true length along the slope — at 9/12, each foot of run takes 1.25 ft of rafter.</p>
+      </div>
+      <div class="formula">
+        <span class="fk">Rafter length</span>
+        <div class="fx">rafter = <em>run</em> × slope factor</div>
+        <p>Use the full horizontal run the rafter covers — half the building span plus the overhang. 14 ft of run at 9/12 → 14 × 1.250 = 17.50 ft of rafter.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXAMPLE ================= -->
+  <section class="block" id="example">
+    <div class="sec-head">
+      <span class="kick">Worked example</span>
+      <h2>A 9/12 roof on a 26 ft wide house, by hand</h2>
+      <p>The calculator's default numbers, worked step by step so you can check them with a pencil.</p>
+    </div>
+    <div class="example">
+      <div class="steps">
+        <div class="step"><span class="sk">1 · The ratio</span><span class="sv">9 ÷ 12 = 0.75</span><p>Rise 9 in over run 12 in. Slope = 0.75 × 100 = <strong>75%</strong>, and the pitch is <strong>9/12</strong>.</p></div>
+        <div class="step"><span class="sk">2 · The angle</span><span class="sv">36.87°</span><p>arctan(0.75) = 36.87° — the bevel setting for every rafter cut on this roof.</p></div>
+        <div class="step"><span class="sk">3 · The factor</span><span class="sv">×1.250</span><p>√(1 + 0.75²) = √1.5625 = 1.250. Each foot of run needs 12 × 1.250 = <strong>15.00 in</strong> of rafter.</p></div>
+        <div class="step"><span class="sk">4 · The rafter</span><span class="sv">17.50 ft</span><p>Half the 26 ft span is 13 ft, plus a 12 in overhang = 14 ft of run. 14 × 1.250 = 17.50 ft — <strong>17 ft 6 in</strong> of common rafter, and the ridge sits 13 × 0.75 = <strong>9.75 ft</strong> above the wall plate.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRAPS ================= -->
+  <section class="block" id="mistakes">
+    <div class="sec-head">
+      <span class="kick">Avoid these</span>
+      <h2>Four pitch mistakes that cost money</h2>
+    </div>
+    <div class="trap-grid">
+      <div class="trap">
+        <h3><span class="x">✕</span> Reading slope % as degrees</h3>
+        <p>A 50% slope is <strong>26.6°, not 50°</strong>. Percent and degrees only agree at 0. A full 45° roof is a 100% slope — a 12/12. Mixing these up doubles or halves every angle you cut.</p>
+      </div>
+      <div class="trap">
+        <h3><span class="x">✕</span> Measuring over the shingles</h3>
+        <p>Tape laid on the roof surface includes shingle thickness and any sag, and it measures the rafter, not the rise. Measure the <strong>triangle</strong> — level plus vertical — from the attic or a rafter tail instead.</p>
+      </div>
+      <div class="trap">
+        <h3><span class="x">✕</span> Forgetting the overhang in rafter length</h3>
+        <p>A rafter doesn't stop at the wall. Half-span alone gives a rafter that's <strong>a foot or more short</strong> on a typical eave — order on half span + overhang, then deduct for the ridge board and birdsmouth.</p>
+      </div>
+      <div class="trap">
+        <h3><span class="x">✕</span> Assuming both sides match</h3>
+        <p>Dutch gables, additions and older framing often carry <strong>different pitches on each slope</strong>. Measure both sides before ordering — a 6/12 main roof with a 4/12 addition is common, and one number won't roof both.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="block" id="faq">
+    <div class="sec-head">
+      <span class="kick">Questions</span>
+      <h2>Roof pitch — frequently asked questions</h2>
+    </div>
+    <details>
+      <summary>What is a 9/12 pitch in degrees?</summary>
+      <div class="ans">A 9/12 pitch is <strong>36.87°</strong>. The roof rises 9 inches for every 12 inches of horizontal run, and arctan(9 ÷ 12) = 36.87°. It sits at the top of the standard range — steep enough to shed snow and water fast, and high enough that slate, tile and shingles all meet their IRC R905 minimums with room to spare.</div>
+    </details>
+    <details>
+      <summary>What pitch is a 30-degree roof?</summary>
+      <div class="ans">tan(30°) = 0.577, and 0.577 × 12 = 6.93 — so a 30° roof is <strong>just under 7/12</strong>. Builders would frame it as a 7/12 (30.26°) and the difference is inside normal framing tolerance.</div>
+    </details>
+    <details>
+      <summary>What is the difference between pitch and slope?</summary>
+      <div class="ans">They describe the same steepness in different units — this roof pitch calculator shows both side by side. <strong>Pitch</strong> is rise over a 12-unit run (9/12). <strong>Slope</strong> is the same ratio as a percentage (75%). Strictly, old carpentry used “pitch” for rise over the whole span — but on modern plans, labels and product specs, x/12 is what everyone means.</div>
+    </details>
+    <details>
+      <summary>What is the minimum pitch for asphalt shingles?</summary>
+      <div class="ans"><strong>2/12</strong> is the absolute minimum under IRC R905.2. Between <strong>2/12 and 4/12</strong>, R905.1.1 requires double underlayment, and many warranties demand it in writing; <strong>4/12 and over</strong> is the standard single-underlayment application. Below 2/12, shingles are off the table entirely: use membrane or low-slope metal.</div>
+    </details>
+    <details>
+      <summary>What are the IRC R905 minimum pitches for other roof coverings?</summary>
+      <div class="ans">Under IRC R905: <strong>slate 4/12</strong> (R905.6), <strong>metal roof shingles 3/12</strong> (R905.4), <strong>wood shingles and wood shakes 3/12</strong> (R905.7 / R905.8), <strong>clay and concrete tile 2½/12</strong> (R905.3), <strong>mineral-surfaced roll roofing 1/12</strong> (R905.5), and the membrane and panel systems — <strong>standing-seam metal, built-up, modified bitumen and single-ply — down to ¼/12</strong> (R905.9–R905.13). The full table is in the IRC R905 section above.</div>
+    </details>
+    <details>
+      <summary>What is a slope factor (pitch multiplier) used for?</summary>
+      <div class="ans">It converts a horizontal run into the true length measured along the slope — most often a rafter length. Multiply the run by the factor for your pitch: <strong>14 ft of run × 1.250 (9/12) = 17.50 ft of common rafter</strong>. The same factor gives the rafter length for every foot of run — 15.00 inches at 9/12.</div>
+    </details>
+    <details>
+      <summary>What is the most common roof pitch for a house?</summary>
+      <div class="ans">Most US homes sit between <strong>4/12 and 9/12</strong>, with 6/12 the single most common. Ranch and modern builds lean 3/12–5/12; traditional, Cape Cod and snow-country homes run 8/12–12/12 so snow slides and attic space grows.</div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true" style="background:var(--chalk)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>Build<span style="color:#FF8A50">Price</span>Calc<small>Building Calculators</small></b>
+      </a>
+      <p style="margin-top:14px;max-width:22rem">Free building calculators that solve the whole job — count, cost and shopping list — not just one number.</p>
+    </div>
+    <div>
+      <h4>Roofing calculators</h4>
+      <ul>
+        <li><a href="#" aria-current="page">Roof Pitch Calculator</a></li>
+        <li><a href="#">Roofing Calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More calculators</h4>
+      <ul>
+        <li><a href="#">Deck Cost Calculator</a></li>
+        <li><a href="#">Deck Material Calculator</a></li>
+        <li><a href="#">Fence Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>Pitch figures are exact conversions — verify your roof by measuring both slopes.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a 9/12 pitch in degrees?","acceptedAnswer":{"@type":"Answer","text":"A 9/12 pitch is 36.87 degrees. The roof rises 9 inches for every 12 inches of horizontal run, and arctan(9/12) = 36.87°."}},
+{"@type":"Question","name":"What pitch is a 30-degree roof?","acceptedAnswer":{"@type":"Answer","text":"tan(30°) = 0.577, and 0.577 × 12 = 6.93, so a 30-degree roof is just under 7/12."}},
+{"@type":"Question","name":"What is the difference between pitch and slope?","acceptedAnswer":{"@type":"Answer","text":"They describe the same steepness in different units. Pitch is rise over a 12-unit run (9/12). Slope is the same ratio as a percentage (75%)."}},
+{"@type":"Question","name":"What is the minimum pitch for asphalt shingles?","acceptedAnswer":{"@type":"Answer","text":"2/12 is the absolute minimum under IRC R905.2. Between 2/12 and 4/12, R905.1.1 requires double underlayment; 4/12 and over is the standard single-underlayment application. Below 2/12 shingles are not permitted."}},
+{"@type":"Question","name":"What are the IRC R905 minimum pitches for other roof coverings?","acceptedAnswer":{"@type":"Answer","text":"Under IRC R905: slate 4/12 (R905.6), metal roof shingles 3/12 (R905.4), wood shingles and wood shakes 3/12 (R905.7 / R905.8), clay and concrete tile 2.5/12 (R905.3), mineral-surfaced roll roofing 1/12 (R905.5), and standing-seam metal, built-up, modified bitumen and single-ply systems down to 0.25/12 (R905.9-R905.13)."}},
+{"@type":"Question","name":"What is a slope factor (pitch multiplier) used for?","acceptedAnswer":{"@type":"Answer","text":"It converts a horizontal run into the true length measured along the slope, most often a rafter length. Multiply the run by the factor for your pitch: 14 ft of run x 1.250 (9/12) = 17.50 ft of common rafter. The same factor gives the rafter length for every foot of run: 15.00 inches at 9/12."}},
+{"@type":"Question","name":"What is the most common roof pitch for a house?","acceptedAnswer":{"@type":"Answer","text":"Most US homes sit between 4/12 and 9/12, with 6/12 the single most common pitch."}}
+]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var state = { mode:"rr", ratio: 0.75 };
+
+  function num(id, fallback){
+    var v = parseFloat($(id).value);
+    return isFinite(v) ? v : fallback;
+  }
+  function fmt(v, d){ return v.toFixed(d); }
+  function pitchText(r){
+    var p = r * 12;
+    var s = (Math.abs(p - Math.round(p)) < 0.005) ? String(Math.round(p)) : p.toFixed(2).replace(/0$/,"");
+    return s;
+  }
+  function category(r){
+    var p = r * 12;
+    if (p < 0.25) return { name:"Dead flat", range:"Under 0.25/12", verdict:"<strong>Too flat to shed water reliably.</strong> Below a quarter-inch per foot, drainage — not covering — is the problem. This needs a membrane system designed for ponding, and even small dips will hold water." };
+    if (p < 2)  return { name:"Nearly flat", range:"0.25/12 to 2/12", verdict:"<strong>Membrane or low-slope metal only.</strong> At this pitch asphalt shingles are not permitted — water migrates under the laps. TPO, EPDM, modified bitumen or a sealed standing-seam system are the safe options." };
+    if (p < 4)  return { name:"Low slope", range:"2/12 to 4/12", verdict:"<strong>Shingles only with upgraded underlayment.</strong> In the 2/12–4/12 band, shingles need full ice-and-water shield or double underlayment, and many warranties demand it. Metal and rolled roofing work without the conditions." };
+    if (p <= 9) return { name:"Standard pitch", range:"4/12 to 9/12", verdict:"<strong>Shingles are fine here.</strong> This pitch sits in the standard range — asphalt shingles, metal, tile and slate all work with normal installation rules." };
+    if (p <= 12) return { name:"Steep pitch", range:"9/12 to 12/12", verdict:"<strong>Steep — plan the install.</strong> Shingles need 6 nails each and hand-sealing in cold or high-wind areas, and the roof is not safely walkable without jacks and harnesses." };
+    return { name:"Very steep", range:"Over 12/12", verdict:"<strong>Steeper than 45°.</strong> This is mansard and A-frame territory — materials are fastened like siding, snow sheds fast and lands hard, and gutters and snow guards need planning." };
+  }
+
+  /* Build pitch chips 1..12 */
+  var chipsWrap = $("pitchChips");
+  for (var i = 1; i <= 12; i++){
+    (function(n){
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = n + "/12";
+      b.setAttribute("aria-pressed", n === 9 ? "true" : "false");
+      b.addEventListener("click", function(){
+        state.ratio = n / 12;
+        setMode("pitch");
+      });
+      chipsWrap.appendChild(b);
+    })(i);
+  }
+
+  /* Build chart rows */
+  var chartRows = [1,2,3,4,5,6,7,8,9,10,11,12,18,24];
+  var tbody = document.querySelector("#pitchTable tbody");
+  tbody.innerHTML = "";
+  chartRows.forEach(function(x){
+    var r = x / 12;
+    var tr = document.createElement("tr");
+    tr.setAttribute("data-pitch", x);
+    var ang = Math.atan(r) * 180 / Math.PI;
+    var f = Math.sqrt(1 + r * r);
+    tr.innerHTML = "<td>" + x + "/12<span class='cat-inline'>" + category(r).name + "</span></td><td>" + ang.toFixed(2) + "°</td><td>" + (r*100).toFixed(0) + "%</td><td>×" + f.toFixed(3) + "</td><td>" + (12*f).toFixed(2) + " in</td><td style='font-family:Barlow,sans-serif;font-weight:600'>" + category(r).name + "</td>";
+    tbody.appendChild(tr);
+  });
+
+  /* Ground hatch ticks */
+  var hatch = $("hatch"), ticks = "";
+  for (var hx = 44; hx <= 566; hx += 22){ ticks += '<line x1="' + hx + '" y1="292" x2="' + (hx - 9) + '" y2="303" />'; }
+  hatch.innerHTML = ticks;
+
+  function setMode(m){
+    state.mode = m;
+    syncModeButtons();
+    $("paneRR").hidden = m !== "rr";
+    $("paneAng").hidden = m !== "ang";
+    $("panePitch").hidden = m !== "pitch";
+    /* Carry the same roof into the new pane — switching method never changes the answer */
+    if (m === "ang"){ $("angleIn").value = (Math.atan(state.ratio) * 180 / Math.PI).toFixed(2); }
+    if (m === "pitch"){ $("pitchIn").value = trimNum(state.ratio * 12); }
+    if (m === "rr"){ $("rise").value = trimNum(state.ratio * 12); $("run").value = 12; }
+    readInputs();
+    render();
+  }
+  function syncModeButtons(){
+    $("modeRR").setAttribute("aria-pressed", state.mode === "rr" ? "true" : "false");
+    $("modeAng").setAttribute("aria-pressed", state.mode === "ang" ? "true" : "false");
+    $("modePitch").setAttribute("aria-pressed", state.mode === "pitch" ? "true" : "false");
+  }
+  $("modeRR").addEventListener("click", function(){ setMode("rr"); });
+  $("modeAng").addEventListener("click", function(){ setMode("ang"); });
+  $("modePitch").addEventListener("click", function(){ setMode("pitch"); });
+
+  function readInputs(){
+    if (state.mode === "rr"){
+      var rise = num("rise", 0), run = num("run", 12);
+      if (run <= 0) run = 12;
+      state.ratio = rise / run;
+      state.riseDisp = rise; state.runDisp = run;
+    } else if (state.mode === "ang"){
+      var deg = num("angleIn", 0);
+      if (deg < 0) deg = 0; if (deg > 89) deg = 89;
+      state.ratio = Math.tan(deg * Math.PI / 180);
+      state.riseDisp = state.ratio * 12; state.runDisp = 12;
+    } else {
+      var x = num("pitchIn", 0);
+      if (x < 0) x = 0;
+      state.ratio = x / 12;
+      state.riseDisp = x; state.runDisp = 12;
+    }
+    if (!isFinite(state.ratio) || state.ratio < 0) state.ratio = 0;
+  }
+
+  function render(){
+    var r = state.ratio;
+    var ang = Math.atan(r) * 180 / Math.PI;
+    var factor = Math.sqrt(1 + r * r);
+    var pTxt = pitchText(r);
+    var cat = category(r);
+
+    /* headline */
+    $("bigPitch").innerHTML = pTxt + "<em>/12</em>";
+    $("bigSub").textContent = "For every 12 inches the roof runs horizontally, it rises " + (r*12).toFixed(2).replace(/\.?0+$/,"") + " inches.";
+    $("catChip").textContent = cat.name + " · " + cat.range;
+    $("diagCat").textContent = cat.name;
+    $("verdict").innerHTML = cat.verdict;
+
+    /* cells */
+    $("rAngle").textContent = ang.toFixed(1) + "°";
+    $("rSlope").textContent = (r * 100).toFixed(r * 100 % 1 === 0 ? 0 : 1) + "%";
+    $("rFactor").textContent = "×" + factor.toFixed(3);
+    $("rPerFt").innerHTML = (12 * factor).toFixed(2) + " <small>in</small>";
+
+    var span = num("span", 24); if (span <= 0) span = 24;
+    var oh = num("overhang", 12); if (oh < 0) oh = 0;
+    var horizRunFt = span / 2 + oh / 12;
+    var rafterFt = horizRunFt * factor;
+    var totalIn = rafterFt * 12;
+    var ftPart = Math.floor(totalIn / 12), inPart = totalIn - ftPart * 12;
+    $("rRafter").innerHTML = rafterFt.toFixed(2) + " <small>ft</small>";
+    $("rRafterD").textContent = ftPart + " ft " + inPart.toFixed(1) + " in — half span + overhang, before cuts.";
+    $("rHalfRise").innerHTML = (span / 2 * r).toFixed(2) + " <small>ft</small>";
+
+    /* chips highlight */
+    var chipBtns = chipsWrap.querySelectorAll("button");
+    var near = Math.round(r * 12);
+    for (var c = 0; c < chipBtns.length; c++){
+      chipBtns[c].setAttribute("aria-pressed", (c + 1 === near && Math.abs(r*12 - near) < 0.01) ? "true" : "false");
+    }
+
+    /* chart highlight */
+    var rows = tbody.querySelectorAll("tr"), best = null, bestD = 1e9;
+    rows.forEach(function(tr){
+      var d = Math.abs(parseFloat(tr.getAttribute("data-pitch")) - r * 12);
+      if (d < bestD){ bestD = d; best = tr; }
+      tr.classList.remove("hl");
+    });
+    if (best && bestD <= 0.26) best.classList.add("hl");
+
+    /* ---- diagram ---- */
+    var baseY = 292, x0 = 70, maxRunPx = 400, maxRisePx = 208;
+    var runPx = Math.min(maxRunPx, r > 0 ? maxRisePx / r : maxRunPx);
+    if (r === 0) runPx = maxRunPx;
+    var risePx = runPx * r;
+    var x1 = x0 + runPx, y1 = baseY - risePx;
+    function setLine(id, xa, ya, xb, yb){ var el = $(id); el.setAttribute("x1", xa); el.setAttribute("y1", ya); el.setAttribute("x2", xb); el.setAttribute("y2", yb); }
+    setLine("runLine", x0, baseY, x1, baseY);
+    setLine("riseLine", x1, baseY, x1, y1);
+    setLine("raftLine", x0, baseY, x1, y1);
+    setLine("deckLine", x0, baseY + 9, x1, y1 + 9);
+    var rp = $("ridgePt"); rp.setAttribute("cx", x1); rp.setAttribute("cy", y1);
+    var arcR = Math.min(64, runPx * 0.45);
+    var ax = x0 + arcR, ay = baseY;
+    var bx = x0 + arcR * Math.cos(Math.atan(r)), by = baseY - arcR * Math.sin(Math.atan(r));
+    $("arcPath").setAttribute("d", "M " + ax + " " + ay + " A " + arcR + " " + arcR + " 0 0 0 " + bx + " " + by);
+    var rl = $("runLbl"); rl.setAttribute("x", x0 + runPx / 2); rl.textContent = "RUN " + trimNum(state.runDisp);
+    var sl = $("riseLbl"); sl.setAttribute("x", Math.min(x1 + 14, 512)); sl.setAttribute("y", baseY - risePx / 2 + 5); sl.textContent = "RISE " + trimNum(state.riseDisp);
+    var al = $("angLbl"); al.setAttribute("x", x0 + arcR + 12); al.setAttribute("y", baseY - 8); al.textContent = ang.toFixed(1) + "°";
+    var pl = $("pitchLbl");
+    pl.setAttribute("x", x0 + runPx * 0.38); pl.setAttribute("y", Math.max(baseY - risePx * 0.62 - 12, 30));
+    pl.textContent = pTxt + "/12";
+  }
+  function trimNum(v){
+    if (Math.abs(v - Math.round(v)) < 0.005) return String(Math.round(v));
+    return String(parseFloat(v.toFixed(2)));
+  }
+
+  ["rise","run","angleIn","pitchIn","span","overhang"].forEach(function(id){
+    $(id).addEventListener("input", function(){ readInputs(); render(); });
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var r = state.ratio, ang = Math.atan(r) * 180 / Math.PI, f = Math.sqrt(1 + r * r);
+    var text = "Roof pitch: " + pitchText(r) + "/12\n" +
+      "Angle: " + ang.toFixed(2) + " degrees\n" +
+      "Slope: " + (r * 100).toFixed(1) + "%\n" +
+      "Slope factor: x" + f.toFixed(3) + "\n" +
+      "Rafter per foot of run: " + (12 * f).toFixed(2) + " in\n" +
+      "Common rafter length: " + $("rRafter").textContent.trim() + " (" + $("rRafterD").textContent + ")\n" +
+      "Calculated with the Roof Pitch Calculator — BuildPriceCalc";
+    function done(){ $("copyLbl").textContent = "Copied ✓"; setTimeout(function(){ $("copyLbl").textContent = "Copy results"; }, 2000); }
+    function fail(){ $("copyLbl").textContent = "Copy failed — select manually"; setTimeout(function(){ $("copyLbl").textContent = "Copy results"; }, 2400); }
+    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, fail); } else { fail(); }
+  });
+
+  readInputs();
+  render();
+})();
+</script>
+</body>
+</html>

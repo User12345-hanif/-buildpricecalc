@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
+<link rel="canonical" href="https://buildpricecalc.us/deck-material-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BuildPriceCalc" />
+<meta property="og:title" content="Deck Material Calculator | How Many Deck Boards Do I Need? (2026)" />
+<meta property="og:description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
+<meta property="og:url" content="https://buildpricecalc.us/deck-material-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Deck Material Calculator | How Many Deck Boards Do I Need? (2026)" />
+<meta name="twitter:description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
+<link rel="icon" href="data:," />
+<title>Deck Material Calculator | How Many Deck Boards Do I Need? (2026)</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many deck boards do I need for a 16 × 12 deck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This deck material calculator counts it row by row. With standard 5/4 × 6 boards (5.5″ face) and a 3/16″ gap, a 16 × 12 ft deck needs 26 rows — one 16 ft board per row — so 26 boards on the deck, and 29 to buy once 10% waste is added. Change the board length and the count changes: 12 ft boards need two per row, so 58 to buy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the gap change the board count?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because the gap is part of every row's coverage. A 5.5″ board with a 3/16″ gap covers 5.6875″ of deck width. Ignore the gap and you undercount by roughly one row for every 8 ft of width — the deck runs short before the last rows go down."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much extra decking does a diagonal layout need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 41% more decking before waste. At 45° each board covers only cos 45° — roughly 71% — of its face width across the deck, so the row pitch shrinks and the row count climbs: on a 16 × 12 deck, from 26 rows to 36. On top of that, plan about 15% cutting waste — every diagonal board is cut at 45° at both ends and the offcuts rarely fit anywhere else. Diagonal decks also need joists at 12″ on centre. Herringbone is worse again — plan on 20% waste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are longer boards always the better buy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — what matters is cut waste, not length. Longer boards mean fewer end joints when the length divides your run: a 16 ft board on a 16 ft run wastes nothing. But a 20 ft board on the same run throws away a 4 ft offcut from every row — 104 LF across 26 rows. Use the length comparison table above: it scores every stock length by its real offcut waste for your deck, so pick the length with the least waste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many screws does a deck need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Two screws at every point a board crosses a joist. A 16 × 12 deck with 26 rows over 13 joists needs 26 × 13 × 2 = 676 screws — roughly 10 lb of #8 × 2½″ deck screws. Hidden-clip systems use one clip per crossing instead, plus starter clips on the first and last rows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check my joists are big enough for the span?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the span check in the calculator — it applies IRC Table R507.5, the deck joist span table (40 psf live load). Pick your joist size, species and spacing and it compares your span with the code maximum and calls it PASS or FAIL. On the 16 × 12 example, 2 × 10 Southern Pine at 16″ on centre may span 14′-0″ against a 12′-0″ span — PASS. The same deck framed in 2 × 8 tops out at 11′-10″ — FAIL — so step up a size, tighten the spacing, or add a beam to shorten the span."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many footings does a deck need, and how much concrete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One row of footings under each beam line, with posts no more than 8 ft apart — so a 16 ft beam line needs 3 posts and 3 footings. Each 12″ diameter × 36″ deep footing holds about 2.4 cu ft of concrete, which is 4 × 80 lb bags, so the 16 × 12 example deck needs 12 bags. Frost depth sets the footing depth where you live; change the diameter or depth in the frame section and the bag count follows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does an L-shaped deck change the material count?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The calculator counts an L-shape as two bands: the full-length band, and the shorter band beside the notch, where boards only run as far as the notch allows. Enter the notch width and depth and the rows, joist lengths and screw crossings are counted band by band, instead of pretending the missing corner is deck. The perimeter — and so the fascia count — is the same as the full rectangle, because an L's edges add up to the same total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much should I allow for deck hardware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Budget a planning allowance of $180–$240 for connector hardware on a typical single-level deck: a joist hanger at the ledger for every joist (13 on the 16 × 12 example), a post base on every footing, ledger bolts or structural screws, and flashing. The takeoff above lists the hardware counts; the allowance covers the connectors themselves. Pricing the whole job — boards, framing, labour — is the Deck Cost Calculator's job, not this page's."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between this and the Deck Cost Calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This page counts material — how many boards, joists and screws to buy. The Deck Cost Calculator prices the whole job — total cost range, material vs labour, state pricing and 10-year cost. Count here first, then price it there."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#EFEDE8; --bg2:#E6E2D9;
+  --surface:#FFFFFF; --surface2:#F6F4EF; --surface3:#ECE9E1;
+  --ink:#1D1C1A; --ink2:#57534B; --ink3:#8B8578;
+  --line:#DDD8CC; --line2:#CBC4B2;
+  --teal:#0E6B62; --teal2:#0A5149; --teal-soft:#E2F0ED; --teal-ring:rgba(14,107,98,.18);
+  --amber:#D9930D; --amber2:#B97A06; --amber-soft:#FBF0D7;
+  --graphite:#191817; --graphite2:#242220; --graphite-line:rgba(255,255,255,.13); --graphite-mut:#A79E8F;
+  --good:#177245; --good-soft:#E2F1E6;
+  --radius:16px; --radius-sm:10px;
+  --shadow-sm:0 1px 2px rgba(29,28,26,.05),0 4px 14px rgba(29,28,26,.05);
+  --shadow:0 2px 4px rgba(29,28,26,.05),0 16px 38px -12px rgba(29,28,26,.16);
+  --shadow-lg:0 26px 60px -18px rgba(25,24,23,.34),0 4px 16px rgba(29,28,26,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121110; --bg2:#171614;
+    --surface:#1D1C1A; --surface2:#242220; --surface3:#2D2B27;
+    --ink:#F2EFE8; --ink2:#B4AEA2; --ink3:#7E786C;
+    --line:#2E2C28; --line2:#3D3A34;
+    --teal:#2FB3A3; --teal2:#4CC4B4; --teal-soft:#12302B; --teal-ring:rgba(47,179,163,.24);
+    --amber:#E8A81F; --amber2:#F0BC4A; --amber-soft:#2E2410;
+    --graphite:#0B0A09; --graphite2:#161514;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{line-height:1.05;margin:0;letter-spacing:-.02em;font-weight:800}
+h1{font-size:clamp(2.55rem,6vw,4.1rem);letter-spacing:-.028em}
+h2{font-size:clamp(1.85rem,3.6vw,2.5rem)}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1rem}
+a{color:var(--teal2);text-underline-offset:3px;font-weight:600}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--teal);color:#fff}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+
+/* ---------- Header (brand — shared across BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--graphite);display:grid;place-items:center;flex:none}
+@media (prefers-color-scheme: dark){.brand-mark{background:var(--teal)}}
+.brand b span{color:var(--teal)}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.sitebar nav a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- Hero — dark graphite, board strips ---------- */
+.hero{background:var(--graphite);color:#F4F1EA;overflow:hidden}
+.hero .wrap{padding-top:52px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:end}
+.tagrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--graphite-line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 14px 7px 9px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D8D2C4;margin-bottom:22px}
+.tagrow .sq{width:20px;height:20px;border-radius:50%;background:rgba(76,192,126,.16);display:grid;place-items:center}
+.tagrow .sq i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.lede{font-size:1.13rem;line-height:1.65;color:#CFC9BB;max-width:34rem;margin-top:18px}
+.lede strong{color:#fff;font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:40px}
+.btn-amber{display:inline-flex;align-items:center;gap:9px;background:var(--amber);color:#1D1C1A;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;transition:transform .15s,background .15s}
+.btn-amber:hover{background:#E8A81F;color:#1D1C1A;transform:translateY(-1px)}
+.btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F4F1EA;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:#fff;color:#fff}
+.hero-stats{display:grid;gap:0;border:1px solid var(--graphite-line);border-radius:14px;overflow:hidden;margin-bottom:40px;background:rgba(255,255,255,.03)}
+.hero-stats .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 18px;border-bottom:1px solid var(--graphite-line)}
+.hero-stats .row:last-child{border-bottom:0}
+.hero-stats .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--graphite-mut)}
+.hero-stats .v{font-weight:800;font-size:1rem;text-align:right}
+.hero-stats .v em{font-style:normal;color:var(--amber)}
+.boardstrips{display:flex;flex-direction:column;gap:5px;padding-bottom:26px}
+.boardstrips i{display:block;height:15px;border-radius:3px;background:linear-gradient(90deg,#8A6844,#A37C50 30%,#96754C 55%,#AB845A 80%,#8A6844);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -2px 3px rgba(0,0,0,.3)}
+.boardstrips i:nth-child(2){background:linear-gradient(90deg,#7C5C3B,#99744B 25%,#87663F 60%,#9E7A4E 85%,#7C5C3B);margin-right:9%}
+.boardstrips i:nth-child(3){background:linear-gradient(90deg,#92714A,#AE8759 35%,#9C7A4E 65%,#B0885C 90%,#92714A);margin-right:4%}
+.boardstrips i:nth-child(4){background:linear-gradient(90deg,#83643F,#A37C50 30%,#8F6D45 70%,#A37C50);margin-right:13%}
+
+/* ---------- Tool layout ---------- */
+.tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.form{padding:26px 26px 20px;position:sticky;top:88px}
+.form h2{font-size:1.32rem}
+.form .sub{color:var(--ink2);font-size:.92rem;margin:6px 0 4px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
+fieldset:first-of-type{border-top:0}
+legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal2);padding:0;margin-bottom:12px;float:left;width:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
+.field{margin-bottom:11px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.78rem}
+input[type=number],select{width:100%;min-height:48px;padding:10px 13px;font:inherit;font-size:.99rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2357534B' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:38px}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--teal);background:var(--surface);box-shadow:0 0 0 4px var(--teal-ring)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface3);border-radius:11px;padding:5px;clear:both}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;font-size:.88rem;color:var(--ink2);border-radius:8px;padding:10px 8px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:8px;clear:both}
+.swatch{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--surface2);border-radius:11px;padding:9px 11px;font:inherit;font-weight:700;font-size:.86rem;color:var(--ink);cursor:pointer;text-align:left;min-height:48px}
+.swatch .chip{width:30px;height:22px;border-radius:5px;flex:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),inset 0 -2px 3px rgba(0,0,0,.25)}
+.swatch[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft);box-shadow:0 0 0 3px var(--teal-ring)}
+.checkline{display:flex;gap:11px;align-items:flex-start;background:var(--surface2);border:1.5px solid var(--line);border-radius:11px;padding:12px 13px;cursor:pointer;clear:both}
+.checkline input{width:20px;height:20px;accent-color:var(--teal);flex:none;margin-top:2px}
+.checkline b{font-size:.9rem;display:block}
+.checkline span{font-size:.8rem;color:var(--ink2)}
+.waste-note{font-size:.8rem;color:var(--ink2);background:var(--amber-soft);border-radius:9px;padding:9px 12px;clear:both;margin-top:2px}
+.waste-note b{color:var(--amber2)}
+
+/* ---------- Visualizer + cut list ---------- */
+.results{display:flex;flex-direction:column;gap:22px;min-width:0}
+.viz{padding:22px 24px 18px}
+.viz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.viz-head h2{font-size:1.32rem}
+.viz-head .sub{color:var(--ink2);font-size:.92rem;margin-top:5px;max-width:30rem}
+.viz-meta{display:flex;gap:8px;flex-wrap:wrap}
+.viz-meta span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;background:var(--surface3);border-radius:999px;padding:7px 12px;color:var(--ink2)}
+.viz-meta span b{color:var(--ink)}
+.viz-frame{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
+.viz-frame svg{width:100%;height:auto;display:block}
+.viz-legend{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:12px;font-size:.82rem;color:var(--ink2);font-weight:600}
+.viz-legend span{display:inline-flex;align-items:center;gap:8px}
+.sw{display:inline-block;width:22px;height:11px;border-radius:3px;flex:none}
+.sw-joist{background:repeating-linear-gradient(90deg,var(--ink3) 0 5px,transparent 5px,transparent 9px);height:3px;border-radius:0}
+.cutlist{background:var(--graphite);color:#F4F1EA;border-radius:var(--radius);box-shadow:var(--shadow-lg);overflow:hidden}
+.cutlist-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 24px 6px;flex-wrap:wrap}
+.cutlist-head .t{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--graphite-mut)}
+.cutlist-head h2{font-size:1.45rem;color:#fff;margin-top:4px}
+.bignum{display:flex;align-items:baseline;gap:12px;padding:8px 24px 2px;flex-wrap:wrap}
+.bignum .n{font-family:"IBM Plex Mono",monospace;font-size:clamp(3rem,7vw,4.2rem);font-weight:700;line-height:1;color:var(--amber)}
+.bignum .d{font-size:1rem;color:#D8D2C4;max-width:19rem}
+.bignum .d b{color:#fff}
+.cut-rows{padding:14px 24px 8px}
+.cut-row{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:12px 0;border-top:1px solid var(--graphite-line);align-items:baseline}
+.cut-row .item{font-weight:700;font-size:.98rem}
+.cut-row .item small{display:block;font-weight:500;color:var(--graphite-mut);font-size:.82rem;margin-top:1px}
+.cut-row .qty{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:1.18rem;color:#fff;white-space:nowrap}
+.cut-row .qty em{font-style:normal;color:var(--amber)}
+.cut-foot{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:16px 24px 22px}
+.btn-copy{display:inline-flex;align-items:center;gap:9px;background:var(--amber);color:#1D1C1A;border:0;font:inherit;font-weight:800;font-size:.94rem;padding:13px 20px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn-copy:hover{background:#E8A81F}
+.copy-msg{font-size:.88rem;font-weight:700;color:#4CC07E}
+.cut-note{font-size:.84rem;color:var(--graphite-mut);padding:0 24px 20px;margin-top:-8px}
+
+/* ---------- Span check ---------- */
+.spancheck{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 24px;flex-wrap:wrap}
+.spancheck .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal2);display:block;margin-bottom:6px}
+.spancheck h3{font-size:1.08rem;margin-bottom:5px}
+.spancheck p{color:var(--ink2);font-size:.92rem;margin:0;max-width:36rem}
+.pill{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:1rem;letter-spacing:.06em;padding:10px 20px;border-radius:999px;flex:none}
+.pill-pass{background:var(--good-soft);color:var(--good)}
+.pill-fail{background:#F7E3E0;color:#B3372B}
+@media (prefers-color-scheme: dark){.pill-fail{background:#2E1712;color:#F08A7A}}
+
+/* ---------- Content sections ---------- */
+.section{padding:44px 0 6px}
+.sec-head{max-width:44rem;margin-bottom:22px}
+.sec-head .k{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal2);display:block;margin-bottom:10px}
+.sec-head p{color:var(--ink2);font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stepcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm)}
+.stepcard .no{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.8rem;color:var(--teal);background:var(--teal-soft);width:34px;height:34px;border-radius:9px;display:grid;place-items:center;margin-bottom:13px}
+.stepcard h3{margin-bottom:7px}
+.stepcard p{color:var(--ink2);font-size:.94rem;margin:0}
+.formula{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px 26px;font-family:"IBM Plex Mono",monospace;font-size:.92rem;line-height:2;overflow-x:auto}
+.formula b{color:var(--teal2)}
+.formula .cm{color:var(--ink3)}
+.tbl-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.96rem;min-width:520px}
+th{background:var(--graphite);color:#F4F1EA;text-align:left;font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:13px 18px}
+td{padding:12px 18px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr td:first-child{font-weight:700}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-weight:600}
+tr.hl td{background:var(--amber-soft);font-weight:700}
+tr.hl td:first-child{color:var(--amber2)}
+.example{background:var(--teal);color:#EAF5F2;border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow)}
+@media (prefers-color-scheme: dark){.example{background:#12302B}}
+.example h2{color:#fff;margin-bottom:10px}
+.example p{color:#CDE6E0;max-width:46rem}
+.example .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.example .cell{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:13px 15px}
+.example .cell .k{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9FD4CB}
+.example .cell .v{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:1.22rem;margin-top:3px;color:#fff}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tip{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow-sm)}
+.tip h3{display:flex;gap:10px;align-items:center;margin-bottom:7px}
+.tip h3 svg{color:var(--amber2);flex:none}
+.tip p{color:var(--ink2);font-size:.94rem;margin:0}
+.faq{display:flex;flex-direction:column;gap:12px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:4px 22px}
+.faq summary{font-weight:700;font-size:1.02rem;cursor:pointer;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:48px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:"IBM Plex Mono",monospace;font-weight:700;color:var(--teal);font-size:1.3rem;flex:none}
+.faq details[open ] summary:after{content:"–"}
+.faq details p{color:var(--ink2);padding-bottom:16px;margin:0;max-width:46rem}
+.crosslinks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cross{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);text-decoration:none;color:var(--ink);display:block}
+.cross .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--teal2)}
+.cross h3{margin:7px 0 6px;font-size:1.2rem}
+.cross p{color:var(--ink2);font-size:.93rem;margin:0}
+footer{background:var(--graphite);color:#CFC9BB;margin-top:56px}
+footer .wrap{padding-top:38px;padding-bottom:34px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer .brand{color:#F4F1EA}
+footer .brand small{color:var(--graphite-mut)}
+footer p{font-size:.9rem;color:var(--graphite-mut)}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+footer ul a{color:#CFC9BB;text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;display:inline-block;min-height:36px}
+footer ul a:hover{color:#fff}
+.foot-base{border-top:1px solid var(--graphite-line)}
+.foot-base .wrap{padding-top:18px;padding-bottom:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.84rem;color:var(--graphite-mut)}
+
+@media (max-width:1020px){
+  .tool{grid-template-columns:1fr}
+  .form{position:static}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-stats{margin-bottom:34px}
+  .cards3{grid-template-columns:1fr}
+  .example .grid{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .wrap{padding:0 17px}
+  .sitebar nav a{padding:9px 9px;font-size:.86rem}
+  .brand small{display:none}
+  .grid2{grid-template-columns:1fr 1fr}
+  .tips,.crosslinks{grid-template-columns:1fr}
+  .example .grid{grid-template-columns:1fr 1fr}
+  .bignum .n{font-size:3rem}
+  .cut-rows,.cutlist-head,.bignum,.cut-foot{padding-left:18px;padding-right:18px}
+  .cut-note{padding-left:18px;padding-right:18px}
+  table{min-width:0;font-size:.83rem;table-layout:fixed;width:100%}
+  th{padding:11px 9px;font-size:.62rem;overflow-wrap:break-word}
+  td{padding:10px 9px;overflow-wrap:break-word}
+  td.num,th.num{white-space:normal}
+  footer .wrap{grid-template-columns:1fr}
+  .hero-actions{padding-bottom:30px}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="https://buildpricecalc.us/" aria-label="BuildPriceCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
+    </a>
+    <nav aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/deck-material-calculator/" aria-current="page">Deck Material</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Cut list · Updated 2026</span>
+        <h1>Deck Material<br />Calculator</h1>
+        <p class="lede">This deck material calculator counts <strong>every board, row by row</strong> — not the price, the <strong>shopping list</strong>. Enter your deck size and it adds the right waste for your layout pattern, so you buy once and don't run short mid-job.</p>
+        <div class="hero-actions">
+          <a class="btn-amber" href="#tool">Count my boards
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="btn-line" href="#example">See the 16 × 12 example</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="What this calculator counts">
+        <div class="row"><span class="k">Counts</span><span class="v">Boards · Joists · Beams · Footings</span></div>
+        <div class="row"><span class="k">Fasteners</span><span class="v">Screws <em>or</em> hidden clips</span></div>
+        <div class="row"><span class="k">Waste</span><span class="v">Set by <em>layout pattern</em></span></div>
+        <div class="row"><span class="k">Default deck</span><span class="v">16 × 12 ft → <em>29 boards</em></span></div>
+      </div>
+    </div>
+    <div class="boardstrips" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="tool" id="tool">
+    <!-- ================= FORM ================= -->
+    <form class="panel form" id="calcForm" novalidate>
+      <div class="form-head">
+        <div>
+          <h2>Your deck</h2>
+          <p class="sub">Counts update as you type — no button to press.</p>
+        </div>
+        <span class="live-tag"><i></i>LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend>A · Deck size</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="len">Length <span class="hint">(ft)</span></label>
+            <input type="number" id="len" value="16" min="4" max="60" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="wid">Width <span class="hint">(ft)</span></label>
+            <input type="number" id="wid" value="12" min="4" max="60" step="0.5" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:2px">
+          <label>Boards run</label>
+          <div class="seg" role="group" aria-label="Board direction">
+            <button type="button" id="dirLen" aria-pressed="true">Along the length</button>
+            <button type="button" id="dirWid" aria-pressed="false">Along the width</button>
+          </div>
+        </div>
+        <div class="field" style="margin-top:11px;margin-bottom:2px">
+          <label>Deck shape</label>
+          <div class="seg" role="group" aria-label="Deck shape">
+            <button type="button" id="shapeRect" aria-pressed="true">Rectangle</button>
+            <button type="button" id="shapeL" aria-pressed="false">L-shape</button>
+          </div>
+        </div>
+        <div id="notchFields" style="display:none">
+          <div class="grid2" style="margin-top:11px">
+            <div class="field">
+              <label for="notchW">Notch width <span class="hint">(ft)</span></label>
+              <input type="number" id="notchW" value="6" min="1" max="40" step="0.5" inputmode="decimal" />
+            </div>
+            <div class="field">
+              <label for="notchD">Notch depth <span class="hint">(ft)</span></label>
+              <input type="number" id="notchD" value="4" min="1" max="40" step="0.5" inputmode="decimal" />
+            </div>
+          </div>
+          <p class="sub">The notch is the missing corner. Boards beside it only run as far as the notch allows, and joists there are shorter — both are counted band by band.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>B · The board</legend>
+        <div class="field">
+          <label>Material <span class="hint">— sets the colour in the layout</span></label>
+          <div class="swatches" role="group" aria-label="Board material">
+            <button type="button" class="swatch" data-mat="pt" aria-pressed="true"><span class="chip" style="background:linear-gradient(90deg,#8A6844,#A97C50,#8A6844)"></span>Pressure-treated</button>
+            <button type="button" class="swatch" data-mat="cedar" aria-pressed="false"><span class="chip" style="background:linear-gradient(90deg,#9A5636,#B4653A,#9A5636)"></span>Cedar</button>
+            <button type="button" class="swatch" data-mat="compb" aria-pressed="false"><span class="chip" style="background:linear-gradient(90deg,#5D4630,#6E4F35,#5D4630)"></span>Composite walnut</button>
+            <button type="button" class="swatch" data-mat="compg" aria-pressed="false"><span class="chip" style="background:linear-gradient(90deg,#7A7D80,#8A8D90,#7A7D80)"></span>Composite grey</button>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="profile">Board profile</label>
+            <select id="profile">
+              <option value="5.5" selected>5/4 × 6 — 5.5″ face</option>
+              <option value="5.5">2 × 6 — 5.5″ face</option>
+              <option value="3.5">5/4 × 4 — 3.5″ face</option>
+              <option value="7.25">2 × 8 — 7.25″ face</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="stock">Board length <span class="hint">(ft)</span></label>
+            <select id="stock">
+              <option value="8">8 ft</option>
+              <option value="10">10 ft</option>
+              <option value="12">12 ft</option>
+              <option value="16" selected>16 ft</option>
+              <option value="20">20 ft</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="gap">Gap between boards</label>
+            <select id="gap">
+              <option value="0.125">1/8″ — dry wood</option>
+              <option value="0.1875" selected>3/16″ — standard</option>
+              <option value="0.25">1/4″ — wet PT lumber</option>
+              <option value="0">No gap — butt joint</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="joist">Joist spacing</label>
+            <select id="joist">
+              <option value="12">12″ on centre</option>
+              <option value="16" selected>16″ on centre</option>
+              <option value="24">24″ on centre</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>C · Layout &amp; waste</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="layout">Layout pattern</label>
+            <select id="layout">
+              <option value="10" data-pattern="straight" selected>Straight — 10% waste</option>
+              <option value="12" data-pattern="frame">Picture frame — 12%</option>
+              <option value="15" data-pattern="diag">Diagonal 45° — 15%</option>
+              <option value="20" data-pattern="herri">Herringbone — 20%</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="waste">Waste <span class="hint">(%)</span></label>
+            <input type="number" id="waste" value="10" min="0" max="30" step="1" inputmode="numeric" />
+          </div>
+        </div>
+        <p class="waste-note">Diagonal and herringbone cuts waste far more than straight runs — that's why the waste % <b>changes with the pattern</b> instead of staying at a flat 10%. Diagonal also changes the count itself: at 45° each board covers less width, so you need <b>about 41% more decking</b> before waste.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>D · Frame, span &amp; footings</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="joistSize">Joist size</label>
+            <select id="joistSize">
+              <option value="6">2 × 6</option>
+              <option value="8">2 × 8</option>
+              <option value="10" selected>2 × 10</option>
+              <option value="12">2 × 12</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="species">Lumber species</label>
+            <select id="species">
+              <option value="sp" selected>Southern Pine #2</option>
+              <option value="df">Douglas Fir–Larch #2</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="span">Joist span <span class="hint">(ft)</span></label>
+            <input type="number" id="span" value="12" min="2" max="30" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="footDia">Footing diameter</label>
+            <select id="footDia">
+              <option value="10">10″ tube</option>
+              <option value="12" selected>12″ tube</option>
+              <option value="16">16″ tube</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="footDepth">Footing depth</label>
+          <select id="footDepth">
+            <option value="24">24″ — mild climate</option>
+            <option value="36" selected>36″ — below most frost lines</option>
+            <option value="48">48″ — deep frost country</option>
+          </select>
+        </div>
+        <p class="waste-note">Span is the distance a joist runs between supports, checked against <b>IRC Table R507.5</b> below the layout. It starts as your deck's cross dimension — if a mid-span beam carries the joists, enter the shorter distance and the footing count adds that beam line.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>E · Fasteners &amp; trim</legend>
+        <div class="field">
+          <label for="fastener">Fastener type</label>
+          <select id="fastener">
+            <option value="screws" selected>Face screws — 2 per joist</option>
+            <option value="clips">Hidden clips — grooved boards</option>
+          </select>
+        </div>
+        <label class="checkline" for="fascia">
+          <input type="checkbox" id="fascia" checked />
+          <span><b>Add fascia boards</b><span>Covers the rim around all four sides of the deck.</span></span>
+        </label>
+      </fieldset>
+    </form>
+
+    <!-- ================= RESULTS ================= -->
+    <div class="results">
+      <section class="panel viz" aria-label="Board layout">
+        <div class="viz-head">
+          <div>
+            <h2>Your board layout, drawn to scale</h2>
+            <p class="sub">Every row below is a real row on your deck. Change the size, gap or board — the drawing and the count change together.</p>
+          </div>
+        </div>
+        <div class="viz-meta">
+          <span>Deck <b id="mSize">16 × 12 ft</b></span>
+          <span>Area <b id="mArea">192 sq ft</b></span>
+          <span>Rows <b id="mRows">26</b></span>
+          <span>Per row <b id="mPerRow">1 board</b></span>
+        </div>
+        <div class="viz-frame"><div id="vizSvg" role="img" aria-label="Top-down drawing of the deck boards and joists"></div></div>
+        <div class="viz-legend">
+          <span><span class="sw" id="legendBoard" style="background:#A97C50"></span> Deck board row</span>
+          <span><span class="sw sw-joist"></span> Joist underneath (dashed)</span>
+          <span><span class="sw" style="background:var(--amber)"></span> End joint — boards butted in a row</span>
+        </div>
+      </section>
+
+      <section class="panel spancheck" aria-label="Joist span check">
+        <div>
+          <span class="k">IRC Table R507.5 · Joist span check</span>
+          <h3 id="spanTitle">2 × 10 Southern Pine at 16″ on centre</h3>
+          <p id="spanText">Maximum span 14′-0″ · your span 12′-0″ — inside the code limit.</p>
+        </div>
+        <span class="pill pill-pass" id="spanPill">PASS</span>
+      </section>
+
+      <section class="cutlist" aria-label="Cut list results">
+        <div class="cutlist-head">
+          <div>
+            <span class="t">Cut list · Take this to the yard</span>
+            <h2>What to buy</h2>
+          </div>
+          <span class="live-tag"><i></i>UPDATES LIVE</span>
+        </div>
+        <div class="bignum">
+          <span class="n" id="rBuy">29</span>
+          <span class="d"><b>deck boards to buy</b> — <span id="rBuyDetail">26 needed on the deck + 3 spare for waste and bad boards</span></span>
+        </div>
+        <div class="cut-rows">
+          <div class="cut-row"><span class="item">Linear feet of decking<small id="rLfDetail">26 rows × 16 ft run</small></span><span class="qty" id="rLf">464 LF</span></div>
+          <div class="cut-row"><span class="item">Joists — <span id="rJoistSizeLabel">2 × 10</span><small id="rJoistDetail">Spaced 16″ on centre under the run</small></span><span class="qty" id="rJoists">13 × 12 ft</span></div>
+          <div class="cut-row"><span class="item">Joist lumber — total<small id="rJoistLfDetail">Every joist line, end to end</small></span><span class="qty" id="rJoistLf">156 LF</span></div>
+          <div class="cut-row"><span class="item">Ledger + rim boards<small id="rLedgerDetail">Ledger on the house side, rim (band) joist opposite</small></span><span class="qty" id="rLedger">2 × 16 ft</span></div>
+          <div class="cut-row"><span class="item">Beam boards — doubled<small id="rBeamsDetail">One beam line under the joists</small></span><span class="qty" id="rBeams">2 × 16 ft</span></div>
+          <div class="cut-row"><span class="item">Fascia boards<small id="rFasciaDetail">Perimeter 56 ft, same board length</small></span><span class="qty" id="rFascia">4 boards</span></div>
+          <div class="cut-row"><span class="item" id="rFastLabel">Deck screws — #8 × 2½″<small id="rFastDetail">2 screws at every board × joist crossing</small></span><span class="qty" id="rFast">≈ 676</span></div>
+          <div class="cut-row"><span class="item">Posts &amp; footings<small id="rPostsDetail">Posts spaced no more than 8 ft apart on each beam line</small></span><span class="qty" id="rPosts">3 each</span></div>
+          <div class="cut-row"><span class="item">Footing concrete — 80 lb bags<small id="rConcreteDetail">Per footing volume ÷ 0.6 cu ft per bag</small></span><span class="qty" id="rConcrete">12 bags</span></div>
+          <div class="cut-row"><span class="item">Connector hardware allowance<small id="rHwDetail">Joist hangers, post bases, ledger bolts &amp; flashing — a planning allowance, not a quote</small></span><span class="qty" id="rHw">$180–$240</span></div>
+          <div class="cut-row"><span class="item">Cut waste from board ends<small>Offcuts created because stock lengths don't divide the run evenly</small></span><span class="qty" id="rCutWaste">0 LF</span></div>
+        </div>
+        <p class="cut-note" id="rNote">Straight layout at 10% waste. If a board arrives warped or split, the spare boards cover it — don't plan to use every last one.</p>
+        <div class="cut-foot">
+          <button type="button" class="btn-copy" id="copyBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy cut list</button>
+          <span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ================= BOARD LENGTH COMPARISON ================= -->
+  <section class="section" aria-label="Board length comparison">
+    <div class="sec-head">
+      <span class="k">Board length matters</span>
+      <h2>Same deck, five board lengths — the count changes</h2>
+      <p>A longer board is not always the smarter buy. If the stock length doesn't divide your run, every row throws away an offcut. This table updates with your deck.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Stock length</th><th class="num">Boards per row</th><th class="num">Boards to buy</th><th class="num">Cut waste</th><th>Verdict</th></tr></thead>
+        <tbody id="lenTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT'S COUNTED ================= -->
+  <section class="section" aria-label="How the count works">
+    <div class="sec-head">
+      <span class="k">The maths, in the open</span>
+      <h2>How this deck material calculator works out the board count</h2>
+      <p>Three steps. The mistake most calculators make is step one — they divide deck area by board area and forget the gap, which quietly undercounts every deck.</p>
+    </div>
+    <div class="cards3">
+      <div class="stepcard"><span class="no">01</span><h3>Count the rows</h3><p>The deck width is divided by the board's face width <em>plus the gap</em>. A 5.5″ board with a 3/16″ gap covers 5.6875″ per row — not 5.5″, and not the 6″ on the label.</p></div>
+      <div class="stepcard"><span class="no">02</span><h3>Fill each row</h3><p>Each row is filled with stock boards end to end. A 16 ft run takes one 16 ft board — or two 10 ft boards and a 4 ft offcut in the bin. That's the cut waste in the table above.</p></div>
+      <div class="stepcard"><span class="no">03</span><h3>Add real waste</h3><p>Then the pattern waste goes on top: 10% straight, 15% diagonal, 20% herringbone — plus cover for the warped board that turns up in every bundle.</p></div>
+    </div>
+    <div style="height:16px"></div>
+    <div class="formula" aria-label="Formulas">
+<b>Rows</b> = ceil( deck width in inches ÷ ( board face width + gap ) )<br />
+<b>Diagonal rows</b> = straight rows ÷ cos 45° <span class="cm">— each board covers less width, ≈ 41% more decking</span><br />
+<b>Boards per row</b> = ceil( run length ÷ stock board length )<br />
+<b>Boards to buy</b> = rows × boards per row, then + waste % <span class="cm">(rounded up)</span><br />
+<b>Joists</b> = floor( run length in inches ÷ joist spacing ) + 1<br />
+<b>Joist lumber</b> = joists × the span each one covers <span class="cm">— shorter beside an L-shape notch</span><br />
+<b>Screws</b> = rows × joists × 2 <span class="cm">— two at every crossing</span><br />
+<b>Footings</b> = beam lines × ( ceil( run ÷ 8 ft ) + 1 ) <span class="cm">— posts no more than 8 ft apart</span><br />
+<b>Concrete bags</b> = footings × ceil( footing volume ÷ 0.6 cu ft ) <span class="cm">— one 80 lb bag per 0.6 cu ft</span><br />
+<b>Span check</b> = your span vs the IRC Table R507.5 maximum for that size, species &amp; spacing
+    </div>
+  </section>
+
+  <!-- ================= ODD SHAPES ================= -->
+  <section class="section" aria-label="L-shaped and diagonal decks">
+    <div class="sec-head">
+      <span class="k">Not every deck is a rectangle</span>
+      <h2>L-shaped and diagonal decks, counted properly</h2>
+      <p>Two layouts break the simple rows-times-length maths. Both are handled above — here's what changes and why.</p>
+    </div>
+    <div class="tips">
+      <div class="tip"><h3>L-shape — count it in two bands</h3><p>Pick L-shape in the calculator and enter the notch width and depth. The deck is counted as a full-length band plus a shorter band beside the notch: boards there stop at the notch, joists there are shorter, and screw crossings drop with them. Nothing is counted for the missing corner — but the perimeter is unchanged, so the fascia count stays the same as the full rectangle.</p></div>
+      <div class="tip"><h3>Diagonal 45° — 41% more decking</h3><p>A board laid at 45° covers only cos 45° of its width across the deck — about 71% — so the same deck needs roughly 41% more decking before waste: 36 rows instead of 26 on a 16 × 12. Add the 15% cutting waste on top, and frame it at 12″ on centre: diagonal boards cross joists at an angle and need the tighter spacing.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= JOIST SPACING ================= -->
+  <section class="section" aria-label="Joist spacing guide">
+    <div class="sec-head">
+      <span class="k">Under the boards</span>
+      <h2>Joist spacing decides how the deck feels</h2>
+      <p>Spacing is not just a joist count — it decides whether the deck feels solid or spongy, and some boards aren't allowed at 24″.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Spacing</th><th>Use it for</th><th>Watch out</th></tr></thead>
+        <tbody>
+          <tr><td>12″ on centre</td><td>Diagonal layouts, herringbone, most composite boards, a rock-solid feel</td><td>Most joists to buy — roughly a third more than 16″</td></tr>
+          <tr><td>16″ on centre</td><td>Standard straight wood decks — the default for 5/4 and 2× decking</td><td>Some composite brands void their warranty above 16″</td></tr>
+          <tr><td>24″ on centre</td><td>2× lumber laid flat on low, ground-level decks only</td><td>Noticeable bounce with 5/4 boards; not permitted for most composite</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= JOIST SPAN TABLE ================= -->
+  <section class="section" aria-label="Joist span limits">
+    <div class="sec-head">
+      <span class="k">The code limit</span>
+      <h2>Joist span limits — IRC Table R507.5</h2>
+      <p>Maximum joist spans from IRC Table R507.5 (2021), Southern Pine #2 at a 40 psf live load — the same numbers the span check above uses. Douglas Fir–Larch runs slightly shorter; the calculator holds both species. Your local code and permit office have the final word.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Joist size</th><th class="num">12″ on centre</th><th class="num">16″ on centre</th><th class="num">24″ on centre</th></tr></thead>
+        <tbody>
+          <tr><td>2 × 6</td><td class="num">9′-11″</td><td class="num">9′-0″</td><td class="num">7′-7″</td></tr>
+          <tr><td>2 × 8</td><td class="num">13′-1″</td><td class="num">11′-10″</td><td class="num">9′-8″</td></tr>
+          <tr><td>2 × 10</td><td class="num">16′-2″</td><td class="num">14′-0″</td><td class="num">11′-5″</td></tr>
+          <tr><td>2 × 12</td><td class="num">18′-0″</td><td class="num">16′-6″</td><td class="num">13′-6″</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= WORKED EXAMPLE ================= -->
+  <section class="section" id="example" aria-label="Worked example">
+    <div class="example">
+      <span class="k" style="font-family:'IBM Plex Mono',monospace;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#9FD4CB">Worked example</span>
+      <h2>A 16 × 12 ft deck, counted by hand</h2>
+      <p>Boards run along the 16 ft length. Width is 144″. Each row covers 5.5″ + 3/16″ gap = 5.6875″, so 144 ÷ 5.6875 = 25.3 → <strong style="color:#fff">26 rows</strong>. Each row is one 16 ft board, so 26 boards on the deck. Add 10% straight-layout waste → 3 spares → <strong style="color:#fff">29 boards to buy</strong>. Joists at 16″ on centre across the run: 192 ÷ 16 + 1 = <strong style="color:#fff">13 joists</strong>, each spanning 12 ft — <strong style="color:#fff">156 LF</strong> of joist lumber, plus a 16 ft ledger board and a 16 ft rim board, and one doubled beam line of 2 × 16 ft. Span check: 2 × 10 Southern Pine at 16″ on centre may span <strong style="color:#fff">14′-0″</strong> under IRC Table R507.5 against the 12 ft span — <strong style="color:#fff">PASS</strong> (2 × 8 would fail: its limit is 11′-10″). The beam line carries posts at 0, 8 and 16 ft → <strong style="color:#fff">3 footings</strong>, and each 12″ × 36″ footing takes 4 × 80 lb bags → <strong style="color:#fff">12 bags</strong>. Screws: 26 rows × 13 joists × 2 = <strong style="color:#fff">676</strong>. Type the same numbers into the calculator above — you'll get exactly this.</p>
+      <div class="grid">
+        <div class="cell"><span class="k">Rows</span><div class="v">26</div></div>
+        <div class="cell"><span class="k">Boards to buy</span><div class="v">29</div></div>
+        <div class="cell"><span class="k">Joists 2×10 × 12 ft</span><div class="v">13</div></div>
+        <div class="cell"><span class="k">Joist lumber</span><div class="v">156 LF</div></div>
+        <div class="cell"><span class="k">Screws</span><div class="v">≈ 676</div></div>
+        <div class="cell"><span class="k">Footings</span><div class="v">3</div></div>
+        <div class="cell"><span class="k">Concrete · 80 lb bags</span><div class="v">12</div></div>
+        <div class="cell"><span class="k">Span check · R507.5</span><div class="v">PASS</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BUYING TRAPS ================= -->
+  <section class="section" aria-label="Buying traps">
+    <div class="sec-head">
+      <span class="k">Before you order</span>
+      <h2>Four traps that leave decks short of boards</h2>
+    </div>
+    <div class="tips">
+      <div class="tip"><h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Using the label width</h3><p>A "6-inch" board has a 5.5″ face. Divide by 6 and a 12 ft wide deck comes up two rows short — discovered on a Saturday afternoon, with the yard closed Sunday.</p></div>
+      <div class="tip"><h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Forgetting wet lumber shrinks</h3><p>Fresh pressure-treated boards go down tight and shrink as they dry. Lay them with the 1/4″ gap setting here, or by autumn every gap is a finger wide.</p></div>
+      <div class="tip"><h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Staggering joints costs boards</h3><p>Butt joints should land on a joist and stagger row to row, not line up in one seam. Staggering creates extra offcuts — another reason the waste allowance is not optional.</p></div>
+      <div class="tip"><h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>Ordering the exact count</h3><p>Every bundle hides a warped, split or ugly board. The waste spares in this count are your replacements — cull at the yard if you can, and keep the receipt for the returns.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq" aria-label="Frequently asked questions">
+    <div class="sec-head">
+      <span class="k">Questions</span>
+      <h2>Deck material questions, answered</h2>
+    </div>
+    <div class="faq">
+      <details><summary>How many deck boards do I need for a 16 × 12 deck?</summary><p>This deck material calculator counts it row by row. With standard 5/4 × 6 boards (5.5″ face) and a 3/16″ gap, a 16 × 12 ft deck needs 26 rows — one 16 ft board per row — so 26 boards on the deck, and 29 to buy once 10% waste is added. Change the board length and the count changes: 12 ft boards need two per row, so 58 to buy.</p></details>
+      <details><summary>Why does the gap change the board count?</summary><p>Because the gap is part of every row's coverage. A 5.5″ board with a 3/16″ gap covers 5.6875″ of deck width. Ignore the gap and you undercount by roughly one row for every 8 ft of width — the deck runs short before the last rows go down.</p></details>
+      <details><summary>How much extra decking does a diagonal layout need?</summary><p>About 41% more decking before waste. At 45° each board covers only cos 45° — roughly 71% — of its face width across the deck, so the row pitch shrinks and the row count climbs: on a 16 × 12 deck, from 26 rows to 36. On top of that, plan about 15% cutting waste — every diagonal board is cut at 45° at both ends and the offcuts rarely fit anywhere else. Diagonal decks also need joists at 12″ on centre. Herringbone is worse again — plan on 20% waste.</p></details>
+      <details><summary>Are longer boards always the better buy?</summary><p>No — what matters is cut waste, not length. Longer boards mean fewer end joints when the length divides your run: a 16 ft board on a 16 ft run wastes nothing. But a 20 ft board on the same run throws away a 4 ft offcut from every row — 104 LF across 26 rows. Use the length comparison table above: it scores every stock length by its real offcut waste for your deck, so pick the length with the least waste.</p></details>
+      <details><summary>How many screws does a deck need?</summary><p>Two screws at every point a board crosses a joist. A 16 × 12 deck with 26 rows over 13 joists needs 26 × 13 × 2 = 676 screws — roughly 10 lb of #8 × 2½″ deck screws. Hidden-clip systems use one clip per crossing instead, plus starter clips on the first and last rows.</p></details>
+      <details><summary>How do I check my joists are big enough for the span?</summary><p>Use the span check in the calculator — it applies IRC Table R507.5, the deck joist span table (40 psf live load). Pick your joist size, species and spacing and it compares your span with the code maximum and calls it PASS or FAIL. On the 16 × 12 example, 2 × 10 Southern Pine at 16″ on centre may span 14′-0″ against a 12′-0″ span — PASS. The same deck framed in 2 × 8 tops out at 11′-10″ — FAIL — so step up a size, tighten the spacing, or add a beam to shorten the span.</p></details>
+      <details><summary>How many footings does a deck need, and how much concrete?</summary><p>One row of footings under each beam line, with posts no more than 8 ft apart — so a 16 ft beam line needs 3 posts and 3 footings. Each 12″ diameter × 36″ deep footing holds about 2.4 cu ft of concrete, which is 4 × 80 lb bags, so the 16 × 12 example deck needs 12 bags. Frost depth sets the footing depth where you live; change the diameter or depth in the frame section and the bag count follows.</p></details>
+      <details><summary>How does an L-shaped deck change the material count?</summary><p>The calculator counts an L-shape as two bands: the full-length band, and the shorter band beside the notch, where boards only run as far as the notch allows. Enter the notch width and depth and the rows, joist lengths and screw crossings are counted band by band, instead of pretending the missing corner is deck. The perimeter — and so the fascia count — is the same as the full rectangle, because an L's edges add up to the same total.</p></details>
+      <details><summary>How much should I allow for deck hardware?</summary><p>Budget a planning allowance of $180–$240 for connector hardware on a typical single-level deck: a joist hanger at the ledger for every joist (13 on the 16 × 12 example), a post base on every footing, ledger bolts or structural screws, and flashing. The takeoff above lists the hardware counts; the allowance covers the connectors themselves. Pricing the whole job — boards, framing, labour — is the Deck Cost Calculator's job, not this page's.</p></details>
+      <details><summary>What's the difference between this and the Deck Cost Calculator?</summary><p>This page counts material — how many boards, joists and screws to buy. The Deck Cost Calculator prices the whole job — total cost range, material vs labour, state pricing and 10-year cost. Count here first, then price it there.</p></details>
+    </div>
+  </section>
+
+  <!-- ================= CROSS LINKS ================= -->
+  <section class="section" aria-label="Related calculators">
+    <div class="sec-head">
+      <span class="k">Next step</span>
+      <h2>Counted it? Now price it</h2>
+    </div>
+    <div class="crosslinks">
+      <a class="cross" href="https://buildpricecalc.us/deck-cost-calculator/"><span class="k">Different job · Total price</span><h3>Deck Cost Calculator →</h3><p>Total cost range for the same deck, with material vs labour split, state pricing, DIY vs pro, and 10-year cost.</p></a>
+      <a class="cross" href="https://buildpricecalc.us/fence-calculator/"><span class="k">Different job · Fencing</span><h3>Fence Calculator →</h3><p>Posts, rails, pickets and concrete for a fence run, with cost per linear foot and a shopping list.</p></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="https://buildpricecalc.us/">
+        <span class="brand-mark" aria-hidden="true" style="background:var(--teal)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>Build<span style="color:var(--amber)">Price</span>Calc<small>Building Calculators</small></b>
+      </a>
+      <p style="margin-top:14px;max-width:22rem">Free building calculators that solve the whole job — count, cost and shopping list — not just one number.</p>
+    </div>
+    <div>
+      <h4>Deck calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/deck-material-calculator/" aria-current="page">Deck Material Calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>Counts are planning estimates — measure your deck before ordering.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var state = { dir:"len", mat:"pt", shape:"rect" };
+  var spanAuto = true;
+  var MAT = {
+    pt:    { base:"#A97C50", alt:"#9A7046", name:"Pressure-treated" },
+    cedar: { base:"#B4653A", alt:"#A2572F", name:"Cedar" },
+    compb: { base:"#6E4F35", alt:"#5F432C", name:"Composite walnut" },
+    compg: { base:"#8A8D90", alt:"#76797C", name:"Composite grey" }
+  };
+  var STOCK_JOIST = [8,10,12,14,16,20];
+  /* IRC Table R507.5 (2021) — max deck joist spans in inches, 40 psf live load, #2 grade.
+     Index order matches the spacing select: [12" OC, 16" OC, 24" OC]. */
+  var SPANS = {
+    sp: { label:"Southern Pine",      "6":[119,108,91],  "8":[157,142,116], "10":[194,168,137], "12":[216,198,162] },
+    df: { label:"Douglas Fir–Larch",  "6":[114,104,86],  "8":[150,133,109], "10":[188,163,133], "12":[216,190,156] }
+  };
+
+  function num(id, fallback){
+    var v = parseFloat($(id).value);
+    return isFinite(v) ? v : fallback;
+  }
+  function clamp(v, lo, hi){ return Math.min(hi, Math.max(lo, v)); }
+  function fmt(n){ return n.toLocaleString("en-US"); }
+  function fmtSpan(inches){
+    var f = Math.floor(inches / 12), i = Math.round(inches - f * 12);
+    if (i === 12){ f += 1; i = 0; }
+    return f + "′-" + i + "″";
+  }
+  function stockFor(len){
+    for (var i=0;i<STOCK_JOIST.length;i++){ if (STOCK_JOIST[i] >= len) return { stock:STOCK_JOIST[i], pieces:1 }; }
+    return { stock:20, pieces:Math.ceil(len / 20) };
+  }
+
+  function calc(){
+    var L = clamp(num("len",16), 4, 60);
+    var W = clamp(num("wid",12), 4, 60);
+    var face = parseFloat($("profile").value);
+    var stock = parseFloat($("stock").value);
+    var gap = parseFloat($("gap").value);
+    var spacing = parseFloat($("joist").value);
+    var waste = clamp(num("waste",10), 0, 30);
+    var fastener = $("fastener").value;
+    var fasciaOn = $("fascia").checked;
+    var layoutSel = $("layout");
+    var pattern = layoutSel.options[layoutSel.selectedIndex].getAttribute("data-pattern") || "straight";
+    var diagonal = pattern === "diag";
+
+    var run = state.dir === "len" ? L : W;
+    var cross = state.dir === "len" ? W : L;
+
+    /* ---- shape: rectangle, or L with a corner notch ---- */
+    var shapeL = state.shape === "L";
+    var nW = 0, nD = 0;
+    if (shapeL){
+      nW = clamp(num("notchW",6), 1, Math.max(1, run - 2));
+      nD = clamp(num("notchD",4), 1, Math.max(1, cross - 2));
+    }
+    var runB = run - nW;
+
+    /* ---- decking, counted in two bands (band B = beside the notch) ---- */
+    var pitch = face + gap;
+    var pitchEff = diagonal ? pitch * Math.SQRT1_2 : pitch;
+    var rowsA = Math.ceil(((cross - nD) * 12) / pitchEff);
+    var rowsB = shapeL ? Math.ceil((nD * 12) / pitchEff) : 0;
+    var rows = rowsA + rowsB;
+    var perRowA = Math.ceil(run / stock);
+    var perRowB = rowsB ? Math.ceil(runB / stock) : 0;
+    var net = rowsA * perRowA + rowsB * perRowB;
+    var spare = Math.ceil(net * waste / 100);
+    var buy = net + spare;
+    var purchasedLF = buy * stock;
+    var onDeckLF = rowsA * run + rowsB * runB;
+    var cutWaste = net * stock - onDeckLF;
+
+    /* ---- joists: count, per-joist length, total linear feet ---- */
+    var joistCount = Math.floor((run * 12) / spacing) + 1;
+    var joistLFdeck = 0;
+    for (var j=0;j<joistCount;j++){
+      var xj = j * spacing / 12;
+      joistLFdeck += (shapeL && xj > run - nW) ? (cross - nD) : cross;
+    }
+    var jPick = stockFor(cross);
+    var jStock = jPick.stock;
+    var joistPieces = joistCount * jPick.pieces;
+    var joistPurchLF = joistPieces * jStock;
+
+    /* ---- ledger + rim, beams ---- */
+    var lPick = stockFor(run);
+    var ledgerBoards = 2 * lPick.pieces;
+    var ledgerLF = 2 * run;
+    var sizeKey = $("joistSize").value;
+    var speciesKey = $("species").value;
+    if (spanAuto){ $("span").value = cross; }
+    var spanFt = clamp(num("span", cross), 2, 30);
+    var beamLines = spanFt >= cross ? 1 : Math.max(1, Math.round(cross / spanFt));
+    var beamBoards = beamLines * 2 * lPick.pieces;
+    var beamLF = beamLines * 2 * run;
+
+    /* ---- posts, footings, concrete ---- */
+    var postsPerLine = Math.ceil(run / 8) + 1;
+    var posts = beamLines * postsPerLine;
+    var footings = posts;
+    var diaIn = parseFloat($("footDia").value);
+    var depthIn = parseFloat($("footDepth").value);
+    var footVol = Math.PI * Math.pow(diaIn / 24, 2) * (depthIn / 12);
+    var bagsPer = Math.ceil(footVol / 0.6);
+    var bags = bagsPer * footings;
+
+    /* ---- span check: IRC Table R507.5 ---- */
+    var spIdx = spacing === 12 ? 0 : (spacing === 24 ? 2 : 1);
+    var maxSpanIn = SPANS[speciesKey][sizeKey][spIdx];
+    var spanIn = spanFt * 12;
+    var pass = spanIn <= maxSpanIn + 1e-9;
+    var fixSize = null;
+    if (!pass){
+      ["6","8","10","12"].forEach(function(k){ if (fixSize === null && SPANS[speciesKey][k][spIdx] >= spanIn) fixSize = k; });
+    }
+
+    /* ---- fascia + fasteners ---- */
+    var perimeter = 2 * (L + W);
+    var fasciaBoards = fasciaOn ? Math.ceil(perimeter / stock) : 0;
+    var crossings = rowsA * joistCount + rowsB * (Math.floor((runB * 12) / spacing) + 1);
+
+    /* ---- header meta ---- */
+    $("mSize").textContent = L + " × " + W + " ft" + (shapeL ? " · L-shape" : "");
+    $("mArea").textContent = fmt(Math.round(L * W - nW * nD)) + " sq ft";
+    $("mRows").textContent = rows;
+    $("mPerRow").textContent = perRowA + (perRowA === 1 ? " board" : " boards");
+
+    /* ---- span check panel ---- */
+    $("spanTitle").textContent = "2 × " + sizeKey + " " + SPANS[speciesKey].label + " at " + spacing + "″ on centre";
+    var pill = $("spanPill");
+    if (pass){
+      pill.textContent = "PASS";
+      pill.className = "pill pill-pass";
+      $("spanText").textContent = "Maximum span " + fmtSpan(maxSpanIn) + " · your span " + fmtSpan(spanIn) + " — inside the code limit for this size, species and spacing.";
+    } else {
+      pill.textContent = "FAIL";
+      pill.className = "pill pill-fail";
+      var fix = fixSize !== null
+        ? "Step up to 2 × " + fixSize + " (max span " + fmtSpan(SPANS[speciesKey][fixSize][spIdx]) + "), tighten the spacing, or add a beam to shorten the span."
+        : "No joist size in the table covers this span at this spacing — add a beam line to shorten the span.";
+      $("spanText").textContent = "Maximum span " + fmtSpan(maxSpanIn) + " · your span " + fmtSpan(spanIn) + " — over the code limit. " + fix;
+    }
+
+    /* ---- cut list ---- */
+    $("rBuy").textContent = fmt(buy);
+    $("rBuyDetail").textContent = fmt(net) + " needed on the deck + " + spare + " spare for waste and bad boards";
+    $("rLf").textContent = fmt(purchasedLF) + " LF";
+    $("rLfDetail").textContent = fmt(onDeckLF) + " LF on the deck · " + fmt(buy) + " boards × " + stock + " ft purchased";
+    $("rJoistSizeLabel").textContent = "2 × " + sizeKey;
+    $("rJoists").textContent = fmt(joistPieces) + " × " + jStock + " ft";
+    $("rJoistDetail").textContent = joistCount + " joist lines spaced " + spacing + "″ on centre" + (shapeL ? ", shorter beside the notch" : ", each spanning " + cross + " ft");
+    $("rJoistLf").textContent = fmt(Math.round(joistPurchLF)) + " LF";
+    $("rJoistLfDetail").textContent = fmt(Math.round(joistLFdeck)) + " LF of joist on the deck · " + fmt(joistPieces) + " pieces purchased";
+    $("rLedger").textContent = fmt(ledgerBoards) + " × " + lPick.stock + " ft";
+    $("rLedgerDetail").textContent = "Ledger on the house side + rim (band) joist opposite — " + fmt(ledgerLF) + " LF of 2 × " + sizeKey;
+    $("rBeams").textContent = fmt(beamBoards) + " × " + lPick.stock + " ft";
+    $("rBeamsDetail").textContent = beamLines + (beamLines === 1 ? " beam line" : " beam lines") + ", doubled 2 × " + sizeKey + " — " + fmt(beamLF) + " LF";
+    $("rFascia").textContent = fasciaOn ? (fmt(fasciaBoards) + (fasciaBoards === 1 ? " board" : " boards")) : "Not included";
+    $("rFasciaDetail").textContent = fasciaOn ? ("Perimeter " + perimeter + " ft, in " + stock + " ft lengths") : "Tick “Add fascia boards” to include the rim trim";
+    if (fastener === "screws"){
+      var screws = crossings * 2;
+      var lbs = Math.ceil(screws / 70);
+      $("rFastLabel").firstChild.textContent = "Deck screws — #8 × 2½″";
+      $("rFastDetail").textContent = "2 screws at every board × joist crossing (" + fmt(crossings) + " crossings) ≈ " + lbs + " lb";
+      $("rFast").textContent = "≈ " + fmt(screws);
+    } else {
+      $("rFastLabel").firstChild.textContent = "Hidden fastener clips";
+      $("rFastDetail").textContent = "1 clip per crossing (" + fmt(crossings) + ") + " + fmt(rows * 2) + " starter clips on the outer rows";
+      $("rFast").textContent = "≈ " + fmt(crossings + rows * 2);
+    }
+    $("rPosts").textContent = fmt(posts) + " each";
+    $("rPostsDetail").textContent = beamLines + (beamLines === 1 ? " beam line" : " beam lines") + " × " + postsPerLine + " posts, spaced no more than 8 ft apart — cut posts to your deck height";
+    $("rConcrete").textContent = fmt(bags) + " bags";
+    $("rConcreteDetail").textContent = bagsPer + " bags per footing (" + diaIn + "″ dia × " + depthIn + "″ deep, " + footVol.toFixed(1) + " cu ft) × " + footings + " footings";
+    $("rHwDetail").textContent = joistCount + " joist hangers, " + posts + " post bases, ledger bolts & flashing — planning allowance, not a quote";
+    $("rCutWaste").textContent = fmt(cutWaste) + " LF";
+    var layoutName = layoutSel.options[layoutSel.selectedIndex].text.split(" — ")[0];
+    $("rNote").textContent = layoutName + " layout at " + waste + "% waste" + (diagonal ? ", with the 45° row count (+41% decking) already in the board total" : "") + (shapeL ? "; L-shape counted in two bands around the " + nW + " × " + nD + " ft notch" : "") + ". If a board arrives warped or split, the spare boards cover it — don't plan to use every last one.";
+
+    /* ---- length comparison ---- */
+    var lengths = [8,10,12,16,20], html = "";
+    lengths.forEach(function(s){
+      var prA = Math.ceil(run / s);
+      var prB = rowsB ? Math.ceil(runB / s) : 0;
+      var n = rowsA * prA + rowsB * prB;
+      var b = n + Math.ceil(n * waste / 100);
+      var cw = n * s - onDeckLF;
+      var verdict = cw === 0 ? "Divides the run exactly — no cut waste" : (cw <= onDeckLF * 0.15 ? "Small offcut per row" : "Big offcut per row — wasteful length");
+      var hl = s === stock ? " class=\"hl\"" : "";
+      html += "<tr" + hl + "><td>" + s + " ft" + (s === stock ? " — selected" : "") + "</td><td class=\"num\">" + prA + "</td><td class=\"num\">" + fmt(b) + "</td><td class=\"num\">" + fmt(cw) + " LF</td><td>" + verdict + "</td></tr>";
+    });
+    $("lenTable").innerHTML = html;
+
+    drawViz(run, cross, rowsA, rowsB, runB, nD, perRowA, perRowB, stock, spacing, shapeL, diagonal);
+    return { L:L, W:W, run:run, cross:cross, rows:rows, rowsA:rowsA, rowsB:rowsB, perRow:perRowA, net:net, spare:spare, buy:buy, stock:stock, purchasedLF:purchasedLF, joistPieces:joistPieces, jStock:jStock, joistCount:joistCount, joistLF:Math.round(joistPurchLF), sizeKey:sizeKey, speciesLabel:SPANS[speciesKey].label, ledgerBoards:ledgerBoards, ledgerStock:lPick.stock, beamBoards:beamBoards, beamLines:beamLines, posts:posts, footings:footings, bags:bags, bagsPer:bagsPer, diaIn:diaIn, depthIn:depthIn, pass:pass, maxSpanIn:maxSpanIn, spanIn:spanIn, spacing:spacing, fasciaBoards:fasciaBoards, fasciaOn:fasciaOn, fastener:fastener, crossings:crossings, waste:waste, shapeL:shapeL, diagonal:diagonal, mat:MAT[state.mat].name };
+  }
+
+  function drawViz(run, cross, rowsA, rowsB, runB, nD, perRowA, perRowB, stock, spacing, shapeL, diagonal){
+    var m = MAT[state.mat];
+    $("legendBoard").style.background = m.base;
+    var rows = rowsA + rowsB;
+    var VW = 840, pad = 8;
+    var VH = clamp(Math.round(VW * cross / run), 220, 560);
+    var pw = VW - pad*2, ph = VH - pad*2;
+    var rowH = ph / rows;
+    var gapPx = Math.max(1.2, rowH * 0.14);
+    var phA = ph * (cross - nD) / cross;
+    var pwB = pw * runB / run;
+    /* deck outline: rectangle, or L polygon with the notch at bottom-right */
+    var pts = shapeL
+      ? (pad + "," + pad) + " " + (pad+pw) + "," + pad + " " + (pad+pw) + "," + (pad+phA).toFixed(1) + " " + (pad+pwB).toFixed(1) + "," + (pad+phA).toFixed(1) + " " + (pad+pwB).toFixed(1) + "," + (pad+ph) + " " + pad + "," + (pad+ph)
+      : (pad + "," + pad) + " " + (pad+pw) + "," + pad + " " + (pad+pw) + "," + (pad+ph) + " " + pad + "," + (pad+ph);
+    var s = "";
+    s += "<svg viewBox=\"0 0 " + VW + " " + VH + "\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\">";
+    s += "<defs><clipPath id=\"deckClip\"><polygon points=\"" + pts + "\"/></clipPath></defs>";
+    /* joists (vertical dashed, underneath; shorter in the notch zone) */
+    var nJ = Math.floor((run * 12) / spacing) + 1;
+    for (var j=0;j<nJ;j++){
+      var xj = j * spacing / 12;
+      var x = pad + (pw * xj / run);
+      var jh = (shapeL && xj > runB) ? phA : ph;
+      s += "<line x1=\"" + x.toFixed(1) + "\" y1=\"" + (pad-3) + "\" x2=\"" + x.toFixed(1) + "\" y2=\"" + (pad + jh + 3).toFixed(1) + "\" stroke=\"#8B8578\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\" opacity=\"0.65\"/>";
+    }
+    /* board rows */
+    if (diagonal){
+      var cx = VW/2, cy = VH/2, ext = (VW + VH) / 2 + rowH;
+      s += "<g clip-path=\"url(#deckClip)\"><g transform=\"rotate(-45 " + cx + " " + cy + ")\">";
+      var nStrips = Math.ceil((2 * ext) / rowH);
+      for (var d=0; d<nStrips; d++){
+        var dy = cy - ext + d * rowH;
+        s += "<rect x=\"" + (cx - ext) + "\" y=\"" + (dy + gapPx/2).toFixed(1) + "\" width=\"" + (2*ext) + "\" height=\"" + Math.max(2,(rowH - gapPx)).toFixed(1) + "\" fill=\"" + ((d % 2 === 0) ? m.base : m.alt) + "\"/>";
+      }
+      s += "</g></g>";
+    } else {
+      for (var r=0;r<rows;r++){
+        var y = pad + r * rowH;
+        var fill = (r % 2 === 0) ? m.base : m.alt;
+        var w = (r < rowsA) ? pw : pwB;
+        var pr = (r < rowsA) ? perRowA : perRowB;
+        var rowRun = (r < rowsA) ? run : runB;
+        s += "<rect x=\"" + pad + "\" y=\"" + (y + gapPx/2).toFixed(1) + "\" width=\"" + w.toFixed(1) + "\" height=\"" + Math.max(2,(rowH - gapPx)).toFixed(1) + "\" rx=\"1.5\" fill=\"" + fill + "\"/>";
+        /* end joints */
+        if (pr > 1){
+          for (var k=1;k<pr;k++){
+            var off = (r % 2 === 0) ? 0 : stock/2;
+            var jx = pad + w * ((k * stock - off + rowRun) % rowRun) / rowRun;
+            if (jx > pad + 4 && jx < pad + w - 4){
+              s += "<rect x=\"" + (jx-1.4).toFixed(1) + "\" y=\"" + (y + gapPx/2).toFixed(1) + "\" width=\"2.8\" height=\"" + Math.max(2,(rowH - gapPx)).toFixed(1) + "\" fill=\"#D9930D\"/>";
+            }
+          }
+        }
+      }
+    }
+    s += "<polygon points=\"" + pts + "\" fill=\"none\" stroke=\"#57534B\" stroke-width=\"2\"/>";
+    s += "</svg>";
+    $("vizSvg").innerHTML = s;
+  }
+
+  /* ---- controls ---- */
+  ["len","wid","profile","stock","gap","joist","waste","fastener","fascia","notchW","notchD","joistSize","species","footDia","footDepth"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+    $(id).addEventListener("change", calc);
+  });
+  $("span").addEventListener("input", function(){ spanAuto = false; calc(); });
+  $("span").addEventListener("change", function(){ spanAuto = false; calc(); });
+  $("layout").addEventListener("change", function(){
+    $("waste").value = $("layout").value;
+    calc();
+  });
+  $("dirLen").addEventListener("click", function(){
+    state.dir = "len";
+    $("dirLen").setAttribute("aria-pressed","true");
+    $("dirWid").setAttribute("aria-pressed","false");
+    calc();
+  });
+  $("dirWid").addEventListener("click", function(){
+    state.dir = "wid";
+    $("dirWid").setAttribute("aria-pressed","true");
+    $("dirLen").setAttribute("aria-pressed","false");
+    calc();
+  });
+  $("shapeRect").addEventListener("click", function(){
+    state.shape = "rect";
+    $("shapeRect").setAttribute("aria-pressed","true");
+    $("shapeL").setAttribute("aria-pressed","false");
+    $("notchFields").style.display = "none";
+    calc();
+  });
+  $("shapeL").addEventListener("click", function(){
+    state.shape = "L";
+    $("shapeL").setAttribute("aria-pressed","true");
+    $("shapeRect").setAttribute("aria-pressed","false");
+    $("notchFields").style.display = "";
+    calc();
+  });
+  var swatches = document.querySelectorAll(".swatch");
+  swatches.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      swatches.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      state.mat = btn.getAttribute("data-mat");
+      calc();
+    });
+  });
+  $("calcForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  $("copyBtn").addEventListener("click", function(){
+    var c = calc();
+    var lines = [
+      "DECK CUT LIST — " + c.L + " × " + c.W + " ft deck (" + c.mat + ")" + (c.shapeL ? " · L-shape" : "") + (c.diagonal ? " · diagonal 45°" : ""),
+      "Deck boards (" + c.stock + " ft): " + c.buy + "  (" + c.net + " on deck + " + c.spare + " spare, " + c.waste + "% waste)",
+      "Linear feet of decking: " + c.purchasedLF + " LF",
+      "Joists 2×" + c.sizeKey + ": " + c.joistPieces + " × " + c.jStock + " ft  (" + c.joistCount + " lines @ " + c.spacing + " in OC, " + c.joistLF + " LF total)",
+      "Ledger + rim boards: " + c.ledgerBoards + " × " + c.ledgerStock + " ft",
+      "Beam boards (doubled 2×" + c.sizeKey + "): " + c.beamBoards + " × " + c.ledgerStock + " ft  (" + c.beamLines + (c.beamLines === 1 ? " line" : " lines") + ")",
+      c.fasciaOn ? ("Fascia boards: " + c.fasciaBoards) : "Fascia boards: not included",
+      c.fastener === "screws" ? ("Deck screws #8 × 2.5 in: approx " + (c.crossings * 2)) : ("Hidden clips: approx " + (c.crossings + c.rows * 2) + " incl. starters"),
+      "Posts & footings: " + c.posts + " posts on " + c.footings + " footings",
+      "Concrete 80 lb bags: " + c.bags + "  (" + c.bagsPer + " per footing, " + c.diaIn + " in dia × " + c.depthIn + " in deep)",
+      "Hardware allowance: $180–$240  (" + c.joistCount + " joist hangers, " + c.posts + " post bases, ledger bolts & flashing)",
+      "Joist span check (IRC Table R507.5): " + (c.pass ? "PASS" : "FAIL") + " — 2×" + c.sizeKey + " " + c.speciesLabel + " @ " + c.spacing + " in OC, max span " + fmtSpan(c.maxSpanIn) + ", your span " + fmtSpan(c.spanIn),
+      "Counted with the Deck Material Calculator — BuildPriceCalc"
+    ];
+    var text = lines.join("\n");
+    function done(){ $("copyMsg").textContent = "Copied — paste it anywhere."; }
+    function fail(){ $("copyMsg").textContent = "Copy blocked — long-press the list instead."; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fail);
+    } else { fail(); }
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

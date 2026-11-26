@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
+<link rel="canonical" href="https://buildpricecalc.us/fence-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)" />
+<meta property="og:description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
+<meta property="og:url" content="https://buildpricecalc.us/fence-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)" />
+<meta name="twitter:description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
+<link rel="icon" href="data:," />
+<title>Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does a 100 ft fence cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This fence calculator puts a professionally built 100 ft fence at 6 ft tall, fence line only, at about $1,800 for chain-link, $2,900 for pressure-treated wood, $3,500 for cedar, $4,400 for vinyl, $5,100 for composite and $5,600 for aluminum — before gates and state differences. Add $275 for a single walk gate (4 ft) or $605 for a double drive gate (10 ft). On flat ground the worked example — 100 ft, 6 ft pressure-treated wood, one walk gate, pro build — totals $3,175 ($2,794–$3,747), or $31.75 per linear foot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the calculator handle multiple fence runs and shared corners?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Add each side as its own run and the calculator adds the lengths together. Posts are worked out per run — sections = ceil(run length ÷ spacing), posts per run = sections + 1 — then shared corner posts are counted once, not twice. Example: 40 ft + 30 ft + 30 ft at 8 ft spacing is 5 + 4 + 4 = 13 sections. Counted separately that is 6 + 5 + 5 = 16 posts; with 2 shared corners in a connected chain it is 16 − 2 = 14 posts, the same as a single 100 ft run. A closed loop subtracts one shared corner per run. The results show a per-run breakdown of length, sections, posts and cost share."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does slope or terrain change fence cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Terrain is a multiplier on the whole job before the state adjustment: flat / level ×1.00, gentle slope ×1.08, moderate slope (stepped panels) ×1.15, and steep slope, rocky soil or difficult access ×1.25. On the $3,175 worked example, gentle slope takes the total to $3,429, moderate slope to $3,651 and steep / rocky to $3,969. Sloped ground needs stepped or racked panels, longer posts on the low side and slower digging."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a fence gate cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gates are priced by type: a single walk gate (4 ft, pedestrian) is $275 fitted, including its two posts, frame, hinges and latch; a double drive gate (10 ft, two leaves for vehicle access) is $605 fitted. Both prices are editable in the calculator. Gate width is subtracted from pickets and panels — a 100 ft run with one 4 ft walk gate has 96 ft of pickets (231 pickets); with one 10 ft drive gate it has 90 ft (217 pickets) — but not from rails or posts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a fence cost per linear foot in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This fence calculator uses installed rates at 6 ft of about $18 per linear foot for chain-link, $29 for pressure-treated pine, $35 for cedar, $44 for vinyl privacy, $51 for composite and $56 for aluminum. DIY roughly halves the wood figures because the labour comes out. Your state can move any of these by 10–30%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many fence posts do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide your fence length by the post spacing and add one: a 100 ft fence at 8 ft spacing needs 14 posts; at 6 ft spacing, 18. Use 6 ft spacing on sloped ground, in high wind, or for 8 ft fences. Concrete is worked out from hole size, not a fixed bags-per-post rule: with the calculator defaults — 12 in diameter × 24 in deep holes — each post needs about 3.1 bags (60 lb) on average, so 14 posts need 44 bags in total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many rails does a fence need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rails run horizontally between posts on the back of a wood fence: 2 per section for a 4 ft fence, 3 per section for a 6 ft privacy fence, and 4 per section for an 8 ft fence. A 100 ft fence at 8 ft spacing has 13 sections, so a 6 ft privacy fence needs 13 × 3 = 39 rails. Rails are counted on the full run — gate width is not subtracted — because the gate leaf itself is framed from rail stock and the part-section next to the gate still needs its rails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is gate width subtracted from pickets and rails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pickets and panels: yes. Rails: no. Pickets are counted on the fence line left after gate openings are taken out — a 100 ft run with one 4 ft walk gate has 96 ft of pickets, which is 231 pickets including 10% waste; with one 10 ft double drive gate it has 90 ft of pickets, which is 217 pickets. Rails are counted on the full run (all 13 sections), because the gate leaf is framed from rail stock and the part-section beside the gate still needs rails. Posts are also counted on the full run, because gate openings still need a post on each side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How deep should fence posts be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The rule of thumb: one third of the post underground — 2 ft for a 6 ft fence — and always below your local frost line, which can mean 3 ft or more in cold states. Gate posts go deeper and get more concrete, because they carry a swinging load. Shallow posts are the number one cause of leaning fences."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the cheapest fence to install?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chain-link, by a wide margin — about $18 per linear foot installed and around $90 per year over its 20-year life. If you need privacy on a budget, pressure-treated wood is the cheapest solid fence at about $29/LF, but budget for staining every 2–3 years or it will grey, warp and rot early."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a permit or a survey for a new fence?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often, yes to one or both. Many cities require a permit above a certain height (commonly 6 ft) and most HOAs must approve material and style. A survey ($300–$600) is worth it whenever the property line isn't certain — a fence built over the line can have to be moved at your cost. And always call 811 for free utility marking before digging post holes."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#EDF0F2; --bg2:#E3E8EB;
+  --surface:#FFFFFF; --surface2:#F3F5F6; --surface3:#E4E9ED;
+  --ink:#1B2530; --ink2:#51616E; --ink3:#85939E;
+  --line:#D9DFE4; --line2:#C2CDD5;
+  --accent:#A63A21; --accent2:#8C2E18; --accent-soft:#F8EAE3; --accent-ring:rgba(166,58,33,.16);
+  --brass:#B9862C; --brass-bright:#E9B954;
+  --slate:#131C25; --slate2:#1F2D3C; --slate-line:rgba(255,255,255,.13); --slate-mut:#8FA3B3;
+  --good:#27794A; --good-soft:#E1F1E6;
+  --sheet:#FBFCFD; --grid:rgba(27,37,48,.055);
+  --paper:#FFFDF4; --paper-ink:#26313A; --paper-mut:#5F6B74; --paper-line:#DCD4BE;
+  --radius:16px; --radius-sm:10px;
+  --shadow-sm:0 1px 2px rgba(19,28,37,.05),0 4px 14px rgba(19,28,37,.05);
+  --shadow:0 2px 4px rgba(19,28,37,.05),0 16px 38px -12px rgba(19,28,37,.16);
+  --shadow-lg:0 26px 60px -18px rgba(19,28,37,.30),0 4px 16px rgba(19,28,37,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0B1015; --bg2:#0E141B;
+    --surface:#141D26; --surface2:#19242F; --surface3:#212F3C;
+    --ink:#EDF1F5; --ink2:#A4B2BE; --ink3:#71818E;
+    --line:#25313D; --line2:#33434F;
+    --accent:#E2703F; --accent2:#EE8A5C; --accent-soft:#2E1D13; --accent-ring:rgba(226,112,63,.22);
+    --brass:#D9A94F; --brass-bright:#E9B954;
+    --slate:#070C11; --slate2:#101922;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --sheet:#101922; --grid:rgba(255,255,255,.05);
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.6),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.025em;font-weight:800}
+h1{font-size:clamp(2.6rem,6vw,4.15rem);text-transform:uppercase;letter-spacing:-.015em;line-height:.98}
+h2{font-size:clamp(1.9rem,3.8vw,2.55rem)}
+h3{font-size:1.12rem;letter-spacing:-.015em;font-weight:700}
+p{margin:0 0 1rem}
+a{color:var(--accent2);text-underline-offset:3px;font-weight:600}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--accent);color:#fff}
+
+/* ---------- Header (brand — shared with the rest of BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--slate);display:grid;place-items:center;flex:none;box-shadow:var(--shadow-sm)}
+@media (prefers-color-scheme: dark){.brand-mark{background:var(--accent)}}
+.brand b span{color:var(--accent)}
+.brand small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;transition:background .15s,color .15s}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.nav-cta{background:var(--ink)!important;color:var(--bg)!important}
+.nav-cta:hover{background:var(--accent)!important;color:#fff!important}
+
+/* ---------- Hero ---------- */
+.hero{padding:54px 0 8px}
+.hero-top{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:end}
+.pill{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line2);border-radius:6px;padding:7px 13px 7px 9px;font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);box-shadow:var(--shadow-sm);margin-bottom:22px}
+.pill .dotlive{width:20px;height:20px;border-radius:4px;background:var(--good-soft);display:grid;place-items:center}
+.pill .dotlive i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.hero h1 em{font-style:normal;color:var(--accent);text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:5px;text-underline-offset:10px}
+.lede{font-size:1.13rem;line-height:1.65;color:var(--ink2);max-width:34rem;margin-top:20px}
+.lede strong{color:var(--ink);font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;box-shadow:0 10px 24px -8px rgba(166,58,33,.5);transition:transform .15s,background .15s}
+.btn-primary:hover{background:var(--accent2);color:#fff;transform:translateY(-1px)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--ink);text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid var(--line2);transition:border-color .15s}
+.btn-ghost:hover{border-color:var(--ink3)}
+.hero-meta{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:22px;font-size:.88rem;color:var(--ink3);font-weight:600}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta svg{color:var(--good);flex:none}
+.specs{background:var(--surface);border:1px solid var(--line2);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:8px 22px}
+.specs .row{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px dashed var(--line2)}
+.specs .row:last-child{border-bottom:0}
+.specs .k{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3)}
+.specs .v{font-weight:800;font-size:1.02rem;letter-spacing:-.01em;text-align:right}
+.specs .v em{font-style:normal;color:var(--accent)}
+
+/* ---------- Drawing sheet ---------- */
+.sheet{margin-top:38px;background:var(--sheet);border:1.5px solid var(--line2);border-radius:8px;box-shadow:var(--shadow);overflow:hidden}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 20px;border-bottom:1.5px solid var(--line2);flex-wrap:wrap}
+.sheet-head .t{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.sheet-head .t b{color:var(--ink)}
+.sheet-badge{font-family:"JetBrains Mono",monospace;background:var(--accent-soft);border:1px solid var(--accent);border-radius:5px;padding:5px 11px;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--accent2);white-space:nowrap}
+.sheet-body{padding:10px 14px 2px;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px}
+.sheet-body svg{width:100%;height:auto;display:block}
+.sv-board{fill:#AC7448}
+.sv-board-alt{fill:#9A653C;opacity:.45}
+.sv-post{fill:#6E4529}
+.sv-cap{fill:#4E2F18}
+.sv-gatefill{fill:#BE875A}
+.sv-gate{fill:none;stroke:var(--accent);stroke-width:2.5}
+.sv-brace{stroke:var(--accent);stroke-width:2;opacity:.75}
+.sv-dim{stroke:var(--ink3);stroke-width:1.4}
+.sv-dimfill{fill:var(--ink3)}
+.sv-txt{font-family:"JetBrains Mono",monospace;font-weight:700;fill:var(--ink2)}
+.sv-txt-acc{font-family:"JetBrains Mono",monospace;font-weight:700;fill:var(--accent2)}
+.sv-ground{stroke:var(--ink);stroke-width:2}
+.sv-hatch{stroke:var(--ink3);stroke-width:1.4}
+.sv-shrub{fill:#7D8F6D}
+.sv-sun{fill:var(--brass-bright)}
+.titleblock{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;border-top:1.5px solid var(--line2)}
+.titleblock div{padding:11px 18px;border-right:1px solid var(--line)}
+.titleblock div:last-child{border-right:0}
+.titleblock .k{font-family:"JetBrains Mono",monospace;font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.titleblock .n{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:1.04rem;margin-top:2px}
+.titleblock .n.acc{color:var(--accent2)}
+
+/* ---------- Calculator ---------- */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-lg);margin:36px 0 14px;display:grid;grid-template-columns:.94fr 1.06fr;overflow:hidden}
+.calc-form{padding:32px 30px 26px}
+.calc-form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:6px}
+.calc-form h2{font-size:1.5rem;letter-spacing:-.02em}
+.calc-form .sub{color:var(--ink2);font-size:.94rem;margin-bottom:8px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.76rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap;margin-top:4px}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+fieldset{border:0;margin:0;padding:20px 0 2px;border-top:1.5px dashed var(--line2)}
+fieldset:first-of-type{border-top:0;padding-top:14px}
+legend{font-size:.78rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink);padding:0;margin-bottom:14px;display:flex;align-items:center;gap:9px;float:left;width:100%}
+legend .step{width:24px;height:24px;border-radius:6px;background:var(--surface);border:1.5px solid var(--accent);color:var(--accent2);display:inline-grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;clear:both}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;clear:both}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px;letter-spacing:-.01em}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.8rem}
+input[type=number],input[type=text],select{width:100%;min-height:50px;padding:11px 14px;font:inherit;font-size:1rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);transition:border-color .15s,box-shadow .15s,background .15s;appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2351616E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:40px}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--accent);background:var(--surface);box-shadow:0 0 0 4px var(--accent-ring)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.input-unit{position:relative}
+.input-unit input{padding-right:48px}
+.input-unit .unit{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink3);font-size:.85rem;font-weight:700;pointer-events:none}
+.seg{display:flex;background:var(--surface3);border-radius:999px;padding:4px;gap:4px;clear:both}
+.seg button{flex:1;min-height:46px;border:0;background:transparent;color:var(--ink2);font:inherit;font-weight:700;font-size:.95rem;cursor:pointer;padding:9px 8px;border-radius:999px;transition:background .15s,color .15s,box-shadow .15s}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);box-shadow:0 2px 8px rgba(19,28,37,.25)}
+.checkline{display:flex;gap:12px;align-items:flex-start;padding:14px 15px;background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);cursor:pointer;min-height:50px;transition:border-color .15s,background .15s}
+.checkline:hover{border-color:var(--line2)}
+.checkline:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.checkline input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none;cursor:pointer}
+.checkline span{font-size:.9rem;color:var(--ink2);line-height:1.45}
+.checkline b{display:block;font-size:.95rem;color:var(--ink)}
+details.prices{border:1.5px dashed var(--line2);border-radius:var(--radius-sm);padding:2px 16px 12px;margin-top:18px;background:var(--surface2)}
+details.prices summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:46px;display:flex;align-items:center;font-size:.95rem}
+details.prices .grid3{margin-top:4px}
+
+/* Results — the job ticket */
+.calc-out{background:linear-gradient(168deg,var(--slate2) 0%,var(--slate) 58%);color:#E9EEF3;padding:32px 30px;display:flex;flex-direction:column;position:relative;border-left:2px dashed rgba(255,255,255,.28)}
+.calc-out:before,.calc-out:after{content:"";position:absolute;left:-14px;width:26px;height:26px;border-radius:50%;background:var(--surface);z-index:2}
+.calc-out:before{top:-14px}
+.calc-out:after{bottom:-14px}
+.calc-out .out-label{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--slate-mut)}
+.range{font-size:clamp(2.15rem,4.6vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:10px 0 4px;color:#fff}
+.range-note{color:#A9BAC6;font-size:.9rem;line-height:1.55;margin-bottom:20px}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.stat{background:rgba(255,255,255,.055);border:1px solid var(--slate-line);border-radius:12px;padding:13px 15px}
+.stat .k{font-size:.7rem;color:var(--slate-mut);font-weight:800;text-transform:uppercase;letter-spacing:.09em}
+.stat .v{font-family:"JetBrains Mono",monospace;font-size:1.24rem;font-weight:700;margin-top:3px;color:#fff}
+.splitbar{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:8px 0 10px;background:rgba(255,255,255,.1)}
+.splitbar .mat{background:var(--accent);transition:width .35s ease}
+.splitbar .lab{background:#E9E4D8;transition:width .35s ease}
+.split-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:#A9BAC6;margin-bottom:18px}
+.split-legend b{color:#fff}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.breakdown{border-top:1px solid var(--slate-line)}
+.breakdown .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.95rem}
+.breakdown .row span:first-child{color:#A9BAC6}
+.breakdown .row .mono{font-weight:600;white-space:nowrap;color:#fff}
+.breakdown .row.total{font-weight:800;font-size:1.06rem;border-bottom:0;padding-top:12px}
+.breakdown .row.total span:first-child{color:#fff}
+
+/* Shopping list — lumber-yard receipt */
+.shop{margin-top:18px;background:var(--paper);color:var(--paper-ink);border-radius:6px;padding:18px 20px 16px;box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
+.shop h3{margin-bottom:6px;font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:9px;color:var(--paper-ink)}
+.shop h3 svg{color:#A63A21;flex:none}
+.shop .shop-sub{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.08em;color:var(--paper-mut);text-transform:uppercase;border-bottom:1px dashed var(--paper-line);padding-bottom:10px;margin-bottom:4px}
+.shop ul{margin:0;padding:0;list-style:none}
+.shop li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;font-family:"JetBrains Mono",monospace;font-size:.84rem;border-bottom:1px dashed var(--paper-line)}
+.shop li span:first-child{color:var(--paper-mut)}
+.shop li b{font-weight:700;white-space:nowrap;color:var(--paper-ink)}
+.shop .fine{font-size:.8rem;color:#7A7263;margin-top:10px;line-height:1.55}
+.barcode{height:32px;margin-top:14px;background:repeating-linear-gradient(90deg,#26313A 0 2px,transparent 2px 5px,#26313A 5px 6px,transparent 6px 10px,#26313A 10px 13px,transparent 13px 15px,#26313A 15px 16px,transparent 16px 21px)}
+.barcode-num{font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.28em;text-align:center;color:var(--paper-mut);margin-top:6px;text-transform:uppercase}
+#runsList{clear:both}
+.field{min-width:0}
+.input-unit{min-width:0}
+input[type=number],input[type=text],select{min-width:0}
+.run-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;margin-bottom:10px;clear:both}
+.run-row .field{min-width:0}
+.run-remove{min-height:50px;padding:0 14px;border:1.5px solid var(--line);background:var(--surface2);border-radius:var(--radius-sm);font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;color:var(--ink2)}
+.run-remove:hover{border-color:var(--accent);color:var(--accent2)}
+.add-run-btn{width:100%;min-height:48px;border:1.5px dashed var(--line2);background:var(--surface2);border-radius:var(--radius-sm);font:inherit;font-weight:700;cursor:pointer;color:var(--ink);margin-top:2px}
+.add-run-btn:hover{border-color:var(--accent);color:var(--accent2)}
+.run-total{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.92rem;background:var(--accent-soft);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:12px;color:var(--ink)}
+.run-breakdown{margin-top:18px;border-top:1px solid var(--slate-line);padding-top:14px}
+.run-breakdown .rb-title{font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--slate-mut);margin-bottom:8px}
+.run-breakdown .rb-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.9rem;color:#A9BAC6}
+.run-breakdown .rb-row b{color:#fff;font-family:"JetBrains Mono",monospace;font-weight:600;white-space:nowrap}
+.run-breakdown .rb-note{font-size:.84rem;color:#A9BAC6;line-height:1.55;margin-top:8px}
+.tenyr{margin-top:16px;font-size:.94rem;color:#A9BAC6;line-height:1.6;background:rgba(255,255,255,.055);border:1px solid var(--slate-line);border-radius:12px;padding:13px 15px}
+.tenyr b{color:#F0C168}
+.copy-btn{margin-top:16px;min-height:52px;width:100%;border:0;border-radius:999px;background:var(--accent);color:#fff;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;padding:13px;display:inline-flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 12px 26px -8px rgba(166,58,33,.5);transition:background .15s,transform .15s}
+.copy-btn:hover{background:var(--accent2);transform:translateY(-1px)}
+.copy-msg{font-size:.88rem;color:#4CC07E;min-height:1.3em;margin-top:9px;text-align:center;font-weight:600}
+
+/* ---------- Sections ---------- */
+section.block{padding:52px 0 4px}
+.sec-head{max-width:46rem;margin-bottom:24px}
+.sec-tag{display:inline-flex;align-items:center;gap:9px;font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2);background:var(--surface);border:1px solid var(--line2);border-radius:5px;padding:6px 11px;margin-bottom:14px}
+.sec-tag:before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
+.sec-intro{color:var(--ink2);margin-top:12px;font-size:1.02rem;line-height:1.65}
+.sec-intro strong{color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:26px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line2);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.97rem}
+caption{text-align:left;font-weight:700;padding:18px 20px 12px;font-size:1.06rem;letter-spacing:-.01em}
+th,td{padding:12px 20px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:"JetBrains Mono",monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.09em;color:#DCE5EC;font-weight:700;border-bottom:0;background:var(--slate)}
+tbody tr{transition:background .12s}
+tbody tr:hover td{background:var(--surface2)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.hl td{background:var(--accent-soft);font-weight:700}
+td.num,th.num{font-family:"JetBrains Mono",monospace;font-size:.9rem}
+.note{font-size:.9rem;color:var(--ink2);margin-top:12px;line-height:1.6}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.driver-list{list-style:none;margin:0;padding:0}
+.driver-list li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:start}
+.driver-list li:first-child{padding-top:2px}
+.driver-list li:last-child{border-bottom:0;padding-bottom:2px}
+.driver-list .impact{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--accent2);font-size:.86rem;background:var(--accent-soft);border:1px solid var(--accent);border-radius:5px;padding:5px 10px;text-align:center;white-space:nowrap}
+.driver-list b{display:block;margin-bottom:3px;font-size:1rem}
+.driver-list p{margin:0;color:var(--ink2);font-size:.95rem;line-height:1.6}
+.example-lines{width:100%;border-collapse:collapse;min-width:0}
+.example-lines td,.example-lines th{border-bottom:1px solid var(--line);padding:10px 4px}
+.example-lines tr:last-child td{border-bottom:0;font-weight:800;font-size:1.03rem;color:var(--ink)}
+.bar-row{display:grid;grid-template-columns:118px 1fr 92px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem;font-weight:600}
+.bar-row:last-child{border-bottom:0}
+.bar-track{height:14px;background:var(--surface3);border-radius:999px;overflow:hidden;display:flex}
+.bar-init{background:#2A3947}
+@media (prefers-color-scheme: dark){.bar-init{background:#C7D2DB}}
+.bar-maint{background:var(--accent)}
+.bar-val{font-family:"JetBrains Mono",monospace;font-weight:700;text-align:right;font-size:.9rem}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:2px 20px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details[open]{border-color:var(--accent)}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.04rem;padding:16px 0;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:"JetBrains Mono",monospace;font-weight:600;font-size:1.3rem;color:var(--accent);flex:none;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--ink2);padding-bottom:16px;line-height:1.65}
+.formula{position:relative;background:var(--sheet);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;border:1.5px solid var(--line2);border-radius:8px;padding:26px;color:var(--ink);font-family:"JetBrains Mono",monospace;font-size:.9rem;line-height:1.95;white-space:pre-wrap;word-break:break-word;box-shadow:var(--shadow-sm);overflow:hidden}
+.formula .c{color:var(--accent2)}
+.formula:after{content:"2026 BENCHMARKS";position:absolute;top:20px;right:18px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.14em;color:var(--accent);border:2px solid var(--accent);border-radius:4px;padding:5px 9px;transform:rotate(5deg);opacity:.85}
+.trap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.trap{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:6px;padding:22px;box-shadow:var(--shadow-sm);transition:transform .15s,box-shadow .15s}
+.trap:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.trap .tnum{font-family:"JetBrains Mono",monospace;font-size:1.35rem;font-weight:700;color:var(--accent);line-height:1;margin-bottom:12px}
+.trap h3{margin-bottom:7px}
+.trap p{color:var(--ink2);font-size:.94rem;margin:0;line-height:1.6}
+footer{margin-top:64px;background:#10161D;color:#9FB0BC;padding:38px 0 44px;font-size:.92rem}
+footer .wrap{display:grid;gap:8px}
+footer strong{color:#fff}
+footer a{color:#E9B954}
+@media (max-width:980px){
+  .hero-top{grid-template-columns:1fr;gap:28px}
+  .hero{padding-top:38px}
+  .calc{grid-template-columns:1fr}
+  .calc-out{border-left:0;border-top:2px dashed rgba(255,255,255,.28)}
+  .calc-out:before{left:-14px;top:-14px;bottom:auto}
+  .calc-out:after{left:auto;right:-14px;top:-14px;bottom:auto}
+  .two-col,.trap-grid{grid-template-columns:1fr}
+  .sitebar nav a:not(.nav-cta){display:none}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .grid2{grid-template-columns:1fr 1fr}
+  .grid3{grid-template-columns:1fr}
+  .calc-form,.calc-out{padding:24px 20px}
+  .calc{border-radius:18px}
+  .bar-row{grid-template-columns:92px 1fr 80px}
+  th,td{padding:11px 14px}
+  .titleblock{grid-template-columns:1fr 1fr}
+  .titleblock div{border-bottom:1px solid var(--line)}
+  .titleblock div:nth-child(2n){border-right:0}
+  .titleblock div:nth-child(n+3){border-bottom:0}
+  .sheet-head{padding:11px 14px}
+  .sheet-body{padding:6px 6px 0}
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{display:none}
+  .table-scroll tbody tr{display:block;padding:10px 16px 12px;border-bottom:2px solid var(--line2)}
+  .table-scroll tbody tr:last-child{border-bottom:0}
+  .table-scroll tbody td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-align:right;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .table-scroll tbody tr td:last-child{border-bottom:0}
+  .table-scroll tbody td::before{content:attr(data-label);font-weight:700;text-align:left;color:var(--ink3);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em}
+  .table-scroll tbody td:first-child{font-weight:800;font-size:1.03rem}
+  .table-scroll tbody td:first-child::before{content:""}
+  .driver-list li{grid-template-columns:102px 1fr}
+  .driver-list .impact{white-space:normal;line-height:1.35;font-size:.8rem}
+  .formula:after{display:none}
+}
+@media print{
+  .sitebar nav,.copy-btn,.hero-actions{display:none}
+  .calc{grid-template-columns:1fr}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="#calculator" aria-label="BuildPriceCalc — home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9B954" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3v-4Z"/><path d="m13 7 4 4"/><path d="M8 12l1.5 1.5M11 9l1.5 1.5M14 6l1.5 1.5"/></svg></span>
+      <span><b>Build<span>Price</span>Calc</b><small>Building calculators</small></span>
+    </a>
+    <nav aria-label="On this page">
+      <a href="#cost-by-material">Materials</a>
+      <a href="#cost-by-length">Cost by length</a>
+      <a href="#fifteen-year">15-year cost</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#calculator">Use calculator</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="hero-top">
+      <div>
+        <div class="pill"><span class="dotlive"><i></i></span> 2026 US rates · Updated November 2026</div>
+        <h1>Fence <em>Calculator</em></h1>
+        <p class="lede">A fence quote is only useful if you can check it. Use this fence calculator to get a realistic total cost <strong>range</strong> and the <strong>cost per linear foot</strong> for your material and state — plus the full <strong>shopping list</strong>: posts, rails, pickets or panels, concrete bags and screws, so you can spot what a quote left out.</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#calculator">Calculate my fence <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
+          <a class="btn-ghost" href="#worked-example">See a worked example</a>
+        </div>
+        <div class="hero-meta">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No signup</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Answer in under 10 seconds</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All 50 states</span>
+        </div>
+      </div>
+      <div class="specs" aria-label="What this calculator covers">
+        <div class="row"><span class="k">Materials covered</span><span class="v">6 <em>— wood to aluminum</em></span></div>
+        <div class="row"><span class="k">State pricing</span><span class="v">All 50 states</span></div>
+        <div class="row"><span class="k">You get</span><span class="v">Range + shopping list</span></div>
+        <div class="row"><span class="k">15-year cost</span><span class="v">Included</span></div>
+        <div class="row"><span class="k">Signup</span><span class="v">None</span></div>
+      </div>
+    </div>
+
+    <div class="sheet" aria-hidden="true">
+      <div class="sheet-head">
+        <div class="t">Drawing <b>F-100</b> · Elevation A — wood privacy fence</div>
+        <div class="sheet-badge">14 POSTS · 231 PICKETS</div>
+      </div>
+      <div class="sheet-body">
+      <svg viewBox="0 0 660 282" role="img" aria-label="Elevation drawing of a 100 foot, 6 foot tall wood privacy fence with a single gate">
+        <defs>
+          <pattern id="boards" width="14" height="168" patternUnits="userSpaceOnUse">
+            <rect width="14" height="168" class="sv-board"/>
+            <line x1="13" y1="0" x2="13" y2="168" stroke="#7C4A2D" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <circle cx="588" cy="34" r="15" class="sv-sun"/>
+        <!-- top dimension -->
+        <line x1="40" y1="26" x2="600" y2="26" class="sv-dim"/>
+        <line x1="40" y1="18" x2="40" y2="34" class="sv-dim"/>
+        <line x1="600" y1="18" x2="600" y2="34" class="sv-dim"/>
+        <polygon points="40,26 52,22 52,30" class="sv-dimfill"/>
+        <polygon points="600,26 588,22 588,30" class="sv-dimfill"/>
+        <text x="320" y="16" text-anchor="middle" font-size="13" class="sv-txt">100 FT — FULL RUN</text>
+        <!-- fence body -->
+        <rect x="40" y="64" width="560" height="168" fill="url(#boards)"/>
+        <rect x="120" y="64" width="42" height="168" class="sv-board-alt"/>
+        <rect x="300" y="64" width="28" height="168" class="sv-board-alt"/>
+        <rect x="500" y="64" width="56" height="168" class="sv-board-alt"/>
+        <!-- gate -->
+        <rect x="392" y="64" width="76" height="168" class="sv-gatefill"/>
+        <rect x="392" y="64" width="76" height="168" class="sv-gate"/>
+        <line x1="398" y1="226" x2="462" y2="72" class="sv-brace"/>
+        <circle cx="456" cy="150" r="4" fill="#26313A"/>
+        <!-- posts -->
+        <g>
+          <rect x="34" y="56" width="12" height="182" class="sv-post"/><polygon points="32,56 48,56 40,44" class="sv-cap"/>
+          <rect x="194" y="56" width="12" height="182" class="sv-post"/><polygon points="192,56 208,56 200,44" class="sv-cap"/>
+          <rect x="314" y="56" width="12" height="182" class="sv-post"/><polygon points="312,56 328,56 320,44" class="sv-cap"/>
+          <rect x="386" y="56" width="12" height="182" class="sv-post"/><polygon points="384,56 400,56 392,44" class="sv-cap"/>
+          <rect x="462" y="56" width="12" height="182" class="sv-post"/><polygon points="460,56 476,56 468,44" class="sv-cap"/>
+          <rect x="594" y="56" width="12" height="182" class="sv-post"/><polygon points="592,56 608,56 600,44" class="sv-cap"/>
+        </g>
+        <!-- side dimension -->
+        <line x1="628" y1="64" x2="628" y2="232" class="sv-dim"/>
+        <line x1="620" y1="64" x2="636" y2="64" class="sv-dim"/>
+        <line x1="620" y1="232" x2="636" y2="232" class="sv-dim"/>
+        <polygon points="628,64 624,76 632,76" class="sv-dimfill"/>
+        <polygon points="628,232 624,220 632,220" class="sv-dimfill"/>
+        <text x="646" y="148" font-size="13" class="sv-txt" transform="rotate(90 646 148)" text-anchor="middle">6 FT</text>
+        <!-- ground -->
+        <line x1="16" y1="238" x2="636" y2="238" class="sv-ground"/>
+        <g class="sv-hatch">
+          <line x1="30" y1="238" x2="22" y2="248"/><line x1="70" y1="238" x2="62" y2="248"/><line x1="110" y1="238" x2="102" y2="248"/><line x1="150" y1="238" x2="142" y2="248"/><line x1="190" y1="238" x2="182" y2="248"/><line x1="230" y1="238" x2="222" y2="248"/><line x1="270" y1="238" x2="262" y2="248"/><line x1="310" y1="238" x2="302" y2="248"/><line x1="350" y1="238" x2="342" y2="248"/><line x1="390" y1="238" x2="382" y2="248"/><line x1="430" y1="238" x2="422" y2="248"/><line x1="470" y1="238" x2="462" y2="248"/><line x1="510" y1="238" x2="502" y2="248"/><line x1="550" y1="238" x2="542" y2="248"/><line x1="590" y1="238" x2="582" y2="248"/>
+        </g>
+        <g class="sv-shrub"><circle cx="86" cy="228" r="11"/><circle cx="102" cy="232" r="8"/><circle cx="556" cy="229" r="10"/><circle cx="571" cy="233" r="7"/></g>
+        <text x="40" y="270" font-size="11" class="sv-txt">POSTS 8 FT ON CENTRE · SET IN CONCRETE</text>
+        <text x="430" y="270" font-size="11" text-anchor="middle" class="sv-txt-acc">SINGLE GATE · 4 FT</text>
+      </svg>
+      </div>
+      <div class="titleblock">
+        <div><div class="k">Worked example</div><div class="n">100 ft wood run</div></div>
+        <div><div class="k">Run length</div><div class="n">100 ft</div></div>
+        <div><div class="k">Midpoint</div><div class="n acc">$3,175</div></div>
+        <div><div class="k">Per linear ft</div><div class="n">$31.75</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CALCULATOR ============ -->
+  <div class="calc" id="calculator">
+    <form class="calc-form" id="calcForm" autocomplete="off">
+      <div class="calc-form-head">
+        <div><h2>Your fence</h2><p class="sub">Change anything — the estimate updates instantly.</p></div>
+        <span class="live-tag"><i></i> LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend><span class="step">01</span> Runs, length &amp; height</legend>
+        <div id="runsList"></div>
+        <button type="button" class="add-run-btn" id="addRunBtn">+ Add another run (another side of the yard)</button>
+        <div class="run-total" id="runTotal">Total fence length: 100 ft · 1 run</div>
+        <div class="grid2" style="margin-top:12px">
+          <div class="field">
+            <label for="cornerMode">How the runs join</label>
+            <select id="cornerMode">
+              <option value="chain" selected>Connected chain — corners shared (runs − 1)</option>
+              <option value="loop">Closed loop — every corner shared (runs)</option>
+              <option value="separate">Separate runs — no shared corners</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="height">Fence height</label>
+            <select id="height">
+              <option value="4">4 ft</option>
+              <option value="5">5 ft</option>
+              <option value="6" selected>6 ft — standard privacy</option>
+              <option value="8">8 ft — check local code first</option>
+            </select>
+          </div>
+        </div>
+        <p class="note" style="margin-top:10px">Measure each side along the fence line, not straight across the yard, and add it as its own run. Shared corners are counted once — a corner post where two runs meet is one post, not two. A typical suburban backyard is 120–180 ft in total across 3 runs.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">02</span> Material, terrain &amp; location</legend>
+        <div class="grid2" style="margin-bottom:12px">
+          <div class="field">
+            <label for="terrain">Terrain / ground</label>
+            <select id="terrain">
+              <option value="1" selected>Flat / level — ×1.00</option>
+              <option value="1.08">Gentle slope — ×1.08</option>
+              <option value="1.15">Moderate slope, stepped — ×1.15</option>
+              <option value="1.25">Steep, rocky or tight access — ×1.25</option>
+            </select>
+          </div>
+          <div class="field">
+            <span style="display:block;font-weight:700;font-size:.9rem;margin-bottom:7px">What terrain changes</span>
+            <p class="note" style="margin:0" id="terrainNote">Slope means stepped or racked panels, longer posts on the low side and slower digging. The factor applies to the whole job before the state adjustment. Flat is the worked-example default.</p>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="material">Fence material</label>
+            <select id="material">
+              <option value="pt" selected>Wood — pressure-treated pine</option>
+              <option value="cedar">Wood — cedar</option>
+              <option value="vinyl">Vinyl (PVC) privacy</option>
+              <option value="chainlink">Chain-link</option>
+              <option value="aluminum">Aluminum ornamental</option>
+              <option value="composite">Composite</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="state">State</label>
+            <select id="state"></select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">03</span> Who builds it?</legend>
+        <div class="seg" role="group" aria-label="DIY or professional">
+          <button type="button" id="btnPro" aria-pressed="true">Hire a pro</button>
+          <button type="button" id="btnDiy" aria-pressed="false">DIY — I build it</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">04</span> Posts &amp; gates</legend>
+        <div class="field" style="margin-bottom:12px">
+          <label for="spacing">Post spacing</label>
+          <select id="spacing">
+            <option value="8" selected>8 ft apart — standard</option>
+            <option value="6">6 ft apart — stronger, wind-prone or sloped yards</option>
+          </select>
+        </div>
+        <div class="grid2" style="margin-bottom:12px">
+          <div class="field">
+            <label for="holeDia">Post hole diameter</label>
+            <div class="input-unit"><input type="number" id="holeDia" value="12" min="8" max="24" step="1" inputmode="numeric" /><span class="unit">in</span></div>
+          </div>
+          <div class="field">
+            <label for="holeDepth">Post hole depth</label>
+            <div class="input-unit"><input type="number" id="holeDepth" value="24" min="12" max="60" step="1" inputmode="numeric" /><span class="unit">in</span></div>
+          </div>
+        </div>
+        <p class="note" style="margin-bottom:12px">Concrete is calculated from hole volume (diameter × depth, minus the post), not a fixed bags-per-post guess — a 60 lb bag yields about 0.45 cu ft. Depth defaults to one third of the fence height; go deeper where your frost line requires it, and allow about 2 in of gravel under the post.</p>
+        <div class="grid2">
+          <div class="field">
+            <label for="gatesSingle">Walk gates <span class="hint">(single, 4 ft — $275 each)</span></label>
+            <div class="input-unit"><input type="number" id="gatesSingle" value="1" min="0" max="10" step="1" inputmode="numeric" /><span class="unit">gates</span></div>
+          </div>
+          <div class="field">
+            <label for="gatesDouble">Double drive gates <span class="hint">(10 ft — $605 each)</span></label>
+            <div class="input-unit"><input type="number" id="gatesDouble" value="0" min="0" max="6" step="1" inputmode="numeric" /><span class="unit">gates</span></div>
+          </div>
+        </div>
+        <p class="note" style="margin-top:10px">Gates are priced by type, not one flat rate: a walk gate is a single pedestrian leaf; a double drive gate is two leaves wide enough for a vehicle, with heavier posts, hinges and a drop rod. Both prices include posts, frame, hinges and latch and are editable below.</p>
+        <label class="checkline" style="margin-top:12px">
+          <input type="checkbox" id="removal" />
+          <span><b>Remove an old fence first</b>Adds tear-out and haul-away at $7 per linear ft on a pro build.</span>
+        </label>
+      </fieldset>
+
+      <details class="prices">
+        <summary>Adjust the prices (2026 defaults)</summary>
+        <div class="grid2" style="margin-bottom:12px">
+          <div class="field">
+            <label for="priceMat">Materials <span class="hint">$/linear ft</span></label>
+            <input type="number" id="priceMat" step="0.25" min="1" max="200" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceLab">Labour <span class="hint">$/linear ft</span></label>
+            <input type="number" id="priceLab" step="0.25" min="0" max="200" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="priceGate">Walk gate (4 ft) <span class="hint">each, fitted</span></label>
+            <input type="number" id="priceGate" step="5" min="0" max="3000" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceGateDouble">Double drive gate (10 ft) <span class="hint">each, fitted</span></label>
+            <input type="number" id="priceGateDouble" step="5" min="0" max="5000" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note">Got a local quote? Type its per-linear-foot rates in here and the whole estimate — including the 15-year cost — follows your numbers, not ours. Defaults: walk gate $275, double drive gate $605 (about 2.2× the walk gate, for two leaves, heavier posts and vehicle hardware).</p>
+      </details>
+    </form>
+
+    <div class="calc-out" aria-live="polite">
+      <div class="out-label">Estimated total · <span id="outContext">100 ft · 6 ft pressure-treated wood · pro build</span></div>
+      <div class="range" id="outRange">$0 – $0</div>
+      <div class="range-note">A range, not a single number — real quotes vary by contractor, soil, slope and lumber prices. Budget for the middle, be pleased if you land low.</div>
+
+      <div class="stat-row">
+        <div class="stat"><div class="k">Midpoint total</div><div class="v" id="outMid">$0</div></div>
+        <div class="stat"><div class="k">Per linear ft</div><div class="v" id="outPerLf">$0</div></div>
+        <div class="stat"><div class="k">Fence length</div><div class="v" id="outLen">0 ft</div></div>
+        <div class="stat"><div class="k" id="outSaveK">If you DIY instead</div><div class="v" id="outSave">$0</div></div>
+      </div>
+
+      <div class="out-label">Where the money goes</div>
+      <div class="splitbar" aria-hidden="true"><div class="mat" id="splitMat" style="width:55%"></div><div class="lab" id="splitLab" style="width:45%"></div></div>
+      <div class="split-legend">
+        <span><span class="dot" style="background:var(--accent)"></span>Materials <b id="splitMatV">$0</b></span>
+        <span><span class="dot" style="background:#E9E4D8"></span>Labour <b id="splitLabV">$0</b></span>
+      </div>
+
+      <div class="breakdown" id="breakdown"></div>
+
+      <div class="run-breakdown" id="runBreakdown"></div>
+
+      <div class="shop">
+        <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Shopping list</h3>
+        <div class="shop-sub">What to actually buy · BuildPriceCalc yard ticket</div>
+        <ul id="shopList"></ul>
+        <div class="fine" id="shopNote"></div>
+        <div class="barcode" aria-hidden="true"></div>
+        <div class="barcode-num">Estimate · Not a quote</div>
+      </div>
+
+      <div class="tenyr" id="longTerm"></div>
+
+      <button type="button" class="copy-btn" id="copyBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy this estimate</button>
+      <div class="copy-msg" id="copyMsg" role="status"></div>
+    </div>
+  </div>
+  <p class="note">Estimates use the 2026 benchmark rates in <a href="#how-it-works">How this calculator works</a>. They are planning numbers, not quotes — lumber prices move, and only a contractor who has walked your fence line can give you a firm price.</p>
+
+  <!-- ============ WORKED EXAMPLE ============ -->
+  <section class="block" id="worked-example">
+    <div class="sec-head"><div class="sec-tag">Worked example</div><h2>How Much Does a 100 ft Fence Cost?</h2>
+    <p class="sec-intro">A typical backyard fence, worked through in full: 100 ft in one run, 6 ft pressure-treated wood privacy, posts every 8 ft, one 4 ft walk gate at $275, flat ground (terrain ×1.00), hired pro, national-average pricing.</p></div>
+    <div class="two-col">
+      <div class="card">
+        <h3 style="margin-bottom:12px">The worked example</h3>
+        <table class="example-lines">
+          <tr><td>Fence materials (100 LF × $16.00)</td><td class="num">$1,600</td></tr>
+          <tr><td>Labour (100 LF × $13.00)</td><td class="num">$1,300</td></tr>
+          <tr><td>Walk gate, 4 ft single (posts, frame, hardware)</td><td class="num">$275</td></tr>
+          <tr><td>Terrain — flat (×1.00)</td><td class="num">$0</td></tr>
+          <tr><td>Total (midpoint)</td><td class="num">$3,175</td></tr>
+        </table>
+        <p class="note">As a range: roughly <strong>$2,794 – $3,747</strong>, or about <strong>$31.75 per linear foot</strong> including the gate. Swap the walk gate for a 10 ft double drive gate at $605 and the total is <strong>$3,505</strong> (range $3,084–$4,136). On gentle slope (×1.08) the walk-gate version is <strong>$3,429</strong>; on moderate slope (×1.15) $3,651; on steep / rocky ground (×1.25) $3,969. The same fence in vinyl lands near $4,675 with a walk gate; built DIY in pine, near $2,025 including tool hire. Run it above with your own state, runs and terrain to see your version.</p>
+        <h3 style="margin:18px 0 10px">Same 100 ft, split into 3 runs</h3>
+        <table class="example-lines">
+          <tr><td>Run A — 40 ft · 5 sections · 6 posts before sharing</td><td class="num">40 ft</td></tr>
+          <tr><td>Run B — 30 ft · 4 sections · 5 posts before sharing</td><td class="num">30 ft</td></tr>
+          <tr><td>Run C — 30 ft · 4 sections · 5 posts before sharing</td><td class="num">30 ft</td></tr>
+          <tr><td>Shared corners (connected chain: 3 runs − 1 = 2)</td><td class="num">−2 posts</td></tr>
+          <tr><td>Total posts to buy (16 − 2)</td><td class="num">14 posts</td></tr>
+        </table>
+        <p class="note">Cost is unchanged at $3,175 — runs do not change the per-foot price — but the takeoff does: counting each run separately would have you buy 16 posts and 50 bags of concrete; with shared corners counted once it is the same 14 posts and 44 bags as the single run. If the three runs formed a closed loop, shared corners would be 3 and the total would be 13 posts.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:12px">And the shopping list for it</h3>
+        <table class="example-lines">
+          <tr><td>Posts (4×4, set in concrete, 8 ft spacing)</td><td class="num">14</td></tr>
+          <tr><td>Rails (2×4 × 8 ft, 3 per section × 13 sections)</td><td class="num">39</td></tr>
+          <tr><td>Pickets (1×6, 6 ft — 96 ft of run after the gate)</td><td class="num">231</td></tr>
+          <tr><td>Concrete (60 lb bags — 12 in × 24 in holes, ~3.1 per post)</td><td class="num">44 bags</td></tr>
+          <tr><td>Screws (6 per picket — 2 in each of 3 rails)</td><td class="num">≈1,386</td></tr>
+        </table>
+        <p class="note">Pickets include 10% waste and <strong>do</strong> subtract the gate: (100 − 4 ft walk gate) ÷ 0.458 ft per picket × 1.10 = 231. With a 10 ft double drive gate instead it would be (100 − 10) ÷ 0.458 × 1.10 = 217 pickets. Rails <strong>do not</strong> subtract the gate: 13 sections × 3 rails = 39, because the gate leaf is framed from rail stock and the part-section beside the gate still needs its rails. A 6 ft privacy fence always uses 3 rails per section — top, middle and bottom — not 2. Concrete comes from hole volume, not a fixed bags-per-post rule: a 12 in diameter × 24 in deep hole, minus the post, takes about 1.40 cu ft, and at 0.45 cu ft per 60 lb bag that is ~3.1 bags per post × 14 posts = 44 bags. Buy the extra pickets — wood pickets warp, split and arrive with wane, and sorting out the bad 5% at the store is the cheapest quality control there is.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COST BY MATERIAL ============ -->
+  <section class="block" id="cost-by-material">
+    <div class="sec-head"><div class="sec-tag">Compare materials</div><h2>Fence Cost by Material in 2026</h2>
+    <p class="sec-intro">Posts, concrete and labour are roughly the same whatever you face the fence with. What changes the price is the material itself — and how long it lasts. Here is the full picture for a standard <strong>100 ft, 6 ft fence</strong>, professionally built, before state adjustment and gates:</p></div>
+    <div class="table-scroll">
+      <table>
+        <caption>Material comparison — 100 linear ft, 6 ft tall, pro build</caption>
+        <thead><tr><th>Material</th><th class="num">Materials $/LF</th><th class="num">Labour $/LF</th><th class="num">Total for 100 ft</th><th class="num">Lifespan</th><th class="num">Cost per year</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Chain-link</td><td class="num" data-label="Materials $/LF">$9.00</td><td class="num" data-label="Labour $/LF">$9.00</td><td class="num" data-label="Total for 100 ft">$1,800</td><td class="num" data-label="Lifespan">~20 yrs</td><td class="num" data-label="Cost per year">$90</td></tr>
+          <tr><td data-label="">Pressure-treated pine</td><td class="num" data-label="Materials $/LF">$16.00</td><td class="num" data-label="Labour $/LF">$13.00</td><td class="num" data-label="Total for 100 ft">$2,900</td><td class="num" data-label="Lifespan">~15 yrs</td><td class="num" data-label="Cost per year">$193</td></tr>
+          <tr><td data-label="">Cedar</td><td class="num" data-label="Materials $/LF">$21.00</td><td class="num" data-label="Labour $/LF">$14.00</td><td class="num" data-label="Total for 100 ft">$3,500</td><td class="num" data-label="Lifespan">~20 yrs</td><td class="num" data-label="Cost per year">$175</td></tr>
+          <tr><td data-label="">Vinyl (PVC) privacy</td><td class="num" data-label="Materials $/LF">$28.00</td><td class="num" data-label="Labour $/LF">$16.00</td><td class="num" data-label="Total for 100 ft">$4,400</td><td class="num" data-label="Lifespan">~30 yrs</td><td class="num" data-label="Cost per year">$147</td></tr>
+          <tr><td data-label="">Composite</td><td class="num" data-label="Materials $/LF">$34.00</td><td class="num" data-label="Labour $/LF">$17.00</td><td class="num" data-label="Total for 100 ft">$5,100</td><td class="num" data-label="Lifespan">~25 yrs</td><td class="num" data-label="Cost per year">$204</td></tr>
+          <tr><td data-label="">Aluminum ornamental</td><td class="num" data-label="Materials $/LF">$38.00</td><td class="num" data-label="Labour $/LF">$18.00</td><td class="num" data-label="Total for 100 ft">$5,600</td><td class="num" data-label="Lifespan">~30 yrs</td><td class="num" data-label="Cost per year">$187</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Fence line only, flat ground — gates, terrain, old-fence removal, permits and surveys are extra, and the calculator above adds gates, terrain and removal. Add $275 per walk gate (4 ft) or $605 per double drive gate (10 ft), then apply terrain: gentle slope ×1.08, moderate ×1.15, steep / rocky ×1.25. The surprise in this table: chain-link is cheapest per year by a wide margin, and vinyl beats pressure-treated pine per year despite costing $1,500 more on day one — because it lasts twice as long.</p>
+  </section>
+
+  <!-- ============ COST BY LENGTH ============ -->
+  <section class="block" id="cost-by-length">
+    <div class="sec-head"><div class="sec-tag">Live from your calculator</div><h2>Fence Cost by Length</h2>
+    <p class="sec-intro">These figures follow the calculator: <strong id="sizeContext">pressure-treated pine, 6 ft, hired pro, national-average pricing</strong>, fence line only, no gates, flat terrain, each length as a single run. Change the material, height, state, terrain or DIY setting above and this table updates with it — terrain multiplies every total in the table.</p></div>
+    <div class="table-scroll">
+      <table>
+        <caption>Estimated cost by fence length</caption>
+        <thead><tr><th>Fence length</th><th class="num">Materials</th><th class="num">Labour</th><th class="num">Total</th><th class="num">Per linear ft</th><th class="num">Posts needed</th></tr></thead>
+        <tbody id="sizeBody"></tbody>
+      </table>
+    </div>
+    <p class="note">Longer runs usually cost a little less per foot in real life — the crew, auger and delivery are already on site. This table keeps the rate flat so you can compare lengths fairly; treat the longest runs as slight overestimates.</p>
+  </section>
+
+  <!-- ============ WHAT DRIVES COST ============ -->
+  <section class="block" id="drivers">
+    <div class="sec-head"><div class="sec-tag">Know the levers</div><h2>What Drives Fence Cost?</h2>
+    <p class="sec-intro">Two 100 ft fences can differ by $3,000. These are the levers, in the order they usually bite:</p></div>
+    <div class="card">
+      <ul class="driver-list">
+        <li><span class="impact">×3 range</span><span><b>Material</b><p>Chain-link at about $18/LF installed versus aluminum near $56/LF. Material choice alone can triple the same fence line.</p></span></li>
+        <li><span class="impact">±45%</span><span><b>DIY vs hiring a pro</b><p>Labour is typically 40–50% of a pro quote. Building it yourself removes most of that — and adds post-hole digging, which is the hardest physical work in the whole job.</p></span></li>
+        <li><span class="impact">+30%</span><span><b>Going from 6 ft to 8 ft</b><p>Taller fences need longer pickets or panels, longer posts set deeper, and a fourth rail (a 6 ft privacy fence already uses three) — and many cities cap backyard fences at 6 ft without a variance. Check before you fall in love with 8 ft.</p></span></li>
+        <li><span class="impact">±28%</span><span><b>Where you live</b><p>Labour rates in coastal California and the Northeast run roughly 25–30% above the national average; much of the Southeast and Midwest runs 5–10% below. That is why this calculator asks for your state.</p></span></li>
+        <li><span class="impact">$275 / $605</span><span><b>Each gate — priced by type</b><p>A walk gate (single, 4 ft) is $275 fitted; a double drive gate (10 ft, two leaves for vehicles) is $605 fitted. A gate is a small fence that has to swing, latch and not sag — posts set deeper, heavier hardware, diagonal bracing, and a drop rod on the drive gate.</p></span></li>
+        <li><span class="impact">×1.08–1.25</span><span><b>Slope, soil and access — the terrain factor</b><p>Flat ×1.00, gentle slope ×1.08, moderate slope (stepped) ×1.15, steep / rocky / tight access ×1.25. Sloped yards need stepped or racked panels and more digging. Rocky soil or old concrete footings in the post line slow everything down — this is where "cheap" quotes quietly grow.</p></span></li>
+        <li><span class="impact">Shared post</span><span><b>How the runs join</b><p>Every extra run rounds its sections up separately, but a corner where two runs meet is one shared post, not two. A connected chain of 3 runs shares 2 corners; a closed loop shares one per run. Count corners twice and you over-buy posts and concrete.</p></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ DIY VS PRO ============ -->
+  <section class="block" id="diy-vs-pro">
+    <div class="sec-head"><div class="sec-tag">Build it or hire it</div><h2>DIY vs Hire a Pro</h2></div>
+    <div class="two-col">
+      <div class="card">
+        <h3 style="margin-bottom:9px">DIY — you keep the labour money</h3>
+        <p style="color:var(--ink2)">On the 100 ft pine example, DIY drops the bill from about $3,175 to about $1,875 in materials and gate parts — plus roughly $150 to hire a post-hole auger and a dump run. Realistic time for a competent first-timer: <strong>3–4 weekends</strong>, with one full weekend just on holes and posts.</p>
+        <p style="color:var(--ink2);margin:0">The fence lives or dies on the posts. Set them a third of the fence height deep, below the frost line, in concrete with a crowned top so water sheds. A beautiful picket job on shallow posts is a fence that leans by year three.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:9px">Pro — you buy speed and a straight line</h3>
+        <p style="color:var(--ink2)">A two-person crew installs that same 100 ft in <strong>2–3 working days</strong>, including setting posts one day and hanging pickets or panels after the concrete cures. You are paying for a straight, level line, posts at the right depth, and someone else hauling the old fence away.</p>
+        <p style="color:var(--ink2);margin:0">Get three quotes, expect them to spread by 20–30%, and ask each one the same question: "How deep do you set posts, and is old-fence removal included?" Vague answers are how a cheap quote becomes an expensive fence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HIDDEN COSTS ============ -->
+  <section class="block" id="hidden-costs">
+    <div class="sec-head"><div class="sec-tag">Don't get caught out</div><h2>Hidden Costs Most Calculators Miss</h2></div>
+    <div class="trap-grid">
+      <div class="trap"><div class="tnum">01</div><h3>Survey — $300–$600</h3><p>If you don't know exactly where your property line is, a survey is cheaper than moving a fence. Building 6 inches onto a neighbour's land can mean rebuilding the whole run.</p></div>
+      <div class="trap"><div class="tnum">02</div><h3>Permit &amp; HOA approval — $50–$400</h3><p>Many cities require a permit for fences over a set height, and HOAs often dictate material, colour and which side faces out. Approval first, posts second.</p></div>
+      <div class="trap"><div class="tnum">03</div><h3>Old fence removal — $5–$9 / LF</h3><p>Panels, posts and old concrete footings all have to go somewhere. The calculator adds removal at $7/LF on a pro build when you tick the box — most calculators pretend the old fence vanishes free.</p></div>
+      <div class="trap"><div class="tnum">04</div><h3>Buried surprises in the post line</h3><p>Old concrete footings, tree roots and rocks turn a 20-minute hole into an hour. Call 811 before you dig — utility marking is free, and hitting a gas or fibre line is not.</p></div>
+      <div class="trap"><div class="tnum">05</div><h3>The "good side" rule</h3><p>Many areas require the finished side of the fence to face your neighbour. If you want the pretty side facing your yard too, that's a shadowbox or board-on-board style — more pickets, more money.</p></div>
+      <div class="trap"><div class="tnum">06</div><h3>Posts are the fence</h3><p>Cheap quotes save money where you can't see it: shallow posts, no concrete, posts spaced too far apart. Ask for post depth in writing — it's the single best predictor of whether the fence is standing straight in ten years.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 15-YEAR COST ============ -->
+  <section class="block" id="fifteen-year">
+    <div class="sec-head"><div class="sec-tag">The long view</div><h2>Wood vs Vinyl: 15-Year Cost, Not Just Today</h2>
+    <p class="sec-intro">Pressure-treated pine wins on day one and charges you rent every few years after: staining or sealing every 2–3 years, plus warped pickets and the occasional post. Vinyl, aluminum and composite mostly need a wash. For a 100 ft, 6 ft fence, pro build, fence line only:</p></div>
+    <div class="card">
+      <div id="longTermBars"></div>
+      <div class="split-legend" style="color:var(--ink2);margin-top:14px;margin-bottom:0">
+        <span><span class="dot" style="background:var(--ink)"></span>Build cost</span>
+        <span><span class="dot" style="background:var(--accent)"></span>15 years of maintenance</span>
+      </div>
+      <p class="note">Maintenance assumptions over 15 years, per linear foot: pine — $18 (five stain-and-seal cycles plus picket swaps), cedar — $15, vinyl — $3 (washing), composite — $3, aluminum — $2, chain-link — $2. By year 15, pine's $1,500 day-one saving over vinyl has shrunk to roughly nothing — and the vinyl fence still has half its life left.</p>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="block" id="how-it-works">
+    <div class="sec-head"><div class="sec-tag">Open maths, no black box</div><h2>How This Fence Calculator Works</h2>
+    <p class="sec-intro">No black box. Every number above comes from these formulas, with the 2026 benchmark rates shown — and you can override any of them in the calculator.</p></div>
+    <div class="formula">total length = sum of all runs                        <span class="c"># Run A + Run B + … · default: one 100 ft run</span>
+materials   = total length × material rate × height factor   <span class="c"># 4 ft ×0.82 · 5 ft ×0.92 · 6 ft ×1.00 · 8 ft ×1.30</span>
+labour      = total length × labour rate × height factor     <span class="c"># $0 if DIY</span>
+gates       = walk gates × $275 + double drive gates × $605  <span class="c"># priced by type · both editable · walk 4 ft · drive 10 ft</span>
+removal     = total length × $7                              <span class="c"># pro · $3/LF disposal only if DIY</span>
+terrain     = (materials + labour + gates + removal) × terrain factor
+              <span class="c"># flat ×1.00 · gentle slope ×1.08 · moderate / stepped ×1.15 · steep / rocky ×1.25</span>
+total       = terrain-adjusted subtotal × state index
+range       = total × 0.88  to  total × 1.18
+sections    = sum over runs of ceil(run length ÷ post spacing)
+posts       = sum over runs of (sections per run + 1) − shared corners
+              <span class="c"># shared: chain = runs − 1 · closed loop = runs · separate = 0 · gate posts included</span>
+rails       = total sections × rails per section             <span class="c"># 4 ft ×2 · 6 ft ×3 · 8 ft ×4 · full run, gate NOT subtracted</span>
+concrete    = posts × (hole volume − post volume) ÷ 0.45 cu ft per 60 lb bag
+              <span class="c"># hole volume = π × (diameter ÷ 2)² × depth · defaults 12 in × 24 in ≈ 3.1 bags/post</span>
+pickets     = ceil( (total length − gate width) ÷ 0.458 ft × 1.10 )   <span class="c"># gate width IS subtracted · walk 4 ft · drive 10 ft · 1×6 picket, 10% waste · wood only</span>
+panels      = ceil( (total length − gate width) ÷ 6 ft )               <span class="c"># gate width IS subtracted · vinyl / aluminum / composite</span>
+screws      = pickets × rails per section × 2
+per-run cost = total × (run length ÷ total length)           <span class="c"># breakdown in the results panel, by length share</span></div>
+    <p class="note"><strong>Gates, stated plainly:</strong> gate width <strong>is</strong> subtracted from pickets and panels, because no pickets or panels go in a gate opening. Gate width is <strong>not</strong> subtracted from rails or posts — the gate leaf itself is framed from rail stock, the part-section beside the gate still needs its rails, and every gate opening still needs a post on each side. Concrete is never a flat bags-per-post figure here: change the hole diameter or depth inputs and the bag count follows the hole volume.</p>
+    <p class="note"><strong>Runs and corners, stated plainly:</strong> each run rounds its own sections up, so splitting a fence into runs can add a section compared with one long run. Corners where runs meet are then counted once: subtract 1 post per shared corner (runs − 1 for a connected chain, runs for a closed loop, 0 for separate runs).</p>
+    <p class="note">Benchmark rates were cross-checked against published 2026 US fence pricing from contractor calculators and cost guides in November 2026, then rounded — treat them as national planning figures. State indexes reflect relative regional labour and material costs. Lumber is a commodity: if prices spike, edit the rates in the calculator rather than trusting any website, including this one. Full sources and assumptions are in the table below, reviewed 26 November 2026.</p>
+  </section>
+
+  <!-- ============ SOURCES & ASSUMPTIONS ============ -->
+  <section class="block" id="sources">
+    <div class="sec-head"><div class="sec-tag">Sources &amp; assumptions</div><h2>Sources &amp; Assumptions — Reviewed 26 November 2026</h2>
+    <p class="sec-intro">Every rate and rule the calculator uses, in one place, with the basis for it. <strong>All figures on this page were last reviewed on 26 November 2026</strong> against the sources below. If a local quote disagrees, the quote that has walked your fence line wins — edit the prices in the calculator to match it.</p></div>
+    <div class="table-scroll">
+      <table>
+        <caption>Assumptions used by this calculator — reviewed 26 November 2026</caption>
+        <thead><tr><th>Item</th><th class="num">Value used</th><th>Source / basis</th><th class="num">Reviewed</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Material rates (materials / labour, per LF at 6 ft)</td><td class="num" data-label="Value used">Chain-link $9 / $9 · PT pine $16 / $13 · Cedar $21 / $14 · Vinyl $28 / $16 · Composite $34 / $17 · Aluminum $38 / $18</td><td data-label="Source / basis">BuildPriceCalc 2026 US national benchmarks, cross-checked against published 2026 contractor and cost-guide fence pricing, rounded</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Height factors</td><td class="num" data-label="Value used">4 ft ×0.82 · 5 ft ×0.92 · 6 ft ×1.00 · 8 ft ×1.30</td><td data-label="Source / basis">Longer pickets / panels and posts, deeper holes and a 4th rail at 8 ft; 2 rails at 4 ft, 3 at 6 ft, 4 at 8 ft</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Walk gate (single, 4 ft)</td><td class="num" data-label="Value used">$275 each, fitted</td><td data-label="Source / basis">Gate leaf, 2 posts, hinges and latch at 2026 national pricing; editable in the calculator</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Double drive gate (10 ft)</td><td class="num" data-label="Value used">$605 each, fitted</td><td data-label="Source / basis">About 2.2× the walk gate — two leaves, heavier posts / hinges and a drop rod for vehicle access; editable</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Terrain factor</td><td class="num" data-label="Value used">Flat ×1.00 · Gentle slope ×1.08 · Moderate / stepped ×1.15 · Steep / rocky ×1.25</td><td data-label="Source / basis">Stepped or racked panels, longer low-side posts and slower digging on slope / rock; applied to the whole job before the state index</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Multi-run / shared corners</td><td class="num" data-label="Value used">Posts = Σ(sections per run + 1) − shared corners</td><td data-label="Source / basis">Chain: shared = runs − 1 · Closed loop: shared = runs · Separate: 0. Example 40 + 30 + 30 ft = 16 − 2 = 14 posts</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Post spacing &amp; rails</td><td class="num" data-label="Value used">8 ft standard, 6 ft option · Rails 2 / 3 / 4 per section by height</td><td data-label="Source / basis">Standard residential practice; 6 ft spacing for wind, slope and 8 ft fences; 6 ft privacy always 3 rails</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Pickets &amp; waste</td><td class="num" data-label="Value used">1×6 picket = 0.458 ft cover · +10% waste · Gate width subtracted</td><td data-label="Source / basis">5.5 in actual picket width; waste covers warps, splits and wane. Panels: 6 ft wide, same gate rule</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Concrete</td><td class="num" data-label="Value used">Hole volume − post volume · 0.45 cu ft per 60 lb bag · Default hole 12 in × 24 in ≈ 3.1 bags/post</td><td data-label="Source / basis">Cylinder volume maths; 60 lb bag yield per manufacturer data; depth defaults to ⅓ of fence height, frost line may require deeper</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">State index</td><td class="num" data-label="Value used">×0.89 (MS) to ×1.30 (HI) · National average ×1.00</td><td data-label="Source / basis">Relative regional labour and material costs across all 50 states</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Removal &amp; DIY</td><td class="num" data-label="Value used">Removal $7/LF pro, $3/LF DIY disposal · DIY tool hire $150 flat</td><td data-label="Source / basis">Tear-out and haul-away at 2026 pricing; auger hire plus a dump run for DIY builds</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Lifespan &amp; 15-year maintenance (per LF)</td><td class="num" data-label="Value used">Pine ~15 yrs / $18 · Cedar ~20 / $15 · Vinyl ~30 / $3 · Composite ~25 / $3 · Aluminum ~30 / $2 · Chain-link ~20 / $2</td><td data-label="Source / basis">Stain-and-seal every 2–3 years for wood; washing only for vinyl / composite / metal. Used in the 15-year comparison only</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Estimate range</td><td class="num" data-label="Value used">Midpoint ×0.88 to ×1.18</td><td data-label="Source / basis">Typical spread between competing local quotes for the same fence line (20–30% quote-to-quote)</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Sources are planning benchmarks, not a quote for your yard. Lumber and vinyl are commodity-priced and move during the year — that is why every price in the calculator is editable.</p>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="block faq" id="faq">
+    <div class="sec-head"><div class="sec-tag">Common questions</div><h2>FAQ</h2></div>
+    <details>
+      <summary>How much does a 100 ft fence cost?</summary>
+      <p>This fence calculator puts a professionally built 100 ft fence at 6 ft tall, fence line only, at about $1,800 for chain-link, $2,900 for pressure-treated wood, $3,500 for cedar, $4,400 for vinyl, $5,100 for composite and $5,600 for aluminum — before gates and state differences. Add $275 for a single walk gate (4 ft) or $605 for a double drive gate (10 ft). On flat ground the worked example — 100 ft, 6 ft pressure-treated wood, one walk gate, pro build — totals $3,175 ($2,794–$3,747), or $31.75 per linear foot.</p>
+    </details>
+    <details>
+      <summary>How does the calculator handle multiple fence runs and shared corners?</summary>
+      <p>Add each side as its own run and the calculator adds the lengths together. Posts are worked out per run — sections = ceil(run length ÷ spacing), posts per run = sections + 1 — then shared corner posts are counted once, not twice. Example: 40 ft + 30 ft + 30 ft at 8 ft spacing is 5 + 4 + 4 = 13 sections. Counted separately that is 6 + 5 + 5 = 16 posts; with 2 shared corners in a connected chain it is 16 − 2 = 14 posts, the same as a single 100 ft run. A closed loop subtracts one shared corner per run. The results show a per-run breakdown of length, sections, posts and cost share.</p>
+    </details>
+    <details>
+      <summary>How does slope or terrain change fence cost?</summary>
+      <p>Terrain is a multiplier on the whole job before the state adjustment: flat / level ×1.00, gentle slope ×1.08, moderate slope (stepped panels) ×1.15, and steep slope, rocky soil or difficult access ×1.25. On the $3,175 worked example, gentle slope takes the total to $3,429, moderate slope to $3,651 and steep / rocky to $3,969. Sloped ground needs stepped or racked panels, longer posts on the low side and slower digging.</p>
+    </details>
+    <details>
+      <summary>How much does a fence gate cost?</summary>
+      <p>Gates are priced by type: a single walk gate (4 ft, pedestrian) is $275 fitted, including its two posts, frame, hinges and latch; a double drive gate (10 ft, two leaves for vehicle access) is $605 fitted. Both prices are editable in the calculator. Gate width is subtracted from pickets and panels — a 100 ft run with one 4 ft walk gate has 96 ft of pickets (231 pickets); with one 10 ft drive gate it has 90 ft (217 pickets) — but not from rails or posts.</p>
+    </details>
+    <details>
+      <summary>How much does a fence cost per linear foot in 2026?</summary>
+      <p>This fence calculator uses installed rates at 6 ft of about $18 per linear foot for chain-link, $29 for pressure-treated pine, $35 for cedar, $44 for vinyl privacy, $51 for composite and $56 for aluminum. DIY roughly halves the wood figures because the labour comes out. Your state can move any of these by 10–30%.</p>
+    </details>
+    <details>
+      <summary>How many fence posts do I need?</summary>
+      <p>Divide your fence length by the post spacing and add one: a 100 ft fence at 8 ft spacing needs 14 posts; at 6 ft spacing, 18. Use 6 ft spacing on sloped ground, in high wind, or for 8 ft fences. Concrete is worked out from hole size, not a fixed bags-per-post rule: with the calculator defaults — 12 in diameter × 24 in deep holes — each post needs about 3.1 bags (60 lb) on average, so 14 posts need 44 bags in total.</p>
+    </details>
+    <details>
+      <summary>How many rails does a fence need?</summary>
+      <p>Rails run horizontally between posts on the back of a wood fence: 2 per section for a 4 ft fence, 3 per section for a 6 ft privacy fence, and 4 per section for an 8 ft fence. A 100 ft fence at 8 ft spacing has 13 sections, so a 6 ft privacy fence needs 13 × 3 = 39 rails. Rails are counted on the full run — gate width is not subtracted — because the gate leaf itself is framed from rail stock and the part-section next to the gate still needs its rails.</p>
+    </details>
+    <details>
+      <summary>Is gate width subtracted from pickets and rails?</summary>
+      <p>Pickets and panels: yes. Rails: no. Pickets are counted on the fence line left after gate openings are taken out — a 100 ft run with one 4 ft walk gate has 96 ft of pickets, which is 231 pickets including 10% waste; with one 10 ft double drive gate it has 90 ft of pickets, which is 217 pickets. Rails are counted on the full run (all 13 sections), because the gate leaf is framed from rail stock and the part-section beside the gate still needs rails. Posts are also counted on the full run, because gate openings still need a post on each side.</p>
+    </details>
+    <details>
+      <summary>How deep should fence posts be?</summary>
+      <p>The rule of thumb: one third of the post underground — 2 ft for a 6 ft fence — and always below your local frost line, which can mean 3 ft or more in cold states. Gate posts go deeper and get more concrete, because they carry a swinging load. Shallow posts are the number one cause of leaning fences.</p>
+    </details>
+    <details>
+      <summary>What is the cheapest fence to install?</summary>
+      <p>Chain-link, by a wide margin — about $18 per linear foot installed and around $90 per year over its 20-year life. If you need privacy on a budget, pressure-treated wood is the cheapest solid fence at about $29/LF, but budget for staining every 2–3 years or it will grey, warp and rot early.</p>
+    </details>
+    <details>
+      <summary>Do I need a permit or a survey for a new fence?</summary>
+      <p>Often, yes to one or both. Many cities require a permit above a certain height (commonly 6 ft) and most HOAs must approve material and style. A survey ($300–$600) is worth it whenever the property line isn't certain — a fence built over the line can have to be moved at your cost. And always call 811 for free utility marking before digging post holes.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>BuildPriceCalc</strong> — Fence Calculator · Phase 2</div>
+    <div>Estimates for planning only, based on 2026 US benchmark rates (November 2026). Always confirm with local quotes, your building department and your property survey before you buy materials or sign a contract.</div>
+    <div>Also on BuildPriceCalc: <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a> — total cost to build a deck, with a board and joist shopping list.</div>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var MATERIALS = {
+    pt:        { label:"pressure-treated wood", mat:16.00, lab:13.00, life:15, maint15:18, type:"picket" },
+    cedar:     { label:"cedar wood",            mat:21.00, lab:14.00, life:20, maint15:15, type:"picket" },
+    vinyl:     { label:"vinyl privacy",         mat:28.00, lab:16.00, life:30, maint15:3,  type:"panel" },
+    chainlink: { label:"chain-link",            mat:9.00,  lab:9.00,  life:20, maint15:2,  type:"chainlink" },
+    aluminum:  { label:"aluminum ornamental",   mat:38.00, lab:18.00, life:30, maint15:2,  type:"panel" },
+    composite: { label:"composite",             mat:34.00, lab:17.00, life:25, maint15:3,  type:"panel" }
+  };
+  var HEIGHT_FACTOR = { "4":0.82, "5":0.92, "6":1.00, "8":1.30 };
+  var GATE_SINGLE_W = 4, GATE_DOUBLE_W = 10;
+  var GATE_WALK_PRICE = 275, GATE_DRIVE_PRICE = 605;
+  var REMOVAL_PRO = 7, REMOVAL_DIY = 3, DIY_TOOL_HIRE = 150;
+  var STATES = [
+    ["US — national average",1.00],["Alabama",0.92],["Alaska",1.22],["Arizona",0.97],["Arkansas",0.90],
+    ["California",1.28],["Colorado",1.08],["Connecticut",1.21],["Delaware",1.04],["Florida",0.99],
+    ["Georgia",0.94],["Hawaii",1.30],["Idaho",0.96],["Illinois",1.05],["Indiana",0.94],
+    ["Iowa",0.93],["Kansas",0.92],["Kentucky",0.91],["Louisiana",0.92],["Maine",1.02],
+    ["Maryland",1.12],["Massachusetts",1.24],["Michigan",0.97],["Minnesota",1.03],["Mississippi",0.89],
+    ["Missouri",0.93],["Montana",0.99],["Nebraska",0.93],["Nevada",1.03],["New Hampshire",1.08],
+    ["New Jersey",1.20],["New Mexico",0.94],["New York",1.26],["North Carolina",0.93],["North Dakota",0.98],
+    ["Ohio",0.95],["Oklahoma",0.91],["Oregon",1.10],["Pennsylvania",1.02],["Rhode Island",1.15],
+    ["South Carolina",0.92],["South Dakota",0.95],["Tennessee",0.92],["Texas",0.96],["Utah",1.00],
+    ["Vermont",1.05],["Virginia",1.04],["Washington",1.15],["West Virginia",0.90],["Wisconsin",0.99],
+    ["Wyoming",0.97]
+  ];
+
+  var $ = function(id){ return document.getElementById(id); };
+  var els = {
+    runsList:$("runsList"), addRunBtn:$("addRunBtn"), runTotal:$("runTotal"), cornerMode:$("cornerMode"),
+    height:$("height"), material:$("material"), state:$("state"), terrain:$("terrain"),
+    spacing:$("spacing"), holeDia:$("holeDia"), holeDepth:$("holeDepth"), gatesSingle:$("gatesSingle"), gatesDouble:$("gatesDouble"),
+    removal:$("removal"), priceMat:$("priceMat"), priceLab:$("priceLab"), priceGate:$("priceGate"), priceGateDouble:$("priceGateDouble"),
+    btnPro:$("btnPro"), btnDiy:$("btnDiy"),
+    outContext:$("outContext"), outRange:$("outRange"), outMid:$("outMid"), outPerLf:$("outPerLf"),
+    outLen:$("outLen"), outSaveK:$("outSaveK"), outSave:$("outSave"),
+    splitMat:$("splitMat"), splitLab:$("splitLab"), splitMatV:$("splitMatV"), splitLabV:$("splitLabV"),
+    breakdown:$("breakdown"), runBreakdown:$("runBreakdown"), shopList:$("shopList"), shopNote:$("shopNote"), longTerm:$("longTerm"),
+    sizeBody:$("sizeBody"), sizeContext:$("sizeContext"), copyBtn:$("copyBtn"), copyMsg:$("copyMsg")
+  };
+  var runLengths = [100];
+  function renderRunInputs(){
+    els.runsList.innerHTML = runLengths.map(function(v, i){
+      var label = "Run " + String.fromCharCode(65 + i) + " length";
+      var remove = runLengths.length > 1 ? '<button type="button" class="run-remove" data-remove-run="' + i + '" aria-label="Remove ' + label + '">Remove</button>' : "";
+      return '<div class="run-row"><div class="field"><label for="run-' + i + '">' + label + '</label><div class="input-unit"><input type="number" id="run-' + i + '" data-run-input="' + i + '" value="' + v + '" min="5" max="2000" step="1" inputmode="decimal" /><span class="unit">ft</span></div></div>' + remove + '</div>';
+    }).join("");
+    els.runsList.querySelectorAll("[data-run-input]").forEach(function(inp){
+      inp.addEventListener("input", function(){
+        var idx = parseInt(inp.getAttribute("data-run-input"), 10);
+        var v = parseFloat(inp.value);
+        runLengths[idx] = isFinite(v) && v > 0 ? v : 0;
+        render();
+      });
+      inp.addEventListener("change", render);
+    });
+    els.runsList.querySelectorAll("[data-remove-run]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var idx = parseInt(btn.getAttribute("data-remove-run"), 10);
+        runLengths.splice(idx, 1);
+        renderRunInputs();
+        render();
+      });
+    });
+  }
+  var diy = false;
+  var lastSummary = "";
+
+  STATES.forEach(function(s){
+    var o = document.createElement("option");
+    o.value = s[1]; o.textContent = s[0];
+    els.state.appendChild(o);
+  });
+  els.state.selectedIndex = 0;
+
+  function money(n){ return "$" + Math.round(n).toLocaleString("en-US"); }
+  function num(id, fallback){
+    var v = parseFloat(els[id].value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+  function setPricesFromMaterial(){
+    var m = MATERIALS[els.material.value];
+    els.priceMat.value = m.mat.toFixed(2);
+    els.priceLab.value = m.lab.toFixed(2);
+    els.priceGate.value = GATE_WALK_PRICE;
+    els.priceGateDouble.value = GATE_DRIVE_PRICE;
+  }
+  function sharedCorners(count, mode){
+    if (count <= 1) return 0;
+    if (mode === "loop") return count;
+    if (mode === "separate") return 0;
+    return count - 1;
+  }
+  function compute(o){
+    var matCost = o.len * o.matRate * o.hf;
+    var labCost = o.diy ? 0 : o.len * o.labRate * o.hf;
+    var gateCost = o.gatesSingle * o.gatePrice + o.gatesDouble * o.gatePriceDouble;
+    var removalCost = o.removal ? o.len * (o.diy ? REMOVAL_DIY : REMOVAL_PRO) : 0;
+    var toolCost = o.diy ? DIY_TOOL_HIRE : 0;
+    var subBeforeTerrain = matCost + labCost + gateCost + removalCost + toolCost;
+    var terrainCost = subBeforeTerrain * (o.terrainFactor - 1);
+    var subtotal = subBeforeTerrain + terrainCost;
+    var total = subtotal * o.stateIdx;
+    return { matCost:matCost, labCost:labCost, gateCost:gateCost, removalCost:removalCost,
+             toolCost:toolCost, subBeforeTerrain:subBeforeTerrain, terrainCost:terrainCost, subtotal:subtotal, total:total };
+  }
+
+  function takeoff(o, m){
+    var gateWidth = o.gatesSingle * GATE_SINGLE_W + o.gatesDouble * GATE_DOUBLE_W;
+    var netLen = Math.max(10, o.len - gateWidth);
+    var runs = o.runs && o.runs.length ? o.runs : [o.len];
+    var perRun = runs.map(function(L){
+      var sec = Math.ceil(L / o.spacing);
+      return { len:L, sections:sec, postsNaive:sec + 1 };
+    });
+    var sections = perRun.reduce(function(a, r){ return a + r.sections; }, 0);
+    var naivePosts = perRun.reduce(function(a, r){ return a + r.postsNaive; }, 0);
+    var shared = sharedCorners(runs.length, o.cornerMode);
+    var posts = Math.max(2, naivePosts - shared);
+    // Distribute shared-corner saving across runs for the breakdown display:
+    // first run keeps its naive posts, each joining run loses 1 (loop: last also loses 1 in total count).
+    perRun.forEach(function(r, i){
+      var adj = r.postsNaive;
+      if (shared > 0 && i > 0) adj -= 1;
+      if (shared > 0 && o.cornerMode === "loop" && i === 0) adj -= 1;
+      // For separate mode adj stays naive; loop/chain adjustment sums to posts when runs>1, except loop first-run tweak above + chain logic:
+      // Recompute precisely: chain total = naive - (n-1); loop total = naive - n.
+      r.postsAdj = adj;
+    });
+    if (o.cornerMode === "loop" && runs.length > 1){
+      // loop: every run shares both ends in the cycle count used here — total already = naive - n.
+      // Our per-run adj above subtracts 1 from run 0 and 1 from each later run = n total, correct.
+    }
+    var railsPer = o.height >= 8 ? 4 : (o.height >= 6 ? 3 : 2);
+    var diaFt = (o.holeDia || 12) / 12, depthFt = (o.holeDepth || 24) / 12;
+    var holeVol = Math.PI * Math.pow(diaFt / 2, 2) * depthFt;
+    var postVol = (3.5 / 12) * (3.5 / 12) * depthFt;
+    var concPerPost = Math.max(0.1, holeVol - postVol);
+    var bagsPerPost = concPerPost / 0.45;
+    var bags = Math.ceil(concPerPost * posts / 0.45);
+    var t = { gateWidth:gateWidth, netLen:netLen, sections:sections, posts:posts, naivePosts:naivePosts, shared:shared, perRun:perRun, bags:bags, bagsPerPost:bagsPerPost, railsPer:railsPer };
+    if (m.type === "picket"){
+      t.rails = sections * railsPer;
+      t.pickets = Math.ceil(netLen / 0.458 * 1.10);
+      t.screws = t.pickets * railsPer * 2;
+    } else if (m.type === "panel"){
+      t.panels = Math.ceil(netLen / 6);
+    } else {
+      t.rolls = Math.ceil(netLen / 50);
+      t.topRail = Math.ceil(netLen);
+    }
+    return t;
+  }
+
+  function render(){
+    var m = MATERIALS[els.material.value];
+    var runs = runLengths.map(function(v){ return Math.min(2000, Math.max(0, isFinite(v) ? v : 0)); }).filter(function(v){ return v > 0; });
+    if (!runs.length) runs = [100];
+    var len = runs.reduce(function(a, b){ return a + b; }, 0);
+    len = Math.min(4000, Math.max(10, len));
+    els.runTotal.textContent = "Total fence length: " + len + " ft · " + runs.length + (runs.length === 1 ? " run" : " runs") + (runs.length > 1 ? " · " + sharedCorners(runs.length, els.cornerMode.value) + " shared corner(s)" : "");
+    var height = parseInt(els.height.value, 10) || 6;
+    var hf = HEIGHT_FACTOR[String(height)] || 1;
+    var terrainFactor = parseFloat(els.terrain.value) || 1;
+    var terrainLabel = els.terrain.options[els.terrain.selectedIndex].textContent;
+    var o = {
+      len:len, runs:runs, cornerMode:els.cornerMode.value, height:height, hf:hf, diy:diy, terrainFactor:terrainFactor,
+      matRate:num("priceMat", m.mat), labRate:num("priceLab", m.lab), gatePrice:num("priceGate", 275), gatePriceDouble:num("priceGateDouble", 605),
+      gatesSingle:Math.round(num("gatesSingle", 0)), gatesDouble:Math.round(num("gatesDouble", 0)),
+      holeDia:Math.min(24, Math.max(8, num("holeDia", 12))), holeDepth:Math.min(60, Math.max(12, num("holeDepth", 24))),
+      spacing:parseInt(els.spacing.value, 10) || 8,
+      removal:els.removal.checked,
+      stateIdx:parseFloat(els.state.value) || 1
+    };
+    var r = compute(o);
+    var t = takeoff(o, m);
+    var stateName = els.state.options[els.state.selectedIndex].textContent;
+    var totalGates = o.gatesSingle + o.gatesDouble;
+
+    var low = r.total * 0.88, high = r.total * 1.18;
+    els.outContext.textContent = len + " ft · " + runs.length + (runs.length === 1 ? " run" : " runs") + " · " + height + " ft " + m.label + " · " + (diy ? "DIY" : "pro build") + (terrainFactor !== 1 ? " · terrain ×" + terrainFactor.toFixed(2) : " · flat");
+    els.outRange.textContent = money(low) + " – " + money(high);
+    els.outMid.textContent = money(r.total);
+    els.outPerLf.textContent = "$" + (r.total / len).toFixed(2);
+    els.outLen.textContent = len + " ft";
+
+    var alt = compute({ len:len, runs:runs, cornerMode:o.cornerMode, height:height, hf:hf, diy:!diy, terrainFactor:terrainFactor, matRate:o.matRate, labRate:o.labRate,
+      gatePrice:o.gatePrice, gatePriceDouble:o.gatePriceDouble, gatesSingle:o.gatesSingle, gatesDouble:o.gatesDouble,
+      spacing:o.spacing, removal:o.removal, stateIdx:o.stateIdx });
+    if (diy){
+      els.outSaveK.textContent = "Same fence, hired out";
+      els.outSave.textContent = money(alt.total);
+    } else {
+      els.outSaveK.textContent = "You save by DIY";
+      els.outSave.textContent = money(r.total - alt.total);
+    }
+
+    var splitTotal = r.matCost + r.labCost;
+    var matPct = splitTotal > 0 ? (r.matCost / splitTotal) * 100 : 100;
+    els.splitMat.style.width = matPct + "%";
+    els.splitLab.style.width = (100 - matPct) + "%";
+    els.splitMatV.textContent = money(r.matCost * o.stateIdx);
+    els.splitLabV.textContent = diy ? "$0 (your time)" : money(r.labCost * o.stateIdx);
+
+    var rows = [];
+    rows.push(["Fence materials (" + len + " LF)", r.matCost]);
+    rows.push([diy ? "Labour — DIY (tool hire only)" : "Labour", diy ? r.toolCost : r.labCost]);
+    if (o.gatesSingle > 0) rows.push(["Walk gates (" + o.gatesSingle + " × " + money(o.gatePrice) + ")", o.gatesSingle * o.gatePrice]);
+    if (o.gatesDouble > 0) rows.push(["Double drive gates (" + o.gatesDouble + " × " + money(o.gatePriceDouble) + ")", o.gatesDouble * o.gatePriceDouble]);
+    if (r.removalCost > 0) rows.push(["Old fence removal (" + len + " LF)", r.removalCost]);
+    if (terrainFactor !== 1) rows.push(["Terrain — " + terrainLabel, r.terrainCost]);
+    if (o.stateIdx !== 1) rows.push(["Regional adjustment — " + stateName + " (×" + o.stateIdx.toFixed(2) + ")", r.total - r.subtotal]);
+    var html = "";
+    rows.forEach(function(row){
+      var isRegional = row[0].indexOf("Regional") === 0;
+      html += '<div class="row"><span>' + row[0] + '</span><span class="mono">' + money(row[1] * (isRegional ? 1 : o.stateIdx)) + "</span></div>";
+    });
+    html += '<div class="row total"><span>Midpoint total</span><span class="mono">' + money(r.total) + "</span></div>";
+    els.breakdown.innerHTML = html;
+
+    var rbHtml = '<div class="rb-title">Per-run breakdown · ' + runs.length + (runs.length === 1 ? " run" : " runs") + ' · ' + t.sections + ' sections · ' + t.posts + ' posts</div>';
+    t.perRun.forEach(function(pr, i){
+      var share = len > 0 ? r.total * (pr.len / len) : 0;
+      rbHtml += '<div class="rb-row"><span>Run ' + String.fromCharCode(65 + i) + ' — ' + pr.len + ' ft · ' + pr.sections + ' sec · ' + pr.postsAdj + ' posts</span><b>' + money(share) + '</b></div>';
+    });
+    if (t.shared > 0) rbHtml += '<div class="rb-note">Shared corners: ' + t.shared + ' corner post(s) counted once — counted separately these runs would need ' + t.naivePosts + ' posts; with sharing, ' + t.posts + '. Cost share is by length; gates and terrain are in the total above, not split per run.</div>';
+    else if (runs.length > 1) rbHtml += '<div class="rb-note">No shared corners — runs are separate, so posts are the sum of each run (' + t.posts + ' total). Cost share is by length.</div>';
+    else rbHtml += '<div class="rb-note">Single run. Add another run above to split the fence by side — shared corners will be counted once.</div>';
+    els.runBreakdown.innerHTML = rbHtml;
+
+    var shop = [];
+    shop.push(["Posts 4×4 (set in concrete, " + o.spacing + " ft spacing)", t.posts + " posts"]);
+    if (m.type === "picket"){
+      shop.push(["Rails 2×4 × " + o.spacing + " ft (" + t.railsPer + " per section)", t.rails + " rails"]);
+      shop.push(["Pickets 1×6 × " + height + " ft (incl. 10% waste)", t.pickets + " pickets"]);
+    } else if (m.type === "panel"){
+      shop.push(["Fence panels, 6 ft wide", t.panels + " panels"]);
+    } else {
+      shop.push(["Chain-link fabric, 50 ft rolls", t.rolls + (t.rolls === 1 ? " roll" : " rolls")]);
+      shop.push(["Top rail", t.topRail + " ft"]);
+    }
+    shop.push(["Concrete, 60 lb bags (" + o.holeDia + "″ × " + o.holeDepth + "″ holes, ~" + t.bagsPerPost.toFixed(1) + " per post)", t.bags + " bags"]);
+    if (m.type === "picket") shop.push(["Screws (~" + (t.railsPer * 2) + " per picket)", "≈" + t.screws.toLocaleString("en-US")]);
+    if (totalGates > 0) shop.push(["Gate hardware kits (hinges + latch)", totalGates + (totalGates === 1 ? " kit" : " kits")]);
+    els.shopList.innerHTML = shop.map(function(s){
+      return "<li><span>" + s[0] + "</span><b>" + s[1] + "</b></li>";
+    }).join("");
+    els.shopNote.textContent = "Gate width is subtracted from pickets/panels only — rails and posts are counted on the full " + len + " ft across " + runs.length + (runs.length === 1 ? " run" : " runs") + (t.shared ? " with " + t.shared + " shared corner(s) counted once" : "") + ". Concrete is from hole volume (" + o.holeDia + "″ diameter × " + o.holeDepth + "″ deep, ~" + t.bagsPerPost.toFixed(1) + " bags per post), not a fixed bags-per-post rule. Dig at least one third of the fence height deep (" + Math.round(height / 3 * 12) + "″ for a " + height + " ft fence) and below your local frost line. Call 811 for free utility marking before you dig.";
+
+    var maintTotal = m.maint15 * len;
+    var fifteenTotal = r.total + maintTotal * o.stateIdx;
+    els.longTerm.innerHTML = "<b>15-year cost of this fence:</b> " + money(fifteenTotal) + " — " + money(r.total) +
+      " to build plus about " + money(maintTotal * o.stateIdx) + " of maintenance for " + m.label + ". That is " +
+      money(fifteenTotal / 15) + " per year of owning it.";
+
+    var lengths = [50, 100, 150, 200, 300];
+    els.sizeBody.innerHTML = lengths.map(function(L){
+      var mat = L * o.matRate * hf * terrainFactor * o.stateIdx;
+      var lab = diy ? 0 : L * o.labRate * hf * terrainFactor * o.stateIdx;
+      var tot = mat + lab;
+      var posts = Math.ceil(L / o.spacing) + 1;
+      var hl = (L === len) ? ' class="hl"' : "";
+      return "<tr" + hl + "><td data-label=\"\">" + L + " ft</td><td class=\"num\" data-label=\"Materials\">" +
+        money(mat) + "</td><td class=\"num\" data-label=\"Labour\">" + (diy ? "DIY" : money(lab)) + "</td><td class=\"num\" data-label=\"Total\">" + money(tot) +
+        "</td><td class=\"num\" data-label=\"Per linear ft\">$" + (tot / L).toFixed(2) + "</td><td class=\"num\" data-label=\"Posts needed\">" + posts + "</td></tr>";
+    }).join("");
+    els.sizeContext.textContent = m.label + ", " + height + " ft, " + (diy ? "DIY build" : "hired pro") + ", " + terrainLabel + ", " +
+      (o.stateIdx === 1 ? "national-average pricing" : stateName + " pricing (×" + o.stateIdx.toFixed(2) + ")");
+
+    var shopSummary = shop.map(function(s){ return s[1] + " × " + s[0]; }).join("; ");
+    var runSummary = t.perRun.map(function(pr, i){ return "Run " + String.fromCharCode(65 + i) + ": " + pr.len + " ft, " + pr.sections + " sections, " + pr.postsAdj + " posts, " + money(r.total * (pr.len / len)); }).join("; ");
+    lastSummary =
+      "Fence estimate — " + len + " ft in " + runs.length + (runs.length === 1 ? " run" : " runs") + ", " + height + " ft " + m.label + ", " + (diy ? "DIY" : "pro build") + ", " + stateName + ", terrain " + terrainLabel + "\n" +
+      "Runs: " + runSummary + " · Shared corners: " + t.shared + " · Total posts: " + t.posts + "\n" +
+      "Gates: " + o.gatesSingle + " walk × " + money(o.gatePrice) + ", " + o.gatesDouble + " double drive × " + money(o.gatePriceDouble) + "\n" +
+      "Total: " + money(low) + " – " + money(high) + " (midpoint " + money(r.total) + ", $" + (r.total / len).toFixed(2) + "/linear ft)\n" +
+      "Materials " + money(r.matCost * o.stateIdx) + " · Labour " + (diy ? "$0" : money(r.labCost * o.stateIdx)) + (terrainFactor !== 1 ? " · Terrain " + money(r.terrainCost * o.stateIdx) : "") + "\n" +
+      "Shopping list: " + shopSummary + "\n" +
+      "15-year cost incl. maintenance: " + money(fifteenTotal) + "\n" +
+      "Estimate from BuildPriceCalc Fence Calculator (2026 benchmark rates, reviewed 26 November 2026 — planning figures, not a quote).";
+  }
+
+  function renderLongTermBars(){
+    var keys = ["chainlink","pt","cedar","vinyl","composite","aluminum"];
+    var names = { chainlink:"Chain-link", pt:"Pine (PT)", cedar:"Cedar", vinyl:"Vinyl", composite:"Composite", aluminum:"Aluminum" };
+    var data = keys.map(function(k){
+      var mm = MATERIALS[k];
+      var build = 100 * (mm.mat + mm.lab);
+      var maint = 100 * mm.maint15;
+      return { name:names[k], build:build, maint:maint, total:build + maint };
+    });
+    var max = Math.max.apply(null, data.map(function(d){ return d.total; }));
+    $("longTermBars").innerHTML = data.map(function(d){
+      return '<div class="bar-row"><span>' + d.name + '</span><span class="bar-track">' +
+        '<span class="bar-init" style="width:' + (d.build / max * 100) + '%"></span>' +
+        '<span class="bar-maint" style="width:' + (d.maint / max * 100) + '%"></span></span>' +
+        '<span class="bar-val">' + money(d.total) + "</span></div>";
+    }).join("");
+  }
+
+  ["spacing","holeDia","holeDepth","gatesSingle","gatesDouble","removal","priceMat","priceLab","priceGate","priceGateDouble","state","terrain","cornerMode"]
+    .forEach(function(id){
+      if (!els[id]) return;
+      els[id].addEventListener("input", render);
+      els[id].addEventListener("change", render);
+    });
+  els.addRunBtn.addEventListener("click", function(){
+    if (runLengths.length >= 8) return;
+    runLengths.push(50);
+    renderRunInputs();
+    render();
+  });
+  // Hole depth defaults to one third of the fence height; changing height
+  // resets it to the new default (the user can still type a deeper frost-line depth after).
+  els.height.addEventListener("change", function(){
+    var h = parseInt(els.height.value, 10) || 6;
+    els.holeDepth.value = h * 4;
+    render();
+  });
+  els.height.addEventListener("input", render);
+  els.material.addEventListener("change", function(){ setPricesFromMaterial(); render(); });
+  els.btnPro.addEventListener("click", function(){
+    diy = false;
+    els.btnPro.setAttribute("aria-pressed","true");
+    els.btnDiy.setAttribute("aria-pressed","false");
+    render();
+  });
+  els.btnDiy.addEventListener("click", function(){
+    diy = true;
+    els.btnDiy.setAttribute("aria-pressed","true");
+    els.btnPro.setAttribute("aria-pressed","false");
+    render();
+  });
+  els.copyBtn.addEventListener("click", function(){
+    function done(ok){
+      els.copyMsg.textContent = ok ? "Copied — paste it into a note, email or message." : "Copy was blocked by the browser — the figures are all on screen above.";
+      setTimeout(function(){ els.copyMsg.textContent = ""; }, 5000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastSummary).then(function(){ done(true); }, function(){ done(false); });
+    } else { done(false); }
+  });
+
+  setPricesFromMaterial();
+  renderRunInputs();
+  renderLongTermBars();
+  render();
+})();
+</script>
+</body>
+</html>

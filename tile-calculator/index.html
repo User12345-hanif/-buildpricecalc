@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Tile Calculator | Tiles, Boxes, Grout &amp; Cost (2026)</title>
+<meta name="description" content="Free tile calculator: how many tiles and boxes to buy with waste, grout and thinset needed, and DIY vs pro cost — by tile size, pattern and grout joint." />
+<link rel="canonical" href="https://buildpricecalc.us/tile-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Tile Calculator | Tiles, Boxes, Grout &amp; Cost (2026)" />
+<meta property="og:description" content="How many tiles do you need? Tiles and boxes with waste, grout and thinset bags, and DIY vs pro tiling cost — calculated live from your floor size and tile size." />
+<meta property="og:url" content="https://buildpricecalc.us/tile-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Tile Calculator | Tiles, Boxes, Grout &amp; Cost (2026)" />
+<meta name="twitter:description" content="Tiles and boxes to buy with waste, grout and thinset bags, and total tiling cost for DIY and pro — by tile size, layout pattern and grout joint." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many tiles do I need for a 12 × 10 ft floor?","acceptedAnswer":{"@type":"Answer","text":"A 12 × 10 ft floor is 120 sq ft. A 12 × 24 in tile with a 1/8 in grout joint covers 2.03 sq ft once the joint is counted, so the floor needs 59.1 tiles exactly. Add 10% waste for a brick-offset layout and you should buy 65 tiles — sold in boxes of 8, that is 9 boxes (72 tiles, 144 sq ft of tile)."}},
+{"@type":"Question","name":"How does a tile calculator work out how many tiles and boxes to buy?","acceptedAnswer":{"@type":"Answer","text":"It divides the net floor area by the area of one tile including its grout joint — (tile length + joint) × (tile width + joint) — then adds a waste allowance for cuts and breakages set by the layout pattern, rounds up to whole tiles, and divides by the tiles per box, rounding up again. You always round up twice: part-tiles cannot be laid and part-boxes cannot be bought."}},
+{"@type":"Question","name":"How do I calculate tiles for more than one room, or a room with areas I am not tiling?","acceptedAnswer":{"@type":"Answer","text":"Add each room separately and set the identical-rooms multiplier for repeats — the calculator adds length × width × quantity for every room to get the gross area. Then add any excluded areas (a kitchen island, a hearth, built-in units) and those are subtracted before waste, giving the net area to tile. Example: a 12 × 10 ft kitchen (120 sq ft) plus two identical 8 × 5 ft bathrooms (40 sq ft each) is 200 sq ft gross; subtract a 6 × 3 ft island (18 sq ft) and the net area is 182 sq ft — 99 tiles to buy in 12 × 24 in tile at 10% waste, which is 13 boxes."}},
+{"@type":"Question","name":"How much extra tile should I buy for waste and cuts?","acceptedAnswer":{"@type":"Answer","text":"Allow 10% extra for straight grid and brick-offset layouts, 15% for diagonal layouts and 20% for herringbone, which cuts nearly every tile at the edges. Buy the extra in the original order, from the same production batch — tile colour and calibre vary between batches, and a top-up box bought later may not match. Keep at least two or three spare tiles after the job for future repairs."}},
+{"@type":"Question","name":"How much grout and thinset do I need for 120 sq ft of tile?","acceptedAnswer":{"@type":"Answer","text":"For 120 sq ft of 12 × 24 in tiles with 1/8 in joints, a 1/4 in square-notch trowel and standard 25 lb grout bags: 2 bags of thinset mortar (50 lb) and 2 bags of grout (25 lb). Thinset is worked out from the trowel notch — QUIKRETE rates a 50 lb bag at 80 sq ft with a 1/4 in notch, 65 sq ft with a 1/4 × 3/8 in notch and 45 sq ft with a 1/2 in notch for large-format tile. Grout use depends mostly on how much joint there is — small tiles have far more joint per square foot, so the same 120 sq ft in 3 × 6 in subway tiles needs 3 bags of grout, and 12 × 12 in mosaic sheets need 4."}},
+{"@type":"Question","name":"How does trowel notch size change how much thinset I need?","acceptedAnswer":{"@type":"Answer","text":"A bigger notch leaves a deeper mortar bed, so a 50 lb bag covers less floor. On QUIKRETE coverage figures (reviewed 26 November 2026): about 95 sq ft per bag with a 3/16 in V-notch, 80 sq ft per bag with a 1/4 in square notch, 65 sq ft with a 1/4 × 3/8 in notch and 45 sq ft with a 1/2 in square notch. For the default 120 sq ft floor that is 2 bags at a 1/4 in notch but 3 bags at a 1/2 in notch. Pick the notch your tile size needs — large-format tile needs the deeper bed — and the calculator applies that coverage."}},
+{"@type":"Question","name":"Can I use a different grout bag size?","acceptedAnswer":{"@type":"Answer","text":"Yes. Grout is sold in 25 lb and 10 lb bags, and the calculator has a grout bag-size override: choose the bag size you are actually buying and, if the bag states its own coverage, type that coverage in to override the built-in estimate. Coverage scales with bag weight — a 10 lb bag covers 40% of what a 25 lb bag covers, so the default 120 sq ft floor in 12 × 24 in tile needs 2 × 25 lb bags or 3 × 10 lb bags. The price field is per bag, so enter the price of the size you selected."}},
+{"@type":"Question","name":"How much does it cost to tile a 12 × 10 ft floor in 2026?","acceptedAnswer":{"@type":"Answer","text":"About $1,663 professionally: $468 of tile (9 boxes of 12 × 24 at $3.25 per sq ft), $44 of thinset (2 × 50 lb bags at a 1/4 in notch), $36 of grout (2 × 25 lb bags), $35 of supplies and $1,080 of labour at $9 per sq ft — $13.86 per sq ft all-in. Done DIY, the same floor costs about $583, the materials only. Professional tile setting nationally runs roughly $6–$15 per sq ft of labour depending on pattern complexity and region."}},
+{"@type":"Question","name":"Does the grout joint width change how many tiles I need?","acceptedAnswer":{"@type":"Answer","text":"Yes, slightly — the joint is part of the area each tile covers. A 12 × 24 in tile covers 2.03 sq ft with a 1/8 in joint but 2.06 sq ft with a 1/4 in joint, so a 120 sq ft floor needs 59.1 tiles exactly at 1/8 in against 58.2 at 1/4 in. The bigger effect is on grout: doubling the joint width roughly halves the area a bag of grout covers."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#e8eae4; --bg2:#d9dcd2; --panel:#fdfdf8; --panel2:#eff0e6;
+  --ink:#173039; --ink2:#5b6d72; --line:#c6ccc0; --line2:#9faba0;
+  --petrol:#0e2f38; --petrol2:#16424e;
+  --accent:#1e56a8; --accent-d:#17457f; --good:#2e7d43;
+  --grout:#33565f;
+  --shadow:0 16px 36px rgba(23,48,57,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#10171a; --bg2:#0b1113; --panel:#1a2327; --panel2:#222e33;
+    --ink:#e8efec; --ink2:#a4b5b0; --line:#33424a; --line2:#4d626c;
+    --petrol:#08191f; --petrol2:#0e2a33;
+    --accent:#6ea3e8; --accent-d:#8fb6ee; --good:#9ccb8f;
+    --grout:#7d99a3;
+    --shadow:0 16px 36px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:var(--accent-d)}
+@media (prefers-color-scheme: dark){a{color:var(--accent)}}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:var(--petrol);color:#eaf2ef;border-bottom:4px solid var(--accent)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.2rem;color:#eaf2ef;text-decoration:none;letter-spacing:.01em}
+.logo span{color:#7db1d6}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#bfd2cd;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- hero: grout-grid floor ---------- */
+.hero{background:var(--petrol);color:#eaf2ef;border-bottom:1px solid var(--petrol2);
+  background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);
+  background-size:56px 56px}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2.2rem;display:grid;grid-template-columns:1.02fr .98fr;gap:2rem;align-items:center}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin:0 0 .6rem;color:#9dc3d8}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2.2rem,4.8vw,3.3rem);line-height:1.02;margin:0 0 .9rem;font-weight:800;letter-spacing:.005em}
+.lede{font-size:1.06rem;max-width:56ch;margin:0 0 1.1rem;color:#d7e5e0}
+.lede strong{font-weight:800;color:#fff}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats div span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#9dc3d8}
+.floorcard{background:#f4f2ea;color:#173039;border-radius:3px;box-shadow:12px 12px 0 rgba(4,16,20,.45);padding:1rem 1rem .6rem;margin:0;border:2px solid #0a2129}
+.floorcard h3{margin:0 0 .4rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#5b6d72;display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.floorcard h3 b{color:#173039}
+.floorcard svg{width:100%;height:auto;display:block}
+.floorcard figcaption{font-size:.8rem;color:#5b6d72;padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.5rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-family:"Bricolage Grotesque",sans-serif;font-size:1.35rem;font-weight:800}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px 0 0 4px;padding:.5rem .6rem;font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:700;min-width:0}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--ink2);white-space:nowrap}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:3px;padding:.4rem .8rem;font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:700;cursor:pointer;min-height:2.5rem}
+.chip[aria-pressed="true"]{background:var(--petrol);border-color:var(--petrol);color:#eaf2ef}
+@media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0b1524}}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.seg button{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .2rem;cursor:pointer;min-height:2.75rem}
+.seg button[aria-pressed="true"]{background:var(--petrol);color:#eaf2ef;border-color:var(--petrol)}
+@media (prefers-color-scheme: dark){.seg button[aria-pressed="true"]{background:var(--accent);color:#0b1524;border-color:var(--accent)}}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+[hidden]{display:none !important}
+.roomcard{border:1.5px solid var(--line2);border-radius:4px;background:var(--panel2);padding:.7rem .75rem .75rem;margin-bottom:.6rem}
+.roomcard .rc-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.55rem}
+.roomcard .rc-name{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.roomcard .rc-name input{border:0;background:transparent;color:var(--ink);font:inherit;letter-spacing:.12em;text-transform:uppercase;width:9.5rem;min-height:1.6rem;padding:0}
+.rc-del{border:1.5px solid var(--line2);background:var(--panel);color:var(--ink2);border-radius:3px;font:inherit;font-size:.75rem;font-weight:700;padding:.25rem .55rem;cursor:pointer;min-height:2rem}
+.rc-del:hover{color:var(--ink);border-color:var(--ink2)}
+.addbtn{border:1.5px dashed var(--line2);background:transparent;color:var(--accent-d);border-radius:4px;font:inherit;font-weight:700;font-size:.88rem;padding:.55rem .9rem;cursor:pointer;min-height:2.6rem;width:100%}
+.addbtn:hover{border-color:var(--accent)}
+@media (prefers-color-scheme: dark){.addbtn{color:var(--accent)}}
+.room-break{border-top:1.5px dashed var(--line2);margin-top:.9rem;padding-top:.6rem}
+.room-break .rb-title{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:.3rem}
+
+/* carton-label results */
+.carton{background:var(--panel);border:1.5px solid var(--line2);border-radius:4px;box-shadow:var(--shadow);overflow:hidden}
+.carton-band{background:var(--petrol);color:#eaf2ef;padding:1rem 1.3rem .85rem}
+.carton-band .cb-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.carton-band b{font-family:"IBM Plex Mono",monospace;letter-spacing:.16em;font-size:.74rem}
+.carton-band span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:#9dc3d8}
+.carton-band .cb-type{font-family:"Bricolage Grotesque",sans-serif;font-size:1.4rem;font-weight:800;margin-top:.25rem}
+.carton-band .cb-sub{font-size:.82rem;font-weight:600;color:#bfd2cd}
+.carton-body{padding:1.15rem 1.3rem 1.25rem}
+.big-tiles{font-family:"Bricolage Grotesque",sans-serif;font-size:2.9rem;font-weight:800;line-height:1}
+.big-tiles small{font-family:"Archivo",sans-serif;font-size:1rem;font-weight:700;color:var(--ink2)}
+.b-sub{font-size:.9rem;color:var(--ink2);margin:.4rem 0 1rem}
+.t-rows{border-top:1.5px dashed var(--line2)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.t-row span{color:var(--ink2)}
+.t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.t-cost{margin-top:1.05rem;background:var(--panel2);border:1.5px solid var(--line2);border-radius:4px;padding:.95rem 1.05rem}
+.t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.t-cost .amt{font-family:"Bricolage Grotesque",sans-serif;font-size:2.2rem;font-weight:800;line-height:1.15}
+.t-cost .per{font-size:.85rem;color:var(--ink2)}
+.barcode{height:34px;margin-top:1rem;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 11px,var(--ink) 11px 14px,transparent 14px 17px,var(--ink) 17px 18px,transparent 18px 23px);opacity:.75}
+.barcode-lab{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink2);text-align:center;margin-top:.3rem}
+.copybtn{margin-top:1rem;width:100%;background:var(--accent);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.8rem 1rem;cursor:pointer;min-height:3rem}
+.copybtn:hover{background:var(--accent-d)}
+.copybtn.done{background:var(--good);color:#fff}
+@media (prefers-color-scheme: dark){.copybtn{color:#0b1524}.copybtn.done{color:#0e1a0c}}
+
+/* ---------- content blocks ---------- */
+.block{margin-top:2.6rem;max-width:860px}
+.block h2{font-family:"Bricolage Grotesque",sans-serif;font-size:1.55rem;font-weight:800;margin:0 0 .7rem;line-height:1.2}
+.block p{margin:0 0 .9rem}
+.formula{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:4px;padding:1rem 1.15rem;font-family:"IBM Plex Mono",monospace;font-size:.86rem;line-height:1.9;overflow-wrap:anywhere}
+.tablewrap{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:.6rem .7rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);background:var(--panel2)}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+td.num{white-space:nowrap}
+tr.hl td{background:var(--bg2);font-weight:700}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.15rem}
+.card h3{font-family:"Bricolage Grotesque",sans-serif;margin:0 0 .4rem;font-size:1.08rem;font-weight:800}
+.card p{margin:0;font-size:.92rem;color:var(--ink2)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.2rem 1.15rem;margin-bottom:.6rem}
+.faq summary{font-weight:700;cursor:pointer;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.2rem;color:var(--accent-d);flex:none}
+.faq details[open ] summary::after{content:"–"}
+.faq details p{margin:0 0 1rem;color:var(--ink2);font-size:.94rem}
+.faq details p strong{color:var(--ink)}
+.links-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.links-grid a{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.15rem;text-decoration:none;font-weight:800;color:var(--ink);display:block}
+.links-grid a span{display:block;font-weight:500;font-size:.86rem;color:var(--ink2);margin-top:.25rem}
+.links-grid a:hover{border-color:var(--accent)}
+
+/* ---------- footer ---------- */
+footer.site{background:var(--petrol);color:#bfd2cd;margin-top:3rem}
+.fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem 1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.fin b{display:block;font-family:"Bricolage Grotesque",sans-serif;color:#eaf2ef;font-size:1rem;margin-bottom:.55rem}
+.fin a{display:block;color:#bfd2cd;text-decoration:none;font-size:.88rem;padding:.28rem 0}
+.fin a:hover{color:#fff}
+.fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 2rem;font-size:.8rem;color:#8aa39b}
+
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+  .cards,.links-grid{grid-template-columns:1fr}
+  .fin{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .row3{grid-template-columns:1fr 1fr}
+  .fin{grid-template-columns:1fr}
+  table{font-size:.78rem}
+  th,td{padding:.5rem .4rem}
+  .big-tiles{font-size:2.4rem}
+  .size-table th:last-child,.size-table td:last-child{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="brandbar-in">
+    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
+    <nav class="brandnav" aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/flooring-calculator/">Flooring</a>
+      <a href="https://buildpricecalc.us/paint-calculator/">Paint</a>
+      <a href="https://buildpricecalc.us/tile-calculator/" aria-current="page">Tile</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Floors &amp; walls · tile, grout, thinset</p>
+      <h1>Tile Calculator</h1>
+      <p class="lede">This <strong>tile calculator</strong> works out exactly how many tiles to buy for a floor or wall — one room or several at once, with islands and other untiled areas taken out — the count with your layout pattern's waste allowance included, the boxes that count comes to, and the grout and thinset to set them in, worked out from your trowel notch. It then prices the job both ways: <strong>DIY materials only, or a professional tiler</strong>, so the order is right before the first box is opened.</p>
+      <div class="hero-stats">
+        <div><b id="hs-area">120 sq ft</b><span>Net area to tile (default)</span></div>
+        <div><b id="hs-tiles">65 tiles · 9 boxes</b><span>To buy</span></div>
+        <div><b id="hs-cost">$1,663</b><span>Pro cost (default)</span></div>
+      </div>
+    </div>
+    <figure class="floorcard">
+      <h3><span>Floor plan — tiles as laid</span><b id="fc-pat">BRICK OFFSET</b></h3>
+      <svg id="floorSvg" viewBox="0 0 460 340" role="img" aria-label="Plan diagram of the floor showing the tiles laid in the selected pattern"></svg>
+      <figcaption id="floorCap">12 × 10 ft floor in 12 × 24 in tiles, brick offset. Edge tiles are cut — that is what the waste allowance pays for.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="calc-grid">
+
+    <!-- INPUTS -->
+    <form class="panel" id="calcForm" autocomplete="off">
+      <h2>Your floor or wall</h2>
+      <p class="sub">Add every room you are tiling — repeats get an identical-rooms multiplier instead of being typed twice — then subtract anything that will not be tiled. For an L-shaped room, add it as two rectangles.</p>
+
+      <fieldset>
+        <legend>Rooms</legend>
+        <div id="roomsList"></div>
+        <button type="button" class="addbtn" id="addRoomBtn">+ Add a room</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Excluded areas — not tiled</legend>
+        <div id="exclList"></div>
+        <button type="button" class="addbtn" id="addExclBtn">+ Add an excluded area</button>
+        <p class="hint">Islands, hearths, bath tubs and built-in units sit on the floor but take no tile. Excluded areas are subtracted from the gross area <strong>before</strong> waste is added, so you never pay waste on floor you are not covering.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Surface</legend>
+        <div class="seg" role="group" aria-label="Floor or wall">
+          <button type="button" id="surfFloor" aria-pressed="true">Floor</button>
+          <button type="button" id="surfWall" aria-pressed="false">Wall</button>
+        </div>
+        <p class="hint" id="surfHint">Floors take foot traffic, so the setting bed is thicker and labour runs a little lower per sq ft than fiddly wall work.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tile</legend>
+        <select id="tileType">
+          <option value="subway">Subway tile — 3 × 6 in</option>
+          <option value="six">Ceramic square — 6 × 6 in</option>
+          <option value="twelve">Ceramic / porcelain — 12 × 12 in</option>
+          <option value="plank" selected>Large format — 12 × 24 in</option>
+          <option value="eighteen">Large format — 18 × 18 in</option>
+          <option value="giant">Extra large — 24 × 24 in</option>
+          <option value="mosaic">Mosaic sheet — 12 × 12 in sheet</option>
+          <option value="custom">Custom size — type it below</option>
+        </select>
+        <p class="hint" id="typeHint">The workhorse floor tile. Half the joints of a 12 × 12, so rooms go down faster — but the floor must be flat, or long edges lip.</p>
+        <div class="row3" style="margin-top:.7rem">
+          <div class="field"><label for="tileLen">Tile length</label><div class="unit-in"><input type="number" id="tileLen" value="24" min="1" max="60" step="0.5" inputmode="decimal" /><span class="unit">in</span></div></div>
+          <div class="field"><label for="tileWid">Tile width</label><div class="unit-in"><input type="number" id="tileWid" value="12" min="1" max="60" step="0.5" inputmode="decimal" /><span class="unit">in</span></div></div>
+          <div class="field"><label for="perBox">Tiles per box</label><div class="unit-in"><input type="number" id="perBox" value="8" min="1" max="200" step="1" inputmode="numeric" /><span class="unit">pcs</span></div></div>
+        </div>
+        <p class="hint">Sizes are the tile face, before the grout joint. Tiles per box is printed on the carton — it changes the box count, never the tile count.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Grout joint width</legend>
+        <div class="chips" role="group" aria-label="Grout joint width">
+          <button type="button" class="chip" data-joint="0.0625" aria-pressed="false">1/16″</button>
+          <button type="button" class="chip" data-joint="0.125" aria-pressed="true">1/8″</button>
+          <button type="button" class="chip" data-joint="0.1875" aria-pressed="false">3/16″</button>
+          <button type="button" class="chip" data-joint="0.25" aria-pressed="false">1/4″</button>
+        </div>
+        <p class="hint" id="jointHint">1/8 in is the standard floor joint for rectified and large-format tile — wide enough for sanded grout, tight enough to look sharp.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Layout pattern — sets the waste allowance</legend>
+        <div class="chips" role="group" aria-label="Layout pattern">
+          <button type="button" class="chip" data-pattern="grid" aria-pressed="false">Grid · 10%</button>
+          <button type="button" class="chip" data-pattern="brick" aria-pressed="true">Brick offset · 10%</button>
+          <button type="button" class="chip" data-pattern="diagonal" aria-pressed="false">Diagonal · 15%</button>
+          <button type="button" class="chip" data-pattern="herringbone" aria-pressed="false">Herringbone · 20%</button>
+        </div>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="waste">Waste allowance</label><div class="unit-in"><input type="number" id="waste" value="10" min="0" max="50" step="1" inputmode="numeric" /><span class="unit">%</span></div></div>
+          <div class="field"><label for="priceSqft">Tile price</label><div class="unit-in"><input type="number" id="priceSqft" value="3.25" min="0" max="100" step="0.05" inputmode="decimal" /><span class="unit">$/sq ft</span></div></div>
+        </div>
+        <p class="hint">The pattern sets the waste figure automatically; override it if the room is a simple rectangle (drop it) or full of alcoves (raise it).</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Trowel notch — sets thinset coverage</legend>
+        <select id="notchSel">
+          <option value="v316">3/16 in V-notch — small tile &amp; mosaic · 95 sq ft per 50 lb bag</option>
+          <option value="sq14" selected>1/4 × 1/4 × 1/4 in square notch · 80 sq ft per 50 lb bag (QUIKRETE)</option>
+          <option value="sq38">1/4 × 3/8 × 1/4 in square notch · 65 sq ft per 50 lb bag</option>
+          <option value="sq12">1/2 × 1/2 × 1/2 in square notch — large format · 45 sq ft per 50 lb bag</option>
+        </select>
+        <p class="hint" id="notchHint">The standard notch for tiles up to about 12 in. QUIKRETE rates a 50 lb bag of thinset at 80 sq ft with this notch — that coverage drives the bag count. Bigger tile needs a bigger notch and a deeper bed, so a bag covers less.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Setting materials — editable prices</legend>
+        <div class="row2">
+          <div class="field"><label for="groutBagSel">Grout bag size</label>
+            <select id="groutBagSel">
+              <option value="25" selected>25 lb bag (standard)</option>
+              <option value="10">10 lb bag</option>
+            </select>
+          </div>
+          <div class="field"><label for="groutCov">Grout coverage override</label><div class="unit-in"><input type="number" id="groutCov" value="" placeholder="Auto" min="1" max="1000" step="1" inputmode="numeric" /><span class="unit">sq ft/bag</span></div></div>
+        </div>
+        <p class="hint">Coverage scales with bag weight — a 10 lb bag covers 40% of a 25 lb bag. If your grout bag states its own coverage, type it in the override and that figure is used instead of the built-in estimate. The grout price below is per bag of the size selected.</p>
+        <div class="row3" style="margin-top:.7rem">
+          <div class="field"><label for="thinPrice">Thinset, 50 lb bag</label><div class="unit-in"><input type="number" id="thinPrice" value="22" min="0" max="200" step="1" inputmode="decimal" /><span class="unit">$</span></div></div>
+          <div class="field"><label for="groutPrice" id="groutPriceLab">Grout, 25 lb bag</label><div class="unit-in"><input type="number" id="groutPrice" value="18" min="0" max="200" step="1" inputmode="decimal" /><span class="unit">$</span></div></div>
+          <div class="field"><label for="supplies">Supplies</label><div class="unit-in"><input type="number" id="supplies" value="35" min="0" max="1000" step="5" inputmode="decimal" /><span class="unit">$ flat</span></div></div>
+        </div>
+        <p class="hint">Supplies covers spacers or levelling clips, sponges, a notched trowel and edging trim. Thinset bags come from your notch size; grout bags from your tile size, joint and bag size — see the results.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Who tiles it?</legend>
+        <div class="seg" role="group" aria-label="DIY or professional">
+          <button type="button" id="segDiy" aria-pressed="false">DIY — I tile it</button>
+          <button type="button" id="segPro" aria-pressed="true">Pro tiler</button>
+        </div>
+        <div style="margin-top:.7rem">
+          <div class="field"><label for="labRate">Labour rate</label><div class="unit-in"><input type="number" id="labRate" value="9" min="0" max="40" step="0.5" inputmode="decimal" /><span class="unit">$/sq ft</span></div></div>
+        </div>
+        <p class="hint">Pro setting labour nationally runs about $6–$15 per sq ft — patterns, small tiles and shower work sit at the top of the range.</p>
+      </fieldset>
+    </form>
+
+    <!-- RESULTS : carton label -->
+    <div>
+      <div class="carton" aria-live="polite">
+        <div class="carton-band">
+          <div class="cb-top"><b>CARTON LABEL — TILE ORDER</b><span id="cb-pat">BRICK OFFSET · 10% WASTE</span></div>
+          <div class="cb-type" id="cb-type">Large Format — 12 × 24 in</div>
+          <div class="cb-sub" id="cb-sub">Floor · 1/8 in joints · 8 tiles per box (16 sq ft)</div>
+        </div>
+        <div class="carton-body">
+          <div class="big-tiles"><span id="r-tiles">65</span> <small>tiles to buy</small></div>
+          <p class="b-sub" id="r-sub">12 × 10 ft floor · 120 sq ft net · brick offset layout.</p>
+          <div class="t-rows">
+            <div class="t-row"><span>Gross area (all rooms)</span><b id="r-gross">120 sq ft</b></div>
+            <div class="t-row"><span>Excluded areas</span><b id="r-excl">0 sq ft</b></div>
+            <div class="t-row"><span>Net area to tile</span><b id="r-area">120 sq ft</b></div>
+            <div class="t-row"><span>Each tile covers (incl. joint)</span><b id="r-eff">2.03 sq ft</b></div>
+            <div class="t-row"><span>Tiles needed, exact</span><b id="r-exact">59.1 tiles</b></div>
+            <div class="t-row"><span>Boxes to buy</span><b id="r-boxes">9 boxes · 72 tiles · 144 sq ft</b></div>
+            <div class="t-row"><span id="r-thinlab">Thinset mortar, 50 lb bags — 1/4 in notch, 80 sq ft/bag</span><b id="r-thin">2 bags</b></div>
+            <div class="t-row"><span id="r-groutlab">Grout, sanded (25 lb bags)</span><b id="r-grout">2 bags</b></div>
+            <div class="t-row"><span>Tile cost</span><b id="r-tcost">$468</b></div>
+            <div class="t-row"><span>Thinset + grout + supplies</span><b id="r-mcost">$137</b></div>
+            <div class="t-row"><span>Labour</span><b id="r-lab">$1,080</b></div>
+          </div>
+          <div class="room-break" id="roomBreakWrap">
+            <div class="rb-title">Per-room breakdown</div>
+            <div id="roomBreak"></div>
+          </div>
+          <div class="t-cost">
+            <div class="lab" id="r-totlab">Total — pro tiler</div>
+            <div class="amt" id="r-total">$1,663</div>
+            <div class="per" id="r-per">$13.86 per sq ft tiled · typical range $1,530–$1,962 · DIY would be $583</div>
+          </div>
+          <button class="copybtn" id="copyBtn" type="button">Copy this tile estimate</button>
+          <div class="barcode" aria-hidden="true"></div>
+          <div class="barcode-lab">Check the batch number matches on every box</div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:.8rem">Buy every box in one order and check the <strong>batch / dye-lot number</strong> printed on each carton matches. Tile colour and calibre shift slightly between production runs, and a mismatched top-up box shows in raking light forever. Keep two or three spare tiles from the same batch after the job — a discontinued tile cannot be replaced later.</p>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Tile Calculator Works</h2>
+    <p>Two counts decide every tile order: the <strong>tiles that fit the floor</strong> and the <strong>extra tiles the cuts destroy</strong>. This <strong>tile calculator</strong> starts the way a tiler does — net floor area divided by the area of one tile <em>including its grout joint</em>, because the joint is floor area too, and over a whole room the joints add up to several tiles you do not need to buy. It then adds a waste allowance set by your layout pattern, and rounds up twice: to whole tiles, then to whole boxes.</p>
+    <p><strong>Multiple rooms</strong> are added room by room: each room contributes length × width × its identical-rooms quantity to the gross area, and any <strong>excluded areas</strong> — an island, a hearth, a tub footprint — are subtracted before waste, giving the net area everything else is worked out from. Tiles, bags and labour are bought and charged once for the whole job, so they are calculated on that single net figure, not room by room.</p>
+    <p>Setting materials follow from the net area. <strong>Grout</strong> is driven by how much joint the floor contains — small tiles mean many more joints per square foot, so a subway-tiled floor drinks roughly twice the grout of a large-format one — and by the bag size you select, with an override if your bag states its own coverage. <strong>Thinset</strong> is driven by the <strong>trowel notch</strong>: a bigger notch leaves a deeper bed, so a 50 lb bag covers less — 80 sq ft at a 1/4 in square notch on QUIKRETE figures, 45 sq ft at a 1/2 in notch. Labour, when a pro sets it, is charged on the net square feet tiled.</p>
+    <div class="formula">
+      <b>Gross area</b> = Σ (room length × room width × identical-rooms qty)<br />
+      <b>Net area</b> = gross area − Σ excluded areas<br />
+      <b>Area per tile</b> = (tile length + joint) × (tile width + joint) ÷ 144<br />
+      <b>Tiles to buy</b> = net area ÷ area per tile × (1 + waste %) — rounded UP<br />
+      <b>Boxes</b> = tiles to buy ÷ tiles per box — rounded UP &nbsp;·&nbsp; <b>Tile cost</b> = boxes × box coverage × $/sq ft<br />
+      <b>Thinset bags</b> = net area ÷ notch coverage per 50 lb bag — rounded UP<br />
+      <b>Grout bags</b> = net area ÷ coverage per bag (tile size, joint &amp; bag size) — rounded UP<br />
+      <b>Total</b> = tile + thinset + grout + supplies + (net area × labour $/sq ft if pro)
+    </div>
+  </section>
+
+  <!-- TILES BY SIZE -->
+  <section class="block" style="max-width:100%">
+    <h2>Tiles Needed by Tile Size</h2>
+    <p>Every size below is worked out for the net area, joint, pattern, waste and grout bag size currently set in the <strong>tile calculator</strong> above — your selected size is highlighted. The lesson of the table is the grout column: shrink the tile and the tile count explodes, but it is the <em>joint count</em> that decides how much grout the job drinks.</p>
+    <div class="tablewrap"><table class="size-table">
+      <thead><tr><th>Tile size</th><th class="num">Sq ft per tile (incl. joint)</th><th class="num">Tiles to buy</th><th class="num">Boxes</th><th class="num">Grout bags (25 lb)</th></tr></thead>
+      <tbody>
+        <tr data-tile="subway"><td>Subway — 3 × 6 in</td><td class="num js-eff">0.13</td><td class="num js-buy">994</td><td class="num js-box">13</td><td class="num js-grout">3</td></tr>
+        <tr data-tile="six"><td>Ceramic square — 6 × 6 in</td><td class="num js-eff">0.26</td><td class="num js-buy">507</td><td class="num js-box">13</td><td class="num js-grout">3</td></tr>
+        <tr data-tile="twelve"><td>Porcelain — 12 × 12 in</td><td class="num js-eff">1.02</td><td class="num js-buy">130</td><td class="num js-box">13</td><td class="num js-grout">2</td></tr>
+        <tr data-tile="plank" class="hl"><td>Large format — 12 × 24 in</td><td class="num js-eff">2.03</td><td class="num js-buy">65</td><td class="num js-box">9</td><td class="num js-grout">2</td></tr>
+        <tr data-tile="eighteen"><td>Large format — 18 × 18 in</td><td class="num js-eff">2.28</td><td class="num js-buy">58</td><td class="num js-box">10</td><td class="num js-grout">1</td></tr>
+        <tr data-tile="giant"><td>Extra large — 24 × 24 in</td><td class="num js-eff">4.04</td><td class="num js-buy">33</td><td class="num js-box">9</td><td class="num js-grout">1</td></tr>
+        <tr data-tile="mosaic"><td>Mosaic sheet — 12 × 12 in</td><td class="num js-eff">1.02</td><td class="num js-buy">130</td><td class="num js-box">13</td><td class="num js-grout">4</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- COST BY ROOM SIZE -->
+  <section class="block" style="max-width:100%">
+    <h2>Cost to Tile a Floor by Room Size (Pro, 2026)</h2>
+    <p>Each room is priced on its own with the tile, joint, pattern, trowel notch, grout bag size, prices and labour rate currently set in the calculator — change any of them and this table updates with it. Supplies are the flat figure from the form, charged once per room. Tiling several rooms as one job? Add them in the calculator instead — the rooms share one order, so the combined total is usually a little lower than adding rows here.</p>
+    <div class="tablewrap"><table class="room-table">
+      <thead><tr><th>Room</th><th class="num">Area</th><th class="num">Tiles to buy</th><th class="num">Boxes</th><th class="num">Total pro cost</th></tr></thead>
+      <tbody>
+        <tr data-l="8" data-w="5"><td>Small bathroom — 8 × 5 ft</td><td class="num js-area">40 sq ft</td><td class="num js-buy">22</td><td class="num js-box">3</td><td class="num js-tot">$591</td></tr>
+        <tr data-l="10" data-w="8"><td>Bathroom — 10 × 8 ft</td><td class="num js-area">80 sq ft</td><td class="num js-buy">44</td><td class="num js-box">6</td><td class="num js-tot">$1,107</td></tr>
+        <tr data-l="12" data-w="10"><td>Kitchen — 12 × 10 ft</td><td class="num js-area">120 sq ft</td><td class="num js-buy">65</td><td class="num js-box">9</td><td class="num js-tot">$1,663</td></tr>
+        <tr data-l="16" data-w="12"><td>Kitchen-diner — 16 × 12 ft</td><td class="num js-area">192 sq ft</td><td class="num js-buy">104</td><td class="num js-box">13</td><td class="num js-tot">$2,541</td></tr>
+        <tr data-l="20" data-w="16"><td>Open-plan — 20 × 16 ft</td><td class="num js-area">320 sq ft</td><td class="num js-buy">174</td><td class="num js-box">22</td><td class="num js-tot">$4,201</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- PATTERN GUIDE -->
+  <section class="block">
+    <h2>Layout Patterns and the Waste They Really Need</h2>
+    <p><strong>Grid (10%)</strong> — tiles in straight rows and columns. The easiest layout to plan and the most forgiving: offcuts from one edge often fit the other. <strong>Brick offset (10%)</strong> — each row shifted half a tile, the standard for 12 × 24 floors; note that many large-format tiles are slightly bowed, so a half offset shows the bow at its worst — manufacturers often specify a third offset instead, which needs the same allowance. <strong>Diagonal (15%)</strong> — the grid turned 45°. It makes small rooms feel bigger, but every edge tile is a triangle cut, and the waste is real. <strong>Herringbone (20%)</strong> — tiles zig-zag at 45° to each other. Nearly every perimeter tile is cut, sometimes twice, and a miscut tile is rarely reusable elsewhere in the pattern. Whatever the pattern, the <strong>tile calculator</strong> above applies the allowance before rounding to boxes — which is why a "10% extra" order often arrives as 15% more tiles once whole boxes are counted.</p>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: A 12 × 10 ft Kitchen Floor in 12 × 24 Tile</h2>
+    <p><strong>Area:</strong> 12 × 10 = <strong>120 sq ft</strong> gross, no exclusions, so <strong>120 sq ft net</strong>. <strong>Per tile:</strong> (24 + ⅛) × (12 + ⅛) ÷ 144 = <strong>2.03 sq ft</strong> including the joint. <strong>Tiles:</strong> 120 ÷ 2.03 = <strong>59.1 tiles exact</strong>; add 10% waste for the brick-offset cuts → 65.0 → <strong>buy 65 tiles</strong>. <strong>Boxes:</strong> 65 ÷ 8 per box = 8.1 → <strong>9 boxes</strong>, which is 72 tiles and 144 sq ft of tile. <strong>Tile cost:</strong> 144 × $3.25 = <strong>$468</strong> — you pay for the whole boxes, not the exact count. <strong>Setting materials:</strong> thinset with a 1/4 in square-notch trowel at 80 sq ft per 50 lb bag (QUIKRETE) → 120 ÷ 80 = 1.5 → <strong>2 bags</strong> ($44); grout at 110 sq ft per 25 lb bag → <strong>2 bags</strong> ($36); supplies $35. <strong>Labour:</strong> 120 × $9 = <strong>$1,080</strong>. <strong>Total with a pro: $1,663</strong> — $13.86 per sq ft. Tiled DIY, the same floor is <strong>$583</strong>: identical boxes and bags, no labour line. Switch the trowel to a 1/2 in notch for a deeper large-format bed and thinset rises to 3 bags (120 ÷ 45), taking the pro total to $1,685.</p>
+    <p><strong>Same tile, three spaces — the multi-room version.</strong> Add the kitchen above (12 × 10 ft), a bathroom of 8 × 5 ft with the identical-rooms multiplier set to ×2, and one excluded area for the kitchen island at 6 × 3 ft. <strong>Gross:</strong> 120 + (40 × 2) = <strong>200 sq ft</strong>. <strong>Excluded:</strong> 6 × 3 = <strong>18 sq ft</strong>. <strong>Net:</strong> 200 − 18 = <strong>182 sq ft</strong>. <strong>Tiles:</strong> 182 ÷ 2.03 = 89.6 exact; +10% waste → <strong>buy 99 tiles</strong> = <strong>13 boxes</strong> (104 tiles, 208 sq ft) at <strong>$676</strong>. <strong>Thinset:</strong> 182 ÷ 80 → <strong>3 bags</strong> ($66). <strong>Grout:</strong> 182 ÷ 110 → <strong>2 bags</strong> ($36). <strong>Supplies</strong> $35, charged once for the job. <strong>Labour:</strong> 182 × $9 = $1,638. <strong>Total with a pro: $2,451</strong> — $13.47 per sq ft; DIY $813. Note the island is removed <em>before</em> waste: no waste is paid on the 18 sq ft nobody tiles.</p>
+  </section>
+
+  <!-- SOURCES & ASSUMPTIONS -->
+  <section class="block" style="max-width:100%">
+    <h2>Sources &amp; Assumptions — Reviewed 26 November 2026</h2>
+    <p>Every coverage figure and rate this calculator uses is listed here, with where it comes from. Prices and manufacturer coverage data were last checked and this table last reviewed on <strong>26 November 2026</strong>. Coverage varies by product, substrate and technique — the figure printed on your actual bag always wins, which is why the grout coverage can be overridden in the form.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Assumption</th><th>Figure used</th><th>Source</th><th>Reviewed</th></tr></thead>
+      <tbody>
+        <tr><td>Thinset coverage, 1/4 in square notch</td><td class="num">80 sq ft per 50 lb bag</td><td>QUIKRETE thinset mortar technical / coverage data</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Thinset coverage, 3/16 in V-notch</td><td class="num">95 sq ft per 50 lb bag</td><td>QUIKRETE coverage chart, V-notch row</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Thinset coverage, 1/4 × 3/8 in notch</td><td class="num">65 sq ft per 50 lb bag</td><td>QUIKRETE coverage chart</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Thinset coverage, 1/2 in square notch</td><td class="num">45 sq ft per 50 lb bag</td><td>QUIKRETE coverage chart, large-format row</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Grout coverage, 12 × 24 in tile, 1/8 in joint</td><td class="num">110 sq ft per 25 lb bag</td><td>Manufacturer grout coverage charts (sanded grout)</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Grout coverage, other tile sizes</td><td class="num">35–160 sq ft per 25 lb bag</td><td>Manufacturer grout coverage charts, by tile size &amp; joint</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Grout bag-size scaling</td><td class="num">10 lb bag = 40% of 25 lb coverage</td><td>Coverage scales with bag weight (10 ÷ 25)</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Joint-width effect on grout</td><td class="num">×1.6 at 1/16 in · ×0.72 at 3/16 in · ×0.55 at 1/4 in</td><td>Manufacturer grout coverage charts, by joint width</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Waste allowance by pattern</td><td class="num">Grid 10% · Brick 10% · Diagonal 15% · Herringbone 20%</td><td>BuildPriceCalc 2026 planning benchmarks, trade practice</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Pro setting labour</td><td class="num">$9 per sq ft default ($6–$15 range)</td><td>BuildPriceCalc 2026 US national benchmarks</td><td class="num">26 Nov 2026</td></tr>
+        <tr><td>Default material prices</td><td class="num">Tile $3.25/sq ft · Thinset $22/bag · Grout $18/bag</td><td>BuildPriceCalc 2026 US national benchmarks — all editable in the form</td><td class="num">26 Nov 2026</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- MISTAKES -->
+  <section class="block" style="max-width:100%">
+    <h2>Four Tile-Ordering Mistakes That Cost Real Money</h2>
+    <div class="cards">
+      <div class="card"><h3>Ordering the exact count</h3><p>Dividing area by tile area gives the tiles that fit a perfect, cut-free floor — which does not exist. Every perimeter tile is cut, some break, and a few in every batch are chipped or off-calibre. Without the pattern's waste allowance you run short with the floor half set and thinset going off in the bucket.</p></div>
+      <div class="card"><h3>Mixing batch numbers</h3><p>Tile is made in production runs, and colour and size calibre drift between them. A top-up box from a different batch can sit visibly lighter, darker or a fraction smaller — and a fraction smaller across a row throws every joint out. Check the batch printed on every carton before you pay, not on the floor.</p></div>
+      <div class="card"><h3>Under-ordering grout for small tiles</h3><p>Grout fills joints, and joints multiply as tiles shrink: a 3 × 6 subway floor has roughly eight times the joint length of a 24 × 24 floor of the same area. Ordering grout by a rule of thumb from a big-tile job leaves a small-tile job a bag short — and grout colours vary between mixes, so the last bag should come from the same purchase.</p></div>
+      <div class="card"><h3>Skipping the spare tiles</h3><p>Tile ranges are discontinued constantly. One cracked tile in five years' time, with no spare from the original batch, can mean re-tiling a whole section — or living with a mismatched patch in the middle of the floor. Two or three spare tiles in the garage cost a few dollars; keep them.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq">
+    <h2>Tile Calculator — Frequently Asked Questions</h2>
+    <details><summary>How many tiles do I need for a 12 × 10 ft floor?</summary><p>The floor is <strong>120 sq ft</strong>. A 12 × 24 in tile with a 1/8 in joint covers <strong>2.03 sq ft</strong> once the joint is counted, so the floor needs <strong>59.1 tiles exactly</strong>. Add 10% waste for a brick-offset layout and you should <strong>buy 65 tiles</strong> — in boxes of 8, that is <strong>9 boxes</strong> (72 tiles, 144 sq ft). The tile calculator above runs this for any room and tile size.</p></details>
+    <details><summary>How does a tile calculator work out how many tiles and boxes to buy?</summary><p>It divides the net floor area by the area of one tile <strong>including its grout joint</strong> — (length + joint) × (width + joint) — adds the waste allowance for your layout pattern, rounds <strong>up</strong> to whole tiles, then divides by tiles per box and rounds up again. Two round-ups is why the delivered tile count is always a little above the "exact" figure.</p></details>
+    <details><summary>How do I calculate tiles for more than one room, or a room with areas I am not tiling?</summary><p>Add each room separately and set the <strong>identical-rooms multiplier</strong> for repeats — the calculator adds length × width × quantity for every room to get the gross area. Then add any <strong>excluded areas</strong> (a kitchen island, a hearth, built-in units) and those are subtracted before waste, giving the net area to tile. Example: a 12 × 10 ft kitchen (120 sq ft) plus two identical 8 × 5 ft bathrooms (40 sq ft each) is 200 sq ft gross; subtract a 6 × 3 ft island (18 sq ft) and the net area is <strong>182 sq ft</strong> — <strong>99 tiles to buy</strong> in 12 × 24 in tile at 10% waste, which is <strong>13 boxes</strong>, $2,451 with a pro at the default rates.</p></details>
+    <details><summary>How much extra tile should I buy for waste and cuts?</summary><p>Allow <strong>10%</strong> for straight grid and brick-offset layouts, <strong>15%</strong> for diagonal and <strong>20%</strong> for herringbone, which cuts nearly every edge tile. Buy the extra in the original order, from the same batch — and keep two or three spares after the job for future repairs, because discontinued tiles cannot be matched later.</p></details>
+    <details><summary>How much grout and thinset do I need for 120 sq ft of tile?</summary><p>For 120 sq ft of 12 × 24 in tiles with 1/8 in joints, a 1/4 in square-notch trowel and standard 25 lb grout bags: <strong>2 bags of thinset</strong> (50 lb) and <strong>2 bags of grout</strong> (25 lb). Thinset is worked out from the trowel notch — QUIKRETE rates a 50 lb bag at 80 sq ft with a 1/4 in notch, 65 sq ft with a 1/4 × 3/8 in notch and 45 sq ft with a 1/2 in notch for large-format tile. Grout follows the joints — the same area in 3 × 6 subway tile needs 3 bags, and in mosaic sheets 4.</p></details>
+    <details><summary>How does trowel notch size change how much thinset I need?</summary><p>A bigger notch leaves a deeper mortar bed, so a 50 lb bag covers less floor. On QUIKRETE coverage figures (reviewed 26 November 2026): about <strong>95 sq ft per bag</strong> with a 3/16 in V-notch, <strong>80 sq ft per bag</strong> with a 1/4 in square notch, <strong>65 sq ft</strong> with a 1/4 × 3/8 in notch and <strong>45 sq ft</strong> with a 1/2 in square notch. For the default 120 sq ft floor that is 2 bags at a 1/4 in notch but 3 bags at a 1/2 in notch. Pick the notch your tile size needs — large-format tile needs the deeper bed — and the calculator applies that coverage.</p></details>
+    <details><summary>Can I use a different grout bag size?</summary><p>Yes. Grout is sold in 25 lb and 10 lb bags, and the calculator has a <strong>grout bag-size override</strong>: choose the bag size you are actually buying and, if the bag states its own coverage, type that coverage in to override the built-in estimate. Coverage scales with bag weight — a 10 lb bag covers 40% of what a 25 lb bag covers, so the default 120 sq ft floor in 12 × 24 in tile needs <strong>2 × 25 lb bags or 3 × 10 lb bags</strong>. The price field is per bag, so enter the price of the size you selected.</p></details>
+    <details><summary>How much does it cost to tile a 12 × 10 ft floor in 2026?</summary><p>About <strong>$1,663 with a professional</strong>: $468 tile, $44 thinset (2 × 50 lb bags at a 1/4 in notch), $36 grout (2 × 25 lb bags), $35 supplies and $1,080 labour at $9 per sq ft — $13.86 per sq ft all-in. <strong>DIY, the same floor is about $583</strong>, materials only. Pro setting labour nationally runs roughly $6–$15 per sq ft depending on pattern and region. Rates here are 2026 national benchmarks — local quotes vary.</p></details>
+    <details><summary>Does the grout joint width change how many tiles I need?</summary><p>Yes, slightly — the joint is part of the area each tile covers. A 12 × 24 tile covers 2.03 sq ft at a 1/8 in joint but 2.06 sq ft at 1/4 in, so the 120 sq ft floor needs 59.1 tiles exactly against 58.2. The bigger effect is grout: doubling the joint width roughly halves the area a 25 lb bag covers.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block" style="max-width:100%">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator<span>Boxes, waste and installed cost for wood, laminate and vinyl floors</span></a>
+      <a href="https://buildpricecalc.us/paint-calculator/">Paint Calculator<span>Gallons, primer and room painting cost for the walls above the tile</span></a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator<span>Cubic yards and bags for slabs, patios and pads</span></a>
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
+    <div><b>Concrete, Floors &amp; Finishes</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator</a><a href="https://buildpricecalc.us/paint-calculator/">Paint Calculator</a><a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — tile prices, bag coverage and labour rates vary by product and region. Coverage figures and assumptions were last reviewed 26 November 2026 — see Sources &amp; Assumptions above. Always confirm tiles per box and the batch number on the carton before ordering.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var TILES={
+    subway:{name:'Subway — 3 × 6 in',l:6,w:3,perBox:80,grout:40,hint:'The classic splashback and shower tile. Hundreds of pieces per room — allow time, and note how much joint there is to grout.'},
+    six:{name:'Ceramic Square — 6 × 6 in',l:6,w:6,perBox:40,grout:55,hint:'Small-format square, common in period bathrooms. Lots of joints per sq ft, so grout use is high for the area covered.'},
+    twelve:{name:'Porcelain — 12 × 12 in',l:12,w:12,perBox:10,grout:95,hint:'The long-standing standard floor tile. Easy to set, forgiving of slightly uneven floors, and cheap per sq ft.'},
+    plank:{name:'Large Format — 12 × 24 in',l:24,w:12,perBox:8,grout:110,hint:'The workhorse floor tile. Half the joints of a 12 × 12, so rooms go down faster — but the floor must be flat, or long edges lip.'},
+    eighteen:{name:'Large Format — 18 × 18 in',l:18,w:18,perBox:6,grout:130,hint:'Big square format for larger rooms. Fewer joints, faster coverage — and heavier boxes. Check the carton weight before ordering for an upstairs room.'},
+    giant:{name:'Extra Large — 24 × 24 in',l:24,w:24,perBox:4,grout:160,hint:'The fewest joints of any common tile. Demands a genuinely flat substrate and a deeper thinset bed — lippage shows immediately at this size.'},
+    mosaic:{name:'Mosaic Sheet — 12 × 12 in',l:12,w:12,perBox:10,grout:35,hint:'Small pieces on a mesh sheet — the sheet counts as one "tile" here. The pieces mean a wall of joints, so grout use is the highest of any option.'}
+  };
+  var PATTERNS={
+    grid:{name:'Grid',waste:10,cap:'straight rows and columns. Edge offcuts often fit the opposite edge — the most forgiving layout there is.'},
+    brick:{name:'Brick Offset',waste:10,cap:'rows shifted half a tile. Edge tiles are cut — that is what the waste allowance pays for.'},
+    diagonal:{name:'Diagonal',waste:15,cap:'the grid turned 45°. Every edge tile is a triangle cut, which is why the allowance rises to 15%.'},
+    herringbone:{name:'Herringbone',waste:20,cap:'tiles zig-zagging at 45°. Nearly every perimeter tile is cut, some twice — the allowance rises to 20%.'}
+  };
+  var JOINT_HINT={
+    '0.0625':'1/16 in is a tight, modern joint for rectified tile and mosaics — too narrow for sanded grout, so unsanded grout is used.',
+    '0.125':'1/8 in is the standard floor joint for rectified and large-format tile — wide enough for sanded grout, tight enough to look sharp.',
+    '0.1875':'3/16 in suits handmade-look and rustic tiles whose edges vary — the wider joint absorbs the size variation.',
+    '0.25':'1/4 in is the traditional joint for standard ceramic and stone. Forgiving to lay, but it roughly doubles grout use against 1/8 in.'
+  };
+  var typeKey='plank', pattern='brick', joint=0.125, pro=true, surface='floor';
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+
+  function jointMult(j){
+    if(j<=0.07)return 1.6; if(j<=0.14)return 1; if(j<=0.21)return 0.72; return 0.55;
+  }
+  /* Trowel notch -> thinset coverage per 50 lb bag (QUIKRETE coverage data, reviewed 26 Nov 2026) */
+  var NOTCHES={
+    v316:{label:'3/16 in V-notch',cov:95,hint:'For small tile, mosaic sheets and thin material. QUIKRETE rates a 50 lb bag at about 95 sq ft with this V-notch — that coverage drives the bag count.'},
+    sq14:{label:'1/4 in square notch',cov:80,hint:'The standard notch for tiles up to about 12 in. QUIKRETE rates a 50 lb bag of thinset at 80 sq ft with this notch — that coverage drives the bag count. Bigger tile needs a bigger notch and a deeper bed, so a bag covers less.'},
+    sq38:{label:'1/4 × 3/8 in notch',cov:65,hint:'A deeper bed for medium and larger tiles. QUIKRETE rates a 50 lb bag at about 65 sq ft with this notch — that coverage drives the bag count.'},
+    sq12:{label:'1/2 in square notch',cov:45,hint:'The deep bed large-format tile (15 in and up) needs for full coverage and to fight lippage. QUIKRETE rates a 50 lb bag at about 45 sq ft with this notch — that coverage drives the bag count.'}
+  };
+  function notchKey(){var s=$('notchSel');return (s&&NOTCHES[s.value])?s.value:'sq14';}
+  function thinCov(){return NOTCHES[notchKey()].cov;}
+  function groutBaseFor(key,tl,tw){
+    if(TILES[key])return TILES[key].grout;
+    return Math.round(15.8/(1/Math.max(1,tl)+1/Math.max(1,tw)));
+  }
+  /* Grout coverage per bag: base is per 25 lb bag; scales with bag weight; manual override wins */
+  function groutCovFor(groutBase,j){
+    var raw=($('groutCov')?$('groutCov').value:'');
+    var ov=parseFloat(raw);
+    if(!isNaN(ov)&&ov>0)return ov;
+    var bag=parseFloat($('groutBagSel')?$('groutBagSel').value:'25');
+    if(isNaN(bag)||bag<=0)bag=25;
+    return groutBase*jointMult(j)*(bag/25);
+  }
+  function groutBagLb(){
+    var bag=parseFloat($('groutBagSel')?$('groutBagSel').value:'25');
+    return (isNaN(bag)||bag<=0)?25:bag;
+  }
+  function jobFor(area,tl,tw,j,waste,perBox,priceSqft,thinPrice,groutPrice,groutBase,sup,labRate){
+    var eff=(tl+j)*(tw+j)/144;
+    var exact=area/eff;
+    var buy=Math.max(1,Math.ceil(exact*(1+waste/100)-1e-9));
+    var boxes=Math.max(1,Math.ceil(buy/Math.max(1,perBox)));
+    var purchSqft=boxes*perBox*(tl*tw/144);
+    var tileCost=purchSqft*priceSqft;
+    var thinBags=area>0?Math.max(1,Math.ceil(area/thinCov())):0;
+    var groutBags=area>0?Math.max(1,Math.ceil(area/groutCovFor(groutBase,j))):0;
+    var mat=tileCost+thinBags*thinPrice+groutBags*groutPrice+sup;
+    var total=mat+area*labRate;
+    return {eff:eff,exact:exact,buy:buy,boxes:boxes,purchTiles:boxes*perBox,purchSqft:purchSqft,
+      tileCost:tileCost,thinBags:thinBags,groutBags:groutBags,mat:mat,total:total};
+  }
+
+  /* ---------- multi-room ---------- */
+  var roomSeq=0, exclSeq=0;
+  var fmtN=function(n){return (Math.round(n*10)/10).toLocaleString('en-US');};
+  function roomCard(name,L,W,qty){
+    roomSeq++;
+    var d=document.createElement('div'); d.className='roomcard room-item';
+    d.innerHTML='<div class="rc-top"><span class="rc-name"><input type="text" class="rc-namein" value="" aria-label="Room name" /></span><button type="button" class="rc-del">Remove</button></div>'+
+      '<div class="row3"><div class="field"><label>Length (ft)</label><div class="unit-in"><input type="number" class="rc-len" min="0.5" max="500" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div>'+
+      '<div class="field"><label>Width (ft)</label><div class="unit-in"><input type="number" class="rc-wid" min="0.5" max="500" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div>'+
+      '<div class="field"><label>Identical rooms ×</label><div class="unit-in"><input type="number" class="rc-qty" min="1" max="50" step="1" inputmode="numeric" /><span class="unit">×</span></div></div></div>';
+    d.querySelector('.rc-namein').value=name;
+    d.querySelector('.rc-len').value=L;
+    d.querySelector('.rc-wid').value=W;
+    d.querySelector('.rc-qty').value=qty;
+    d.querySelector('.rc-del').addEventListener('click',function(){
+      if(document.querySelectorAll('.room-item').length>1){d.parentNode.removeChild(d);calc();}
+    });
+    d.querySelectorAll('input').forEach(function(inp){inp.addEventListener('input',calc);});
+    return d;
+  }
+  function exclCard(name,L,W){
+    exclSeq++;
+    var d=document.createElement('div'); d.className='roomcard excl-item';
+    d.innerHTML='<div class="rc-top"><span class="rc-name"><input type="text" class="rc-namein" value="" aria-label="Excluded area name" /></span><button type="button" class="rc-del">Remove</button></div>'+
+      '<div class="row2"><div class="field"><label>Length (ft)</label><div class="unit-in"><input type="number" class="rc-len" min="0" max="500" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div>'+
+      '<div class="field"><label>Width (ft)</label><div class="unit-in"><input type="number" class="rc-wid" min="0" max="500" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div></div>';
+    d.querySelector('.rc-namein').value=name;
+    d.querySelector('.rc-len').value=L;
+    d.querySelector('.rc-wid').value=W;
+    d.querySelector('.rc-del').addEventListener('click',function(){d.parentNode.removeChild(d);calc();});
+    d.querySelectorAll('input').forEach(function(inp){inp.addEventListener('input',calc);});
+    return d;
+  }
+  function readRooms(){
+    var out=[];
+    document.querySelectorAll('.room-item').forEach(function(d,i){
+      var name=(d.querySelector('.rc-namein').value||'').trim()||('Room '+(i+1));
+      var L=parseFloat(d.querySelector('.rc-len').value); if(isNaN(L)||L<0)L=0;
+      var W=parseFloat(d.querySelector('.rc-wid').value); if(isNaN(W)||W<0)W=0;
+      var q=parseInt(d.querySelector('.rc-qty').value,10); if(isNaN(q)||q<1)q=1;
+      out.push({name:name,L:L,W:W,qty:q,each:L*W,total:L*W*q});
+    });
+    return out;
+  }
+  function readExcls(){
+    var out=[];
+    document.querySelectorAll('.excl-item').forEach(function(d,i){
+      var name=(d.querySelector('.rc-namein').value||'').trim()||('Excluded '+(i+1));
+      var L=parseFloat(d.querySelector('.rc-len').value); if(isNaN(L)||L<0)L=0;
+      var W=parseFloat(d.querySelector('.rc-wid').value); if(isNaN(W)||W<0)W=0;
+      out.push({name:name,L:L,W:W,area:L*W});
+    });
+    return out;
+  }
+  var lastRooms=[], lastExcls=[];
+
+  var SHADES=['#f4f1e8','#eae8dc','#f7f4ec','#e3e6da'];
+  function drawFloor(){
+    var fr=lastRooms.length?lastRooms[0]:{L:12,W:10};
+    var L=Math.max(1,fr.L||12), W=Math.max(1,fr.W||10);
+    var tl=Math.max(1,num('tileLen',24)), tw=Math.max(1,num('tileWid',12));
+    var svg=$('floorSvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,parent){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);(parent||svg).appendChild(e);return e;}
+    var maxW=372, maxH=252;
+    var sc=Math.min(maxW/(L*12), maxH/(W*12));
+    var fw=L*12*sc, fh=W*12*sc;
+    var fx=(460-fw)/2, fy=26;
+    var defs=el('defs',{});
+    var clip=el('clipPath',{id:'floorClip'},defs);
+    el('rect',{x:fx,y:fy,width:fw,height:fh},clip);
+    var g=el('g',{'clip-path':'url(#floorClip)'});
+    el('rect',{x:fx,y:fy,width:fw,height:fh,fill:'#33565f'},g);
+    var tlPx=tl*sc, twPx=tw*sc, gw=Math.max(1.2,joint*sc);
+    var cx=fx+fw/2, cy=fy+fh/2, idx=0;
+    function tile(x,y,w,h,parent,rot){
+      var at={x:x,y:y,width:w,height:h,fill:SHADES[(idx++)%4],stroke:'#33565f','stroke-width':gw};
+      if(rot!=null){at.transform='rotate('+rot+' '+(x+w/2)+' '+(y+h/2)+')';}
+      el('rect',at,parent);
+    }
+    if(pattern==='grid'||pattern==='brick'){
+      var rows=Math.ceil(fh/twPx)+1;
+      for(var r=0;r<rows;r++){
+        var off=(pattern==='brick'&&r%2===1)?-tlPx/2:0;
+        var cols=Math.ceil(fw/tlPx)+2;
+        for(var c=0;c<cols;c++){
+          tile(fx+off+c*tlPx, fy+r*twPx, tlPx, twPx, g);
+        }
+      }
+    } else if(pattern==='diagonal'){
+      var dg=el('g',{transform:'rotate(45 '+cx+' '+cy+')'},g);
+      var D=Math.sqrt(fw*fw+fh*fh)/2+tlPx;
+      var r2=Math.ceil((2*D)/twPx), c2=Math.ceil((2*D)/tlPx);
+      for(var r3=0;r3<r2;r3++)for(var c3=0;c3<c2;c3++){
+        tile(cx-D+c3*tlPx, cy-D+r3*twPx, tlPx, twPx, dg);
+      }
+    } else { /* herringbone: lattice of vertical + horizontal tiles, whole group at 45° */
+      var hg=el('g',{transform:'rotate(45 '+cx+' '+cy+')'},g);
+      var Wp=twPx, Lp=tlPx;
+      var v1x=Wp, v1y=-Wp, v2x=Lp+Wp, v2y=Wp;
+      var D2=Math.sqrt(fw*fw+fh*fh)/2+Lp;
+      var R=Math.ceil(D2/Math.max(18,(Lp+Wp)*0.62))+2;
+      for(var m=-R;m<=R;m++)for(var n=-R;n<=R;n++){
+        var px=cx+m*v1x+n*v2x, py=cy+m*v1y+n*v2y;
+        tile(px,py,Wp,Lp,hg);
+        tile(px+Wp,py+(Lp-Wp),Lp,Wp,hg);
+      }
+    }
+    el('rect',{x:fx,y:fy,width:fw,height:fh,fill:'none',stroke:'#0a2129','stroke-width':3});
+    var dim=el('text',{x:cx,y:fy+fh+26,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':11.5,'font-weight':700,fill:'#173039'});
+    dim.textContent=L+' FT × '+W+' FT — '+(L*W).toLocaleString()+' SQ FT';
+    var P=PATTERNS[pattern], T=TILES[typeKey];
+    var sizeName=typeKey==='custom'?('Custom — '+tl+' × '+tw+' in'):(TILES[typeKey].name);
+    $('fc-pat').textContent=P.name.toUpperCase();
+    var multiNote=(lastRooms.length>1||(lastRooms[0]&&lastRooms[0].qty>1))?' Showing the first room — the order below covers every room added.':'';
+    $('floorCap').textContent=L+' × '+W+' ft '+(surface==='floor'?'floor':'wall')+' in '+tw+' × '+tl+' in tiles, '+P.name.toLowerCase()+' — '+P.cap+multiNote;
+  }
+
+  function calc(){
+    var T=TILES[typeKey];
+    lastRooms=readRooms(); lastExcls=readExcls();
+    var gross=0; lastRooms.forEach(function(rm){gross+=rm.total;});
+    var exclTotal=0; lastExcls.forEach(function(ex){exclTotal+=ex.area;});
+    var area=Math.max(0,gross-exclTotal);
+    var tl=Math.max(1,num('tileLen',24)), tw=Math.max(1,num('tileWid',12));
+    var perBox=Math.max(1,Math.round(num('perBox',8)));
+    var waste=Math.min(60,Math.max(0,num('waste',10)));
+    var priceSqft=Math.max(0,num('priceSqft',3.25));
+    var thinPrice=Math.max(0,num('thinPrice',22)), groutPrice=Math.max(0,num('groutPrice',18));
+    var sup=Math.max(0,num('supplies',35)), labRate=Math.max(0,num('labRate',9));
+    var gBase=groutBaseFor(typeKey,tl,tw);
+    var r=jobFor(area,tl,tw,joint,waste,perBox,priceSqft,thinPrice,groutPrice,gBase,sup,pro?labRate:0);
+    var lab=area*(pro?labRate:0);
+    var total=r.mat+lab;
+    var diyTotal=r.mat;
+    var low=total*0.92, high=total*1.18;
+    var P=PATTERNS[pattern];
+    var sizeName=typeKey==='custom'?('Custom tile — '+tl+' × '+tw+' in'):(T.name);
+    var boxSqft=perBox*(tl*tw/144);
+
+    $('cb-pat').textContent=P.name.toUpperCase()+' · '+waste+'% WASTE';
+    $('cb-type').textContent=sizeName;
+    $('cb-sub').textContent=(surface==='floor'?'Floor':'Wall')+' · '+(joint===0.0625?'1/16':joint===0.125?'1/8':joint===0.1875?'3/16':'1/4')+' in joints · '+perBox+' tiles per box ('+(Math.round(boxSqft*10)/10)+' sq ft)';
+    $('r-tiles').textContent=r.buy.toLocaleString();
+    var roomSummary=lastRooms.map(function(rm){return rm.name+' '+fmtN(rm.L)+' × '+fmtN(rm.W)+(rm.qty>1?' ×'+rm.qty:'');}).join(' + ');
+    $('r-sub').textContent=roomSummary+' ft '+(surface==='floor'?'floor':'wall')+' · '+fmtN(area)+' sq ft net · '+P.name.toLowerCase()+' layout.';
+    $('r-gross').textContent=fmtN(gross)+' sq ft';
+    $('r-excl').textContent=exclTotal>0?('−'+fmtN(exclTotal)+' sq ft'):'0 sq ft';
+    $('r-area').textContent=fmtN(area)+' sq ft';
+    $('r-eff').textContent=r.eff.toFixed(2)+' sq ft';
+    $('r-exact').textContent=r.exact.toFixed(1)+' tiles';
+    $('r-boxes').textContent=r.boxes+' box'+(r.boxes===1?'':'es')+' · '+r.purchTiles.toLocaleString()+' tiles · '+Math.round(r.purchSqft).toLocaleString()+' sq ft';
+    var NK=NOTCHES[notchKey()];
+    $('r-thinlab').textContent='Thinset mortar, 50 lb bags — '+NK.label+', '+NK.cov+' sq ft/bag';
+    $('r-thin').textContent=r.thinBags+' bag'+(r.thinBags===1?'':'s');
+    var gCov=groutCovFor(gBase,joint), gOv=parseFloat($('groutCov').value);
+    $('r-groutlab').textContent='Grout, '+(joint<0.125?'unsanded':'sanded')+' ('+groutBagLb()+' lb bags, '+Math.round(gCov)+' sq ft/bag'+((!isNaN(gOv)&&gOv>0)?' — your override':'')+')';
+    $('r-grout').textContent=r.groutBags+' bag'+(r.groutBags===1?'':'s');
+    /* per-room breakdown */
+    var bh='';
+    lastRooms.forEach(function(rm){
+      bh+='<div class="t-row"><span>'+rm.name.replace(/</g,'&lt;')+' — '+fmtN(rm.L)+' × '+fmtN(rm.W)+' ft'+(rm.qty>1?(' × '+rm.qty+' rooms'):'')+'</span><b>'+fmtN(rm.total)+' sq ft</b></div>';
+    });
+    lastExcls.forEach(function(ex){
+      bh+='<div class="t-row"><span>Less: '+ex.name.replace(/</g,'&lt;')+' — '+fmtN(ex.L)+' × '+fmtN(ex.W)+' ft</span><b>−'+fmtN(ex.area)+' sq ft</b></div>';
+    });
+    bh+='<div class="t-row"><span>Net area to tile</span><b>'+fmtN(area)+' sq ft</b></div>';
+    $('roomBreak').innerHTML=bh;
+    $('r-tcost').textContent=fmt$(r.tileCost);
+    $('r-mcost').textContent=fmt$(r.thinBags*thinPrice+r.groutBags*groutPrice+sup);
+    $('r-lab').textContent=pro?fmt$(lab):'$0 — DIY';
+    $('r-totlab').textContent=pro?'Total — pro tiler':'Total — DIY (materials only)';
+    $('r-total').textContent=fmt$(total);
+    $('r-per').textContent=(area>0?('$'+(total/area).toFixed(2)+' per sq ft tiled · '):'')+'typical range '+fmt$(low)+'–'+fmt$(high)+(pro?(' · DIY would be '+fmt$(diyTotal)):(' · pro would be '+fmt$(diyTotal+area*labRate)));
+    $('hs-area').textContent=fmtN(area)+' sq ft';
+    $('hs-tiles').textContent=r.buy.toLocaleString()+' tiles · '+r.boxes+' box'+(r.boxes===1?'':'es');
+    $('hs-cost').textContent=fmt$(pro?total:(diyTotal+area*labRate));
+
+    /* tiles-by-size table (current area / joint / waste) */
+    document.querySelectorAll('.size-table tr[data-tile]').forEach(function(tr){
+      var p=TILES[tr.getAttribute('data-tile')];
+      var rr=jobFor(area,p.l,p.w,joint,waste,p.perBox,priceSqft,thinPrice,groutPrice,p.grout,sup,0);
+      tr.querySelector('.js-eff').textContent=rr.eff.toFixed(2);
+      tr.querySelector('.js-buy').textContent=rr.buy.toLocaleString();
+      tr.querySelector('.js-box').textContent=rr.boxes.toLocaleString();
+      tr.querySelector('.js-grout').textContent=rr.groutBags.toLocaleString();
+      tr.classList.toggle('hl',tr.getAttribute('data-tile')===typeKey);
+    });
+    /* cost-by-room table (current settings, pro) */
+    document.querySelectorAll('.room-table tr[data-l]').forEach(function(tr){
+      var a=parseFloat(tr.getAttribute('data-l'))*parseFloat(tr.getAttribute('data-w'));
+      var rr=jobFor(a,tl,tw,joint,waste,perBox,priceSqft,thinPrice,groutPrice,gBase,sup,labRate);
+      tr.querySelector('.js-area').textContent=Math.round(a).toLocaleString()+' sq ft';
+      tr.querySelector('.js-buy').textContent=rr.buy.toLocaleString();
+      tr.querySelector('.js-box').textContent=rr.boxes.toLocaleString();
+      tr.querySelector('.js-tot').textContent=fmt$(rr.total);
+    });
+
+    drawFloor();
+  }
+
+  /* events */
+  /* seed the default single room (12 × 10 ft) */
+  $('roomsList').appendChild(roomCard('Kitchen',12,10,1));
+  $('addRoomBtn').addEventListener('click',function(){
+    var n=document.querySelectorAll('.room-item').length+1;
+    $('roomsList').appendChild(roomCard('Room '+n,10,8,1));
+    calc();
+  });
+  $('addExclBtn').addEventListener('click',function(){
+    $('exclList').appendChild(exclCard('Island',0,0));
+    calc();
+  });
+  ['tileLen','tileWid','perBox','waste','priceSqft','thinPrice','groutPrice','supplies','labRate','groutCov'].forEach(function(id){
+    $(id).addEventListener('input',function(){
+      if((id==='tileLen'||id==='tileWid')&&typeKey!=='custom'){
+        typeKey='custom'; $('tileType').value='custom';
+      }
+      calc();
+    });
+  });
+  $('notchSel').addEventListener('change',function(){
+    $('notchHint').textContent=NOTCHES[notchKey()].hint;
+    calc();
+  });
+  $('groutBagSel').addEventListener('change',function(){
+    $('groutPriceLab').textContent='Grout, '+groutBagLb()+' lb bag';
+    calc();
+  });
+  $('tileType').addEventListener('change',function(){
+    var k=$('tileType').value;
+    if(k!=='custom'&&TILES[k]){
+      typeKey=k;
+      $('tileLen').value=TILES[k].l; $('tileWid').value=TILES[k].w; $('perBox').value=TILES[k].perBox;
+      $('typeHint').textContent=TILES[k].hint;
+    } else {
+      typeKey='custom';
+      $('typeHint').textContent='Your own tile size — the count, box coverage and grout estimate are worked out from the dimensions you type.';
+    }
+    calc();
+  });
+  document.querySelectorAll('[data-joint]').forEach(function(b){
+    b.addEventListener('click',function(){
+      joint=parseFloat(b.getAttribute('data-joint'));
+      document.querySelectorAll('[data-joint]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      $('jointHint').textContent=JOINT_HINT[b.getAttribute('data-joint')];
+      calc();
+    });
+  });
+  document.querySelectorAll('[data-pattern]').forEach(function(b){
+    b.addEventListener('click',function(){
+      pattern=b.getAttribute('data-pattern');
+      document.querySelectorAll('[data-pattern]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      $('waste').value=PATTERNS[pattern].waste;
+      calc();
+    });
+  });
+  function seg(btnOn,btnOff,fn){
+    $(btnOn).addEventListener('click',function(){fn(true);});
+    $(btnOff).addEventListener('click',function(){fn(false);});
+  }
+  seg('segPro','segDiy',function(v){
+    pro=v;
+    $('segPro').setAttribute('aria-pressed',v?'true':'false');
+    $('segDiy').setAttribute('aria-pressed',v?'false':'true');
+    calc();
+  });
+  seg('surfFloor','surfWall',function(isFloor){
+    surface=isFloor?'floor':'wall';
+    $('surfFloor').setAttribute('aria-pressed',isFloor?'true':'false');
+    $('surfWall').setAttribute('aria-pressed',isFloor?'false':'true');
+    $('labRate').value=isFloor?'9':'11';
+    $('surfHint').textContent=isFloor
+      ? 'Floors take foot traffic, so the setting bed is thicker and labour runs a little lower per sq ft than fiddly wall work.'
+      : 'Wall tiling is slower per sq ft — gravity, cuts around fittings and smaller working areas — so the labour default rises to $11 per sq ft.';
+    calc();
+  });
+  $('calcForm').addEventListener('submit',function(e){e.preventDefault();});
+
+  $('copyBtn').addEventListener('click',function(){
+    var btn=$('copyBtn');
+    var roomLines=lastRooms.map(function(rm){return '  '+rm.name+': '+fmtN(rm.L)+' × '+fmtN(rm.W)+' ft'+(rm.qty>1?(' × '+rm.qty+' identical rooms'):'')+' = '+fmtN(rm.total)+' sq ft';}).join('\n');
+    var exclLines=lastExcls.length?('\n'+lastExcls.map(function(ex){return '  Less '+ex.name+': '+fmtN(ex.L)+' × '+fmtN(ex.W)+' ft = −'+fmtN(ex.area)+' sq ft';}).join('\n')):'';
+    var txt='Tile Estimate (BuildPriceCalc)\n'+
+      'Rooms:\n'+roomLines+exclLines+'\n'+
+      'Gross: '+$('r-gross').textContent+' · Excluded: '+$('r-excl').textContent+' · Net: '+$('r-area').textContent+'\n'+
+      $('r-sub').textContent+'\n'+
+      'Tile: '+$('cb-type').textContent+' · '+$('cb-sub').textContent+'\n'+
+      'Tiles to buy: '+$('r-tiles').textContent+' ('+$('r-exact').textContent+' exact, incl. waste)\n'+
+      'Boxes: '+$('r-boxes').textContent+'\n'+
+      'Thinset: '+$('r-thin').textContent+' ('+$('r-thinlab').textContent+') · Grout: '+$('r-grout').textContent+' ('+$('r-groutlab').textContent+')\n'+
+      'Tile cost: '+$('r-tcost').textContent+' · Setting materials & supplies: '+$('r-mcost').textContent+' · Labour: '+$('r-lab').textContent+'\n'+
+      $('r-totlab').textContent+': '+$('r-total').textContent+' ('+$('r-per').textContent+')';
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this tile estimate';btn.classList.remove('done')},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done);}
+    else{
+      var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');}catch(e){}
+      document.body.removeChild(ta);done();
+    }
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Roofing calculator — get your roof squares, a full material list and a pro vs DIY replacement cost range with waste, tear-off and state pricing in 2026." />
+<link rel="canonical" href="https://buildpricecalc.us/roofing-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BuildPriceCalc" />
+<meta property="og:title" content="Roofing Calculator | Squares, Materials &amp; Replacement Cost (2026)" />
+<meta property="og:description" content="Roofing calculator — get your roof squares, a full material list and a pro vs DIY replacement cost range with waste, tear-off and state pricing in 2026." />
+<meta property="og:url" content="https://buildpricecalc.us/roofing-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Roofing Calculator | Squares, Materials &amp; Replacement Cost (2026)" />
+<meta name="twitter:description" content="Roofing calculator — get your roof squares, a full material list and a pro vs DIY replacement cost range with waste, tear-off and state pricing in 2026." />
+<link rel="icon" href="data:," />
+<title>Roofing Calculator | Squares, Materials &amp; Replacement Cost (2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800;900&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F4F1EA; --bg2:#ECE7DB;
+  --surface:#FFFFFF; --surface2:#F8F5EF; --surface3:#EFEAE0;
+  --ink:#1C2733; --ink2:#54616E; --ink3:#8B9299;
+  --line:#DDD6C6; --line2:#C4BBA3;
+  --navy:#102E4A; --navy2:#0B2237; --navy3:#1B4066; --navy-line:rgba(255,255,255,.14); --navy-mut:#9FB4C7;
+  --copper:#B45A28; --copper2:#96501F; --copper-bright:#E08A4C; --copper-soft:#F7E8DC; --copper-ring:rgba(180,90,40,.18);
+  --steel:#2E6DA4; --steel-soft:#E4EEF6;
+  --good:#1E7A46; --good-soft:#E1F1E6;
+  --radius:14px; --radius-sm:9px;
+  --shadow-sm:0 1px 2px rgba(28,39,51,.05),0 4px 14px rgba(28,39,51,.05);
+  --shadow:0 2px 4px rgba(28,39,51,.05),0 16px 38px -12px rgba(28,39,51,.16);
+  --shadow-lg:0 26px 60px -18px rgba(11,34,55,.4),0 4px 16px rgba(28,39,51,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#10151B; --bg2:#141A21;
+    --surface:#1B232D; --surface2:#222C37; --surface3:#2A3541;
+    --ink:#F0EDE6; --ink2:#B2BCC5; --ink3:#7E8894;
+    --line:#2C3641; --line2:#3E4A57;
+    --navy:#081A2C; --navy2:#061423; --navy3:#12314F; --navy-mut:#8FA6BB;
+    --copper:#E08A4C; --copper2:#EDA26A; --copper-bright:#E08A4C; --copper-soft:#33200F; --copper-ring:rgba(224,138,76,.26);
+    --steel:#6FA8DC; --steel-soft:#16283D;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Bitter",Georgia,serif;line-height:1.04;margin:0;font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(2.7rem,6.8vw,4.6rem)}
+h2{font-size:clamp(1.8rem,3.8vw,2.6rem)}
+h3{font-size:1.06rem;font-weight:700;margin:0;line-height:1.25}
+p{margin:0 0 1rem}
+a{color:var(--steel);text-underline-offset:3px;font-weight:600}
+@media (prefers-color-scheme: dark){a{color:var(--steel)}}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--copper);color:#fff}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+
+/* ---------- Header (brand — shared across BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;font-family:"Public Sans",sans-serif}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand b span{color:var(--copper)}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.sitebar nav a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- Hero — navy, copper flashing line, roof plan ---------- */
+.hero{background:var(--navy);color:#F2EFE9;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(45deg,transparent 0 46px,rgba(255,255,255,.025) 46px 47px),
+  repeating-linear-gradient(-45deg,transparent 0 46px,rgba(255,255,255,.025) 46px 47px);pointer-events:none}
+.hero .wrap{padding-top:54px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.tagrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--navy-line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 14px 7px 9px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D5DEE7;margin-bottom:22px}
+.tagrow .sq{width:20px;height:20px;border-radius:50%;background:rgba(76,192,126,.16);display:grid;place-items:center}
+.tagrow .sq i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
+.hero h1 em{font-style:normal;color:var(--copper-bright)}
+.lede{font-size:1.13rem;line-height:1.65;color:#C3D0DD;max-width:34rem;margin-top:18px}
+.lede strong{color:#fff;font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:48px}
+.btn-copper{display:inline-flex;align-items:center;gap:9px;background:var(--copper-bright);color:#231303;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;transition:transform .15s,background .15s}
+.btn-copper:hover{background:#EDA26A;color:#231303;transform:translateY(-1px)}
+.btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F2EFE9;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:#fff;color:#fff}
+.plan-card{border:1px solid var(--navy-line);border-radius:14px;background:rgba(255,255,255,.03);padding:20px 20px 12px;margin-bottom:48px}
+.plan-card .pc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.plan-card .pc-head .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--navy-mut)}
+.plan-card .pc-head .v{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.92rem;color:#fff}
+.plan-card svg{width:100%;height:auto;display:block}
+.flashline{height:4px;background:linear-gradient(90deg,var(--copper) 0%,var(--copper-bright) 55%,#8A4A22 100%)}
+
+/* ---------- Tool layout ---------- */
+.tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.form{padding:26px 26px 20px;position:sticky;top:88px}
+.form h2{font-size:1.55rem}
+.form .sub{color:var(--ink2);font-size:.92rem;margin:6px 0 4px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
+fieldset:first-of-type{border-top:0}
+legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--copper2);padding:0;margin-bottom:12px;float:left;width:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
+.field{margin-bottom:11px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.78rem}
+input[type=number],select{width:100%;min-height:48px;padding:10px 13px;font:inherit;font-size:.99rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);appearance:none}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--copper);background:var(--surface);box-shadow:0 0 0 4px var(--copper-ring)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface3);border-radius:11px;padding:5px;clear:both}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;font-size:.9rem;color:var(--ink2);border-radius:8px;padding:10px 6px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;clear:both}
+.chips button{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink2);font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;border-radius:999px;padding:8px 12px;cursor:pointer;min-height:40px}
+.chips button:hover{border-color:var(--line2);color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--copper);border-color:var(--copper);color:#fff}
+.checks{display:grid;gap:8px;clear:both}
+.check{display:flex;gap:11px;align-items:flex-start;background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;cursor:pointer;min-height:48px}
+.check input{width:20px;height:20px;accent-color:var(--copper);flex:none;margin-top:2px}
+.check b{font-size:.92rem;display:block;line-height:1.3}
+.check span{font-size:.8rem;color:var(--ink2);display:block;line-height:1.35}
+.note{font-size:.85rem;color:var(--ink2);background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;margin-top:6px}
+.note strong{color:var(--ink)}
+
+/* ---------- Results ---------- */
+.stage{display:flex;flex-direction:column;gap:22px;min-width:0}
+.results{background:var(--navy);color:#F2EFE9;border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:28px 28px 24px;position:relative;overflow:hidden}
+.results::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 46px,rgba(255,255,255,.02) 46px 47px);pointer-events:none}
+.results>*{position:relative}
+.res-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.res-label{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--navy-mut)}
+.big-cost{font-family:"Bitter",serif;font-size:clamp(2.5rem,5.6vw,3.9rem);font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.big-cost em{font-style:normal;color:var(--copper-bright)}
+.big-sub{color:#C3D0DD;font-size:.98rem;margin-top:6px;max-width:30rem}
+.sq-chip{display:inline-flex;flex-direction:column;align-items:flex-end;gap:2px;border:1px solid var(--navy-line);background:rgba(255,255,255,.05);border-radius:12px;padding:11px 16px;white-space:nowrap}
+.sq-chip .n{font-family:"IBM Plex Mono",monospace;font-size:1.35rem;font-weight:700;color:#fff;line-height:1.1}
+.sq-chip .t{font-size:.74rem;color:var(--navy-mut);font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--navy-line);border:1px solid var(--navy-line);border-radius:12px;overflow:hidden;margin-top:22px}
+.res-cell{background:var(--navy3);padding:15px 17px}
+@media (prefers-color-scheme: dark){.res-cell{background:#0E2A44}}
+.res-cell .k{font-family:"IBM Plex Mono",monospace;font-size:.64rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--navy-mut);display:block;margin-bottom:4px}
+.res-cell .v{font-family:"IBM Plex Mono",monospace;font-size:1.24rem;font-weight:700;line-height:1.15}
+.res-cell .v small{font-size:.78rem;color:#C3D0DD;font-weight:500}
+.res-cell .d{font-size:.8rem;color:#A9BAC9;margin-top:3px;line-height:1.4}
+.split{margin-top:20px}
+.split .bar{display:flex;height:16px;border-radius:6px;overflow:hidden;gap:2px}
+.split .bar i{display:block;height:100%}
+.split-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;font-size:.86rem;color:#C3D0DD}
+.split-legend b{color:#fff;font-family:"IBM Plex Mono",monospace}
+.split-legend .dot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:7px}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn-copy{display:inline-flex;align-items:center;gap:9px;background:var(--copper-bright);color:#231303;border:0;font:inherit;font-weight:800;font-size:.93rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:48px}
+.btn-copy:hover{background:#EDA26A}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F2EFE9;border:1px solid rgba(255,255,255,.3);font:inherit;font-weight:700;font-size:.93rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:48px;text-decoration:none}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* Shopping list — order sheet */
+.shop{padding:0;overflow:hidden}
+.shop-head{background:var(--surface3);border-bottom:1px dashed var(--line2);padding:18px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.shop-head h3{font-family:"Bitter",serif;font-size:1.25rem}
+.shop-head span{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--copper2)}
+.shop table{box-shadow:none;border:0;border-radius:0}
+.shop td,.shop th{border-bottom:1px dashed var(--line)}
+.shop tbody tr:last-child td{border-bottom:0}
+.shop-note{padding:14px 24px 18px;font-size:.86rem;color:var(--ink2);border-top:1px solid var(--line)}
+.shop-note strong{color:var(--ink)}
+
+/* ---------- Sections ---------- */
+section.block{padding:52px 0 6px}
+.sec-head{max-width:44rem;margin-bottom:26px}
+.sec-head .kick{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--copper2);display:block;margin-bottom:10px}
+.sec-head p{color:var(--ink2);font-size:1.05rem;margin-top:12px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);font-size:.97rem}
+th,td{padding:12px 16px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--navy);color:#F2EFE9;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-bottom:0}
+tbody tr:last-child td{border-bottom:0}
+tbody td{font-family:"IBM Plex Mono",monospace;font-weight:600}
+tbody td:first-child{font-family:"Public Sans",sans-serif;font-weight:700}
+tbody tr.hl td{background:var(--copper-soft)}
+tbody tr.hl td:first-child{color:var(--copper2)}
+.table-scroll{overflow-x:auto;border-radius:var(--radius)}
+.table-scroll table{border-radius:0;box-shadow:none;border:0}
+.table-frame{border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px}
+.card .num{font-family:"Bitter",serif;font-size:1.9rem;font-weight:800;color:var(--copper);line-height:1;display:block;margin-bottom:10px}
+.card p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+.card p strong{color:var(--ink)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vs-card{border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+.vs-pro{background:var(--navy);color:#E7EDF3}
+.vs-diy{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.vs-card .vk{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.vs-card .vv{font-family:"Bitter",serif;font-size:2.1rem;font-weight:800;margin:6px 0 2px}
+.vs-card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.94rem}
+.vs-card ul li{padding-left:22px;position:relative}
+.vs-card ul li::before{content:"—";position:absolute;left:0;opacity:.6}
+.vs-pro ul{color:#C3D0DD}.vs-diy ul{color:var(--ink2)}
+.formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.formula{background:var(--navy);color:#DCE5EE;border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+.formula .fk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-mut);display:block;margin-bottom:10px}
+.formula .fx{font-family:"IBM Plex Mono",monospace;font-size:1.04rem;font-weight:600;color:#fff;line-height:1.55}
+.formula .fx em{font-style:normal;color:var(--copper-bright)}
+.formula p{color:#A9BAC9;font-size:.9rem;margin:10px 0 0}
+.example{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+.example .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.example .step .sk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--steel);display:block;margin-bottom:6px}
+.example .step .sv{font-family:"IBM Plex Mono",monospace;font-size:1.26rem;font-weight:700}
+.example .step p{color:var(--ink2);font-size:.88rem;margin:5px 0 0}
+.trap-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm)}
+.trap h3{display:flex;gap:10px;align-items:baseline}
+.trap h3 .x{color:var(--copper2);font-family:"IBM Plex Mono",monospace;font-weight:700}
+.trap p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:10px;box-shadow:var(--shadow-sm)}
+details summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--copper2);flex:none}
+details[open ] summary::after{content:"–"}
+details .ans{padding:0 20px 18px;color:var(--ink2);font-size:.98rem}
+details .ans strong{color:var(--ink)}
+.fineprint{color:var(--ink3);font-size:.85rem;margin-top:14px}
+
+/* ---------- Footer (brand — shared across BuildPriceCalc) ---------- */
+footer{background:var(--navy2);color:#C3D0DD;margin-top:64px}
+footer .wrap{padding-top:38px;padding-bottom:34px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer .brand{color:#F2EFE9}
+footer .brand small{color:var(--navy-mut)}
+footer p{font-size:.9rem;color:var(--navy-mut)}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+footer ul a{color:#C3D0DD;text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;display:inline-block;min-height:36px}
+footer ul a:hover{color:#fff}
+.foot-base{border-top:1px solid var(--navy-line)}
+.foot-base .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:18px;font-size:.84rem;color:var(--navy-mut)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .tool{grid-template-columns:1fr}
+  .form{position:static}
+  .cards3{grid-template-columns:1fr 1fr}
+  .example .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .hero .wrap{padding-top:40px}
+  .plan-card{margin-bottom:36px}
+  .hero-actions{padding-bottom:8px}
+  .res-grid{grid-template-columns:1fr 1fr}
+  .formula-grid,.trap-grid,.vs{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .stack-table thead{display:none}
+  .stack-table,.stack-table tbody,.stack-table tr,.stack-table td{display:block;width:100%}
+  .stack-table tr{padding:14px 16px 6px;border-bottom:1px solid var(--line)}
+  .stack-table tr:last-child{border-bottom:0}
+  .stack-table td{border-bottom:0;padding:0 0 10px;text-align:left!important}
+  .stack-table td::before{content:attr(data-label);display:block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);margin-bottom:3px}
+  .stack-table td:first-child{font-size:1.05rem}
+  #sizeTable th,#sizeTable td{padding:10px 9px;font-size:.85rem}
+}
+@media (max-width:560px){
+  .cards3{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+  .example .steps{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr}
+  .sitebar nav a{padding:9px 9px;font-size:.86rem}
+  .wrap{padding:0 16px}
+  .form{padding:22px 18px 16px}
+  .results{padding:24px 18px 20px}
+  .sq-chip{align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="BuildPriceCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E08A4C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
+    </a>
+    <nav aria-label="Calculators">
+      <a href="#">Deck Cost</a>
+      <a href="#">Fence</a>
+      <a href="#">Deck Material</a>
+      <a href="#">Roof Pitch</a>
+      <a href="#" aria-current="page">Roofing</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Area · Squares · Cost — Updated 2026</span>
+        <h1>Roofing<br />Calculator</h1>
+        <p class="lede">This roofing calculator does the whole re-roof job in one place: your <strong>true roof area in squares</strong>, everything you need to buy — <strong>bundles, underlayment, drip edge, ridge</strong> — and a realistic <strong>cost range</strong> with waste, tear-off and your state's labour rates already in it.</p>
+        <div class="hero-actions">
+          <a class="btn-copper" href="#tool">Calculate my roof
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="btn-line" href="#costs">See costs by material</a>
+        </div>
+      </div>
+      <div class="plan-card" aria-label="Roof plan of the example house">
+        <div class="pc-head"><span class="k">Roof plan — worked example</span><span class="v" id="planHead">50 × 32 ft · 8/12 · Gable</span></div>
+        <svg id="planSvg" viewBox="0 0 560 330" role="img" aria-label="Top-down roof plan showing ridge, eaves and overhang">
+          <rect id="planOuter" x="60" y="35" width="440" height="260" fill="rgba(255,255,255,.05)" stroke="#E08A4C" stroke-width="2"/>
+          <rect id="planInner" x="82" y="53" width="396" height="224" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.4" stroke-dasharray="6 5"/>
+          <g id="planLines" stroke="#F2EFE9" stroke-width="2"></g>
+          <text id="planLblL" x="280" y="322" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#9FB4C7">52 FT WITH OVERHANG</text>
+          <text id="planLblW" x="24" y="168" text-anchor="middle" transform="rotate(-90 24 168)" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#9FB4C7">34 FT</text>
+          <text x="280" y="24" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#9FB4C7">DASHED = HOUSE WALLS · SOLID = ROOF EDGE</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="flashline" aria-hidden="true"></div>
+</section>
+
+<main class="wrap">
+
+  <div class="tool" id="tool">
+    <!-- ================= FORM ================= -->
+    <form class="panel form" id="calcForm" novalidate>
+      <div class="form-head">
+        <div>
+          <h2>Your roof</h2>
+          <p class="sub">This roofing calculator updates as you type — no button to press.</p>
+        </div>
+        <span class="live-tag"><i></i>LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend>A · Size &amp; slope</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="rlen">House length <span class="hint">(ft)</span></label>
+            <input type="number" id="rlen" value="50" min="5" max="300" step="1" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="rwid">House width <span class="hint">(ft)</span></label>
+            <input type="number" id="rwid" value="32" min="5" max="300" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="pitch">Pitch <span class="hint">(rise per 12)</span></label>
+            <input type="number" id="pitch" value="8" min="0" max="24" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="overhang">Eave overhang <span class="hint">(in, each side)</span></label>
+            <input type="number" id="overhang" value="12" min="0" max="36" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="chips" id="pitchChips" role="group" aria-label="Common pitches" style="margin-bottom:6px"></div>
+        <p class="note">Don't know your pitch? Measure it in the attic or with a phone level — the <a href="#faq">FAQ below</a> explains how, or use the Roof Pitch Calculator first. Guessing the pitch is the #1 cause of wrong material orders.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>A2 · Extra roof sections (optional)</legend>
+        <p class="note" style="margin:0 0 10px">L-shaped house, garage wing or an addition at a <strong>different pitch</strong>? Add each extra section with its own length, width and pitch — its area is worked out with its own slope factor and added to the totals, and its eaves, ridge and valleys feed the accessory counts on the order sheet.</p>
+        <div id="extraSections"></div>
+        <button type="button" id="addSectionBtn" style="border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px">+ Add another roof section</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>B2 · Ice barrier &amp; valleys</legend>
+        <div class="field">
+          <label for="iceRows">Ice &amp; water shield at the eaves <span class="hint">(IRC R905.1.2)</span></label>
+          <select id="iceRows">
+            <option value="0">0 rows — warm climate, no ice barrier required</option>
+            <option value="1" selected>1 row (3 ft) — moderate climate</option>
+            <option value="2">2 rows (6 ft) — cold climate, barrier to 24 in inside the wall line</option>
+          </select>
+          <p class="hint" style="margin:6px 0 0;font-weight:500;color:var(--ink3);font-size:.8rem;line-height:1.45">IRC R905.1.2 requires an ice barrier where ice forms at the eaves, extending at least 24 in inside the exterior wall line. Pick 0, 1 or 2 rows — each row is a 3 ft strip along the eaves — and the rolls on the order sheet follow.</p>
+        </div>
+        <div class="field" style="margin-bottom:4px">
+          <label for="valleyLF">Valley length <span class="hint">(linear ft — 0 = estimate from shape)</span></label>
+          <input type="number" id="valleyLF" value="0" min="0" max="2000" step="1" inputmode="decimal" />
+          <p class="hint" style="margin:6px 0 0;font-weight:500;color:var(--ink3);font-size:.8rem;line-height:1.45">Leave at 0 and valleys are estimated from the roof shape and any extra sections (a plain gable or hip has none). Measured your valleys? Enter the total here and the valley flashing follows that figure.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>B · Shape &amp; material</legend>
+        <div class="field">
+          <label for="shape">Roof shape</label>
+          <select id="shape">
+            <option value="gable" selected>Gable — two slopes, simple</option>
+            <option value="hip">Hip — slopes on all four sides</option>
+            <option value="cutup">Cut-up — multiple planes &amp; valleys</option>
+            <option value="complex">Complex — cross-gable, valleys &amp; dormers</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="waste">Waste allowance <span class="hint">(% — editable)</span></label>
+          <input type="number" id="waste" value="10" min="0" max="40" step="1" inputmode="decimal" />
+          <p class="hint" id="wasteHint" style="margin:6px 0 0;font-weight:500;color:var(--ink3);font-size:.8rem;line-height:1.45">Default 10% for a simple gable. Typical defaults: gable 10% · hip 12–15% · cut-up 15–18% · complex 18–22%. Changing roof shape resets this to its default — edit it if your roofer advises a different figure. This % is applied to squares, bundles and underlayment on the order sheet.</p>
+        </div>
+        <div class="field">
+          <label for="material">New roofing material</label>
+          <select id="material"></select>
+        </div>
+        <div class="field" style="margin-bottom:4px">
+          <label for="state">State <span class="hint">(labour rates vary)</span></label>
+          <select id="state"></select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>C · The job</legend>
+        <div class="seg" role="group" aria-label="Who does the work" style="margin-bottom:12px">
+          <button type="button" id="modePro" aria-pressed="true">Hire a pro</button>
+          <button type="button" id="modeDiy" aria-pressed="false">DIY</button>
+        </div>
+        <div class="field">
+          <label for="layers">Old layers to tear off</label>
+          <select id="layers">
+            <option value="0">None — new build or already stripped</option>
+            <option value="1" selected>1 layer (most common)</option>
+            <option value="2">2 layers (heavier, costs more)</option>
+          </select>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="chkDeck" />
+          <span><b>Replace damaged decking</b><span>Allow 5% of the deck area for rotted sheathing — common on tear-offs.</span></span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>D · Your prices ($ per square)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="priceMat">Material <span class="hint">$/100 sq ft</span></label>
+            <input type="number" id="priceMat" value="150" min="0" max="3000" step="5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceLab">Labour <span class="hint">$/100 sq ft</span></label>
+            <input type="number" id="priceLab" value="220" min="0" max="3000" step="5" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note" style="margin-bottom:4px">Pre-filled with <strong>2026 national benchmarks</strong> for the material you picked — changing material resets them. Got a local quote? Type its per-square rates in and the whole estimate follows.</p>
+        <p class="note" style="margin-bottom:4px"><strong>Source note — default prices:</strong> Material and labour defaults on this page are BuildPriceCalc 2026 US national benchmark rates (per square, by material), compiled from national supplier and installer pricing for 2026 and <strong>last reviewed 26 November 2026</strong>. They are planning benchmarks, not a supplier quote — local prices vary by state, access and deck condition, so verify with local quotes before ordering.</p>
+      </fieldset>
+    </form>
+
+    <!-- ================= STAGE ================= -->
+    <div class="stage">
+      <div class="results" aria-live="polite">
+        <div class="res-top">
+          <div>
+            <span class="res-label" id="resLabel">Estimated replacement cost — pro install</span>
+            <div class="big-cost" id="bigCost">$9,776 <em>– $13,109</em></div>
+            <p class="big-sub" id="bigSub">Midpoint $11,109 · $5.23 per sq ft of roof. A range, not a single number — real quotes vary with deck condition, access and flashing work.</p>
+          </div>
+          <span class="sq-chip"><span class="n" id="sqChip">21.2 squares</span><span class="t" id="sqChipSub">2,125 sq ft of roof</span></span>
+        </div>
+
+        <div class="res-grid">
+          <div class="res-cell"><span class="k">Roof area</span><span class="v" id="rArea">2,125 <small>sq ft</small></span><div class="d" id="rAreaD">Footprint × slope factor 1.202, overhang included.</div></div>
+          <div class="res-cell"><span class="k">Order quantity</span><span class="v" id="rOrder">23.4 <small>squares</small></span><div class="d" id="rOrderD">Includes 10% waste you set for a gable roof — applied to squares, bundles &amp; underlayment.</div></div>
+          <div class="res-cell"><span class="k">Cost per sq ft</span><span class="v" id="rPerFt">$5.23</span><div class="d">Midpoint ÷ true roof area — the honest way to compare quotes.</div></div>
+          <div class="res-cell"><span class="k">Material</span><span class="v" id="rMatCost">$3,506</span><div class="d" id="rMatCostD">At $150 per square ordered.</div></div>
+          <div class="res-cell"><span class="k">Labour</span><span class="v" id="rLabCost">$5,759</span><div class="d" id="rLabCostD">At $246 per square effective — national rate, steep-pitch rate applied.</div></div>
+          <div class="res-cell"><span class="k">Tear-off &amp; disposal</span><span class="v" id="rTearCost">$1,844</span><div class="d" id="rTearCostD">1 layer over 21.2 squares, plus permit.</div></div>
+        </div>
+
+        <div class="split" aria-label="Where the money goes">
+          <div class="bar" aria-hidden="true">
+            <i id="barMat" style="background:#E08A4C;width:32%"></i>
+            <i id="barLab" style="background:#7FB0D9;width:52%"></i>
+            <i id="barTear" style="background:#5E7E95;width:16%"></i>
+          </div>
+          <div class="split-legend">
+            <span><span class="dot" style="background:#E08A4C"></span>Material <b id="legMat">32%</b></span>
+            <span><span class="dot" style="background:#7FB0D9"></span>Labour <b id="legLab">52%</b></span>
+            <span><span class="dot" style="background:#5E7E95"></span>Tear-off, disposal &amp; permit <b id="legTear">16%</b></span>
+          </div>
+        </div>
+
+        <div class="res-actions">
+          <button type="button" class="btn-copy" id="copyBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyLbl">Copy estimate &amp; list</span>
+          </button>
+          <a class="btn-ghost" href="#example">Check the worked example</a>
+        </div>
+      </div>
+
+      <div class="panel shop">
+        <div class="shop-head">
+          <h3>Material Order Sheet</h3>
+          <span id="shopMeta">Architectural shingles · 23.4 squares to order</span>
+        </div>
+        <table>
+          <thead><tr><th>Item</th><th>Buy</th><th>Based on</th></tr></thead>
+          <tbody id="shopBody"></tbody>
+        </table>
+        <p class="shop-note" id="shopNote"><strong>Waste is already included</strong> in every quantity on this sheet — squares, bundles and underlayment rolls are all worked from the order quantity (roof squares × (1 + waste %)), not the bare roof area. Accessories are worked from <strong>linear feet</strong>: starter from the eave length, hip &amp; ridge cap from ridge + hip length, drip edge in 10-ft pieces from eaves + rakes, valley flashing from valley length, ice &amp; water from eave length × the rows you picked, and nails at <strong>320 per square</strong>. <strong>Keep the receipts.</strong> Most suppliers take back unopened bundles — order the full waste allowance, return what you don't open. Never run a roof short to save one bundle: a second delivery costs more than the bundle.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= COST BY MATERIAL ================= -->
+  <section class="block" id="costs">
+    <div class="sec-head">
+      <span class="kick">Compare materials</span>
+      <h2>Roof replacement cost by material</h2>
+      <p>This roofing calculator holds everything else constant — same roof, same tear-off, same state — so only the material changes. This table follows the roof you entered above, so it answers the real question: what does <em>your</em> roof cost in each material, and how long does each one last?</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table class="stack-table" id="matTable">
+          <thead><tr><th>Material</th><th>Installed total</th><th>Per sq ft</th><th>Material $/square</th><th>Labour $/square</th><th>Typical lifespan</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="fineprint">Installed totals include the waste allowance you set in the calculator (default by roof complexity: 10% gable, 15% hip, 17% cut-up, 20% complex — plus 5% on materials that need lap / cut waste), tear-off of the layers you selected, disposal and permit, at your state's labour rate. Default material and labour prices are BuildPriceCalc 2026 US national benchmarks, last reviewed 26 November 2026 — see the source note in the calculator. Lifespans assume correct ventilation and installation — a badly vented attic can halve a shingle roof's life.</p>
+  </section>
+
+  <!-- ================= DRIVERS ================= -->
+  <section class="block" id="drivers">
+    <div class="sec-head">
+      <span class="kick">What moves the price</span>
+      <h2>Six things that actually change a roofing quote</h2>
+    </div>
+    <div class="cards3">
+      <div class="card"><span class="num">01</span><h3>Pitch — steep costs more</h3><p>Above <strong>7/12</strong>, crews slow down and need staging; above <strong>9/12</strong> the roof isn't walkable and labour jumps again. This roofing calculator adds <strong>12%</strong> labour at 7–9/12 and <strong>25%</strong> at 10/12+. A flat quote that ignores pitch is a quote that will grow.</p></div>
+      <div class="card"><span class="num">02</span><h3>Shape — valleys eat material</h3><p>A plain gable wastes about <strong>10%</strong> of material on cuts. Hips waste <strong>12–15%</strong> (this calculator defaults to 15%), cut-up roofs <strong>15–18%</strong> (default 17%), and complex cross-gables with valleys and dormers <strong>18–22%</strong> (default 20%) — every valley is cut on both sides, and the offcuts rarely fit anywhere else. You can edit the waste % in the calculator above.</p></div>
+      <div class="card"><span class="num">03</span><h3>Tear-off layers</h3><p>Each old layer costs roughly <strong>$75 per square</strong> to strip and dispose of, and two layers can weigh over 400 lb per square coming down. Roofing over an old layer saves this once — and costs double at the next replacement.</p></div>
+      <div class="card"><span class="num">04</span><h3>Deck condition</h3><p>Nobody knows the sheathing is rotted until the old roof is off. Budget for <strong>5% deck replacement</strong> on any tear-off of a roof over 15 years old, and get the per-sheet price in writing <em>before</em> the job starts.</p></div>
+      <div class="card"><span class="num">05</span><h3>State labour rates</h3><p>Material prices are close to national; labour is not. The same architectural shingle job runs about <strong>35% more labour in California or New York</strong> than the national average, and about <strong>15–20% less</strong> across much of the Southeast and Midwest.</p></div>
+      <div class="card"><span class="num">06</span><h3>Flashing, vents &amp; penetrations</h3><p>Chimneys, skylights, plumbing vents and wall junctions are where roofs leak — and where cheap quotes cut corners. Reusing 20-year-old flashing under a 30-year roof is the most common false economy in roofing.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= EXAMPLE ================= -->
+  <section class="block" id="example">
+    <div class="sec-head">
+      <span class="kick">Worked example</span>
+      <h2>A 50 × 32 ft house, 8/12 gable, architectural shingles — by hand</h2>
+      <p>The roofing calculator's default numbers, worked step by step so you can check every figure with a pencil.</p>
+    </div>
+    <div class="example">
+      <div class="steps">
+        <div class="step"><span class="sk">1 · True area</span><span class="sv">2,125 sq ft</span><p>With a 12 in overhang the roof footprint is 52 × 34 = <strong>1,768 sq ft</strong>. Slope factor for 8/12 is √(1 + (8/12)²) = <strong>1.202</strong>. 1,768 × 1.202 = 2,125 sq ft = <strong>21.2 squares</strong>. Area is only a step on the way to cost — it is never the answer on its own.</p></div>
+        <div class="step"><span class="sk">2 · Order quantity</span><span class="sv">23.4 squares</span><p>Gable waste is 10% (the editable default — hip 15%, cut-up 17%, complex 20%): 21.2 × 1.10 = <strong>23.4 squares</strong> to order — <strong>71 bundles</strong> at 3 per square, <strong>6 rolls</strong> of underlayment, <strong>2 starter bundles</strong> (104 LF of eaves), <strong>2 hip &amp; ridge cap bundles</strong> (52 LF of ridge, no hips on a gable), <strong>19 drip edge sticks</strong> (186 LF of eaves + rakes, in 10-ft pieces), <strong>2 rolls</strong> of ice &amp; water (1 row × 104 LF of eaves), <strong>no valley flashing</strong> (a plain gable has no valleys), <strong>7,480 nails</strong> at 320 per square and <strong>67 OSB sheets</strong> for a full deck (2,125 ÷ 32 sq ft per 4×8 sheet).</p></div>
+        <div class="step"><span class="sk">3 · The build-up</span><span class="sv">$11,109</span><p>Material 23.37 × $150 = <strong>$3,506</strong>. Labour 23.37 × $246 = <strong>$5,759</strong> — the $220 base rate × 1.12, because 8/12 is a steep pitch. Tear-off, 1 layer: 21.2 × $75 = <strong>$1,594</strong>, plus a $250 permit. Total midpoint <strong>$11,109</strong>.</p></div>
+        <div class="step"><span class="sk">4 · The range</span><span class="sv">$9,776 – $13,109</span><p>Real quotes spread around the midpoint: <strong>−12% to +18%</strong> for deck condition, access and flashing scope. That's <strong>$5.23 per sq ft</strong> of roof at the midpoint — the number to compare any quote against.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DIY VS PRO ================= -->
+  <section class="block" id="diy">
+    <div class="sec-head">
+      <span class="kick">Who should do it</span>
+      <h2>DIY vs pro — on your roof, live</h2>
+      <p>These two cards follow the roofing calculator above, so they price the same roof two ways. DIY roofing is legal for most homeowners on their own house — but read the fine print before you price your weekend at $0.</p>
+    </div>
+    <div class="vs">
+      <div class="vs-card vs-pro">
+        <span class="vk">Hire a pro</span>
+        <div class="vv" id="vsPro">$11,109</div>
+        <span id="vsProSub">Midpoint of $9,776 – $13,109</span>
+        <ul>
+          <li>Manufacturer warranty stays valid — most require certified installation</li>
+          <li>Crew finishes a roof this size in 1–2 days, weather-tight each night</li>
+          <li>Tear-off, disposal, permit and decking repairs handled</li>
+          <li>Workmanship warranty (typically 10–25 years) on top of the material warranty</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-diy">
+        <span class="vk">Do it yourself</span>
+        <div class="vv" id="vsDiy">$4,400</div>
+        <span id="vsDiySub">You save about $6,709 — if nothing goes wrong</span>
+        <ul>
+          <li>Material, dump fees and tool rental only — your labour is the saving</li>
+          <li>Expect 4–7 days for two people on a simple gable; hips and valleys take longer</li>
+          <li>A fall from a roof is the most common serious DIY injury — harnesses and roof jacks are not optional</li>
+          <li>Some insurers and shingle warranties treat DIY installs differently — check both first</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HIDDEN COSTS ================= -->
+  <section class="block" id="hidden">
+    <div class="sec-head">
+      <span class="kick">Budget for these too</span>
+      <h2>Hidden costs that surprise homeowners</h2>
+    </div>
+    <div class="trap-grid">
+      <div class="trap"><h3><span class="x">!</span> Rotted decking, found mid-job</h3><p>The crew strips the roof and finds soft sheathing. Replacing it runs <strong>$70–$100 per 4×8 sheet</strong> installed, and a bad roof can need ten. Get the per-sheet rate in the contract, not on the day.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Ventilation fixes</h3><p>Shingle warranties require balanced intake and exhaust ventilation. Adding soffit vents or a ridge vent system adds <strong>$300–$900</strong> — and skipping it can void the warranty and cook the new shingles from below.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Ice-and-water shield upgrades</h3><p>IRC R905.1.2 requires an ice barrier at the eaves in cold climates — often <strong>2 rows (6 ft)</strong> to reach 24 in inside the wall line. On this example's 104 LF of eaves, going from 1 row to 2 doubles the shield from 2 rolls to 4 (<strong>~$150–$250</strong> plus labour) — frequently missing from the lowest bid. Set your rows in the calculator so it is in your estimate, not a surprise.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Gutters damaged by tear-off</h3><p>Old shingles sliding off a roof bend gutters and crush downspout outlets. Many roofers exclude gutter repair; a replacement run costs <strong>$8–$15 per linear foot</strong>. Photograph your gutters before the job.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FORMULAS ================= -->
+  <section class="block" id="formulas">
+    <div class="sec-head">
+      <span class="kick">The maths, in the open</span>
+      <h2>How this roofing calculator works — the formulas it uses</h2>
+      <p>Every number this roofing calculator shows comes from these formulas — the same ones a roofing supplier's counter staff use.</p>
+    </div>
+    <div class="formula-grid">
+      <div class="formula"><span class="fk">Roof area</span><div class="fx">area = (length + 2 × overhang) × (width + 2 × overhang) × <em>slope factor</em></div><p>Measure the house, add the overhang on every side, then correct for slope. Measuring the footprint alone under-orders every sloped roof.</p></div>
+      <div class="formula"><span class="fk">Slope factor</span><div class="fx">factor = √(1 + (<em>pitch ÷ 12</em>)²)</div><p>At 8/12: √(1 + 0.444) = 1.202. At 12/12 it's 1.414 — a 45° roof has 41% more surface than its footprint suggests.</p></div>
+      <div class="formula"><span class="fk">Squares &amp; waste</span><div class="fx">order squares = (roof area ÷ <em>100</em>) × (1 + <em>waste %</em>)</div><p>Roofing is sold by the square — 100 sq ft of coverage. Waste % is editable and defaults by complexity: 10% gable, 15% hip (12–15% range), 17% cut-up (15–18%), 20% complex (18–22%). Some materials add a further 5% for laps / cuts — shown in the order total where it applies. Bundles, underlayment and all order quantities are worked from the order squares / order area, so waste is included in what you buy, then rounded up to whole bundles, rolls and sticks.</p></div>
+      <div class="formula"><span class="fk">Installed cost</span><div class="fx">cost = order squares × (material + labour) + <em>tear-off</em> + permit</div><p>Labour is adjusted for your state and for steep pitches (×1.12 at 7–9/12, ×1.25 at 10/12+). The range shown is midpoint −12% / +18%.</p></div>
+      <div class="formula"><span class="fk">Multi-section roofs</span><div class="fx">total area = Σ (section plan area × <em>its own slope factor</em>)</div><p>Each section you add is measured with its own pitch, so a 4/12 garage wing attached to an 8/12 house is never averaged into one wrong slope. Eaves, ridge, hips and valleys are summed across sections the same way.</p></div>
+      <div class="formula"><span class="fk">Accessories — from linear feet</span><div class="fx">starter &amp; ice = f(<em>eave LF</em>) · cap = f(<em>ridge + hip LF</em>) · drip = ceil(<em>edge LF</em> ÷ 10) · nails = <em>320 × order squares</em> · OSB = ceil(<em>area ÷ 32</em>)</div><p>Ice &amp; water rolls = ceil(eave LF × rows × 3 ft ÷ 200 sq ft per roll), rows 0 / 1 / 2 by climate per IRC R905.1.2. Valley flashing = ceil(valley LF ÷ 50-ft roll). Drip edge is sold in 10-ft pieces; OSB / plywood sheets are 4×8 ft = 32 sq ft each.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="block" id="faq">
+    <div class="sec-head">
+      <span class="kick">Questions</span>
+      <h2>Roofing — frequently asked questions</h2>
+    </div>
+    <details>
+      <summary>How many squares is my roof?</summary>
+      <div class="ans">Divide your true (sloped) roof area by 100. A 50 × 32 ft house with an 8/12 pitch and 12 in overhangs has <strong>2,125 sq ft of roof = 21.2 squares</strong>. The footprint alone (1,600 sq ft) would understate it by about 33% — you must multiply by the slope factor and add the overhang. Enter your measurements in the roofing calculator above and it does this maths for you.</div>
+    </details>
+    <details>
+      <summary>How many bundles of shingles do I need per square?</summary>
+      <div class="ans"><strong>Three bundles per square</strong> for most asphalt shingles, both 3-tab and architectural — then add your waste allowance and round up to whole bundles. This calculator defaults waste by roof complexity — <strong>10% gable, 15% hip (typical range 12–15%), 17% cut-up (range 15–18%), 20% complex (range 18–22%)</strong> — and the waste % is editable in the calculator, so the squares, bundles and underlayment on the order sheet all include it. Cedar shakes run about <strong>4 bundles per square</strong>. Always check the bundle's printed coverage: some heavyweight architectural shingles cover less per bundle.</div>
+    </details>
+    <details>
+      <summary>How much does a new roof cost in 2026?</summary>
+      <div class="ans">For the most common job — architectural shingles on a standard-pitch house — expect roughly <strong>$4.50–$7.50 per sq ft of roof installed</strong>, including tear-off. Our worked example — a 50 × 32 ft house at 8/12 — lands at <strong>$5.23 per sq ft ($11,109 for 21.2 squares)</strong>, pushed up by the steep-pitch labour rate at 8/12. Standing-seam metal runs about double that; slate and clay tile three to four times. Use the roofing calculator at the top of this page to price your own roof, material and state.</div>
+    </details>
+    <details>
+      <summary>Can I roof over my existing shingles instead of tearing off?</summary>
+      <div class="ans">Often legally yes for <strong>one</strong> existing layer, and it saves the tear-off cost — but the new roof inherits every bump and soft spot below it, usually lasts less long, and the eventual double tear-off costs more. Most roofers and most manufacturers recommend tear-off; this calculator prices tear-off by default for that reason.</div>
+    </details>
+    <details>
+      <summary>How do I find my roof pitch without climbing on it?</summary>
+      <div class="ans">From the attic: hold a level against the underside of a rafter, mark 12 inches along it, and measure straight down from the mark to the rafter — that drop is your rise per 12. From the ground, a phone inclinometer app held along the gable rake reads the angle, which converts to pitch (33.7° ≈ 8/12).</div>
+    </details>
+    <details>
+      <summary>Why do roofing quotes for the same house vary so much?</summary>
+      <div class="ans">Because the visible shingles are only about a third of the job. Quotes differ on <strong>underlayment type, ice barrier coverage, flashing replacement, ventilation, decking allowances and warranty length</strong>. Compare quotes per square and line by line — the cheapest bid usually wins by leaving items out, not by being more efficient.</div>
+    </details>
+    <details>
+      <summary>What if my roof has sections at different pitches?</summary>
+      <div class="ans">Price each section with <strong>its own slope factor</strong> and add the areas — never average the pitches. Use the <strong>“Extra roof sections”</strong> part of the calculator: give each wing or addition its own length, width and pitch, and the totals, order sheet and accessory counts (eaves, ridge, hips, valleys) are summed across all sections for you.</div>
+    </details>
+    <details>
+      <summary>How much ice &amp; water shield, drip edge and nails do I need?</summary>
+      <div class="ans">All three come from measurements, not guesses. <strong>Ice &amp; water:</strong> pick 0, 1 or 2 rows by climate (IRC R905.1.2) — on the worked example's 104 LF of eaves, 1 row needs <strong>2 rolls</strong> and 2 rows need 4. <strong>Drip edge:</strong> total eave + rake length ÷ 10-ft pieces — <strong>19 sticks</strong> for 186 LF on the example. <strong>Nails:</strong> <strong>320 per square</strong> ordered — <strong>7,480</strong> for the example's 23.4 order squares. The order sheet works all of these from your linear feet automatically.</div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true" style="background:var(--copper)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>Build<span style="color:#E08A4C">Price</span>Calc<small>Building Calculators</small></b>
+      </a>
+      <p style="margin-top:14px;max-width:22rem">Free building calculators that solve the whole job — count, cost and shopping list — not just one number.</p>
+    </div>
+    <div>
+      <h4>Roofing calculators</h4>
+      <ul>
+        <li><a href="#" aria-current="page">Roofing Calculator</a></li>
+        <li><a href="#">Roof Pitch Calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More calculators</h4>
+      <ul>
+        <li><a href="#">Deck Cost Calculator</a></li>
+        <li><a href="#">Deck Material Calculator</a></li>
+        <li><a href="#">Fence Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>Rates are 2026 national benchmarks — verify with local quotes before ordering.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many squares is my roof?","acceptedAnswer":{"@type":"Answer","text":"Divide your true sloped roof area by 100. A 50 x 32 ft house at 8/12 pitch with 12 in overhangs has 2,125 sq ft of roof = 21.2 squares."}},
+{"@type":"Question","name":"How many bundles of shingles do I need per square?","acceptedAnswer":{"@type":"Answer","text":"Three bundles per square for most asphalt shingles, plus an editable waste allowance that defaults by roof complexity: 10% gable, 15% hip (typical range 12-15%), 17% cut-up (range 15-18%) and 20% complex (range 18-22%). Squares, bundles and underlayment on the order sheet all include waste."}},
+{"@type":"Question","name":"How much does a new roof cost in 2026?","acceptedAnswer":{"@type":"Answer","text":"Architectural shingles typically run $4.50-$7.50 per sq ft of roof installed including tear-off. The worked example (50 x 32 ft at 8/12) is $5.23 per sq ft, $11,109 for 21.2 squares."}},
+{"@type":"Question","name":"Can I roof over existing shingles instead of tearing off?","acceptedAnswer":{"@type":"Answer","text":"Often yes for one existing layer, but the new roof inherits defects below it and usually lasts less long; most roofers recommend tear-off."}},
+{"@type":"Question","name":"How do I find my roof pitch without climbing on it?","acceptedAnswer":{"@type":"Answer","text":"From the attic: hold a level against the underside of a rafter, mark 12 inches along it, and measure straight down from the mark to the rafter — that drop is your rise per 12. From the ground, a phone inclinometer app held along the gable rake reads the angle, which converts to pitch (33.7 degrees is about 8/12)."}},
+{"@type":"Question","name":"Why do roofing quotes for the same house vary so much?","acceptedAnswer":{"@type":"Answer","text":"Because the visible shingles are only about a third of the job. Quotes differ on underlayment type, ice barrier coverage, flashing replacement, ventilation, decking allowances and warranty length. Compare quotes per square and line by line — the cheapest bid usually wins by leaving items out, not by being more efficient."}},
+{"@type":"Question","name":"What if my roof has sections at different pitches?","acceptedAnswer":{"@type":"Answer","text":"Price each section with its own slope factor and add the areas — never average the pitches. The calculator's Extra roof sections let each wing or addition carry its own length, width and pitch; totals and accessory counts are summed across sections."}},
+{"@type":"Question","name":"How much ice & water shield, drip edge and nails do I need?","acceptedAnswer":{"@type":"Answer","text":"Ice & water: pick 0, 1 or 2 rows by climate per IRC R905.1.2 — on the worked example's 104 LF of eaves, 1 row needs 2 rolls and 2 rows need 4. Drip edge: total eave + rake length divided by 10-ft pieces — 19 sticks for 186 LF. Nails: 320 per square ordered — 7,480 for the example's 23.4 order squares."}}
+]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+
+  var MATERIALS = {
+    arch:      { label:"Architectural shingles", mat:150, lab:220, wasteAdd:0, life:"25–30 yrs", unit:"Shingle bundles", perSq:3, unitNote:"3 bundles per square" },
+    tab3:      { label:"3-tab shingles", mat:110, lab:180, wasteAdd:0, life:"15–20 yrs", unit:"Shingle bundles", perSq:3, unitNote:"3 bundles per square" },
+    standing:  { label:"Standing-seam metal", mat:350, lab:400, wasteAdd:5, life:"40–50 yrs", unit:"Metal panels (sq ft)", perSq:100, unitNote:"Panels cut to length — order by area" },
+    corrugated:{ label:"Corrugated metal panels", mat:220, lab:280, wasteAdd:5, life:"25–40 yrs", unit:"Metal panels (sq ft)", perSq:100, unitNote:"Includes lap waste on panel area" },
+    cedar:     { label:"Cedar shakes", mat:280, lab:320, wasteAdd:5, life:"25–35 yrs", unit:"Shake bundles", perSq:4, unitNote:"~4 bundles per square at 7.5 in exposure" },
+    concrete:  { label:"Concrete tile", mat:300, lab:380, wasteAdd:5, life:"40–50 yrs", unit:"Concrete tiles", perSq:90, unitNote:"~90 tiles per square — check deck load first" },
+    clay:       { label:"Clay tile", mat:380, lab:450, wasteAdd:5, life:"50+ yrs", unit:"Clay tiles", perSq:90, unitNote:"~90 tiles per square — structural check required" },
+    slate:     { label:"Natural slate", mat:600, lab:600, wasteAdd:5, life:"75–100 yrs", unit:"Slate pieces", perSq:175, unitNote:"~175 pieces per square at standard exposure" },
+    membrane:  { label:"Membrane — TPO / EPDM (low slope)", mat:180, lab:250, wasteAdd:5, life:"20–30 yrs", unit:"Membrane rolls (1,000 sq ft)", perSq:0.1, unitNote:"For pitches under 2/12 — sold in large rolls" }
+  };
+  var SHAPES = {
+    gable:   { label:"Gable", waste:10, range:"10%" },
+    hip:     { label:"Hip", waste:15, range:"12–15%" },
+    cutup:   { label:"Cut-up", waste:17, range:"15–18%" },
+    complex: { label:"Complex", waste:20, range:"18–22%" }
+  };
+  var STATES = [["US","National average",1],["AL","Alabama",0.85],["AK","Alaska",1.35],["AZ","Arizona",1.0],["AR","Arkansas",0.82],["CA","California",1.35],["CO","Colorado",1.12],["CT","Connecticut",1.25],["DE","Delaware",1.05],["FL","Florida",1.02],["GA","Georgia",0.92],["HI","Hawaii",1.4],["ID","Idaho",0.95],["IL","Illinois",1.08],["IN","Indiana",0.9],["IA","Iowa",0.88],["KS","Kansas",0.88],["KY","Kentucky",0.88],["LA","Louisiana",0.85],["ME","Maine",1.05],["MD","Maryland",1.15],["MA","Massachusetts",1.3],["MI","Michigan",0.98],["MN","Minnesota",1.05],["MS","Mississippi",0.8],["MO","Missouri",0.9],["MT","Montana",1.0],["NE","Nebraska",0.9],["NV","Nevada",1.05],["NH","New Hampshire",1.1],["NJ","New Jersey",1.3],["NM","New Mexico",0.9],["NY","New York",1.35],["NC","North Carolina",0.92],["ND","North Dakota",0.95],["OH","Ohio",0.92],["OK","Oklahoma",0.85],["OR","Oregon",1.12],["PA","Pennsylvania",1.05],["RI","Rhode Island",1.2],["SC","South Carolina",0.9],["SD","South Dakota",0.88],["TN","Tennessee",0.88],["TX","Texas",0.95],["UT","Utah",1.02],["VT","Vermont",1.08],["VA","Virginia",1.05],["WA","Washington",1.2],["WV","West Virginia",0.85],["WI","Wisconsin",1.0],["WY","Wyoming",0.95]];
+
+  var state = { mode:"pro" };
+  var lastCalc = null;
+
+  /* Populate selects */
+  var matSel = $("material");
+  Object.keys(MATERIALS).forEach(function(k){
+    var o = document.createElement("option"); o.value = k; o.textContent = MATERIALS[k].label; matSel.appendChild(o);
+  });
+  matSel.value = "arch";
+  var stSel = $("state");
+  STATES.forEach(function(s){
+    var o = document.createElement("option"); o.value = s[0]; o.textContent = s[1]; stSel.appendChild(o);
+  });
+  stSel.value = "US";
+
+  /* Pitch chips */
+  var chipsWrap = $("pitchChips");
+  [2,4,6,8,10,12].forEach(function(n){
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = n + "/12";
+    b.setAttribute("aria-pressed", n === 8 ? "true" : "false");
+    b.addEventListener("click", function(){ $("pitch").value = n; calc(); });
+    chipsWrap.appendChild(b);
+  });
+
+  function num(id, fb){ var v = parseFloat($(id).value); return isFinite(v) ? v : fb; }
+  function money(v){ return "$" + Math.round(v).toLocaleString("en-US"); }
+  function stateFactor(){ for (var i=0;i<STATES.length;i++){ if (STATES[i][0] === stSel.value) return STATES[i]; } return STATES[0]; }
+
+  function sectionsOf(inp){
+    if (inp.sections && inp.sections.length) return inp.sections;
+    return [{ len: inp.len, wid: inp.wid, pitch: inp.pitch }];
+  }
+
+  function compute(inp){
+    var M = MATERIALS[inp.matKey], S = SHAPES[inp.shape];
+    var secs = sectionsOf(inp);
+    var ovFt = inp.overhang / 12;
+    var baseWaste = (typeof inp.waste === "number" && isFinite(inp.waste)) ? inp.waste : S.waste;
+    var wastePct = baseWaste + M.wasteAdd;
+    var roofArea = 0, squares = 0, orderSq = 0, orderArea = 0, labPro = 0;
+    var eaveLF = 0, rakeLF = 0, perimLF = 0, ridgeLF = 0, hipLF = 0, valleyAuto = 0;
+    var first = null;
+    secs.forEach(function(sec, idx){
+      var planL = sec.len + 2 * ovFt, planW = sec.wid + 2 * ovFt;
+      var factor = Math.sqrt(1 + Math.pow(sec.pitch / 12, 2));
+      var area = planL * planW * factor;
+      var sq = area / 100;
+      var oSq = sq * (1 + wastePct / 100);
+      var steep = sec.pitch >= 10 ? 1.25 : (sec.pitch >= 7 ? 1.12 : 1);
+      roofArea += area; squares += sq; orderSq += oSq; orderArea += area * (1 + wastePct / 100);
+      labPro += oSq * inp.labPrice * inp.stateF * steep;
+      var slopeLen = (planW / 2) * factor;
+      var halfW = planW / 2;
+      var rise = halfW * sec.pitch / 12;
+      var hipUnit = Math.sqrt(2 * halfW * halfW + rise * rise);
+      eaveLF += 2 * planL;
+      rakeLF += 4 * slopeLen;
+      perimLF += 2 * (planL + planW);
+      if (inp.shape === "hip"){ ridgeLF += Math.max(0, planL - planW); hipLF += 4 * hipUnit; }
+      else if (inp.shape === "cutup"){ ridgeLF += planL * 1.3; hipLF += 2 * hipUnit; valleyAuto += 2 * hipUnit; }
+      else if (inp.shape === "complex"){ ridgeLF += planL * 1.3; hipLF += 4 * hipUnit; valleyAuto += 4 * hipUnit; }
+      else { ridgeLF += planL; }
+      if (idx > 0) valleyAuto += 2 * hipUnit;
+      if (!first) first = { planL:planL, planW:planW, factor:factor, steep:steep };
+    });
+    var labCost = inp.mode === "pro" ? labPro : 0;
+    var labRate = orderSq > 0 ? labPro / orderSq : 0;
+    var dripLF = (inp.shape === "hip" || inp.matKey === "membrane") ? perimLF : eaveLF + rakeLF;
+    var valleyLF = (typeof inp.valleyManual === "number" && inp.valleyManual > 0) ? inp.valleyManual : valleyAuto;
+    var matCost = orderSq * inp.matPrice;
+    var tearRate = inp.mode === "pro" ? 75 : 35;
+    var tearCost = squares * tearRate * inp.layers;
+    var permit = inp.mode === "pro" ? 250 : 0;
+    var tools = inp.mode === "diy" ? 150 : 0;
+    var deckCost = inp.deck ? squares * 100 * 0.05 * 2.2 : 0;
+    var total = matCost + labCost + tearCost + permit + tools + deckCost;
+    var tearGroup = tearCost + permit + tools + deckCost;
+    return { M:M, S:S, planL:first.planL, planW:first.planW, planArea:first.planL * first.planW, factor:first.factor, roofArea:roofArea,
+      squares:squares, baseWaste:baseWaste, wastePct:wastePct, orderSq:orderSq, orderArea:orderArea, steep:first.steep, labRate:labRate,
+      eaveLF:eaveLF, rakeLF:rakeLF, dripLF:dripLF, ridgeLF:ridgeLF, hipLF:hipLF, capLF:ridgeLF + hipLF, valleyLF:valleyLF,
+      iceRows:(typeof inp.iceRows === "number" && isFinite(inp.iceRows)) ? inp.iceRows : 1, sectionCount:secs.length,
+      matCost:matCost, labCost:labCost, tearCost:tearCost, permit:permit, tools:tools, deckCost:deckCost,
+      tearGroup:tearGroup, total:total, low:total*0.88, high:total*1.18, perFt: total/roofArea };
+  }
+
+  function readInputs(){
+    var secs = [{ len: Math.max(1, num("rlen",50)), wid: Math.max(1, num("rwid",32)),
+      pitch: Math.min(24, Math.max(0, num("pitch",8))) }];
+    document.querySelectorAll(".xsec").forEach(function(box){
+      var l = parseFloat(box.querySelector(".xs-len").value), w = parseFloat(box.querySelector(".xs-wid").value), pt = parseFloat(box.querySelector(".xs-pitch").value);
+      secs.push({ len: isFinite(l) && l > 0 ? l : 20, wid: isFinite(w) && w > 0 ? w : 16, pitch: isFinite(pt) ? Math.min(24, Math.max(0, pt)) : 4 });
+    });
+    var iceEl = $("iceRows"), valEl = $("valleyLF");
+    return { len: secs[0].len, wid: secs[0].wid, pitch: secs[0].pitch, sections: secs,
+      overhang: Math.max(0, num("overhang",12)),
+      shape: $("shape").value, waste: Math.min(40, Math.max(0, num("waste", SHAPES[$("shape").value] ? SHAPES[$("shape").value].waste : 10))),
+      iceRows: iceEl ? (parseInt(iceEl.value, 10) || 0) : 1,
+      valleyManual: valEl ? Math.max(0, num("valleyLF", 0)) : 0,
+      matKey: matSel.value, stateF: stateFactor()[2],
+      mode: state.mode, layers: parseInt($("layers").value,10) || 0,
+      deck: $("chkDeck").checked, matPrice: Math.max(0, num("priceMat",150)), labPrice: Math.max(0, num("priceLab",220)) };
+  }
+
+  function updateWasteHint(){
+    var key = $("shape").value;
+    var S = SHAPES[key] || SHAPES.gable;
+    var name = key === "gable" ? "a simple gable" : (key === "hip" ? "a hip roof" : (key === "cutup" ? "a cut-up roof" : "a complex roof"));
+    $("wasteHint").textContent = "Default " + S.waste + "% for " + name + " (typical range " + S.range + "). Defaults by complexity: gable 10% · hip 12–15% · cut-up 15–18% · complex 18–22%. Changing roof shape resets this to its default — edit it if your roofer advises a different figure. This % is applied to squares, bundles and underlayment on the order sheet.";
+  }
+
+  function shopRows(c, inp){
+    var M = c.M;
+    var rows = [];
+    var mainCount = M.perSq >= 1 ? Math.ceil(c.orderSq * M.perSq) : Math.ceil(c.orderArea / 1000);
+    var mainVal = M.perSq >= 100 ? Math.round(c.orderArea).toLocaleString("en-US") + " sq ft" : mainCount.toLocaleString("en-US");
+    rows.push([M.unit, mainVal, M.unitNote + " · " + c.orderSq.toFixed(1) + " squares incl. waste"]);
+    if (inp.matKey !== "membrane"){
+      rows.push(["Synthetic underlayment rolls", Math.ceil(c.orderArea / 400), "1 roll covers ~400 sq ft after laps · from order area incl. waste"]);
+      if (c.iceRows > 0){
+        rows.push(["Ice & water shield rolls", Math.ceil(c.eaveLF * c.iceRows * 3 / 200), c.iceRows + (c.iceRows === 1 ? " row" : " rows") + " × 3 ft along " + Math.round(c.eaveLF) + " LF of eaves (IRC R905.1.2) · 200 sq ft per roll"]);
+      } else {
+        rows.push(["Ice & water shield rolls", 0, "0 rows selected — warm climate, no ice barrier (IRC R905.1.2)"]);
+      }
+      rows.push(["Starter strip bundles", Math.max(1, Math.ceil(c.eaveLF / 100)), "Along all eaves — " + Math.round(c.eaveLF) + " LF · ~100 LF per bundle"]);
+      rows.push(["Hip & ridge cap bundles", c.capLF > 0 ? Math.ceil(c.capLF / 33) : 0, "Ridge " + Math.round(c.ridgeLF) + " LF + hips " + Math.round(c.hipLF) + " LF = " + Math.round(c.capLF) + " LF · ~33 LF per bundle"]);
+      rows.push(["Drip edge sticks (10 ft)", Math.ceil(c.dripLF / 10), "Eaves + rakes ~" + Math.round(c.dripLF) + " LF, in 10-ft pieces"]);
+      if (c.valleyLF > 0){
+        rows.push(["Valley flashing rolls (50 ft)", Math.ceil(c.valleyLF / 50), Math.round(c.valleyLF) + " LF of valleys · metal or woven valley"]);
+      } else {
+        rows.push(["Valley flashing rolls (50 ft)", 0, "No valleys on this roof — 0 LF"]);
+      }
+      rows.push(["Roofing nails", Math.ceil(c.orderSq * 320).toLocaleString("en-US") + " nails", "320 nails per square × " + c.orderSq.toFixed(1) + " order squares"]);
+    } else {
+      rows.push(["Seam tape / adhesive kits", Math.ceil(c.orderSq / 5), "One kit per ~5 squares of seams"]);
+      rows.push(["Membrane fasteners & plates (box)", Math.max(1, Math.ceil(c.orderSq / 8)), "Perimeter + field fastening pattern"]);
+      rows.push(["Drip edge / gravel stop sticks (10 ft)", Math.ceil(c.dripLF / 10), "Full perimeter ~" + Math.round(c.dripLF) + " LF, in 10-ft pieces"]);
+    }
+    rows.push(["OSB / plywood sheets (4×8)", Math.ceil(c.roofArea / 32), "32 sq ft per sheet · full deck coverage — replace only damaged sheets (5% allowance = " + Math.ceil(c.roofArea * 0.05 / 32) + " sheets)"]);
+    return rows;
+  }
+
+  function drawPlan(c, inp){
+    var g = $("planLines");
+    var ridgeY = 165, x0 = 60, x1 = 500, y0 = 35, y1 = 295;
+    var s = "";
+    if (inp.shape === "gable"){
+      s = '<line x1="'+x0+'" y1="'+ridgeY+'" x2="'+x1+'" y2="'+ridgeY+'" stroke="#E08A4C" stroke-width="3"/>';
+    } else if (inp.shape === "hip"){
+      var inset = 110;
+      s = '<line x1="'+(x0+inset)+'" y1="'+ridgeY+'" x2="'+(x1-inset)+'" y2="'+ridgeY+'" stroke="#E08A4C" stroke-width="3"/>' +
+          '<line x1="'+x0+'" y1="'+y0+'" x2="'+(x0+inset)+'" y2="'+ridgeY+'"/><line x1="'+x0+'" y1="'+y1+'" x2="'+(x0+inset)+'" y2="'+ridgeY+'"/>' +
+          '<line x1="'+x1+'" y1="'+y0+'" x2="'+(x1-inset)+'" y2="'+ridgeY+'"/><line x1="'+x1+'" y1="'+y1+'" x2="'+(x1-inset)+'" y2="'+ridgeY+'"/>';
+    } else {
+      s = '<line x1="'+x0+'" y1="'+ridgeY+'" x2="'+x1+'" y2="'+ridgeY+'" stroke="#E08A4C" stroke-width="3"/>' +
+          '<line x1="280" y1="'+ridgeY+'" x2="280" y2="'+y1+'" stroke="#E08A4C" stroke-width="3"/>' +
+          '<line x1="180" y1="'+y0+'" x2="280" y2="'+ridgeY+'"/><line x1="380" y1="'+y0+'" x2="280" y2="'+ridgeY+'"/>' +
+          '<line x1="180" y1="'+y1+'" x2="280" y2="'+ridgeY+'"/><line x1="380" y1="'+y1+'" x2="280" y2="'+ridgeY+'"/>';
+    }
+    g.innerHTML = s;
+    $("planHead").textContent = inp.len + " × " + inp.wid + " ft · " + inp.pitch + "/12 · " + c.S.label.split(" —")[0];
+    $("planLblL").textContent = Math.round(c.planL) + " FT WITH OVERHANG";
+    $("planLblW").textContent = Math.round(c.planW) + " FT";
+  }
+
+  function buildTables(inp, c){
+    var tb = $("matTable").querySelector("tbody");
+    var html = "";
+    Object.keys(MATERIALS).forEach(function(k){
+      var alt = compute({ len:inp.len, wid:inp.wid, pitch:inp.pitch, sections:inp.sections, overhang:inp.overhang, shape:inp.shape, waste:inp.waste,
+        iceRows:inp.iceRows, valleyManual:inp.valleyManual,
+        matKey:k, stateF:inp.stateF, mode:"pro", layers:inp.layers, deck:inp.deck,
+        matPrice:MATERIALS[k].mat, labPrice:MATERIALS[k].lab });
+      html += '<tr' + (k === inp.matKey ? ' class="hl"' : '') + '><td data-label="Material">' + MATERIALS[k].label + '</td>' +
+        '<td data-label="Installed total">' + money(alt.total) + '</td>' +
+        '<td data-label="Per sq ft">$' + alt.perFt.toFixed(2) + '</td>' +
+        '<td data-label="Material $/square">$' + MATERIALS[k].mat + '</td>' +
+        '<td data-label="Labour $/square">$' + MATERIALS[k].lab + '</td>' +
+        '<td data-label="Typical lifespan">' + MATERIALS[k].life + '</td></tr>';
+    });
+    tb.innerHTML = html;
+  }
+
+  function calc(){
+    var inp = readInputs();
+    var c = compute(inp);
+    lastCalc = { inp:inp, c:c };
+    var sf = stateFactor();
+
+    $("resLabel").textContent = inp.mode === "pro" ? "Estimated replacement cost — pro install" : "Estimated cost — DIY (materials & disposal)";
+    $("bigCost").innerHTML = money(c.low) + " <em>– " + money(c.high) + "</em>";
+    $("bigSub").textContent = "Midpoint " + money(c.total) + " · $" + c.perFt.toFixed(2) + " per sq ft of roof. A range, not a single number — real quotes vary with deck condition, access and flashing work.";
+    $("sqChip").textContent = c.squares.toFixed(1) + " squares";
+    $("sqChipSub").textContent = Math.round(c.roofArea).toLocaleString("en-US") + " sq ft of roof";
+    $("rArea").innerHTML = Math.round(c.roofArea).toLocaleString("en-US") + " <small>sq ft</small>";
+    $("rAreaD").textContent = "Footprint × slope factor " + c.factor.toFixed(3) + ", overhang included.";
+    $("rOrder").innerHTML = c.orderSq.toFixed(1) + " <small>squares</small>";
+    $("rOrderD").textContent = c.M.wasteAdd > 0
+      ? "Includes " + c.wastePct + "% waste (" + c.baseWaste + "% you set + 5% material lap/cut waste) for a " + c.S.label.toLowerCase() + " roof — applied to squares, bundles & underlayment."
+      : "Includes " + c.wastePct + "% waste you set for a " + c.S.label.toLowerCase() + " roof — applied to squares, bundles & underlayment.";
+    $("rPerFt").textContent = "$" + c.perFt.toFixed(2);
+    $("rMatCost").textContent = money(c.matCost);
+    $("rMatCostD").textContent = "At " + money(inp.matPrice) + " per square ordered.";
+    $("rLabCost").textContent = inp.mode === "pro" ? money(c.labCost) : "$0";
+    $("rLabCostD").textContent = inp.mode === "pro"
+      ? "At " + money(c.labRate) + " per square effective — " + sf[1] + (c.steep > 1 ? ", steep-pitch rate applied" : "") + "."
+      : "Your own labour — the DIY saving below.";
+    $("rTearCost").textContent = money(c.tearGroup);
+    $("rTearCostD").textContent = inp.layers > 0
+      ? inp.layers + (inp.layers === 1 ? " layer" : " layers") + " over " + c.squares.toFixed(1) + " squares" + (inp.mode === "pro" ? ", plus permit." : ", disposal only.") + (inp.deck ? " Includes decking allowance." : "")
+      : "No tear-off selected." + (inp.deck ? " Includes decking allowance." : "");
+
+    var pM = Math.round(c.matCost / c.total * 100), pL = Math.round(c.labCost / c.total * 100), pT = Math.max(0, 100 - pM - pL);
+    $("barMat").style.width = pM + "%"; $("barLab").style.width = pL + "%"; $("barTear").style.width = pT + "%";
+    $("legMat").textContent = pM + "%"; $("legLab").textContent = pL + "%"; $("legTear").textContent = pT + "%";
+
+    /* Shopping list */
+    $("shopMeta").textContent = c.M.label + " · " + c.orderSq.toFixed(1) + " squares to order";
+    var rows = shopRows(c, inp);
+    $("shopBody").innerHTML = rows.map(function(r){
+      return "<tr><td>" + r[0] + "</td><td>" + r[1] + "</td><td style='font-family:Public Sans,sans-serif;font-weight:500'>" + r[2] + "</td></tr>";
+    }).join("");
+
+    /* DIY vs Pro cards (always show both, using current inputs) */
+    var proC = compute({ len:inp.len, wid:inp.wid, pitch:inp.pitch, sections:inp.sections, overhang:inp.overhang, shape:inp.shape, waste:inp.waste, iceRows:inp.iceRows, valleyManual:inp.valleyManual, matKey:inp.matKey, stateF:inp.stateF, mode:"pro", layers:inp.layers, deck:inp.deck, matPrice:inp.matPrice, labPrice:inp.labPrice });
+    var diyC = compute({ len:inp.len, wid:inp.wid, pitch:inp.pitch, sections:inp.sections, overhang:inp.overhang, shape:inp.shape, waste:inp.waste, iceRows:inp.iceRows, valleyManual:inp.valleyManual, matKey:inp.matKey, stateF:inp.stateF, mode:"diy", layers:inp.layers, deck:inp.deck, matPrice:inp.matPrice, labPrice:inp.labPrice });
+    $("vsPro").textContent = money(proC.total);
+    $("vsProSub").textContent = "Midpoint of " + money(proC.low) + " – " + money(proC.high);
+    $("vsDiy").textContent = money(diyC.total);
+    $("vsDiySub").textContent = "You save about " + money(Math.round(proC.total) - Math.round(diyC.total)) + " — if nothing goes wrong";
+
+    drawPlan(c, inp);
+    buildTables(inp, c);
+
+    /* chip highlight */
+    var chipBtns = chipsWrap.querySelectorAll("button");
+    chipBtns.forEach(function(b){ b.setAttribute("aria-pressed", b.textContent === inp.pitch + "/12" ? "true" : "false"); });
+  }
+
+  /* Material change resets benchmark prices */
+  matSel.addEventListener("change", function(){
+    var M = MATERIALS[matSel.value];
+    $("priceMat").value = M.mat; $("priceLab").value = M.lab;
+    calc();
+  });
+
+  /* Mode toggle */
+  function setMode(m){
+    state.mode = m;
+    $("modePro").setAttribute("aria-pressed", m === "pro" ? "true" : "false");
+    $("modeDiy").setAttribute("aria-pressed", m === "diy" ? "true" : "false");
+    calc();
+  }
+  $("modePro").addEventListener("click", function(){ setMode("pro"); });
+  $("modeDiy").addEventListener("click", function(){ setMode("diy"); });
+
+  ["rlen","rwid","pitch","overhang","waste","state","layers","priceMat","priceLab","valleyLF","iceRows"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+    $(id).addEventListener("change", calc);
+  });
+  $("shape").addEventListener("change", function(){
+    var S = SHAPES[$("shape").value];
+    if (S) $("waste").value = S.waste;
+    updateWasteHint();
+    calc();
+  });
+  /* Extra roof sections — each with its own pitch */
+  var secCount = 1;
+  $("addSectionBtn").addEventListener("click", function(){
+    secCount++;
+    var box = document.createElement("div");
+    box.className = "xsec";
+    box.style.cssText = "border:1.5px solid var(--line);border-radius:9px;padding:13px 13px 6px;margin-bottom:10px;background:var(--surface2)";
+    box.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:9px"><b style="font-size:.9rem">Section ' + secCount + '</b>' +
+      '<button type="button" class="xs-remove" style="border:1.5px solid var(--line);background:var(--surface);color:var(--ink2);font:inherit;font-weight:700;font-size:.8rem;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:36px">Remove</button></div>' +
+      '<div class="grid2"><div class="field"><label>Length (ft)</label><input type="number" class="xs-len" value="24" min="5" max="300" step="1" inputmode="decimal"></div>' +
+      '<div class="field"><label>Width (ft)</label><input type="number" class="xs-wid" value="18" min="5" max="300" step="1" inputmode="decimal"></div></div>' +
+      '<div class="field"><label>Pitch (rise per 12)</label><input type="number" class="xs-pitch" value="4" min="0" max="24" step="0.5" inputmode="decimal"></div>';
+    box.querySelectorAll("input").forEach(function(i){ i.addEventListener("input", calc); i.addEventListener("change", calc); });
+    box.querySelector(".xs-remove").addEventListener("click", function(){ box.remove(); calc(); });
+    $("extraSections").appendChild(box);
+    calc();
+  });
+
+  updateWasteHint();
+  $("chkDeck").addEventListener("change", calc);
+  $("calcForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  /* Copy */
+  $("copyBtn").addEventListener("click", function(){
+    if (!lastCalc) return;
+    var inp = lastCalc.inp, c = lastCalc.c;
+    var lines = [];
+    lines.push("ROOFING ESTIMATE — BuildPriceCalc");
+    lines.push("House " + inp.len + " x " + inp.wid + " ft, pitch " + inp.pitch + "/12" + (inp.sections.length > 1 ? " + " + (inp.sections.length - 1) + " extra section(s) at their own pitches" : "") + ", " + c.S.label + ", " + c.M.label);
+    lines.push("Roof area: " + Math.round(c.roofArea).toLocaleString("en-US") + " sq ft = " + c.squares.toFixed(1) + " squares");
+    lines.push("Order: " + c.orderSq.toFixed(1) + " squares (incl. " + c.wastePct + "% waste — " + c.baseWaste + "% waste allowance" + (c.M.wasteAdd > 0 ? " + 5% material lap/cut waste" : "") + "; bundles & underlayment also include waste)");
+    lines.push("Cost (" + (inp.mode === "pro" ? "pro" : "DIY") + "): " + money(c.low) + " - " + money(c.high) + " (midpoint " + money(c.total) + ", $" + c.perFt.toFixed(2) + "/sq ft)");
+    lines.push("Material " + money(c.matCost) + " · Labour " + money(c.labCost) + " · Tear-off/disposal/permit " + money(c.tearGroup));
+    lines.push("");
+    lines.push("ORDER LIST:");
+    shopRows(c, inp).forEach(function(r){ lines.push("- " + r[0] + ": " + r[1]); });
+    var txt = lines.join("\n");
+    function done(){ $("copyLbl").textContent = "Copied ✓"; setTimeout(function(){ $("copyLbl").textContent = "Copy estimate & list"; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, done); } else { done(); }
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

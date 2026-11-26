@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Concrete Bag Calculator | Bags for Post Holes, Slabs &amp; Footings (2026)</title>
+<meta name="description" content="Free concrete bag calculator: exact 40, 50, 60 &amp; 80 lb bag counts for post holes, slabs, footings and tubes — with post displacement, waste and cost." />
+<link rel="canonical" href="https://buildpricecalc.us/concrete-bag-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Concrete Bag Calculator | Bags for Post Holes, Slabs &amp; Footings (2026)" />
+<meta property="og:description" content="How many bags of concrete do you need? Bag counts for post holes, slabs, footings and sonotubes — post displacement and waste included, with cost and pallet counts." />
+<meta property="og:url" content="https://buildpricecalc.us/concrete-bag-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Concrete Bag Calculator | Bags for Post Holes, Slabs &amp; Footings (2026)" />
+<meta name="twitter:description" content="Exact bag counts for post holes, slabs, footings and tubes — with weight, water, pallets and cost." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many bags of concrete do I need for a fence post hole?","acceptedAnswer":{"@type":"Answer","text":"A typical 12-inch diameter, 36-inch deep hole with a 4×4 post and 6 inches of gravel in the bottom takes about 1.75 cubic feet of concrete — roughly 3 × 80 lb bags per hole once waste is included. Wider holes and 6×6 posts push that to 4–5 bags, which is why a concrete bag calculator that subtracts the post gives a truer count than one that prices the whole hole."}},
+{"@type":"Question","name":"How does a concrete bag calculator work out the bag count?","acceptedAnswer":{"@type":"Answer","text":"It works out the volume of your pour in cubic feet, subtracts anything that displaces concrete — the post in a post hole, the gravel bed under it — adds a waste allowance, then divides by the yield of the bag size you pick: 0.60 ft³ for a standard 80 lb bag, 0.675 ft³ for 90 lb, 0.45 ft³ for 60 lb, 0.375 ft³ for 50 lb and 0.30 ft³ for 40 lb. The one exception is Sakrete Maximizer: an 80 lb Maximizer bag yields 0.92 ft³. If you already know your volume, use By volume mode and enter cubic feet or cubic yards directly."}},
+{"@type":"Question","name":"How many bags of concrete make a cubic yard?","acceptedAnswer":{"@type":"Answer","text":"45 × 80 lb bags, 40 × 90 lb bags, 60 × 60 lb bags, 72 × 50 lb bags or 90 × 40 lb bags make one cubic yard — and just 30 bags if you use Sakrete Maximizer (0.92 ft³ per 80 lb bag). One cubic yard is the ready-mix crossover: about 45 × 80 lb bags, roughly one pallet, and over 3,600 lb of dry mix to load, carry and mix."}},
+{"@type":"Question","name":"What size bag of concrete should I buy?","acceptedAnswer":{"@type":"Answer","text":"80 lb bags are the cheapest standard concrete per cubic foot but heavy to lift and mix; 90 lb bags mean fewer bags but the heaviest lift of all; 60 lb bags are the common middle ground; 40 lb bags suit small repairs and anyone working alone. Sakrete Maximizer is the exception to the 80 lb rule — the same 80 lb lift, but 0.92 ft³ of yield instead of 0.60 ft³."}},
+{"@type":"Question","name":"How much water do I add per bag of concrete?","acceptedAnswer":{"@type":"Answer","text":"About 1 gallon for an 80 lb bag, 4.5 quarts for a 90 lb bag, 3.5 quarts for a 60 lb bag and 2.5 quarts for a 40 lb bag — then stop. Extra water makes mixing easier but permanently weakens the set concrete; a stiff, peanut-butter consistency is what you want."}},
+{"@type":"Question","name":"When should I stop using bags and order ready-mix or a trailer instead?","acceptedAnswer":{"@type":"Answer","text":"At about 1 cubic yard — roughly 45 × 80 lb bags, about one full pallet — switch to ready-mix or a 1-yard trailer. Past that line bags lose on cost, effort and finish: the pour should set as one piece instead of a series of cold joints between batches, and bigger slabs belong on the Concrete Slab Calculator."}},
+{"@type":"Question","name":"How much area does one 80 lb bag of concrete cover?","acceptedAnswer":{"@type":"Answer","text":"One standard 80 lb bag yields 0.60 ft³, so it covers 3.6 sq ft at 2 inches thick, 1.8 sq ft at 4 inches and 1.2 sq ft at 6 inches, before waste. Divide your area by the coverage for your thickness to sanity-check any bag count."}},
+{"@type":"Question","name":"Can I work out bags from a volume I already know?","acceptedAnswer":{"@type":"Answer","text":"Yes — pick By volume mode, the first tab in the calculator, and enter the volume directly in cubic feet or cubic yards. The calculator adds your waste allowance and divides by your bag yield, exactly as it does for post holes, slabs, footings and tubes."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#e4ddcd; --bg2:#d5cbb2; --panel:#f4efe2; --panel2:#fbf8ef;
+  --ink:#26231c; --ink2:#5d5747; --line:#c6bda3; --line2:#a2987c;
+  --blaze:#d9480f; --blaze-d:#b23a08; --kraft:#c9a15f; --kraft-d:#a97f3e;
+  --tag:#d9b878; --tag-ink:#2b2113; --good:#3e6b34;
+  --shadow:0 16px 36px rgba(38,35,28,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#1a1813; --bg2:#12110d; --panel:#24221b; --panel2:#2c2a21;
+    --ink:#efe8d6; --ink2:#b3ab97; --line:#3e3a2e; --line2:#5a5545;
+    --blaze:#f06a24; --blaze-d:#ff8040; --kraft:#a97f3e; --kraft-d:#c9a15f;
+    --tag:#d9b878; --tag-ink:#2b2113; --good:#93c483;
+    --shadow:0 16px 36px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Saira",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"Space Mono",ui-monospace,monospace}
+.stencil{font-family:"Saira Stencil One","Saira",sans-serif;font-weight:400}
+a{color:var(--blaze)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--blaze);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:#26231c;color:#efe8d6;border-bottom:4px solid var(--blaze)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:1.15rem;color:#efe8d6;text-decoration:none}
+.logo span{color:var(--kraft)}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#cfc7ae;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:var(--kraft)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  repeating-linear-gradient(0deg,transparent 0 34px,rgba(38,35,28,.05) 34px 35px),
+  linear-gradient(165deg,var(--bg) 0%,var(--bg2) 100%);
+  border-bottom:1px solid var(--line)}
+@media (prefers-color-scheme: dark){.hero{background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(255,255,255,.035) 34px 35px),linear-gradient(165deg,var(--bg) 0%,var(--bg2) 100%)}}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2rem;display:grid;grid-template-columns:1.12fr .88fr;gap:2rem;align-items:center}
+.kicker{font-family:"Space Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blaze);margin:0 0 .6rem}
+h1{font-family:"Saira Stencil One","Saira",sans-serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.06;margin:0 0 .9rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--blaze)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:56ch;margin:0 0 1.1rem}
+.lede strong{color:var(--ink)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"Space Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:var(--ink)}
+.hero-stats div span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+/* hole cross-section card */
+.holecard{background:var(--panel2);border:1.5px solid var(--ink);box-shadow:7px 7px 0 rgba(38,35,28,.8);padding:1rem 1rem .6rem;margin:0}
+@media (prefers-color-scheme: dark){.holecard{box-shadow:7px 7px 0 rgba(0,0,0,.65)}}
+.holecard h3{margin:0 0 .4rem;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.holecard svg{width:100%;height:auto;display:block}
+.holecard figcaption{font-size:.8rem;color:var(--ink2);padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.6rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"Space Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px 0 0 4px;padding:.5rem .6rem;font-family:"Space Mono",monospace;font-size:1rem;font-weight:700}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"Space Mono",monospace;font-size:.75rem;color:var(--ink2)}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.4rem .75rem;font-family:"Space Mono",monospace;font-size:.82rem;font-weight:700;cursor:pointer;min-height:2.25rem}
+.chip[aria-pressed="true"]{background:var(--blaze);border-color:var(--blaze);color:#fff}
+.mode-tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin-bottom:1.2rem}
+.mode-tabs button{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:.8rem;padding:.55rem .2rem;cursor:pointer;min-height:2.75rem}
+.mode-tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+details.adv{border-top:1px dashed var(--line2);padding-top:.8rem;margin-top:.2rem}
+details.adv summary{cursor:pointer;font-weight:700;font-size:.9rem;padding:.3rem 0}
+[hidden]{display:none !important}
+
+/* pallet tag */
+.tag{background:var(--tag);color:var(--tag-ink);border-radius:4px;box-shadow:var(--shadow);padding:1.35rem 1.4rem 1.15rem;position:relative}
+.tag::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:54px;height:12px;border:2px solid rgba(43,33,19,.55);border-radius:8px;background:var(--bg)}
+.tag .t-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2.5px solid var(--tag-ink);padding:.55rem 0 .5rem;margin-bottom:.75rem}
+.tag .t-head b{font-family:"Space Mono",monospace;letter-spacing:.18em;font-size:.76rem}
+.tag .t-head span{font-family:"Space Mono",monospace;font-size:.72rem;opacity:.65}
+.big-bags{font-family:"Saira Stencil One","Saira",sans-serif;font-size:3rem;line-height:1}
+.big-bags small{font-family:"Saira",sans-serif;font-size:1rem;font-weight:700;opacity:.75}
+.t-sub{font-size:.9rem;opacity:.85;margin:.35rem 0 1rem}
+.t-rows{border-top:1.5px dashed rgba(43,33,19,.5)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.48rem 0;border-bottom:1.5px dashed rgba(43,33,19,.5);font-size:.92rem}
+.t-row b{font-family:"Space Mono",monospace;font-weight:700;text-align:right}
+.t-row span{opacity:.88}
+.t-cost{margin-top:1rem;background:var(--tag-ink);color:var(--tag);padding:.85rem 1rem;border-radius:3px}
+.t-cost .lab{font-family:"Space Mono",monospace;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;opacity:.75}
+.t-cost .amt{font-family:"Space Mono",monospace;font-size:1.55rem;font-weight:700;line-height:1.15}
+.t-cost .per{font-size:.85rem;opacity:.85}
+.crossover{margin-top:1rem;background:var(--blaze);color:#fff;padding:.85rem 1rem;border-radius:3px;font-size:.9rem;line-height:1.5}
+.crossover a{color:#fff;font-weight:800}
+.barcode{height:30px;margin-top:1rem;background:repeating-linear-gradient(90deg,var(--tag-ink) 0 2px,transparent 2px 5px,var(--tag-ink) 5px 6px,transparent 6px 11px,var(--tag-ink) 11px 14px,transparent 14px 17px,var(--tag-ink) 17px 18px,transparent 18px 23px)}
+.copybtn{margin-top:1rem;width:100%;background:var(--blaze);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.7rem;cursor:pointer;min-height:2.75rem}
+.copybtn:hover{background:var(--blaze-d)}
+.copybtn.done{background:var(--good)}
+.stackbox{margin-top:1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem}
+.stackbox h3{margin:0 0 .5rem;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.stackbox svg{width:100%;height:auto;display:block}
+
+/* ---------- content sections ---------- */
+section.block{margin-top:3rem}
+section.block>h2{font-size:1.65rem;font-weight:800;letter-spacing:-.015em;margin:0 0 .6rem}
+section.block>p{color:var(--ink2);max-width:72ch}
+section.block>p strong{color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel2);border:1px solid var(--line);font-size:.93rem}
+th{background:var(--ink);color:var(--bg);text-align:left;padding:.65rem .8rem;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+td{padding:.6rem .8rem;border-top:1px solid var(--line)}
+td.num,th.num{text-align:right;font-family:"Space Mono",monospace}
+tr.hl td{background:rgba(217,72,15,.14);font-weight:700}
+.tablewrap{overflow-x:auto}
+.formula{background:var(--ink);color:var(--bg);border-radius:6px;padding:1.3rem 1.4rem;font-family:"Space Mono",monospace;font-size:.9rem;line-height:1.9;overflow-x:auto}
+.formula b{color:var(--kraft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--blaze);border-radius:4px;padding:1.1rem 1.15rem}
+.card h3{margin:0 0 .4rem;font-size:1rem}
+.card p{margin:0;color:var(--ink2);font-size:.9rem}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem;padding:.4rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.55rem 0}
+.faq details p{color:var(--ink2);margin:.2rem 0 .8rem}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.links-grid a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.85rem 1rem;text-decoration:none;font-weight:700;color:var(--ink)}
+.links-grid a span{display:block;font-weight:400;font-size:.82rem;color:var(--ink2)}
+.links-grid a:hover{border-color:var(--blaze);color:var(--blaze)}
+footer.site{background:#26231c;color:#b3ab97;margin-top:3.5rem}
+footer.site .fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+footer.site b{color:#efe8d6;display:block;margin-bottom:.5rem}
+footer.site a{color:#b3ab97;text-decoration:none;display:block;padding:.28rem 0;font-size:.9rem;min-height:2rem}
+footer.site a:hover{color:var(--kraft)}
+footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-size:.8rem;color:#8a8474}
+@media (max-width:640px){
+  .yield-table th:nth-child(5),.yield-table td:nth-child(5){display:none}
+  .mode-tabs{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="brandbar-in">
+    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
+    <nav class="brandnav" aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area</a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab</a>
+      <a href="https://buildpricecalc.us/concrete-bag-calculator/" aria-current="page">Concrete Bag</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Yard tag № 09 · Small pours only</p>
+      <h1>Concrete Bag <em>Calculator</em></h1>
+      <p class="lede"><strong>Small pours only.</strong> This <strong>concrete bag calculator</strong> is built for jobs under the ready-mix line — about <strong>1 cubic yard, 45 × 80 lb bags, one pallet</strong>. Already know your volume? Enter it directly in <strong>By volume</strong> mode, the first tab. For post holes, a small pad, footings or sonotubes it counts 40, 50, 60, 80 and 90 lb bags — and unlike most bag counters, it subtracts the post sitting in the hole and the gravel bed under it, so you stop buying bags for concrete that has nowhere to go. Bigger than a yard? Skip the bags and price it on the <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a>.</p>
+      <div class="hero-stats">
+        <div><b class="mono" id="hs-bags">26 bags</b><span>80 lb · default 14 ft³ pour</span></div>
+        <div><b class="mono" id="hs-weight">2,080 lb</b><span>Dry weight to haul</span></div>
+        <div><b class="mono" id="hs-cost">$146</b><span>At $5.60 per bag</span></div>
+      </div>
+    </div>
+    <figure class="holecard">
+      <h3>Post hole cross-section — what the bags fill</h3>
+      <svg viewBox="0 0 420 242" role="img" aria-label="Cross-section of a fence post hole showing the post, concrete fill and gravel bed">
+        <rect x="30" y="20" width="150" height="190" fill="none" stroke="var(--line2)" stroke-width="1" stroke-dasharray="5 4"/>
+        <text x="34" y="36" font-family="Space Mono" font-size="9" fill="var(--ink2)">GROUND</text>
+        <rect x="245" y="20" width="130" height="190" fill="none" stroke="var(--line2)" stroke-width="1" stroke-dasharray="5 4"/>
+        <text x="249" y="36" font-family="Space Mono" font-size="9" fill="var(--ink2)">GROUND</text>
+        <!-- hole walls -->
+        <line x1="180" y1="20" x2="180" y2="210" stroke="var(--ink2)" stroke-width="1.5"/>
+        <line x1="245" y1="20" x2="245" y2="210" stroke="var(--ink2)" stroke-width="1.5"/>
+        <!-- concrete fill -->
+        <rect x="180" y="46" width="65" height="134" fill="var(--kraft)" opacity=".5"/>
+        <!-- gravel bed -->
+        <rect x="180" y="180" width="65" height="30" id="xs-gravel" fill="var(--ink2)" opacity=".45"/>
+        <!-- post -->
+        <rect x="200" y="8" width="26" height="202" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/>
+        <text x="213" y="130" font-family="Space Mono" font-size="9" fill="var(--blaze)" text-anchor="middle" transform="rotate(-90 213 130)" id="xs-post">4×4 POST</text>
+        <text x="254" y="100" font-family="Space Mono" font-size="9" fill="var(--ink)">CONCRETE</text>
+        <text x="254" y="198" font-family="Space Mono" font-size="9" fill="var(--ink)" id="xs-gravlab">GRAVEL 6″</text>
+        <line x1="180" y1="230" x2="245" y2="230" stroke="var(--ink2)" stroke-width="1"/>
+        <text x="212" y="224" font-family="Space Mono" font-size="10" fill="var(--ink)" text-anchor="middle" id="xs-dia">12″ Ø HOLE</text>
+        <text x="330" y="120" font-family="Space Mono" font-size="10" fill="var(--ink)" id="xs-depth">36″ DEEP</text>
+        <line x1="316" y1="46" x2="316" y2="210" stroke="var(--ink2)" stroke-width="1"/>
+      </svg>
+      <figcaption>The grey at the bottom is gravel, the brown post displaces concrete, and only the tan ring is what your bags have to fill.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="calc-grid">
+    <!-- INPUTS -->
+    <form class="panel" id="calc" autocomplete="off">
+      <h2>What are you pouring?</h2>
+      <p class="sub">Small pours only — under about 1 cubic yard. Start with By volume if you already know your cubic feet or yards. Everything recalculates as you type, and bag yields are the manufacturers' true figures, not the optimistic ones.</p>
+
+      <div class="mode-tabs" role="group" aria-label="Job type">
+        <button type="button" data-mode="volume" aria-pressed="true">By volume</button>
+        <button type="button" data-mode="post" aria-pressed="false">Post holes</button>
+        <button type="button" data-mode="slab" aria-pressed="false">Slab / pad</button>
+        <button type="button" data-mode="footing" aria-pressed="false">Footing</button>
+        <button type="button" data-mode="tube" aria-pressed="false">Tube / column</button>
+      </div>
+
+      <!-- VOLUME MODE -->
+      <div id="mode-volume">
+        <fieldset>
+          <span class="flabel">Volume you need — enter it directly</span>
+          <div class="row2">
+            <div class="field"><label for="volAmt">Concrete volume</label><div class="unit-in"><input type="number" id="volAmt" value="14" min="0.1" max="1000" step="0.5"><span class="unit" id="volUnitLab">ft³</span></div></div>
+            <div class="field"><label for="volUnit">Unit</label>
+              <select id="volUnit">
+                <option value="ft" selected>Cubic feet (ft³)</option>
+                <option value="yd">Cubic yards (yd³)</option>
+              </select>
+            </div>
+          </div>
+          <p class="hint">Already have a volume from a drawing, a delivery quote or another calculator? Skip the dimensions — this is the fastest route to a bag count. Past about 1 yd³ (27 ft³) bags stop making sense: the pallet tag warns you and points you at ready-mix.</p>
+        </fieldset>
+      </div>
+
+      <!-- POST MODE -->
+      <div id="mode-post" hidden>
+        <fieldset>
+          <span class="flabel">Holes</span>
+          <div class="row2">
+            <div class="field"><label for="holes">Number of holes</label><div class="unit-in"><input type="number" id="holes" value="8" min="1" max="200" step="1"><span class="unit">×</span></div></div>
+            <div class="field"><label for="postSize">Post going in</label>
+              <select id="postSize">
+                <option value="3.5" selected>4×4 post (3.5″ actual)</option>
+                <option value="5.5">6×6 post (5.5″ actual)</option>
+                <option value="round4">Round post, 4″ Ø</option>
+                <option value="0">No post — fill whole hole</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <span class="flabel">Hole size</span>
+          <div class="row2">
+            <div class="field"><label for="holeDia">Hole diameter</label><div class="unit-in"><input type="number" id="holeDia" value="12" min="6" max="36" step="1"><span class="unit">in</span></div></div>
+            <div class="field"><label for="holeDepth">Hole depth</label><div class="unit-in"><input type="number" id="holeDepth" value="36" min="8" max="72" step="1"><span class="unit">in</span></div></div>
+          </div>
+          <p class="hint">Rule of thumb: hole diameter = 3× the post width, depth = ⅓ of the post's above-ground height, and always below your local frost line.</p>
+        </fieldset>
+        <div class="field" style="margin-bottom:1.15rem"><label for="gravel">Gravel bed in the bottom</label><div class="unit-in"><input type="number" id="gravel" value="6" min="0" max="12" step="1"><span class="unit">in</span></div>
+        <p class="hint">The post stands on gravel, not concrete — it drains the end grain and stops the post rotting from below. That layer is subtracted from your bag count.</p></div>
+      </div>
+
+      <!-- SLAB MODE -->
+      <div id="mode-slab" hidden>
+        <fieldset>
+          <span class="flabel">Pad dimensions</span>
+          <div class="row2">
+            <div class="field"><label for="slLen">Length</label><div class="unit-in"><input type="number" id="slLen" value="8" min="1" max="100" step="0.5"><span class="unit">ft</span></div></div>
+            <div class="field"><label for="slWid">Width</label><div class="unit-in"><input type="number" id="slWid" value="6" min="1" max="100" step="0.5"><span class="unit">ft</span></div></div>
+          </div>
+        </fieldset>
+        <div class="field" style="margin-bottom:1.15rem"><label for="slThick">Thickness</label><div class="unit-in"><input type="number" id="slThick" value="4" min="2" max="12" step="0.5"><span class="unit">in</span></div>
+        <p class="hint">Small pads only — this mode stops at the ready-mix line: past about 1 cubic yard (27 ft³, roughly 45 × 80 lb bags / one pallet) the pallet tag warns you off bags. For full slab pricing with base and rebar, use the <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a>.</p></div>
+      </div>
+
+      <!-- FOOTING MODE -->
+      <div id="mode-footing" hidden>
+        <fieldset>
+          <span class="flabel">Strip footing</span>
+          <div class="row2">
+            <div class="field"><label for="ftLen">Total length</label><div class="unit-in"><input type="number" id="ftLen" value="24" min="1" max="500" step="1"><span class="unit">ft</span></div></div>
+            <div class="field"><label for="ftWid">Width</label><div class="unit-in"><input type="number" id="ftWid" value="12" min="4" max="36" step="1"><span class="unit">in</span></div></div>
+          </div>
+        </fieldset>
+        <div class="field" style="margin-bottom:1.15rem"><label for="ftDep">Depth</label><div class="unit-in"><input type="number" id="ftDep" value="8" min="4" max="24" step="1"><span class="unit">in</span></div>
+        <p class="hint">Add up every run of trench into one total length. Trench walls are never straight — keep the waste allowance on.</p></div>
+      </div>
+
+      <!-- TUBE MODE -->
+      <div id="mode-tube" hidden>
+        <fieldset>
+          <span class="flabel">Sonotube / round column</span>
+          <div class="row2">
+            <div class="field"><label for="tbDia">Tube diameter</label><div class="unit-in"><input type="number" id="tbDia" value="12" min="6" max="36" step="2"><span class="unit">in</span></div></div>
+            <div class="field"><label for="tbHt">Height above footing</label><div class="unit-in"><input type="number" id="tbHt" value="48" min="6" max="120" step="1"><span class="unit">in</span></div></div>
+          </div>
+        </fieldset>
+        <div class="field" style="margin-bottom:1.15rem"><label for="tbCount">Number of tubes</label><div class="unit-in"><input type="number" id="tbCount" value="4" min="1" max="100" step="1"><span class="unit">×</span></div>
+        <p class="hint">Deck and pier footings: the tube only counts above the footing — add the footing itself as a separate slab if it is a wide bell or pad.</p></div>
+      </div>
+
+      <fieldset>
+        <span class="flabel">Bag size — yield per bag</span>
+        <div class="chips" role="group" aria-label="Bag size">
+          <button type="button" class="chip" data-bag="40" aria-pressed="false">40 lb · 0.30 ft³</button>
+          <button type="button" class="chip" data-bag="50" aria-pressed="false">50 lb · 0.375 ft³</button>
+          <button type="button" class="chip" data-bag="60" aria-pressed="false">60 lb · 0.45 ft³</button>
+          <button type="button" class="chip" data-bag="80" aria-pressed="true">80 lb · 0.60 ft³</button>
+          <button type="button" class="chip" data-bag="90" aria-pressed="false">90 lb · 0.675 ft³</button>
+          <button type="button" class="chip" data-bag="max" aria-pressed="false">Maximizer 80 lb · 0.92 ft³</button>
+        </div>
+        <p class="hint" id="bagHint">80 lb bags are the cheapest standard concrete per cubic foot — if you can lift them safely.</p>
+        <p class="hint">Exception: Sakrete Maximizer breaks the standard 80 lb yield — its lightweight aggregate gives 0.92 ft³ per 80 lb bag, so only 30 bags make a cubic yard instead of 45. Every other 80 lb bag on the shelf yields 0.60 ft³.</p>
+      </fieldset>
+
+      <div class="row2">
+        <div class="field"><label for="waste">Waste allowance</label><div class="unit-in"><input type="number" id="waste" value="10" min="0" max="30" step="1"><span class="unit">%</span></div></div>
+        <div class="field"><label for="pBag">Price per bag</label><div class="unit-in"><input type="number" id="pBag" value="5.60" min="0" step="0.1"><span class="unit">$</span></div></div>
+      </div>
+      <p class="hint" style="margin-bottom:.4rem">10% covers belled-out holes, spillage and the bag that splits in the truck bed. Bag prices are 2026 national benchmarks — check your yard.</p>
+    </form>
+
+    <!-- RESULTS -->
+    <div>
+      <div class="tag" aria-live="polite">
+        <div class="t-head"><b>PALLET TAG</b><span id="t-job">JOB · BY VOLUME</span></div>
+        <div class="big-bags"><span id="r-bags">26</span> <small id="r-baglab">× 80 lb bags to buy</small></div>
+        <p class="t-sub" id="r-sub">14 ft³ by volume · 15.4 ft³ of concrete incl. 10% waste.</p>
+        <div class="t-rows">
+          <div class="t-row"><span>Concrete volume (with waste)</span><b id="r-vol">15.4 ft³ · 0.57 yd³</b></div>
+          <div class="t-row"><span id="r-perunit-lab">Volume entered</span><b id="r-perunit">14.0 ft³ (0.52 yd³) before waste</b></div>
+          <div class="t-row"><span>In other bag sizes</span><b id="r-alt">40 lb × 52 · 50 lb × 42 · 60 lb × 35 · 90 lb × 23 · 80 lb Maximizer × 17</b></div>
+          <div class="t-row"><span>Total dry weight</span><b id="r-weight">2,080 lb (1.04 tons)</b></div>
+          <div class="t-row"><span>Pallets</span><b id="r-pallet">1 pallet</b></div>
+          <div class="t-row"><span>Mixing water</span><b id="r-water">≈ 26 gal</b></div>
+          <div class="t-row"><span>Mixing time</span><b id="r-time">≈ 4½ hrs by hand · 1¾ hrs with a mixer</b></div>
+        </div>
+        <div class="t-cost">
+          <div class="lab">Estimated bag cost</div>
+          <div class="amt" id="r-cost">$146</div>
+          <div class="per" id="r-per">26 bags × $5.60 · concrete only — posts, gravel and hardware extra</div>
+        </div>
+        <div class="crossover" id="r-warn" hidden>
+          <b>Over the ready-mix line.</b> <span id="r-warn-txt">This pour is past about 1 cubic yard — roughly 45 × 80 lb bags, one full pallet. Bags lose on cost, effort and finish up here.</span> <a href="https://buildpricecalc.us/concrete-slab-calculator/">Price it on the Concrete Slab Calculator →</a>
+        </div>
+        <div class="barcode" aria-hidden="true"></div>
+        <button class="copybtn" id="copyBtn" type="button">Copy this bag count</button>
+      </div>
+
+      <div class="stackbox">
+        <h3>Your stack — drawn to count</h3>
+        <svg id="stackSvg" viewBox="0 0 460 210" role="img" aria-label="Stack of concrete bags on a pallet"></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Concrete Bag Calculator Works</h2>
+    <p>Every bag counter starts with volume — but the honest number is what's <em>left</em> after displacement. This <strong>concrete bag calculator</strong> works out the full volume of your hole, pad, trench or tube, then subtracts the things that take up space inside it: the <strong>post</strong> standing in a post hole (a 4×4 displaces about 0.21 ft³ in a 30-inch pour) and the <strong>gravel bed</strong> the post stands on. Only then does it add waste and divide by your bag's true yield. Already know the volume? <strong>By volume mode</strong> — the first tab — takes cubic feet or cubic yards directly and skips the dimensions entirely.</p>
+    <p>That subtraction is why the count here runs lower than counters that price the whole hole — on a run of 8 fence posts it is typically <strong>9 bags you don't buy, haul or mix</strong>. Bag counts are always rounded <em>up</em>: half a bag doesn't exist at the yard, and running one bag short with a post standing in wet concrete is a miserable afternoon. This calculator is deliberately for <strong>small pours only</strong>: past about <strong>1 cubic yard — 45 × 80 lb bags, roughly one pallet</strong> — the pallet tag warns you off bags and over to ready-mix, because a yard of bagged mix is over 3,600 lb of lifting for a worse, cold-jointed pour.</p>
+    <div class="formula">
+      <b>Post hole (ft³)</b> = π × (diameter ÷ 24)² × (depth − gravel) ÷ 12 − post area × pour depth<br>
+      <b>Slab (ft³)</b> = length × width × thickness ÷ 12 &nbsp;·&nbsp; <b>Footing (ft³)</b> = length × width × depth ÷ 144<br>
+      <b>Tube (ft³)</b> = π × (diameter ÷ 24)² × height ÷ 12<br>
+      <b>Bags to buy</b> = ceil( volume × (1 + waste %) ÷ bag yield ) &nbsp;·&nbsp; yields: 90 lb = 0.675 ft³, 80 lb = 0.60, 60 lb = 0.45, 50 lb = 0.375, 40 lb = 0.30<br>
+      <b>By volume</b> = enter ft³ or yd³ directly (1 yd³ = 27 ft³) &nbsp;·&nbsp; <b>Maximizer exception</b> = Sakrete Maximizer 80 lb yields 0.92 ft³ (30 bags per yd³)<br>
+      <b>Coverage (ft²)</b> = bag yield ÷ (thickness in inches ÷ 12) &nbsp;·&nbsp; <b>Ready-mix line</b> = ≈1 yd³ ≈ 45 × 80 lb bags ≈ 1 pallet — above it, order ready-mix
+    </div>
+  </section>
+
+  <!-- YIELD TABLE -->
+  <section class="block">
+    <h2>Bag Yields: How Much Concrete Is in Each Bag?</h2>
+    <p>One cubic yard is 27 ft³. Divide 27 by a bag's yield and you get the bags-per-yard figures below — the quickest sanity check on any quote. Your selected bag size is highlighted. One row breaks the pattern: Sakrete Maximizer yields 0.92 ft³ from an 80 lb bag, so it needs 30 bags per yard instead of 45.</p>
+    <div class="tablewrap"><table class="yield-table">
+      <thead><tr><th>Bag size</th><th class="num">Yield</th><th class="num">Bags per yd³</th><th class="num">Bags per pallet</th><th class="num">Water per bag</th><th>Best for</th></tr></thead>
+      <tbody>
+        <tr data-bagkey="40"><td>40 lb</td><td class="num">0.30 ft³</td><td class="num">90</td><td class="num">80</td><td class="num">2.5 qt</td><td>Small repairs, working alone</td></tr>
+        <tr data-bagkey="50"><td>50 lb</td><td class="num">0.375 ft³</td><td class="num">72</td><td class="num">64</td><td class="num">3 qt</td><td>Fast-setting post mixes</td></tr>
+        <tr data-bagkey="60"><td>60 lb</td><td class="num">0.45 ft³</td><td class="num">60</td><td class="num">56</td><td class="num">3.5 qt</td><td>The middle ground — most jobs</td></tr>
+        <tr data-bagkey="80" class="hl"><td>80 lb</td><td class="num">0.60 ft³</td><td class="num">45</td><td class="num">42</td><td class="num">1 gal</td><td>Cheapest standard bag per ft³</td></tr>
+        <tr data-bagkey="90"><td>90 lb</td><td class="num">0.675 ft³</td><td class="num">40</td><td class="num">35</td><td class="num">4.5 qt</td><td>Fewest standard bags — heaviest lift</td></tr>
+        <tr data-bagkey="max"><td>80 lb Maximizer*</td><td class="num">0.92 ft³</td><td class="num">30</td><td class="num">42</td><td class="num">1 gal</td><td>Sakrete Maximizer only — lightweight aggregate</td></tr>
+      </tbody>
+    </table></div>
+    <p class="hint">*Maximizer is a specific Sakrete product, not a yield you can assume for other 80 lb bags — standard 80 lb mix yields 0.60 ft³.</p>
+  </section>
+
+  <!-- COVERAGE TABLE -->
+  <section class="block">
+    <h2>Coverage: How Far Does One Bag of Concrete Go?</h2>
+    <p>Coverage is just yield spread at a thickness: ft² covered = yield ÷ (thickness ÷ 12). The 80 lb row is the one to memorise — <strong>3.6 sq ft at 2 inches, 1.8 sq ft at 4 inches, 1.2 sq ft at 6 inches</strong>. Figures are per bag, before waste.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Bag</th><th class="num">At 2″ thick</th><th class="num">At 4″ thick</th><th class="num">At 6″ thick</th></tr></thead>
+      <tbody>
+        <tr><td>40 lb (0.30 ft³)</td><td class="num">1.8 ft²</td><td class="num">0.9 ft²</td><td class="num">0.6 ft²</td></tr>
+        <tr><td>50 lb (0.375 ft³)</td><td class="num">2.25 ft²</td><td class="num">1.13 ft²</td><td class="num">0.75 ft²</td></tr>
+        <tr><td>60 lb (0.45 ft³)</td><td class="num">2.7 ft²</td><td class="num">1.35 ft²</td><td class="num">0.9 ft²</td></tr>
+        <tr class="hl"><td>80 lb (0.60 ft³)</td><td class="num">3.6 ft²</td><td class="num">1.8 ft²</td><td class="num">1.2 ft²</td></tr>
+        <tr><td>90 lb (0.675 ft³)</td><td class="num">4.05 ft²</td><td class="num">2.03 ft²</td><td class="num">1.35 ft²</td></tr>
+        <tr><td>80 lb Maximizer (0.92 ft³)</td><td class="num">5.52 ft²</td><td class="num">2.76 ft²</td><td class="num">1.84 ft²</td></tr>
+      </tbody>
+    </table></div>
+    <p>Quick check: a 6 × 4 ft pad at 4 inches is 24 ft² ÷ 1.8 ft² per 80 lb bag = 13.3 → 14 bags before waste. The calculator above runs the same maths with your waste allowance included.</p>
+  </section>
+
+  <!-- POST HOLE GUIDE -->
+  <section class="block">
+    <h2>Post Hole Sizing Guide</h2>
+    <p>Most fence and deck posts fail at the hole, not the post. Size the hole to the post, dig below the frost line, and bell the bottom slightly in soft soil so the footing can't heave out.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Post</th><th class="num">Hole diameter</th><th class="num">Typical depth</th><th class="num">≈ 80 lb bags per hole</th></tr></thead>
+      <tbody>
+        <tr><td>4×4 fence post</td><td class="num">12 in</td><td class="num">30–36 in</td><td class="num">3</td></tr>
+        <tr><td>4×4 deck post</td><td class="num">12–16 in</td><td class="num">Below frost line</td><td class="num">3–5</td></tr>
+        <tr><td>6×6 post</td><td class="num">16–18 in</td><td class="num">36–48 in</td><td class="num">5–7</td></tr>
+        <tr><td>Mailbox / sign post</td><td class="num">8–10 in</td><td class="num">24 in</td><td class="num">1–2</td></tr>
+        <tr><td>Gate post (extra load)</td><td class="num">14–18 in</td><td class="num">36–42 in</td><td class="num">4–6</td></tr>
+      </tbody>
+    </table></div>
+    <p>Per-hole figures assume a 4–6 inch gravel bed and the post in place. Run your exact hole through the <strong>concrete bag calculator</strong> above before ordering — a hole dug 2 inches wider than planned takes roughly a third more concrete.</p>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: 8 Fence Post Holes, 12″ × 36″</h2>
+    <p><strong>Hole volume:</strong> π × (12 ÷ 24)² × (30 ÷ 12) = 1.96 ft³ of concrete depth per hole — the bottom 6 inches are gravel, not concrete. <strong>Subtract the post:</strong> a 4×4 (3.5″ actual) displaces 0.21 ft³, leaving <strong>1.75 ft³ per hole</strong>. <strong>Total:</strong> 1.75 × 8 = 14.0 ft³; add 10% waste → 15.4 ft³ (0.57 yd³). <strong>Bags:</strong> 15.4 ÷ 0.60 = 25.7 → <strong>26 × 80 lb bags</strong>, weighing 2,080 lb — one pallet, one trip in a half-ton truck if you load it carefully. <strong>Cost:</strong> 26 × $5.60 = <strong>$146</strong> of concrete for the whole run. A counter that ignored the post and gravel would have told you 35 bags.</p>
+    <p><strong>Same answer by volume:</strong> type 14 ft³ into By volume mode with an 80 lb bag and you land on the same 26 bags — 14.0 × 1.10 ÷ 0.60 = 25.7 → 26. At 0.57 yd³ the job sits comfortably under the 1 yd³ ready-mix line, which is exactly the size of pour bags are for. The small pad in Slab mode (8 × 6 ft at 4″) works out to 16.0 ft³ — 17.6 ft³ with waste, 30 × 80 lb bags — still under the line.</p>
+  </section>
+
+  <!-- MISTAKES -->
+  <section class="block">
+    <h2>Four Bag-Count Mistakes That Cost Real Money</h2>
+    <div class="cards">
+      <div class="card"><h3>Pricing the whole hole</h3><p>The post and the gravel bed take up real space. Counters that ignore them over-order by roughly a bag per hole — on a long fence run that's a pallet corner of bags going hard in your garage.</p></div>
+      <div class="card"><h3>Trusting the tape on a dug hole</h3><p>Augers wander and trench walls crumble. A hole planned at 12 inches is often 13–14 at the bottom, and volume grows with the square of the diameter. Measure the hole you dug, not the one you planned, and keep the 10% waste on.</p></div>
+      <div class="card"><h3>Mixing it soupy</h3><p>Extra water makes bags easier to stir and permanently weaker once set — up to half the rated strength gone. Mix stiff, tamp it into place, and add water a splash at a time only if it truly won't combine.</p></div>
+      <div class="card"><h3>Buying the exact count</h3><p>One split bag, one hole that bells out, and you're driving back to the yard with posts standing in half-set concrete. Bags keep for months if stored dry — buy the rounded-up count and return unopened spares.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq">
+    <h2>Concrete Bag Calculator — Frequently Asked Questions</h2>
+    <details><summary>How many bags of concrete do I need for a fence post hole?</summary><p>A 12-inch diameter, 36-inch deep hole with a 4×4 post and a 6-inch gravel bed takes about 1.75 ft³ of concrete — roughly <strong>3 × 80 lb bags per hole</strong> with waste included. This concrete bag calculator subtracts the post and gravel automatically; counters that don't will tell you about one bag per hole more than you need.</p></details>
+    <details><summary>How does a concrete bag calculator work out the bag count?</summary><p>It finds the pour volume in cubic feet, subtracts whatever displaces concrete — the post, the gravel bed — adds your waste allowance, then divides by the bag yield: 0.60 ft³ for a standard 80 lb bag, 0.675 for 90 lb, 0.45 for 60 lb, 0.375 for 50 lb and 0.30 ft³ for 40 lb, always rounding up to whole bags. The exception is Sakrete Maximizer at 0.92 ft³ per 80 lb bag. Already know your volume? By volume mode — the first tab — takes cubic feet or cubic yards directly.</p></details>
+    <details><summary>How many bags of concrete make a cubic yard?</summary><p>45 × 80 lb bags, 40 × 90 lb, 60 × 60 lb, 72 × 50 lb or 90 × 40 lb — or just 30 bags of Sakrete Maximizer (0.92 ft³ per 80 lb bag). A yard of standard bagged mix is over 3,600 lb of dry concrete, roughly one full pallet of 80 lb bags — which is why 1 cubic yard is the ready-mix crossover, and why full slabs belong on the <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a> instead.</p></details>
+    <details><summary>What size bag of concrete should I buy?</summary><p>80 lb bags give the cheapest standard concrete per cubic foot but are a two-hand lift all day; 90 lb bags cut the bag count but are the heaviest lift of all; 60 lb is the usual compromise; 40 lb suits small repairs and solo work. And if the shelf has Sakrete Maximizer, an 80 lb Maximizer bag yields 0.92 ft³ instead of 0.60 ft³ — the same lift for 53% more concrete per bag. Above about 20 bags, compare sizes in the calculator — the price gap per bag often matters more than the yield gap.</p></details>
+    <details><summary>How much water do I add per bag of concrete?</summary><p>About 1 gallon per 80 lb bag, 4.5 quarts per 90 lb, 3.5 quarts per 60 lb and 2.5 quarts per 40 lb — then stop. The results panel totals the water for your whole job. Wetter mix pours easier but sets weaker; stiff, thoroughly mixed concrete is the goal.</p></details>
+    <details><summary>When should I stop using bags and order ready-mix instead?</summary><p>At about 1 cubic yard — roughly 45 × 80 lb bags, about one full pallet. Past that line, a 1-yard concrete trailer or short ready-mix load is usually cheaper, far faster, and sets as one piece rather than a stack of cold joints between batches. The calculator warns you the moment a pour crosses the line; for slab pricing past it, use the <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a>.</p></details>
+    <details><summary>How much area does one 80 lb bag of concrete cover?</summary><p>One standard 80 lb bag yields 0.60 ft³, so it covers <strong>3.6 sq ft at 2 inches</strong> thick, <strong>1.8 sq ft at 4 inches</strong> and <strong>1.2 sq ft at 6 inches</strong>, before waste. Divide your area by the coverage for your thickness to sanity-check any bag count — the full coverage table above has every bag size, including Maximizer.</p></details>
+    <details><summary>Can I work out bags from a volume I already know?</summary><p>Yes — pick <strong>By volume</strong> mode, the first tab in the calculator, and enter the volume directly in cubic feet or cubic yards. The calculator adds your waste allowance and divides by your bag yield, exactly as it does for post holes, slabs, footings and tubes.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator<span>Cubic yards, bags, base and rebar for full slabs</span></a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator<span>Posts, pickets, concrete footings and total fence cost</span></a>
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator<span>Squares, bundles and full roof replacement cost</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
+    <div><b>Concrete</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — bag prices and yields vary by brand and region. Always confirm the yield printed on the bag before ordering.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var mode='volume', bagKey='80';
+  var BAG={
+    '40':{y:0.30,w:40,p:80,water:0.625,lab:'40 lb',hint:'40 lb bags: light enough for anyone, but you need the most of them.'},
+    '50':{y:0.375,w:50,p:64,water:0.75,lab:'50 lb',hint:'50 lb bags: common in fast-setting post mixes.'},
+    '60':{y:0.45,w:60,p:56,water:0.875,lab:'60 lb',hint:'60 lb bags: the middle ground — decent yield, manageable lift.'},
+    '80':{y:0.60,w:80,p:42,water:1.0,lab:'80 lb',hint:'80 lb bags are the cheapest standard concrete per cubic foot — if you can lift them safely.'},
+    '90':{y:0.675,w:90,p:35,water:1.125,lab:'90 lb',hint:'90 lb bags: the fewest standard bags to mix, and the heaviest lift of the lot.'},
+    'max':{y:0.92,w:80,p:42,water:1.0,lab:'80 lb Maximizer',hint:'Sakrete Maximizer: an 80 lb bag that yields 0.92 ft\u00b3 — 30 bags per cubic yard instead of 45. Only pick this if you are actually buying Maximizer.'}
+  };
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+
+  document.querySelectorAll('.mode-tabs button').forEach(function(b){
+    b.addEventListener('click',function(){
+      mode=b.getAttribute('data-mode');
+      document.querySelectorAll('.mode-tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      ['volume','post','slab','footing','tube'].forEach(function(m){$('mode-'+m).hidden=(m!==mode)});
+      calc();
+    });
+  });
+  document.querySelectorAll('.chip[data-bag]').forEach(function(c){
+    c.addEventListener('click',function(){
+      bagKey=c.getAttribute('data-bag');
+      document.querySelectorAll('.chip[data-bag]').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+      calc();
+    });
+  });
+
+  function drawStack(bags,lb){
+    var svg=$('stackSvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,txt){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e;}
+    var perRow=6, shown=Math.min(bags,36), rows=Math.max(1,Math.ceil(shown/perRow));
+    var bw=52,bh=20,gap=5, x0=(460-(perRow*bw+(perRow-1)*gap))/2, baseY=168;
+    // pallet
+    el('rect',{x:x0-8,y:baseY+4,width:perRow*bw+(perRow-1)*gap+16,height:7,fill:'var(--kraft-d)'});
+    el('rect',{x:x0-8,y:baseY+16,width:perRow*bw+(perRow-1)*gap+16,height:5,fill:'var(--kraft-d)',opacity:.7});
+    for(var r=0;r<rows;r++){
+      var inRow=Math.min(perRow,shown-r*perRow);
+      var y=baseY-(r+1)*(bh+3);
+      for(var i=0;i<inRow;i++){
+        var x=x0+i*(bw+gap)+(r%2?4:0);
+        el('rect',{x:x,y:y,width:bw,height:bh,rx:4,fill:r%2?'var(--kraft)':'var(--tag)',stroke:'var(--kraft-d)','stroke-width':1});
+        el('rect',{x:x+6,y:y+7,width:bw-12,height:6,fill:'var(--blaze)',opacity:.8});
+      }
+    }
+    var label=bags+' × '+lb+' bags';
+    if(bags>shown)label+='  (stack shows '+shown+')';
+    el('text',{x:230,y:200,'text-anchor':'middle','font-family':'Space Mono','font-size':12,fill:'var(--ink)'},label.toUpperCase());
+  }
+
+  function calc(){
+    var waste=Math.max(0,num('waste',10))/100;
+    var price=Math.max(0,num('pBag',5.60));
+    var vol=0, perUnit=0, perUnitLab='', sub='', jobLab='';
+    if(mode==='volume'){
+      var va=Math.max(0,num('volAmt',14)), vu=$('volUnit').value;
+      vol=vu==='yd'?va*27:va; perUnit=vol;
+      perUnitLab='Volume entered';
+      $('r-perunit').textContent=vol.toFixed(1)+' ft³ ('+(vol/27).toFixed(2)+' yd³) before waste';
+      sub=(vu==='yd'?va+' yd³':va+' ft³')+' by volume · ';
+      jobLab='JOB · BY VOLUME';
+      $('volUnitLab').textContent=vu==='yd'?'yd³':'ft³';
+    }else if(mode==='post'){
+      var holes=Math.max(1,Math.round(num('holes',8)));
+      var dia=Math.max(1,num('holeDia',12)), depth=Math.max(1,num('holeDepth',36));
+      var gravel=Math.min(depth-1,Math.max(0,num('gravel',6)));
+      var ps=$('postSize').value, postArea=0, postName='4×4 posts';
+      if(ps==='round4'){postArea=Math.PI*Math.pow(4/24,2);postName='round 4″ posts';}
+      else{var pv=parseFloat(ps);postArea=Math.pow(pv/12,2);postName=pv===5.5?'6×6 posts':(pv===0?'no posts':'4×4 posts');}
+      var pourFt=(depth-gravel)/12;
+      var holeArea=Math.PI*Math.pow(dia/24,2);
+      perUnit=Math.max(0,(holeArea-postArea)*pourFt);
+      vol=perUnit*holes;
+      perUnitLab='Per hole';
+      $('r-perunit').textContent=perUnit.toFixed(2)+' ft³ · ≈'+(perUnit*(1+waste)/BAG[bagKey].y).toFixed(1)+' bags';
+      sub=holes+' holes · '+dia+'″ Ø × '+depth+'″ deep · '+postName+' · '+gravel+'″ gravel bed · ';
+      jobLab='JOB · POST HOLES';
+      $('xs-dia').textContent=dia+'″ Ø HOLE';
+      $('xs-depth').textContent=depth+'″ DEEP';
+      $('xs-gravlab').textContent='GRAVEL '+gravel+'″';
+      $('xs-post').textContent=ps==='0'?'NO POST':(ps==='round4'?'ROUND POST':(parseFloat(ps)===5.5?'6×6 POST':'4×4 POST'));
+    }else if(mode==='slab'){
+      var L=Math.max(0.5,num('slLen',10)), W=Math.max(0.5,num('slWid',10)), T=Math.max(0.5,num('slThick',4));
+      vol=L*W*T/12; perUnit=vol;
+      perUnitLab='Pad volume';
+      $('r-perunit').textContent=vol.toFixed(1)+' ft³ before waste';
+      sub=L+' × '+W+' ft pad · '+T+'″ thick · ';
+      jobLab='JOB · SLAB / PAD';
+    }else if(mode==='footing'){
+      var FL=Math.max(0.5,num('ftLen',24)), FW=Math.max(1,num('ftWid',12)), FD=Math.max(1,num('ftDep',8));
+      vol=FL*(FW/12)*(FD/12); perUnit=vol;
+      perUnitLab='Trench volume';
+      $('r-perunit').textContent=vol.toFixed(1)+' ft³ before waste · '+(vol/FL).toFixed(2)+' ft³ per LF';
+      sub=FL+' ft of footing · '+FW+'″ wide × '+FD+'″ deep · ';
+      jobLab='JOB · FOOTING';
+    }else{
+      var TD=Math.max(1,num('tbDia',12)), TH=Math.max(1,num('tbHt',48)), TC=Math.max(1,Math.round(num('tbCount',4)));
+      perUnit=Math.PI*Math.pow(TD/24,2)*(TH/12);
+      vol=perUnit*TC;
+      perUnitLab='Per tube';
+      $('r-perunit').textContent=perUnit.toFixed(2)+' ft³ · ≈'+(perUnit*(1+waste)/BAG[bagKey].y).toFixed(1)+' bags';
+      sub=TC+' tubes · '+TD+'″ Ø × '+TH+'″ tall · ';
+      jobLab='JOB · TUBES / COLUMNS';
+    }
+    var volW=vol*(1+waste);
+    var bags=Math.max(1,Math.ceil(volW/BAG[bagKey].y));
+    var weight=bags*BAG[bagKey].w, pallets=Math.ceil(bags/BAG[bagKey].p);
+    var water=bags*BAG[bagKey].water, cost=bags*price;
+    var alts=Object.keys(BAG).filter(function(k){return k!==bagKey}).map(function(k){return BAG[k].lab+' × '+Math.ceil(volW/BAG[k].y)}).join(' · ');
+    var hrsHand=bags/6, hrsMix=bags/15;
+    function hrs(h){var r=Math.round(h*2)/2;return r%1===0.5?Math.floor(r)+'½':String(r);}
+
+    $('t-job').textContent=jobLab;
+    $('r-bags').textContent=bags.toLocaleString();
+    $('r-baglab').textContent='× '+BAG[bagKey].lab+' bags to buy';
+    $('r-sub').textContent=sub+volW.toFixed(1)+' ft³ of concrete incl. '+Math.round(waste*100)+'% waste.';
+    $('r-vol').textContent=volW.toFixed(1)+' ft³ · '+(volW/27).toFixed(2)+' yd³';
+    $('r-perunit-lab').textContent=perUnitLab;
+    $('r-alt').textContent=alts;
+    $('r-weight').textContent=weight.toLocaleString()+' lb ('+(weight/2000).toFixed(2)+' tons)';
+    $('r-pallet').textContent=pallets+(pallets===1?' pallet':' pallets')+' ('+BAG[bagKey].p+' × '+BAG[bagKey].lab+' per pallet)';
+    $('r-water').textContent='≈ '+Math.round(water)+' gal';
+    $('r-time').textContent='≈ '+hrs(hrsHand)+' hrs by hand · '+hrs(hrsMix)+' hrs with a mixer';
+    $('r-cost').textContent=fmt$(cost);
+    $('r-per').textContent=bags+' bags × $'+price.toFixed(2)+' · concrete only — posts, gravel and hardware extra';
+    $('bagHint').textContent=BAG[bagKey].hint;
+    var over=volW>27;
+    $('r-warn').hidden=!over;
+    if(over){$('r-warn-txt').textContent='This pour is '+(volW/27).toFixed(2)+' yd³ — '+bags+' × '+BAG[bagKey].lab+' bags, past the ready-mix line of about 1 cubic yard (roughly 45 × 80 lb bags, one full pallet). Bags lose on cost, effort and finish up here.';}
+    $('hs-bags').textContent=bags+' bags';
+    $('hs-weight').textContent=weight.toLocaleString()+' lb';
+    $('hs-cost').textContent=fmt$(cost);
+    document.querySelectorAll('.yield-table tr[data-bagkey]').forEach(function(tr){
+      tr.className=tr.getAttribute('data-bagkey')===bagKey?'hl':'';
+    });
+    drawStack(bags,BAG[bagKey].lab);
+    window._last={mode:mode,bagLab:BAG[bagKey].lab,bags:bags,volW:volW,cost:cost,sub:sub};
+  }
+
+  ['volAmt','holes','holeDia','holeDepth','gravel','slLen','slWid','slThick','ftLen','ftWid','ftDep','tbDia','tbHt','tbCount','waste','pBag'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('postSize').addEventListener('change',calc);
+  $('volUnit').addEventListener('change',calc);
+
+  $('copyBtn').addEventListener('click',function(){
+    var r=window._last; if(!r)return;
+    var txt='Concrete Bag Count (BuildPriceCalc)\n'+
+      'Job: '+r.sub.trim()+'\n'+
+      'Buy: '+r.bags+' × '+r.bagLab+' bags ('+r.volW.toFixed(1)+' ft³ incl. waste)\n'+
+      'Estimated bag cost: '+fmt$(r.cost)+'\n'+
+      '2026 benchmark prices — verify the yield on the bag before ordering.';
+    var btn=$('copyBtn');
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this bag count';btn.classList.remove('done')},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done);}else{done();}
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

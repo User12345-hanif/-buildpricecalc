@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)</title>
+<meta name="description" content="Free flooring calculator: square feet with waste, boxes to buy and installed cost for vinyl plank, laminate, hardwood and engineered wood — add multiple rooms, multiply identical rooms and subtract excluded areas." />
+<link rel="canonical" href="https://buildpricecalc.us/flooring-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)" />
+<meta property="og:description" content="How much flooring do you need? Boxes, waste allowance by laying pattern, underlayment and DIY vs pro installed cost — calculated live." />
+<meta property="og:url" content="https://buildpricecalc.us/flooring-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)" />
+<meta name="twitter:description" content="Square feet with waste, boxes to buy and total installed cost for LVP, laminate, hardwood and engineered wood — multi-room, with excluded areas subtracted." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much flooring do I need for a room?","acceptedAnswer":{"@type":"Answer","text":"Multiply the room's length by its width to get the square footage, then add a waste allowance — 10% for a straight lay, 15% for diagonal and 20% for herringbone or chevron. A 20 × 15 ft room is 300 sq ft, so a straight lay needs 330 sq ft of flooring, which is 15 boxes of vinyl plank at 22 sq ft per box."}},
+{"@type":"Question","name":"How does a flooring calculator work out how many boxes to buy?","acceptedAnswer":{"@type":"Answer","text":"It takes the room area, adds your waste percentage, then divides by the coverage printed on the box and rounds up to whole boxes — you cannot buy part of a box. Leftover from the last box is not waste; it is your repair stock for future damage."}},
+{"@type":"Question","name":"How much extra flooring should I buy for waste?","acceptedAnswer":{"@type":"Answer","text":"Buy 10% extra for straight or staggered lays in a rectangular room, 15% for diagonal lays, and 20% for herringbone or chevron, where almost every border piece is cut. Rooms with alcoves, fireplaces or angled walls should use the next waste step up."}},
+{"@type":"Question","name":"How much does new flooring cost installed in 2026?","acceptedAnswer":{"@type":"Answer","text":"Installed cost runs about $5.50 per sq ft for laminate, $7.00 for luxury vinyl plank, $8.00 for bamboo, $8.50 for engineered wood and $10.00 for solid hardwood, including labour but before underlayment and trim. A 300 sq ft room in vinyl plank works out to roughly $2,310 fitted, or about $1,260 as a DIY job. Tile is priced separately on the Tile Calculator."}},
+{"@type":"Question","name":"How do I work out flooring for several rooms at once?","acceptedAnswer":{"@type":"Answer","text":"Add each room with the Add a room button, set the identical-rooms count for rooms that repeat — two matching bedrooms, for example — instead of typing them twice, and list excluded areas such as a kitchen island, fireplace hearth or built-in wardrobes so their square footage comes off before waste is added. Boxes are then worked out once on the combined net area. Example: a 20 × 15 ft living room (300 sq ft) plus two identical 12 × 10 ft bedrooms (240 sq ft) is 540 sq ft gross; minus a 24 sq ft island that is 516 sq ft net, which at 10% waste needs 26 boxes of vinyl plank."}},
+{"@type":"Question","name":"Do I need underlayment under vinyl plank and laminate?","acceptedAnswer":{"@type":"Answer","text":"Laminate always needs underlayment unless it has a pad attached. Most vinyl plank has an attached pad, but a separate moisture barrier is still recommended over concrete. Budget $0.35 per sq ft for standard foam or vapour barrier and $0.65 for premium acoustic cork."}},
+{"@type":"Question","name":"Should flooring run the length of the room or across it?","acceptedAnswer":{"@type":"Answer","text":"Run planks along the longest wall and toward the main light source — it makes the room feel longer and hides seams in daylight. In hallways, always run planks lengthwise down the hall, never across it."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#ece5d8; --bg2:#ddd2bf; --panel:#fffdf7; --panel2:#f7f1e5;
+  --ink:#211810; --ink2:#6b5d4b; --line:#d8cbb2; --line2:#b7a582;
+  --walnut:#2a1c11; --walnut2:#3a2817; --oak:#c98f4a; --oak-l:#e3b878;
+  --clay:#b5502a; --clay-d:#96401f; --good:#3e6b34;
+  --ticket:#fffdf7; --shadow:0 16px 36px rgba(33,24,16,.16);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#17120d; --bg2:#100d09; --panel:#221a12; --panel2:#2a2015;
+    --ink:#f2e9d8; --ink2:#bfae93; --line:#3d3122; --line2:#5d4c33;
+    --walnut:#120c07; --walnut2:#1d140b; --oak:#d29c55; --oak-l:#e3b878;
+    --clay:#e0703f; --clay-d:#f08554; --good:#93c483;
+    --ticket:#241b11; --shadow:0 16px 36px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:var(--clay)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:var(--walnut);color:#f2e9d8;border-bottom:4px solid var(--oak)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.02em;font-size:1.15rem;color:#f2e9d8;text-decoration:none}
+.logo span{color:var(--oak-l)}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#d8c9ac;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:var(--oak-l)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.28) 118px 120px),
+  repeating-linear-gradient(0deg,transparent 0 46px,rgba(255,255,255,.025) 46px 47px),
+  linear-gradient(160deg,var(--walnut2) 0%,var(--walnut) 70%);
+  color:#f2e9d8;border-bottom:1px solid var(--line)}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2.1rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--oak-l);margin:0 0 .6rem}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.04;margin:0 0 .9rem;letter-spacing:-.01em;font-weight:800}
+h1 em{font-style:normal;color:var(--oak-l)}
+.lede{font-size:1.06rem;color:#ddd0b6;max-width:56ch;margin:0 0 1.1rem}
+.lede strong{color:#fff}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats div span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#bfae93}
+.plancard{background:#f7f1e5;color:#211810;border-radius:6px;box-shadow:8px 8px 0 rgba(0,0,0,.35);padding:1rem 1rem .6rem;margin:0}
+.plancard h3{margin:0 0 .4rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#6b5d4b}
+.plancard svg{width:100%;height:auto;display:block}
+.plancard figcaption{font-size:.8rem;color:#6b5d4b;padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.6rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem;font-weight:800;letter-spacing:-.01em}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px 0 0 4px;padding:.5rem .6rem;font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:700}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--ink2)}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:999px;padding:.4rem .8rem;font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:700;cursor:pointer;min-height:2.25rem}
+.chip[aria-pressed="true"]{background:var(--clay);border-color:var(--clay);color:#fff}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.seg button{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .2rem;cursor:pointer;min-height:2.75rem}
+.seg button[aria-pressed="true"]{background:var(--walnut);color:#f2e9d8;border-color:var(--walnut)}
+@media (prefers-color-scheme: dark){.seg button[aria-pressed="true"]{background:var(--oak);color:#211810;border-color:var(--oak)}}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+[hidden]{display:none !important}
+
+/* multi-room blocks */
+.room-block,.excl-block{border:1.5px solid var(--line);background:var(--panel2);border-radius:6px;padding:.8rem .9rem .9rem;margin-bottom:.6rem}
+.room-block .field input[type=number],.excl-block .field input[type=number]{background:var(--panel)}
+.rm-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.55rem}
+.rm-title{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.rm-remove{border:0;background:none;color:var(--clay);font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;padding:.2rem .3rem;min-height:2rem}
+.text-in{width:100%;border:1.5px solid var(--line2);background:var(--panel);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+.addbtn{width:100%;border:1.5px dashed var(--line2);background:var(--panel);color:var(--clay);border-radius:6px;font:inherit;font-weight:700;font-size:.9rem;padding:.55rem;cursor:pointer;min-height:2.5rem}
+.addbtn:hover{border-color:var(--clay)}
+.room-lines{margin-top:.9rem;border-top:1.5px dashed var(--line2);padding-top:.55rem;font-size:.88rem;color:var(--ink2)}
+.room-lines .rl-row{display:flex;justify-content:space-between;gap:1rem;padding:.16rem 0}
+.room-lines b{font-family:"IBM Plex Mono",monospace;font-weight:700;color:var(--ink);text-align:right}
+
+/* sample-board results */
+.board{background:var(--ticket);border:1px solid var(--line2);border-radius:8px;box-shadow:var(--shadow);overflow:hidden}
+.board-head{background:repeating-linear-gradient(90deg,#8a5a2b 0 64px,#7c5024 64px 66px,#96652f 66px 130px,#7c5024 130px 132px),#8a5a2b;color:#fff;padding:1rem 1.3rem .9rem}
+.board-head .bh-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.board-head b{font-family:"IBM Plex Mono",monospace;letter-spacing:.16em;font-size:.74rem}
+.board-head span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;opacity:.8}
+.board-head .bh-type{font-family:"Bricolage Grotesque",sans-serif;font-size:1.35rem;font-weight:800;margin-top:.25rem}
+.board-body{padding:1.15rem 1.3rem 1.25rem}
+.big-boxes{font-family:"Bricolage Grotesque",sans-serif;font-size:2.9rem;font-weight:800;line-height:1}
+.big-boxes small{font-family:"Archivo",sans-serif;font-size:1rem;font-weight:700;color:var(--ink2)}
+.b-sub{font-size:.9rem;color:var(--ink2);margin:.4rem 0 1rem}
+.t-rows{border-top:1.5px dashed var(--line2)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.48rem 0;border-bottom:1.5px dashed var(--line2);font-size:.92rem}
+.t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.t-cost{margin-top:1rem;background:var(--walnut);color:#f2e9d8;padding:.9rem 1rem;border-radius:6px}
+@media (prefers-color-scheme: dark){.t-cost{background:#0f0a06}}
+.t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--oak-l)}
+.t-cost .amt{font-family:"IBM Plex Mono",monospace;font-size:1.55rem;font-weight:700;line-height:1.15}
+.t-cost .per{font-size:.85rem;color:#d8c9ac}
+.copybtn{margin-top:1rem;width:100%;background:var(--clay);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.7rem;cursor:pointer;min-height:2.75rem}
+.copybtn:hover{background:var(--clay-d)}
+.copybtn.done{background:var(--good)}
+.laybox{margin-top:1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.2rem}
+.laybox h3{margin:0 0 .5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.laybox svg{width:100%;height:auto;display:block}
+.laybox p{font-size:.82rem;color:var(--ink2);margin:.5rem 0 0}
+
+/* ---------- content sections ---------- */
+section.block{margin-top:3rem}
+section.block>h2{font-family:"Bricolage Grotesque",sans-serif;font-size:1.65rem;font-weight:800;letter-spacing:-.015em;margin:0 0 .6rem}
+section.block>p{color:var(--ink2);max-width:72ch}
+section.block>p strong{color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);font-size:.93rem}
+th{background:var(--walnut);color:#f2e9d8;text-align:left;padding:.65rem .8rem;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+td{padding:.6rem .8rem;border-top:1px solid var(--line)}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+tr.hl td{background:rgba(181,80,42,.13);font-weight:700}
+.tablewrap{overflow-x:auto}
+.formula{background:var(--walnut);color:#f2e9d8;border-radius:8px;padding:1.3rem 1.4rem;font-family:"IBM Plex Mono",monospace;font-size:.9rem;line-height:1.9;overflow-x:auto}
+.formula b{color:var(--oak-l)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--oak);border-radius:6px;padding:1.1rem 1.15rem}
+.card h3{margin:0 0 .4rem;font-size:1rem}
+.card p{margin:0;color:var(--ink2);font-size:.9rem}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:6px;margin-bottom:.6rem;padding:.4rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.55rem 0}
+.faq details p{color:var(--ink2);margin:.2rem 0 .8rem}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.links-grid a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.85rem 1rem;text-decoration:none;font-weight:700;color:var(--ink)}
+.links-grid a span{display:block;font-weight:400;font-size:.82rem;color:var(--ink2)}
+.links-grid a:hover{border-color:var(--clay);color:var(--clay)}
+footer.site{background:var(--walnut);color:#bfae93;margin-top:3.5rem}
+footer.site .fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+footer.site b{color:#f2e9d8;display:block;margin-bottom:.5rem}
+footer.site a{color:#bfae93;text-decoration:none;display:block;padding:.28rem 0;font-size:.9rem;min-height:2rem}
+footer.site a:hover{color:var(--oak-l)}
+footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-size:.8rem;color:#97866c}
+@media (max-width:640px){
+  .cost-table th:nth-child(5),.cost-table td:nth-child(5),
+  .cost-table th:nth-child(6),.cost-table td:nth-child(6){display:none}
+  table{font-size:.84rem}
+  th,td{padding:.55rem .5rem}
+}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="brandbar-in">
+    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
+    <nav class="brandnav" aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab</a>
+      <a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag</a>
+      <a href="https://buildpricecalc.us/flooring-calculator/" aria-current="page">Flooring</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Showroom board № 10 · Boxes, waste &amp; fitted cost</p>
+      <h1>Flooring <em>Calculator</em></h1>
+      <p class="lede">This <strong>flooring calculator</strong> works out how much flooring a home really takes — <strong>square feet with waste, whole boxes to buy, and the fitted cost</strong> — for vinyl plank, laminate, hardwood, engineered wood and bamboo. Add every room, multiply identical rooms, and subtract the islands and hearths that never get floored; the waste allowance follows your laying pattern, because a herringbone floor eats offcuts a straight lay never makes.</p>
+      <div class="hero-stats">
+        <div><b class="mono" id="hs-boxes">15 boxes</b><span>LVP · default room</span></div>
+        <div><b class="mono" id="hs-sqft">330 sq ft</b><span>To buy, incl. waste</span></div>
+        <div><b class="mono" id="hs-cost">$2,310</b><span>Fitted, pro install</span></div>
+      </div>
+    </div>
+    <figure class="plancard">
+      <h3>Room plan — plank lay, drawn to your room</h3>
+      <svg id="planSvg" viewBox="0 0 420 300" role="img" aria-label="Top-down room plan showing plank flooring rows and room dimensions"></svg>
+      <figcaption>Planks run along the longest wall. The plan redraws as you change the room — count the rows and you can see the cuts coming.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="calc-grid">
+    <!-- INPUTS -->
+    <form class="panel" id="calc" autocomplete="off">
+      <h2>Measure the rooms</h2>
+      <p class="sub">Measure wall to wall at the longest points, skirting off. Add every room you are flooring — everything recalculates as you type.</p>
+
+      <fieldset>
+        <span class="flabel">Rooms</span>
+        <div id="roomsList">
+          <div class="room-block">
+            <div class="rm-head"><span class="rm-title">Room 1</span><button type="button" class="rm-remove" hidden>Remove</button></div>
+            <div class="field" style="margin-bottom:.6rem"><label>Room name</label><input type="text" class="rm-name text-in" value="Living room" aria-label="Room 1 name"></div>
+            <div class="row2">
+              <div class="field"><label>Length</label><div class="unit-in"><input type="number" class="rm-len" value="20" min="0.5" max="200" step="0.5" aria-label="Room length in feet"><span class="unit">ft</span></div></div>
+              <div class="field"><label>Width</label><div class="unit-in"><input type="number" class="rm-wid" value="15" min="0.5" max="200" step="0.5" aria-label="Room width in feet"><span class="unit">ft</span></div></div>
+            </div>
+            <div class="field" style="margin-top:.6rem"><label>Identical rooms like this one</label><div class="unit-in"><input type="number" class="rm-copies" value="1" min="1" max="50" step="1" aria-label="Number of identical rooms"><span class="unit">×</span></div></div>
+          </div>
+        </div>
+        <button type="button" class="addbtn" id="addRoom">+ Add another room</button>
+        <p class="hint">Flooring more than one room? Add each room here — boxes are worked out once on the combined area. L-shaped room? Add it as two rooms, one per rectangle — never average the shape into one big rectangle. Two matching bedrooms? Enter one and set the identical-rooms count to 2.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Excluded areas — not floored</span>
+        <div id="exclList"></div>
+        <button type="button" class="addbtn" id="addExcl">+ Add an excluded area</button>
+        <p class="hint">Spots inside those rooms that get no flooring — a kitchen island, fireplace hearth, built-in wardrobes or a tiled shower tray. Their area comes off the total before waste is added, so you do not buy boxes for floor that does not exist.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Flooring type</span>
+        <select id="floorType">
+          <option value="lvp" selected>Luxury vinyl plank (LVP)</option>
+          <option value="laminate">Laminate</option>
+          <option value="hardwood">Solid hardwood</option>
+          <option value="engineered">Engineered wood</option>
+          <option value="bamboo">Bamboo</option>
+        </select>
+        <p class="hint" id="typeHint">Waterproof, hard-wearing and the easiest click-fit DIY install. Typical life 20–25 years.</p>
+        <p class="hint">Fitting tile instead? Tile counts, grout and thin-set are not estimated on this page — they live on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Laying pattern — sets the waste</span>
+        <div class="chips" role="group" aria-label="Laying pattern">
+          <button type="button" class="chip" data-pattern="straight" aria-pressed="true">Straight · 10%</button>
+          <button type="button" class="chip" data-pattern="diagonal" aria-pressed="false">Diagonal · 15%</button>
+          <button type="button" class="chip" data-pattern="herringbone" aria-pressed="false">Herringbone · 20%</button>
+          <button type="button" class="chip" data-pattern="chevron" aria-pressed="false">Chevron · 20%</button>
+        </div>
+        <p class="hint">Picking a pattern sets the waste allowance below — you can still override it.</p>
+      </fieldset>
+
+      <div class="row2" style="margin-bottom:1.15rem">
+        <div class="field"><label for="waste">Waste allowance</label><div class="unit-in"><input type="number" id="waste" value="10" min="0" max="40" step="1"><span class="unit">%</span></div></div>
+        <div class="field"><label for="boxCov">Coverage per box</label><div class="unit-in"><input type="number" id="boxCov" value="22" min="1" max="100" step="0.1"><span class="unit">sq ft</span></div></div>
+      </div>
+
+      <fieldset>
+        <span class="flabel">Prices — 2026 benchmarks, edit to your quote</span>
+        <div class="row2">
+          <div class="field"><label for="priceSq">Flooring price</label><div class="unit-in"><input type="number" id="priceSq" value="3.50" min="0" step="0.1"><span class="unit">$/sq ft</span></div></div>
+          <div class="field"><label for="installSq">Install labour</label><div class="unit-in"><input type="number" id="installSq" value="3.50" min="0" step="0.1"><span class="unit">$/sq ft</span></div></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Underlayment</span>
+        <select id="underSel">
+          <option value="0">None — pad attached / not needed</option>
+          <option value="0.35" selected>Standard foam / vapour barrier — $0.35/sq ft</option>
+          <option value="0.65">Premium acoustic cork — $0.65/sq ft</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Who installs it?</span>
+        <div class="seg" role="group" aria-label="Install method">
+          <button type="button" id="segDiy" aria-pressed="false">DIY — I lay it</button>
+          <button type="button" id="segPro" aria-pressed="true">Pro install</button>
+        </div>
+        <p class="hint">Click-fit plank and laminate are realistic weekend DIY. Nail-down hardwood is where pro labour earns its money.</p>
+      </fieldset>
+    </form>
+
+    <template id="roomTpl">
+      <div class="room-block">
+        <div class="rm-head"><span class="rm-title">Room</span><button type="button" class="rm-remove">Remove</button></div>
+        <div class="field" style="margin-bottom:.6rem"><label>Room name</label><input type="text" class="rm-name text-in" value="" placeholder="e.g. Bedroom" aria-label="Room name"></div>
+        <div class="row2">
+          <div class="field"><label>Length</label><div class="unit-in"><input type="number" class="rm-len" value="12" min="0.5" max="200" step="0.5" aria-label="Room length in feet"><span class="unit">ft</span></div></div>
+          <div class="field"><label>Width</label><div class="unit-in"><input type="number" class="rm-wid" value="10" min="0.5" max="200" step="0.5" aria-label="Room width in feet"><span class="unit">ft</span></div></div>
+        </div>
+        <div class="field" style="margin-top:.6rem"><label>Identical rooms like this one</label><div class="unit-in"><input type="number" class="rm-copies" value="1" min="1" max="50" step="1" aria-label="Number of identical rooms"><span class="unit">×</span></div></div>
+      </div>
+    </template>
+    <template id="exclTpl">
+      <div class="excl-block">
+        <div class="rm-head"><span class="rm-title">Excluded area</span><button type="button" class="rm-remove ex-remove">Remove</button></div>
+        <div class="field" style="margin-bottom:.6rem"><label>What is it?</label><input type="text" class="ex-name text-in" value="" placeholder="e.g. Kitchen island" aria-label="Excluded area name"></div>
+        <div class="row2">
+          <div class="field"><label>Length</label><div class="unit-in"><input type="number" class="ex-len" value="8" min="0.5" max="200" step="0.5" aria-label="Excluded area length in feet"><span class="unit">ft</span></div></div>
+          <div class="field"><label>Width</label><div class="unit-in"><input type="number" class="ex-wid" value="3" min="0.5" max="200" step="0.5" aria-label="Excluded area width in feet"><span class="unit">ft</span></div></div>
+        </div>
+        <div class="field" style="margin-top:.6rem"><label>How many like this?</label><div class="unit-in"><input type="number" class="ex-count" value="1" min="1" max="50" step="1" aria-label="Number of identical excluded areas"><span class="unit">×</span></div></div>
+      </div>
+    </template>
+
+    <!-- RESULTS -->
+    <div>
+      <div class="board" aria-live="polite">
+        <div class="board-head">
+          <div class="bh-top"><b>SAMPLE BOARD</b><span id="b-pattern">STRAIGHT LAY · 10% WASTE</span></div>
+          <div class="bh-type" id="b-type">Luxury Vinyl Plank</div>
+        </div>
+        <div class="board-body">
+          <div class="big-boxes"><span id="r-boxes">15</span> <small id="r-boxlab">boxes to buy</small></div>
+          <p class="b-sub" id="r-sub">20 × 15 ft room · 300 sq ft · 330 sq ft with waste · 22 sq ft per box.</p>
+          <div class="t-rows">
+            <div class="t-row" id="row-gross" hidden><span>Floor area, all rooms</span><b id="r-gross">300 sq ft</b></div>
+            <div class="t-row" id="row-excl" hidden><span>Less excluded areas</span><b id="r-excl">−0 sq ft</b></div>
+            <div class="t-row"><span>Net floor area</span><b id="r-area">300 sq ft</b></div>
+            <div class="t-row"><span>Flooring to cover (with waste)</span><b id="r-need">330 sq ft</b></div>
+            <div class="t-row"><span>You actually buy</span><b id="r-purchased">330 sq ft · 0 sq ft spare</b></div>
+            <div class="t-row"><span id="r-piecelab">Planks needed (approx.)</span><b id="r-pieces">165 · 11 per box</b></div>
+            <div class="t-row"><span>Material cost (boxes)</span><b id="r-mat">$1,155</b></div>
+            <div class="t-row"><span>Underlayment</span><b id="r-under">$105</b></div>
+            <div class="t-row"><span>Install labour</span><b id="r-inst">$1,050</b></div>
+          </div>
+          <div class="t-cost">
+            <div class="lab" id="r-totlab">Total fitted cost — pro install</div>
+            <div class="amt" id="r-total">$2,310</div>
+            <div class="per" id="r-per">$7.70 per sq ft fitted · typical range $2,125–$2,726</div>
+          </div>
+          <div class="room-lines" id="r-rooms" hidden></div>
+          <button class="copybtn" id="copyBtn" type="button">Copy this flooring estimate</button>
+        </div>
+      </div>
+
+      <div class="laybox">
+        <h3>Offcut map — where the waste goes</h3>
+        <svg id="laySvg" viewBox="0 0 460 202" role="img" aria-label="Diagram of a plank row showing full planks and the cut piece at the end of the row"></svg>
+        <p id="layNote">Straight lay: the offcut from one row starts the next, which is why 10% waste is enough in a plain rectangle.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Flooring Calculator Works</h2>
+    <p>Three numbers decide every flooring order: the <strong>net floor area</strong>, the <strong>waste allowance</strong>, and the <strong>box coverage</strong>. This <strong>flooring calculator</strong> adds up every room you enter — identical rooms counted with the × multiplier, not typed out twice — subtracts any <strong>excluded areas</strong> that get no flooring, then adds waste for your laying pattern, divides by the coverage printed on the box and rounds <em>up</em> — because flooring is sold in whole boxes, and the last box is also your lifetime repair stock if a plank ever gets damaged.</p>
+    <p>Costs are built the way a fitter quotes them: <strong>material is charged on the boxes you buy</strong> (including the waste inside them), while <strong>labour and underlayment are charged on the net floor area</strong> actually covered. That is why the DIY figure drops by the full labour line and nothing else — the boxes cost the same whoever lays them.</p>
+    <div class="formula">
+      <b>Gross area (sq ft)</b> = Σ each room: length (ft) × width (ft) × identical-room count<br>
+      <b>Net floor area</b> = gross area − excluded areas (islands, hearths, built-ins)<br>
+      <b>Flooring to cover</b> = net area × (1 + waste %) &nbsp;·&nbsp; straight 10% · diagonal 15% · herringbone / chevron 20%<br>
+      <b>Boxes to buy</b> = ceil( flooring to cover ÷ sq ft per box )<br>
+      <b>Total fitted</b> = (boxes × coverage × material $/sq ft) + (net area × underlayment $/sq ft) + (net area × labour $/sq ft)
+    </div>
+  </section>
+
+  <!-- COST BY TYPE -->
+  <section class="block">
+    <h2>Flooring Cost by Type: Material, Labour and Lifespan</h2>
+    <p>Installed figures are material plus labour per square foot at 2026 national benchmark rates, before underlayment and trim. Your selected flooring type is highlighted — change the type in the <strong>flooring calculator</strong> above and the table follows.</p>
+    <div class="tablewrap"><table class="cost-table">
+      <thead><tr><th>Flooring type</th><th class="num">Material $/sq ft</th><th class="num">Labour $/sq ft</th><th class="num">Installed $/sq ft</th><th>Lifespan</th><th>Best for</th></tr></thead>
+      <tbody>
+        <tr data-type="lvp" class="hl"><td>Luxury vinyl plank</td><td class="num">$3.50</td><td class="num">$3.50</td><td class="num">$7.00</td><td>20–25 yrs</td><td>Kitchens, baths, rentals, pets</td></tr>
+        <tr data-type="laminate"><td>Laminate</td><td class="num">$2.50</td><td class="num">$3.00</td><td class="num">$5.50</td><td>15–25 yrs</td><td>Budget living rooms &amp; bedrooms</td></tr>
+        <tr data-type="engineered"><td>Engineered wood</td><td class="num">$4.50</td><td class="num">$4.00</td><td class="num">$8.50</td><td>25–30 yrs</td><td>Real wood over concrete or heat</td></tr>
+        <tr data-type="bamboo"><td>Bamboo</td><td class="num">$4.00</td><td class="num">$4.00</td><td class="num">$8.00</td><td>20–25 yrs</td><td>Hard, fast-growing alternative</td></tr>
+        <tr><td><a href="https://buildpricecalc.us/tile-calculator/">Porcelain / ceramic tile</a></td><td colspan="5">Tile is counted on its own page — tiles, boxes, grout &amp; thin-set: <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator →</a></td></tr>
+        <tr data-type="hardwood"><td>Solid hardwood</td><td class="num">$5.50</td><td class="num">$4.50</td><td class="num">$10.00</td><td>50+ yrs</td><td>Forever floors, resale value</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- WASTE GUIDE -->
+  <section class="block">
+    <h2>Waste Allowance by Laying Pattern</h2>
+    <p>Waste is not carelessness — it is geometry. Every pattern below assumes a rectangular room; add 5% more for alcoves, bay windows or angled walls.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Pattern</th><th class="num">Waste to allow</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Straight / staggered</td><td class="num">10%</td><td>Row-end offcuts start the next row; only the last row truly wastes material</td></tr>
+        <tr><td>Diagonal (45°)</td><td class="num">15%</td><td>Every border piece is a mitred cut along all four walls</td></tr>
+        <tr><td>Herringbone</td><td class="num">20%</td><td>Both ends of border planks are cut, and pattern matching rejects some pieces</td></tr>
+        <tr><td>Chevron</td><td class="num">20%</td><td>Factory-mitred ends help, but borders still cut on every wall</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: A 20 × 15 ft Living Room in Vinyl Plank</h2>
+    <p><strong>Area:</strong> 20 × 15 = <strong>300 sq ft</strong>. <strong>Waste:</strong> straight lay at 10% → 300 × 1.10 = <strong>330 sq ft</strong> to cover. <strong>Boxes:</strong> 330 ÷ 22 sq ft per box = exactly <strong>15 boxes</strong> (165 planks at 11 per box), so nothing is wasted to rounding. <strong>Material:</strong> 330 × $3.50 = <strong>$1,155</strong>. <strong>Underlayment:</strong> 300 × $0.35 = <strong>$105</strong>. <strong>Labour:</strong> 300 × $3.50 = <strong>$1,050</strong>. <strong>Total fitted: $2,310</strong> — $7.70 per sq ft. Laid DIY, the same room is <strong>$1,260</strong>: the boxes and underlayment cost exactly the same, only the labour line disappears. Switch the same room to herringbone and the waste step alone adds 2 more boxes and about $154 of material.</p>
+    <p><strong>Same calculator, whole floor:</strong> add two identical 12 × 10 ft bedrooms using the ×2 identical-rooms count (240 sq ft) alongside the living room, and exclude an 8 × 3 ft kitchen island (24 sq ft). <strong>Gross area:</strong> 300 + 240 = <strong>540 sq ft</strong>; <strong>net area:</strong> 540 − 24 = <strong>516 sq ft</strong>. <strong>Waste:</strong> 516 × 1.10 = <strong>567.6 sq ft</strong> to cover. <strong>Boxes:</strong> 567.6 ÷ 22 = <strong>26 boxes</strong> (572 sq ft bought). <strong>Material:</strong> 572 × $3.50 = <strong>$2,002</strong>. <strong>Underlayment:</strong> 516 × $0.35 = <strong>$181</strong>. <strong>Labour:</strong> 516 × $3.50 = <strong>$1,806</strong>. <strong>Total fitted: $3,989</strong> — the whole job priced from one combined net area, with no boxes bought for the island that never gets floored.</p>
+  </section>
+
+  <!-- MISTAKES -->
+  <section class="block">
+    <h2>Four Flooring-Order Mistakes That Cost Real Money</h2>
+    <div class="cards">
+      <div class="card"><h3>Ordering the room area, exactly</h3><p>The room area is what you cover, not what you buy. Without the waste allowance you will run short on the last two rows — and a second order weeks later can arrive from a different dye lot with a visibly different shade.</p></div>
+      <div class="card"><h3>Measuring inside the skirting</h3><p>Flooring runs wall to wall, under the skirting line. Measure to the walls at several points — rooms are rarely square — and use the longest length and widest width, or the last row comes up short at the far corner.</p></div>
+      <div class="card"><h3>Skipping acclimatisation</h3><p>Wood, bamboo and laminate must sit in the room, in their boxes, for 48–72 hours before laying. Lay it straight off a cold truck and it expands or shrinks in place — gaps in winter, buckling in summer.</p></div>
+      <div class="card"><h3>Throwing away the spare box</h3><p>The leftover from your last box is the only guaranteed colour match you will ever own. One spare box in a closet repairs a flooded corner or a dropped-cast-iron-pan dent in minutes, years after the range is discontinued.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq">
+    <h2>Flooring Calculator — Frequently Asked Questions</h2>
+    <details><summary>How much flooring do I need for a room?</summary><p>Length × width gives the square footage; then add waste — 10% straight, 15% diagonal, 20% herringbone or chevron. A 20 × 15 ft room is 300 sq ft, so a straight lay needs <strong>330 sq ft</strong>, which is 15 boxes of vinyl plank at 22 sq ft per box. The flooring calculator above does the rounding to whole boxes for you.</p></details>
+    <details><summary>How does a flooring calculator work out how many boxes to buy?</summary><p>Room area plus waste, divided by the coverage printed on the box, rounded up to whole boxes. You cannot buy part of a box — and the part-box left over is worth keeping as repair stock, not counting as waste.</p></details>
+    <details><summary>How much extra flooring should I buy for waste?</summary><p>10% for straight or staggered lays in a plain rectangle, 15% for diagonal, 20% for herringbone and chevron. Add another 5% for rooms with alcoves, fireplaces or angled walls. When in doubt, step up: returns of unopened boxes are easy, dye-lot matches are not.</p></details>
+    <details><summary>How much does new flooring cost installed in 2026?</summary><p>About $5.50/sq ft for laminate, $7.00 for vinyl plank, $8.00 for bamboo, $8.50 for engineered wood and $10.00 for solid hardwood, labour included. The 300 sq ft example room in vinyl plank totals <strong>$2,310 fitted</strong>, or $1,260 DIY. Rates here are 2026 national benchmarks — local quotes vary. Tile is priced separately on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>.</p></details>
+    <details><summary>How do I work out flooring for several rooms at once?</summary><p>Add each room with the <strong>Add another room</strong> button, set the identical-rooms count for rooms that repeat — two matching bedrooms, for example — instead of typing them twice, and list excluded areas such as a kitchen island, fireplace hearth or built-in wardrobes so their square footage comes off before waste is added. Boxes are then worked out once on the combined net area. In the worked example above, a 20 × 15 ft living room (300 sq ft) plus two identical 12 × 10 ft bedrooms (240 sq ft) is 540 sq ft gross; minus a 24 sq ft island that is 516 sq ft net, which at 10% waste needs <strong>26 boxes</strong> of vinyl plank.</p></details>
+    <details><summary>Do I need underlayment under vinyl plank and laminate?</summary><p>Laminate always needs it unless the pad is attached. Most vinyl plank has an attached pad, but over concrete you still want a vapour barrier. Budget $0.35/sq ft standard or $0.65 for premium acoustic cork. Tile floors are different — tile counts, grout and thin-set are worked out on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>, not here.</p></details>
+    <details><summary>Should flooring run the length of the room or across it?</summary><p>Along the longest wall and toward the main window — the room reads longer and daylight rakes along the planks instead of across every seam. In a hallway, always lengthwise down the hall.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator<span>Tiles, boxes, grout and thin-set for tiled floors</span></a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator<span>Level base and subfloor pours under a new floor</span></a>
+      <a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator<span>Boards, joists and screws for outdoor decking</span></a>
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator<span>Squares, bundles and full roof replacement cost</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
+    <div><b>Concrete &amp; Floors</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator</a><a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — box coverage, material prices and labour rates vary by brand and region. Always confirm the coverage printed on the box before ordering.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var TYPES={
+    lvp:{name:'Luxury Vinyl Plank',box:22,price:3.50,install:3.50,piece:2.0,pieceName:'Planks',under:'0.35',hint:'Waterproof, hard-wearing and the easiest click-fit DIY install. Typical life 20–25 years.'},
+    laminate:{name:'Laminate',box:20,price:2.50,install:3.00,piece:2.5,pieceName:'Planks',under:'0.35',hint:'The budget wood-look. Needs underlayment unless the pad is attached, and keep it out of wet rooms unless rated waterproof. Typical life 15–25 years.'},
+    hardwood:{name:'Solid Hardwood',box:20,price:5.50,install:4.50,piece:1.5,pieceName:'Boards',under:'0.35',hint:'Nail-down solid timber — can be sanded and refinished for generations, but never below grade or over concrete without a system. Typical life 50+ years.'},
+    engineered:{name:'Engineered Wood',box:22,price:4.50,install:4.00,piece:2.2,pieceName:'Boards',under:'0.35',hint:'Real wood wear layer on a stable core — the wood floor that works over concrete and underfloor heating. Typical life 25–30 years.'},
+    bamboo:{name:'Bamboo',box:20,price:4.00,install:4.00,piece:2.0,pieceName:'Planks',under:'0.35',hint:'Strand-woven bamboo is harder than oak and fast-growing, but it is fussy about humidity — acclimatise it properly. Typical life 20–25 years.'}
+  };
+  var PATTERNS={
+    straight:{waste:10,label:'STRAIGHT LAY',note:'Straight lay: the offcut from one row starts the next, which is why 10% waste is enough in a plain rectangle.'},
+    diagonal:{waste:15,label:'DIAGONAL LAY',note:'Diagonal lay: every border piece is a 45° cut along all four walls — that is where the extra 5% goes.'},
+    herringbone:{waste:20,label:'HERRINGBONE',note:'Herringbone: border planks are cut at both ends and some pieces fail the pattern match — 20% is the honest allowance.'},
+    chevron:{waste:20,label:'CHEVRON',note:'Chevron: the mitred ends are factory-cut, but every wall border still takes a fresh cut — allow the full 20%.'}
+  };
+  var typeKey='lvp', patternKey='straight', pro=true;
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+
+  function drawPlan(L,W){
+    var svg=$('planSvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,txt){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e;}
+    var x0=52,y0=26,rw=316,rh=216;
+    el('rect',{x:x0,y:y0,width:rw,height:rh,fill:'#e9dcc2',stroke:'#211810','stroke-width':2.5});
+    var rows=Math.max(3,Math.min(12,Math.round(W/1.4)));
+    var rhRow=rh/rows;
+    for(var r=0;r<rows;r++){
+      var y=y0+r*rhRow;
+      el('line',{x1:x0,y1:y,x2:x0+rw,y2:y,stroke:'#b7a582','stroke-width':1});
+      var joints=3+((r*7)%3);
+      for(var j=1;j<=joints;j++){
+        var jx=x0+(rw/joints)*j-((r%2)*22);
+        if(jx>x0+6&&jx<x0+rw-6)el('line',{x1:jx,y1:y,x2:jx,y2:y+rhRow,stroke:'#b7a582','stroke-width':1});
+      }
+      if(r%2===0)el('rect',{x:x0,y:y,width:rw,height:rhRow,fill:'#c98f4a',opacity:.10});
+    }
+    // door gap bottom right
+    el('rect',{x:x0+rw-64,y:y0+rh-3,width:64,height:6,fill:'#f7f1e5'});
+    el('text',{x:x0+rw-32,y:y0+rh+22,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':10,fill:'#6b5d4b'},'DOOR');
+    // dims
+    el('text',{x:x0+rw/2,y:y0+rh+40,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':12,'font-weight':700,fill:'#211810'},L+' FT');
+    el('text',{x:22,y:y0+rh/2,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':12,'font-weight':700,fill:'#211810',transform:'rotate(-90 22 '+(y0+rh/2)+')'},W+' FT');
+    el('text',{x:x0+rw/2,y:y0+rh/2,'text-anchor':'middle','font-family':'Bricolage Grotesque','font-size':17,'font-weight':800,fill:'#211810'},Math.round(L*W)+' SQ FT');
+  }
+
+  function drawLay(){
+    var svg=$('laySvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,txt){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e;}
+    var y=34,h=44,x=16,w=428;
+    var diag=(patternKey==='diagonal'), herr=(patternKey==='herringbone'||patternKey==='chevron');
+    if(herr){
+      for(var i=0;i<5;i++){
+        el('rect',{x:x+i*84,y:y,width:96,height:26,fill:i%2?'var(--oak)':'var(--panel2)',stroke:'var(--line2)','stroke-width':1.2,transform:'rotate(45 '+(x+i*84+48)+' '+(y+13)+')'});
+        el('rect',{x:x+i*84,y:y+52,width:96,height:26,fill:i%2?'var(--panel2)':'var(--oak)',stroke:'var(--line2)','stroke-width':1.2,transform:'rotate(-45 '+(x+i*84+48)+' '+(y+65)+')'});
+      }
+      el('text',{x:230,y:168,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':11,fill:'var(--ink)'},'PATTERN LAY — CUTS ON BOTH ENDS OF BORDER PIECES');
+    }else{
+      var segs=diag?[0.32,0.68,1]:[0.42,0.79,1];
+      var px=x;
+      for(var s=0;s<segs.length;s++){
+        var sw=(segs[s]-(s?segs[s-1]:0))*w;
+        el('rect',{x:px,y:y,width:sw-3,height:h,fill:s===segs.length-1?'var(--clay)':'var(--oak)',opacity:s===segs.length-1?.85:.55,stroke:'var(--line2)','stroke-width':1.2});
+        px+=sw;
+      }
+      el('text',{x:x+90,y:y+h+26,'font-family':'IBM Plex Mono','font-size':11,fill:'var(--ink)'},'FULL PLANKS');
+      el('text',{x:x+w-118,y:y+h+26,'font-family':'IBM Plex Mono','font-size':11,fill:'var(--clay)'},'CUT PIECE →');
+      // second row: offcut starts row
+      var y2=y+h+44;
+      el('rect',{x:x,y:y2,width:w*0.21-3,height:h,fill:'var(--clay)',opacity:.85,stroke:'var(--line2)','stroke-width':1.2});
+      el('rect',{x:x+w*0.21,y:y2,width:w*0.45-3,height:h,fill:'var(--oak)',opacity:.55,stroke:'var(--line2)','stroke-width':1.2});
+      el('rect',{x:x+w*0.66,y:y2,width:w*0.34,height:h,fill:'var(--oak)',opacity:.55,stroke:'var(--line2)','stroke-width':1.2});
+      el('text',{x:x,y:y2+h+24,'font-family':'IBM Plex Mono','font-size':11,fill:'var(--ink)'},'ROW 2 STARTS WITH THE OFFCUT');
+    }
+    $('layNote').textContent=PATTERNS[patternKey].note;
+  }
+
+  function readBlocks(sel,fields){
+    var out=[];
+    document.querySelectorAll(sel).forEach(function(b){
+      var o={};
+      fields.forEach(function(f){
+        var el=b.querySelector('.'+f.cls);
+        o[f.key]=f.txt?(el?el.value:''):(el?parseFloat(el.value):NaN);
+        if(!f.txt&&isNaN(o[f.key]))o[f.key]=f.def;
+      });
+      o.area=o.L*o.W*o.n;
+      out.push(o);
+    });
+    return out;
+  }
+  function readRooms(){
+    return readBlocks('.room-block',[
+      {key:'name',cls:'rm-name',txt:true},
+      {key:'L',cls:'rm-len',def:0},{key:'W',cls:'rm-wid',def:0},{key:'n',cls:'rm-copies',def:1}
+    ]).map(function(r){r.n=Math.max(1,Math.round(r.n));return r;});
+  }
+  function readExcls(){
+    return readBlocks('.excl-block',[
+      {key:'name',cls:'ex-name',txt:true},
+      {key:'L',cls:'ex-len',def:0},{key:'W',cls:'ex-wid',def:0},{key:'n',cls:'ex-count',def:1}
+    ]).map(function(r){r.n=Math.max(1,Math.round(r.n));return r;});
+  }
+  function renumber(){
+    var blocks=document.querySelectorAll('#roomsList .room-block');
+    blocks.forEach(function(b,i){
+      b.querySelector('.rm-title').textContent='Room '+(i+1);
+      b.querySelector('.rm-remove').hidden=blocks.length<=1;
+    });
+  }
+
+  function calc(){
+    var T=TYPES[typeKey];
+    var rooms=readRooms(), excls=readExcls();
+    var first=rooms[0]||{L:20,W:15,n:1,name:''};
+    var L=Math.max(0.5,first.L||20), W=Math.max(0.5,first.W||15);
+    var waste=Math.max(0,num('waste',10))/100;
+    var boxCov=Math.max(1,num('boxCov',T.box));
+    var price=Math.max(0,num('priceSq',T.price));
+    var instRate=Math.max(0,num('installSq',T.install));
+    var under=parseFloat($('underSel').value)||0;
+
+    var gross=rooms.reduce(function(s,r){return s+r.area},0);
+    var exclArea=excls.reduce(function(s,r){return s+r.area},0);
+    var area=Math.max(1,gross-exclArea);
+    var need=area*(1+waste);
+    var boxes=Math.max(1,Math.ceil(need/boxCov-1e-9));
+    var purchased=boxes*boxCov;
+    var spare=purchased-need;
+    var pieces=Math.ceil(need/T.piece), perBox=Math.round(boxCov/T.piece);
+    var mat=purchased*price;
+    var underCost=area*under;
+    var inst=pro?area*instRate:0;
+    var total=mat+underCost+inst;
+    var low=total*0.92, high=total*1.18;
+
+    $('b-type').textContent=T.name;
+    $('b-pattern').textContent=PATTERNS[patternKey].label+' · '+Math.round(waste*100)+'% WASTE';
+    $('r-boxes').textContent=boxes.toLocaleString();
+    $('r-boxlab').textContent=boxes===1?'box to buy':'boxes to buy';
+    var singleRoom=rooms.length===1&&first.n===1&&exclArea<=0;
+    if(singleRoom){
+      $('r-sub').textContent=L+' × '+W+' ft room · '+Math.round(area)+' sq ft · '+Math.round(need)+' sq ft with waste · '+boxCov+' sq ft per box.';
+    }else{
+      $('r-sub').textContent=rooms.length+(rooms.length===1?' room':' rooms')+' · '+Math.round(gross).toLocaleString()+' sq ft gross'+(exclArea>0?' · '+Math.round(area).toLocaleString()+' sq ft net':'')+' · '+Math.round(need).toLocaleString()+' sq ft with waste · '+boxCov+' sq ft per box.';
+    }
+    $('row-gross').hidden=exclArea<=0;
+    $('row-excl').hidden=exclArea<=0;
+    if(exclArea>0){
+      $('r-gross').textContent=Math.round(gross).toLocaleString()+' sq ft';
+      $('r-excl').textContent='−'+Math.round(exclArea).toLocaleString()+' sq ft';
+    }
+    var rl=$('r-rooms');
+    while(rl.firstChild)rl.removeChild(rl.firstChild);
+    var showLines=rooms.length>1||first.n>1||excls.length>0;
+    rl.hidden=!showLines;
+    if(showLines){
+      rooms.forEach(function(r,i){
+        var row=document.createElement('div');row.className='rl-row';
+        var lab=document.createElement('span');
+        lab.textContent=(r.name&&r.name.trim()?r.name.trim():'Room '+(i+1))+' — '+r.L+' × '+r.W+' ft'+(r.n>1?' × '+r.n:'');
+        var val=document.createElement('b');val.textContent=Math.round(r.area).toLocaleString()+' sq ft';
+        row.appendChild(lab);row.appendChild(val);rl.appendChild(row);
+      });
+      excls.forEach(function(r){
+        var row=document.createElement('div');row.className='rl-row';
+        var lab=document.createElement('span');
+        lab.textContent='Less: '+(r.name&&r.name.trim()?r.name.trim():'Excluded area')+' — '+r.L+' × '+r.W+' ft'+(r.n>1?' × '+r.n:'');
+        var val=document.createElement('b');val.textContent='−'+Math.round(r.area).toLocaleString()+' sq ft';
+        row.appendChild(lab);row.appendChild(val);rl.appendChild(row);
+      });
+      var nrow=document.createElement('div');nrow.className='rl-row';
+      var nlab=document.createElement('span');nlab.textContent='Net floor area';
+      var nval=document.createElement('b');nval.textContent=Math.round(area).toLocaleString()+' sq ft';
+      nrow.appendChild(nlab);nrow.appendChild(nval);rl.appendChild(nrow);
+    }
+    $('r-area').textContent=Math.round(area).toLocaleString()+' sq ft';
+    $('r-need').textContent=Math.round(need).toLocaleString()+' sq ft';
+    $('r-purchased').textContent=Math.round(purchased).toLocaleString()+' sq ft · '+spare.toFixed(1)+' sq ft spare';
+    $('r-piecelab').textContent=T.pieceName+' needed (approx.)';
+    $('r-pieces').textContent=pieces.toLocaleString()+' · '+perBox+' per box';
+    $('r-mat').textContent=fmt$(mat);
+    $('r-under').textContent=under>0?fmt$(underCost)+' ('+Math.round(area)+' × $'+under.toFixed(2)+')':'$0 — none selected';
+    $('r-inst').textContent=pro?fmt$(inst):'$0 — DIY';
+    $('r-totlab').textContent=pro?'Total fitted cost — pro install':'Total cost — DIY (materials only)';
+    $('r-total').textContent=fmt$(total);
+    $('r-per').textContent='$'+(total/area).toFixed(2)+' per sq ft '+(pro?'fitted':'in materials')+' · typical range '+fmt$(low)+'–'+fmt$(high);
+    $('hs-boxes').textContent=boxes+' boxes';
+    $('hs-sqft').textContent=Math.round(purchased)+' sq ft';
+    $('hs-cost').textContent=fmt$(total);
+    document.querySelectorAll('.cost-table tr[data-type]').forEach(function(tr){
+      tr.className=tr.getAttribute('data-type')===typeKey?'hl':'';
+    });
+    drawPlan(L,W);
+    drawLay();
+    window._last={type:T.name,L:L,W:W,area:area,gross:gross,excl:exclArea,rooms:rooms,excls:excls,need:need,boxes:boxes,boxCov:boxCov,total:total,pro:pro};
+  }
+
+  $('floorType').addEventListener('change',function(){
+    typeKey=$('floorType').value;
+    var T=TYPES[typeKey];
+    $('boxCov').value=T.box; $('priceSq').value=T.price.toFixed(2); $('installSq').value=T.install.toFixed(2);
+    $('underSel').value=T.under;
+    $('typeHint').textContent=T.hint;
+    calc();
+  });
+  document.querySelectorAll('.chip[data-pattern]').forEach(function(c){
+    c.addEventListener('click',function(){
+      patternKey=c.getAttribute('data-pattern');
+      document.querySelectorAll('.chip[data-pattern]').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+      $('waste').value=PATTERNS[patternKey].waste;
+      calc();
+    });
+  });
+  $('segDiy').addEventListener('click',function(){pro=false;$('segDiy').setAttribute('aria-pressed','true');$('segPro').setAttribute('aria-pressed','false');calc();});
+  $('segPro').addEventListener('click',function(){pro=true;$('segPro').setAttribute('aria-pressed','true');$('segDiy').setAttribute('aria-pressed','false');calc();});
+
+  ['waste','boxCov','priceSq','installSq'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('underSel').addEventListener('change',calc);
+  $('roomsList').addEventListener('input',calc);
+  $('exclList').addEventListener('input',calc);
+  $('addRoom').addEventListener('click',function(){
+    var node=$('roomTpl').content.cloneNode(true);
+    $('roomsList').appendChild(node);
+    renumber(); calc();
+  });
+  $('addExcl').addEventListener('click',function(){
+    var node=$('exclTpl').content.cloneNode(true);
+    $('exclList').appendChild(node);
+    calc();
+  });
+  $('roomsList').addEventListener('click',function(e){
+    if(e.target.classList&&e.target.classList.contains('rm-remove')){
+      var b=e.target.closest('.room-block'); if(b)b.remove();
+      renumber(); calc();
+    }
+  });
+  $('exclList').addEventListener('click',function(e){
+    if(e.target.classList&&e.target.classList.contains('ex-remove')){
+      var b=e.target.closest('.excl-block'); if(b)b.remove();
+      calc();
+    }
+  });
+
+  $('copyBtn').addEventListener('click',function(){
+    var r=window._last; if(!r)return;
+    var roomLines=r.rooms.map(function(rm,i){return (rm.name&&rm.name.trim()?rm.name.trim():'Room '+(i+1))+': '+rm.L+' × '+rm.W+' ft'+(rm.n>1?' × '+rm.n:'')+' = '+Math.round(rm.area)+' sq ft';}).join('\n');
+    var exclLines=r.excls.length?'\n'+r.excls.map(function(x){return 'Less '+(x.name&&x.name.trim()?x.name.trim():'excluded area')+': '+x.L+' × '+x.W+' ft'+(x.n>1?' × '+x.n:'')+' = −'+Math.round(x.area)+' sq ft';}).join('\n'):'';
+    var txt='Flooring Estimate (BuildPriceCalc)\n'+
+      roomLines+exclLines+'\n'+
+      'Net floor area: '+Math.round(r.area)+' sq ft'+(r.excl>0?' (gross '+Math.round(r.gross)+' − '+Math.round(r.excl)+' excluded)':'')+' · '+r.type+'\n'+
+      'Buy: '+r.boxes+' boxes ('+Math.round(r.boxes*r.boxCov)+' sq ft incl. waste)\n'+
+      'Total '+(r.pro?'fitted (pro install)':'DIY materials')+': '+fmt$(r.total)+'\n'+
+      '2026 benchmark prices — confirm box coverage before ordering.';
+    var btn=$('copyBtn');
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this flooring estimate';btn.classList.remove('done')},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done);}else{done();}
+  });
+
+  renumber();
+  calc();
+})();
+</script>
+</body>
+</html>

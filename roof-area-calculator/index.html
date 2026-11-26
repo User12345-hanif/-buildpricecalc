@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Roof area calculator — turn your house footprint and pitch, or each roof plane, into true roof square footage and squares, with overhang and waste included." />
+<link rel="canonical" href="https://buildpricecalc.us/roof-area-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BuildPriceCalc" />
+<meta property="og:title" content="Roof Area Calculator | True Roof Size in Sq Ft &amp; Squares (2026)" />
+<meta property="og:description" content="Roof area calculator — turn your house footprint and pitch, or each roof plane, into true roof square footage and squares, with overhang and waste included." />
+<meta property="og:url" content="https://buildpricecalc.us/roof-area-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Roof Area Calculator | True Roof Size in Sq Ft &amp; Squares (2026)" />
+<meta name="twitter:description" content="Roof area calculator — turn your house footprint and pitch, or each roof plane, into true roof square footage and squares, with overhang and waste included." />
+<link rel="icon" href="data:," />
+<title>Roof Area Calculator | True Roof Size in Sq Ft &amp; Squares (2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#EFF1E9; --bg2:#E6E9DC;
+  --surface:#FFFFFF; --surface2:#F6F7F1; --surface3:#E9ECE0;
+  --ink:#1D2B23; --ink2:#4C5B51; --ink3:#84917F;
+  --line:#D8DCCB; --line2:#B9C2A6;
+  --spruce:#173A2C; --spruce2:#0E2A1F; --spruce3:#1F4A38; --spruce-line:rgba(255,255,255,.15); --spruce-mut:#A7BFA9;
+  --flag:#D9480F; --flag2:#B23A0B; --flag-bright:#F26B35; --flag-soft:#FBE9DF; --flag-ring:rgba(217,72,15,.18);
+  --sky:#2F6E8F; --sky-soft:#E2EDF2;
+  --good:#1E7A46; --good-soft:#E0F0E4;
+  --radius:10px; --radius-sm:7px;
+  --shadow-sm:0 1px 2px rgba(29,43,35,.05),0 4px 14px rgba(29,43,35,.05);
+  --shadow:0 2px 4px rgba(29,43,35,.05),0 16px 38px -12px rgba(29,43,35,.16);
+  --shadow-lg:0 26px 60px -18px rgba(14,42,31,.42),0 4px 16px rgba(29,43,35,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D130F; --bg2:#111711;
+    --surface:#182118; --surface2:#1E291E; --surface3:#27331F;
+    --ink:#EEF2E6; --ink2:#B4C0AE; --ink3:#7E8C78;
+    --line:#2A362A; --line2:#3D4C38;
+    --spruce:#0A2018; --spruce2:#06180F; --spruce3:#123527; --spruce-mut:#8FAB93;
+    --flag:#F26B35; --flag2:#F58A5C; --flag-bright:#F26B35; --flag-soft:#33190C; --flag-ring:rgba(242,107,53,.26);
+    --sky:#6FA9C4; --sky-soft:#14242E;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.65),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.02;margin:0;font-weight:900;letter-spacing:-.025em}
+h1{font-size:clamp(2.6rem,6.4vw,4.3rem)}
+h2{font-size:clamp(1.75rem,3.6vw,2.5rem)}
+h3{font-size:1.05rem;font-weight:800;margin:0;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 1rem}
+a{color:var(--sky);text-underline-offset:3px;font-weight:600}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--flag);color:#fff}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+
+/* ---------- Header (brand — shared across BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--spruce);display:grid;place-items:center;flex:none}
+.brand b span{color:var(--flag)}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.sitebar nav a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- Hero — spruce survey sheet, contour lines, aerial plot ---------- */
+.hero{background:var(--spruce);color:#F0F3E8;overflow:hidden;position:relative}
+.hero .contours{position:absolute;inset:0;opacity:.16;pointer-events:none}
+.hero .wrap{padding-top:54px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.tagrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--spruce-line);background:rgba(255,255,255,.05);border-radius:999px;padding:7px 14px 7px 9px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#D8E2D2;margin-bottom:22px}
+.tagrow .sq{width:20px;height:20px;border-radius:50%;background:rgba(76,192,126,.16);display:grid;place-items:center}
+.tagrow .sq i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
+.hero h1 em{font-style:normal;color:var(--flag-bright)}
+.lede{font-size:1.13rem;line-height:1.65;color:#C2D2BF;max-width:34rem;margin-top:18px}
+.lede strong{color:#fff;font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:48px}
+.btn-flag{display:inline-flex;align-items:center;gap:9px;background:var(--flag-bright);color:#2A0E02;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;transition:transform .15s,background .15s}
+.btn-flag:hover{background:#F58A5C;color:#2A0E02;transform:translateY(-1px)}
+.btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F0F3E8;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:#fff;color:#fff}
+.plot-card{border:1px solid var(--spruce-line);border-radius:10px;background:rgba(255,255,255,.03);padding:20px 20px 14px;margin-bottom:48px}
+.plot-card .pc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.plot-card .pc-head .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--spruce-mut)}
+.plot-card .pc-head .v{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.92rem;color:#fff}
+.plot-card svg{width:100%;height:auto;display:block}
+.scalebar{display:flex;align-items:center;gap:10px;margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--spruce-mut)}
+.scalebar .bar{flex:1;height:6px;border:1px solid rgba(255,255,255,.35);display:flex}
+.scalebar .bar i{flex:1;background:rgba(255,255,255,.35)}
+.scalebar .bar i:nth-child(even){background:transparent}
+
+/* ---------- Tool layout ---------- */
+.tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.form{padding:26px 26px 20px;position:sticky;top:88px}
+.form h2{font-size:1.5rem}
+.form .sub{color:var(--ink2);font-size:.92rem;margin:6px 0 4px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
+fieldset:first-of-type{border-top:0}
+legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--flag2);padding:0;margin-bottom:12px;float:left;width:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
+.field{margin-bottom:11px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.78rem}
+.inwrap{display:flex;align-items:stretch}
+.inwrap input{flex:1;min-width:0}
+.unit{display:flex;align-items:center;padding:0 11px;background:var(--surface3);border:1px solid var(--line2);border-left:0;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;color:var(--ink2)}
+input[type="number"],input[type="text"],select{width:100%;padding:11px 12px;border:1px solid var(--line2);border-radius:var(--radius-sm);background:var(--surface);color:var(--ink);font:inherit;font-size:.98rem;font-weight:600}
+.inwrap input{border-radius:var(--radius-sm) 0 0 var(--radius-sm)}
+input:focus,select:focus{outline:2px solid var(--flag);outline-offset:1px;border-color:var(--flag)}
+input[type="range"]{width:100%;accent-color:var(--flag);min-height:2.2rem;padding:0;border:0;background:transparent}
+.mode-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface3);border-radius:var(--radius-sm);padding:5px;clear:both;margin-bottom:4px}
+.mode-tabs button{border:0;background:transparent;color:var(--ink2);font:inherit;font-size:.86rem;font-weight:700;border-radius:6px;padding:10px 8px;cursor:pointer;min-height:44px}
+.mode-tabs button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;clear:both}
+.chips button{border:1px solid var(--line2);background:var(--surface2);color:var(--ink2);font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;border-radius:999px;padding:8px 13px;cursor:pointer;min-height:38px}
+.chips button[aria-pressed="true"]{background:var(--spruce);border-color:var(--spruce);color:#fff}
+.seg-row{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end;margin-bottom:9px}
+.seg-row .rm{border:1px solid var(--line2);background:var(--surface2);color:var(--ink2);border-radius:var(--radius-sm);width:44px;height:46px;cursor:pointer;font-size:1.05rem;line-height:1}
+.addseg{width:100%;border:1.5px dashed var(--line2);background:transparent;color:var(--flag2);font:inherit;font-weight:800;font-size:.9rem;border-radius:var(--radius-sm);padding:11px;cursor:pointer;min-height:46px}
+.addseg:hover{border-color:var(--flag);color:var(--flag)}
+.sec-block{border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 13px 4px;margin-bottom:11px;background:var(--surface2)}
+.sec-block .sec-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.sec-block .sec-head b{font-size:.92rem}
+.sec-block .rm{border:1px solid var(--line2);background:var(--surface);color:var(--ink2);border-radius:var(--radius-sm);width:40px;height:40px;min-height:40px;cursor:pointer;font-size:1.05rem;line-height:1;flex:none}
+
+/* ---------- Results — survey readout ---------- */
+.results{overflow:hidden}
+.res-head{background:var(--spruce);color:#F0F3E8;padding:26px 28px 22px;position:relative}
+.res-head .k{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--spruce-mut)}
+.res-big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:8px}
+.res-big .n{font-size:clamp(2.9rem,5.6vw,4.1rem);font-weight:900;letter-spacing:-.03em;line-height:1;color:#fff}
+.res-big .u{font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:700;color:var(--flag-bright)}
+.res-sub{color:#C2D2BF;font-size:.95rem;margin-top:8px;max-width:36rem}
+.res-sub strong{color:#fff}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.res-cell{padding:17px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.res-cell:nth-child(3n){border-right:0}
+.res-cell .k{display:block;font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);margin-bottom:5px}
+.res-cell .v{font-size:1.32rem;font-weight:900;letter-spacing:-.02em;line-height:1.1}
+.res-cell .v small{font-size:.8rem;font-weight:700;color:var(--ink2)}
+.res-cell .d{font-size:.8rem;color:var(--ink2);margin-top:3px;line-height:1.45}
+.res-plan{padding:20px 24px 8px}
+.res-plan .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3)}
+.res-plan svg{width:100%;height:auto;display:block;margin-top:6px}
+.breakdown{padding:6px 24px 20px}
+.breakdown table{width:100%;border-collapse:collapse;font-size:.92rem}
+.breakdown th{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:8px 8px;border-bottom:2px solid var(--line2)}
+.breakdown td{padding:9px 8px;border-bottom:1px solid var(--line);font-weight:600}
+.breakdown td.n,.breakdown th.n{text-align:right;font-family:"IBM Plex Mono",monospace;font-weight:600}
+.breakdown tr.tot td{border-bottom:0;border-top:2px solid var(--ink);font-weight:900}
+.copyrow{display:flex;gap:10px;flex-wrap:wrap;padding:0 24px 24px}
+.btn-copy{display:inline-flex;align-items:center;gap:8px;background:var(--flag);color:#fff;border:0;font:inherit;font-weight:800;font-size:.92rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:46px}
+.btn-copy:hover{background:var(--flag2)}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ink);border:1px solid var(--line2);font:inherit;font-weight:700;font-size:.92rem;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:46px;text-decoration:none}
+.btn-ghost:hover{border-color:var(--ink)}
+
+/* ---------- Content sections ---------- */
+.section{padding:56px 0 8px}
+.section .kick{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--flag2);margin-bottom:10px}
+.section h2{margin-bottom:14px}
+.section .intro{color:var(--ink2);max-width:44rem;font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+.card .num{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;color:var(--flag2);letter-spacing:.1em}
+.card h3{margin:8px 0 8px}
+.card p{color:var(--ink2);font-size:.94rem;margin:0}
+.card p+p{margin-top:.6rem}
+.tblwrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;margin-top:26px}
+table.data{width:100%;border-collapse:collapse;font-size:.95rem}
+table.data th{background:var(--spruce);color:#EDF2E4;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:13px 16px}
+table.data td{padding:12px 16px;border-bottom:1px solid var(--line);font-weight:600}
+table.data tr:last-child td{border-bottom:0}
+table.data td.n,table.data th.n{text-align:right;font-family:"IBM Plex Mono",monospace}
+table.data tr.hl td{background:var(--flag-soft);font-weight:800}
+table.data tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--flag)}
+.formulas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.formula{background:var(--spruce);color:#E9EFE0;border-radius:var(--radius);padding:24px;position:relative;overflow:hidden}
+.formula .fk{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--spruce-mut)}
+.formula .fx{font-family:"IBM Plex Mono",monospace;font-size:1.08rem;font-weight:700;margin:10px 0;color:#fff;line-height:1.5}
+.formula .fx em{font-style:normal;color:var(--flag-bright)}
+.formula p{color:#B9CBB4;font-size:.9rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+.step .sk{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--flag2)}
+.step .sv{font-size:1.45rem;font-weight:900;letter-spacing:-.02em;margin:8px 0 6px}
+.step p{color:var(--ink2);font-size:.93rem;margin:0}
+.note{background:var(--sky-soft);border-radius:var(--radius);padding:20px 24px;margin-top:26px;font-size:.97rem}
+.note strong{font-weight:800}
+.faq{margin-top:26px;border-top:1px solid var(--line2)}
+.faq details{border-bottom:1px solid var(--line2)}
+.faq summary{cursor:pointer;font-weight:800;font-size:1.04rem;padding:19px 34px 19px 2px;position:relative;list-style:none;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--flag2)}
+.faq details[open ] summary::after{content:"–"}
+.faq .ans{color:var(--ink2);padding:0 2px 20px;max-width:46rem}
+.faq .ans strong{color:var(--ink)}
+.nextlinks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.nextcard{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-sm)}
+.nextcard .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--flag2)}
+.nextcard h3{margin:8px 0 6px;color:var(--ink)}
+.nextcard p{color:var(--ink2);font-size:.93rem;margin:0}
+
+/* ---------- Footer (brand — shared) ---------- */
+footer{background:var(--spruce2);color:#C9D6C4;margin-top:70px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-top:48px;padding-bottom:36px}
+footer .brand{color:#F0F3E8}
+footer .brand small{color:#8FA98D}
+footer h4{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8FA98D;margin:6px 0 14px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:9px}
+footer a{color:#DDE7D5;text-decoration:none;font-weight:600;font-size:.95rem;padding:4px 0;display:inline-block;min-height:32px}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{font-size:.93rem;color:#A9BCA2}
+.foot-base{border-top:1px solid rgba(255,255,255,.12)}
+.foot-base .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;padding-bottom:20px;font-size:.84rem;color:#8FA98D}
+
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .plot-card{margin-bottom:40px}
+  .tool{grid-template-columns:1fr}
+  .form{position:static}
+  .cards3,.steps{grid-template-columns:1fr}
+  .cards2,.formulas,.nextlinks{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr;gap:22px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .sitebar nav{display:none}
+  .res-grid{grid-template-columns:1fr 1fr}
+  .res-cell:nth-child(3n){border-right:1px solid var(--line)}
+  .res-cell:nth-child(2n){border-right:0}
+  .seg-row{grid-template-columns:1fr 1fr auto}
+  table.data th,table.data td{padding:10px 7px;font-size:.8rem}
+  table.data th{letter-spacing:.03em}
+  .breakdown{padding:6px 14px 16px}
+  .res-plan{padding:16px 14px 4px}
+  .copyrow{padding:0 14px 20px}
+  .res-head{padding:22px 18px 18px}
+  .plot-card .pc-head .v{white-space:nowrap;font-size:.8rem}
+  .plot-card .pc-head .k{font-size:.62rem}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="https://buildpricecalc.us/">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
+    </a>
+    <nav aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/roof-area-calculator/" aria-current="page">Roof Area</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="contours" width="100%" height="100%" preserveAspectRatio="none" viewBox="0 0 1200 600" aria-hidden="true">
+    <g fill="none" stroke="#FFFFFF" stroke-width="1.2">
+      <path d="M-40 480 C 200 380, 320 560, 560 470 S 980 330, 1260 430"/>
+      <path d="M-40 420 C 200 320, 330 500, 570 410 S 990 270, 1260 370"/>
+      <path d="M-40 360 C 210 260, 340 440, 580 350 S 1000 210, 1260 310"/>
+      <path d="M-40 300 C 220 200, 350 380, 590 290 S 1010 150, 1260 250"/>
+      <path d="M-40 240 C 230 140, 360 320, 600 230 S 1020 90, 1260 190"/>
+      <path d="M-40 180 C 240 80, 370 260, 610 170 S 1030 30, 1260 130"/>
+      <path d="M-40 540 C 190 440, 310 620, 550 530 S 970 390, 1260 490"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Aerial measure · Sq ft &amp; squares</span>
+        <h1>Roof Area <em>Calculator</em></h1>
+        <p class="lede">A roof is always bigger than the house under it. This roof area calculator turns your <strong>footprint and pitch</strong> — section by section when pitches differ, plane by plane, or from an area you already know — into the <strong>true sloped area in square feet and squares</strong>, overhang and dormers included. Area only: no bundles, no prices, no materials.</p>
+        <div class="hero-actions">
+          <a class="btn-flag" href="#tool">Measure my roof
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m0 0l-6-6m6 6l6-6"/></svg></a>
+          <a class="btn-line" href="#chart">Slope factor chart</a>
+        </div>
+      </div>
+      <div class="plot-card" aria-hidden="true">
+        <div class="pc-head"><span class="k">Aerial plot · 36 × 28 ft house</span><span class="v" id="heroPlotV">1,235 SQ FT</span></div>
+        <svg viewBox="0 0 560 340" role="img" aria-label="Aerial view of a gable roof with measurements">
+          <rect x="30" y="20" width="500" height="300" fill="none" stroke="rgba(255,255,255,.18)" stroke-dasharray="3 6"/>
+          <rect x="86" y="52" width="388" height="236" fill="none" stroke="#F26B35" stroke-width="1.6" stroke-dasharray="7 5"/>
+          <rect x="106" y="72" width="348" height="196" fill="rgba(255,255,255,.06)" stroke="#EDF2E4" stroke-width="2"/>
+          <line x1="106" y1="170" x2="454" y2="170" stroke="#EDF2E4" stroke-width="2"/>
+          <line x1="106" y1="72" x2="196" y2="170" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/>
+          <line x1="106" y1="268" x2="196" y2="170" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/>
+          <line x1="454" y1="72" x2="364" y2="170" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/>
+          <line x1="454" y1="268" x2="364" y2="170" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/>
+          <g fill="#F26B35"><circle cx="86" cy="52" r="5"/><circle cx="474" cy="52" r="5"/><circle cx="86" cy="288" r="5"/><circle cx="474" cy="288" r="5"/></g>
+          <g font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#D8E2D2">
+            <text x="280" y="312" text-anchor="middle">38 FT AT THE EAVES</text>
+            <text x="512" y="174" text-anchor="middle" transform="rotate(90 512 170)">30 FT</text>
+            <text x="280" y="160" text-anchor="middle" fill="#FFFFFF">RIDGE</text>
+            <text x="118" y="42">EAVE LINE (+12 IN OVERHANG)</text>
+          </g>
+          <g transform="translate(486,44)"><circle r="13" fill="none" stroke="rgba(255,255,255,.4)"/><path d="M0 -9 L4 4 L0 1 L-4 4 Z" fill="#F26B35"/><text y="-18" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#D8E2D2">N</text></g>
+        </svg>
+        <div class="scalebar"><span>0</span><span class="bar"><i></i><i></i><i></i><i></i></span><span>20 FT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="tool">
+  <div class="tool">
+    <!-- ============ FORM ============ -->
+    <form class="panel form" id="calcForm" autocomplete="off">
+      <div class="form-head">
+        <div>
+          <h2>Your roof</h2>
+          <p class="sub">Four ways to measure — pick the one that matches what you know.</p>
+        </div>
+        <span class="live-tag"><i></i> LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend>Measure by</legend>
+        <div class="mode-tabs" role="group" aria-label="Measurement method">
+          <button type="button" id="tabFoot" aria-pressed="true">Footprint + pitch</button>
+          <button type="button" id="tabSec" aria-pressed="false">Sections · mixed pitches</button>
+          <button type="button" id="tabPlane" aria-pressed="false">Measured planes</button>
+          <button type="button" id="tabDirect" aria-pressed="false">I know the area</button>
+        </div>
+      </fieldset>
+
+      <div id="footFields">
+        <fieldset>
+          <legend>House footprint</legend>
+          <div class="grid2">
+            <div class="field">
+              <label for="inL">House length</label>
+              <div class="inwrap"><input type="number" id="inL" value="36" min="5" max="300" step="0.5" /><span class="unit">FT</span></div>
+            </div>
+            <div class="field">
+              <label for="inW">House width</label>
+              <div class="inwrap"><input type="number" id="inW" value="28" min="5" max="300" step="0.5" /><span class="unit">FT</span></div>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label for="inShape">Roof shape</label>
+            <select id="inShape">
+              <option value="gable" selected>Gable — two slopes, triangle ends · 10% waste</option>
+              <option value="hip">Hip — slopes on all four sides · 15% waste</option>
+              <option value="cross">Cross-gable / cut-up — gables crossing, valleys · 20% waste</option>
+              <option value="shed">Shed / lean-to — one single slope · 10% waste</option>
+            </select>
+            <span class="hint">Shape sets the waste allowance below and the drawing. True area still comes from footprint × slope factor — shape changes the cuts, hips and valleys, not the surface maths.</span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pitch &amp; overhang</legend>
+          <div class="field">
+            <label for="inPitch">Roof pitch <span class="hint">— rise per 12 in of run</span></label>
+            <div class="inwrap"><input type="number" id="inPitch" value="5" min="0" max="24" step="0.25" /><span class="unit">/ 12</span></div>
+            <input type="range" id="inPitchR" min="0" max="18" step="0.25" value="5" aria-label="Pitch slider" />
+          </div>
+          <div class="chips" id="pitchChips" role="group" aria-label="Common pitches">
+            <button type="button" data-p="3">3/12</button>
+            <button type="button" data-p="4">4/12</button>
+            <button type="button" data-p="5" aria-pressed="true">5/12</button>
+            <button type="button" data-p="6">6/12</button>
+            <button type="button" data-p="8">8/12</button>
+            <button type="button" data-p="10">10/12</button>
+            <button type="button" data-p="12">12/12</button>
+          </div>
+          <div class="field" style="margin-top:13px;margin-bottom:0">
+            <label for="inOh">Eave overhang <span class="hint">— each side</span></label>
+            <div class="inwrap"><input type="number" id="inOh" value="12" min="0" max="48" step="1" /><span class="unit">IN</span></div>
+          </div>
+        </fieldset>
+      </div>
+
+      <div id="secFields" hidden>
+        <fieldset>
+          <legend>Roof sections — each at its own pitch</legend>
+          <div id="secList"></div>
+          <button type="button" class="addseg" id="addSec">+ Add another section</button>
+          <div class="field" style="margin-top:13px;margin-bottom:0">
+            <label for="inSecOh">Eave overhang <span class="hint">— every section, each side</span></label>
+            <div class="inwrap"><input type="number" id="inSecOh" value="12" min="0" max="48" step="1" /><span class="unit">IN</span></div>
+          </div>
+          <p class="sub" style="margin-top:10px">Give every part of the roof its own footprint, pitch and shape — a 5/12 main roof, a 4/12 extension, a shed lean-to. Each section is stretched by its own slope factor, then the areas are added together.</p>
+        </fieldset>
+      </div>
+
+      <div id="planeFields" hidden>
+        <fieldset>
+          <legend>Roof planes — measured along the slope</legend>
+          <div id="segList"></div>
+          <button type="button" class="addseg" id="addSeg">+ Add another plane</button>
+          <p class="sub" style="margin-top:10px">Measure each flat section of roof on its own: length along the eave × length up the slope. Best for cut-up roofs, dormers, porches and mixed pitches. A gable roof is just two planes.</p>
+        </fieldset>
+      </div>
+
+      <div id="directFields" hidden>
+        <fieldset>
+          <legend>Known roof area</legend>
+          <div class="field" style="margin-bottom:0">
+            <label for="inDirect">Roof area you already have <span class="hint">— satellite report, plans or a roofer's measure</span></label>
+            <div class="inwrap"><input type="number" id="inDirect" value="1235" min="0" max="100000" step="1" /><span class="unit">SQ FT</span></div>
+            <span class="hint">Enter the true sloped area, not the house footprint. The calculator converts it to squares and adds the shape waste allowance and any dormers below.</span>
+          </div>
+        </fieldset>
+      </div>
+
+      <fieldset>
+        <legend>Dormers</legend>
+        <div class="field" style="margin-bottom:0">
+          <label for="inDormers">Small gable dormers <span class="hint">— how many sit on the roof</span></label>
+          <div class="inwrap"><input type="number" id="inDormers" value="0" min="0" max="30" step="1" /><span class="unit">× ~40 SQ FT</span></div>
+          <span class="hint">Each small gable dormer adds about <strong>40 sq ft</strong> of roof — its two mini-slopes and cheeks. Skip this if you already counted the dormers as their own sections or planes; big dormers are better measured as planes.</span>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Ordering allowance</legend>
+        <div class="field" style="margin-bottom:0">
+          <label for="inWaste">Waste &amp; cuts <span class="hint">— set by roof shape, added on top of true area</span></label>
+          <select id="inWaste">
+            <option value="0">0% — true area only, no allowance</option>
+            <option value="10" selected>10% — gable or shed / lean-to</option>
+            <option value="15">15% — hip roof</option>
+            <option value="20">20% — cut-up roof, valleys &amp; dormers</option>
+          </select>
+          <p class="sub" id="wasteNote" style="margin-top:9px">Gable roof — 10% waste applied to the order area only. The true area above never includes waste.</p>
+        </div>
+      </fieldset>
+    </form>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="panel results" aria-live="polite">
+      <div class="res-head">
+        <span class="k">Survey readout · True roof area</span>
+        <div class="res-big"><span class="n" id="rArea">1,235</span><span class="u">SQ FT OF ROOF</span></div>
+        <p class="res-sub" id="rSub">The house itself is <strong>1,008 sq ft</strong> of wall footprint. Add the overhang and the 5/12 slope, and the roof over it measures <strong>1,235 sq ft — 23% bigger</strong>.</p>
+      </div>
+      <div class="res-grid">
+        <div class="res-cell"><span class="k">Roof squares</span><span class="v" id="rSquares">12.4</span><div class="d">1 square = 100 sq ft of roof.</div></div>
+        <div class="res-cell"><span class="k">Order area (with waste)</span><span class="v" id="rOrder">1,359 <small>sq ft</small></span><div class="d" id="rOrderD">= 13.6 squares — order 14 whole squares.</div></div>
+        <div class="res-cell"><span class="k">Footprint on the ground</span><span class="v" id="rFoot">1,140 <small>sq ft</small></span><div class="d" id="rFootD">38 × 30 ft including the overhang.</div></div>
+        <div class="res-cell"><span class="k">Slope factor</span><span class="v" id="rFactor">× 1.083</span><div class="d" id="rFactorD">5/12 pitch = 22.6° of slope.</div></div>
+        <div class="res-cell"><span class="k">Slope length</span><span class="v" id="rSlope">16.3 <small>ft</small></span><div class="d" id="rSlopeD">Eave to ridge, up the slope.</div></div>
+        <div class="res-cell"><span class="k">In square metres</span><span class="v" id="rSqm">114.7 <small>m²</small></span><div class="d">True area ÷ 10.764.</div></div>
+        <div class="res-cell"><span class="k">Waste allowance</span><span class="v" id="rWaste">124 <small>sq ft</small></span><div class="d" id="rWasteD">10% for a gable roof — inside the order area only, never the true area.</div></div>
+        <div class="res-cell"><span class="k">Dormer area added</span><span class="v" id="rDorm">0 <small>sq ft</small></span><div class="d" id="rDormD">No dormers added. Each small gable dormer ≈ 40 sq ft.</div></div>
+        <div class="res-cell"><span class="k">Hip &amp; valley length</span><span class="v" id="rHip">—</span><div class="d" id="rHipD">Pick a hip or cross-gable shape to see total hip &amp; valley length.</div></div>
+      </div>
+      <div class="res-plan" id="planWrap">
+        <span class="k">Aerial plot — drawn to your numbers</span>
+        <div id="planSvg"></div>
+      </div>
+      <div class="breakdown">
+        <table aria-label="Area breakdown">
+          <thead><tr><th>Section</th><th class="n">Plan size</th><th class="n">True area</th><th class="n">Squares</th></tr></thead>
+          <tbody id="bdBody"></tbody>
+        </table>
+        <p id="hipNote" hidden style="margin:12px 2px 4px;color:var(--ink2);font-size:.9rem"></p>
+      </div>
+      <div class="copyrow">
+        <button type="button" class="btn-copy" id="copyBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          <span id="copyLbl">Copy measurements</span></button>
+        <a class="btn-ghost" href="https://buildpricecalc.us/roofing-calculator/">Get cost &amp; materials →</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section" id="how">
+    <p class="kick">The method</p>
+    <h2>How this roof area calculator works</h2>
+    <p class="intro">Every roof area figure comes from one idea: a sloped surface is its flat shadow, stretched. Measure the shadow (the footprint, overhang included), then stretch it by the slope factor for your pitch. Where all the slopes share one pitch, that single multiplication is exact — gable, hip or cross-gable. Where sections sit at different pitches, factor each section at its own pitch and add the areas — that's what Sections mode does.</p>
+    <div class="steps">
+      <div class="step"><span class="sk">Step 1 · Plan area</span><div class="sv" id="sPlan">1,140 sq ft</div><p>Add the overhang to both sides first: (36 + 2 ft) × (28 + 2 ft) = 38 × 30. Skipping the overhang is the most common measuring error — it quietly removes a full strip of roof on every side.</p></div>
+      <div class="step"><span class="sk">Step 2 · Stretch for slope</span><div class="sv" id="sFactor">× 1.083</div><p>The slope factor for 5/12 is √(1 + (5÷12)²) = 1.083. Multiply the plan area by it: 1,140 × 1.083 = 1,235 sq ft of actual roof surface.</p></div>
+      <div class="step"><span class="sk">Step 3 · Convert to squares</span><div class="sv" id="sSq">12.4 squares</div><p>Roofing is quoted by the square — 100 sq ft. 1,235 ÷ 100 = 12.4 squares. Add dormers (about 40 sq ft each) to the true area, and the shape waste allowance — 10% gable, 15% hip, 20% cut-up — on top before ordering, never before quoting the true area.</p></div>
+    </div>
+    <div class="note"><strong>Why shape doesn't change the true area — but does change the order area:</strong> hold the footprint and pitch fixed, and a hip roof has the same surface area as a gable roof. Every plane sits at the same angle, so every plane stretches its share of the footprint by the same factor. What shape changes is the cutting: hips and valleys waste more material, so the allowance steps up — <strong>10% for a gable, 15% for a hip, 20% for a cut-up roof</strong> — and hip and valley runs get longer, which the readout above tracks separately. This page stays area-only; shape-driven cost and materials live in the <a href="https://buildpricecalc.us/roofing-calculator/">roofing calculator</a>.</div>
+  </section>
+
+  <!-- ============ SLOPE FACTOR CHART ============ -->
+  <section class="section" id="chart">
+    <p class="kick">Reference chart</p>
+    <h2>Slope factor chart — pitch to true area</h2>
+    <p class="intro">Read your pitch down the left, and the chart shows the angle, the slope factor, and what a 1,000 sq ft footprint actually becomes on the slope. The row for the pitch in the calculator above stays highlighted as you change it.</p>
+    <div class="tblwrap">
+      <table class="data" id="factorTable" aria-label="Slope factor by pitch">
+        <thead><tr><th>Pitch</th><th class="n">Angle</th><th class="n">Slope factor</th><th class="n">True area / 1,000 sq ft footprint</th><th class="n">Squares</th></tr></thead>
+        <tbody>
+          <tr data-p="1"><td>1/12</td><td class="n">4.8°</td><td class="n">1.003</td><td class="n">1,003 sq ft</td><td class="n">10.0</td></tr>
+          <tr data-p="2"><td>2/12</td><td class="n">9.5°</td><td class="n">1.014</td><td class="n">1,014 sq ft</td><td class="n">10.1</td></tr>
+          <tr data-p="3"><td>3/12</td><td class="n">14.0°</td><td class="n">1.031</td><td class="n">1,031 sq ft</td><td class="n">10.3</td></tr>
+          <tr data-p="4"><td>4/12</td><td class="n">18.4°</td><td class="n">1.054</td><td class="n">1,054 sq ft</td><td class="n">10.5</td></tr>
+          <tr data-p="5"><td>5/12</td><td class="n">22.6°</td><td class="n">1.083</td><td class="n">1,083 sq ft</td><td class="n">10.8</td></tr>
+          <tr data-p="6"><td>6/12</td><td class="n">26.6°</td><td class="n">1.118</td><td class="n">1,118 sq ft</td><td class="n">11.2</td></tr>
+          <tr data-p="7"><td>7/12</td><td class="n">30.3°</td><td class="n">1.158</td><td class="n">1,158 sq ft</td><td class="n">11.6</td></tr>
+          <tr data-p="8"><td>8/12</td><td class="n">33.7°</td><td class="n">1.202</td><td class="n">1,202 sq ft</td><td class="n">12.0</td></tr>
+          <tr data-p="9"><td>9/12</td><td class="n">36.9°</td><td class="n">1.250</td><td class="n">1,250 sq ft</td><td class="n">12.5</td></tr>
+          <tr data-p="10"><td>10/12</td><td class="n">39.8°</td><td class="n">1.302</td><td class="n">1,302 sq ft</td><td class="n">13.0</td></tr>
+          <tr data-p="11"><td>11/12</td><td class="n">42.5°</td><td class="n">1.357</td><td class="n">1,357 sq ft</td><td class="n">13.6</td></tr>
+          <tr data-p="12"><td>12/12</td><td class="n">45.0°</td><td class="n">1.414</td><td class="n">1,414 sq ft</td><td class="n">14.1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:var(--ink2);font-size:.93rem;margin-top:14px">Don't know your pitch? Measure rise over run in the attic or with a level on the slope — the <a href="https://buildpricecalc.us/roof-pitch-calculator/">roof pitch calculator</a> converts rise/run, angle and x/12 either way.</p>
+  </section>
+
+  <!-- ============ WASTE & HIP/VALLEY FACTORS ============ -->
+  <section class="section" id="waste">
+    <p class="kick">Allowances &amp; diagonal runs</p>
+    <h2>Waste by roof shape — and the hip &amp; valley factor</h2>
+    <p class="intro">True area is geometry; order area is geometry plus cutting waste. The more diagonal cuts a shape forces — hips, valleys, dormer cheeks — the bigger the allowance. The calculator sets it from the shape you pick, and you can override it in the form.</p>
+    <div class="tblwrap">
+      <table class="data" aria-label="Waste allowance by roof shape">
+        <thead><tr><th>Roof shape</th><th class="n">Waste allowance</th><th class="n">On the 1,235 sq ft example</th><th class="n">Order area</th></tr></thead>
+        <tbody>
+          <tr class="hl"><td>Gable — or shed / lean-to</td><td class="n">10%</td><td class="n">+124 sq ft</td><td class="n">1,359 sq ft · 13.6 squares</td></tr>
+          <tr><td>Hip — slopes on all four sides</td><td class="n">15%</td><td class="n">+185 sq ft</td><td class="n">1,420 sq ft · 14.2 squares</td></tr>
+          <tr><td>Cut-up — cross-gables, valleys, dormers</td><td class="n">20%</td><td class="n">+247 sq ft</td><td class="n">1,482 sq ft · 14.8 squares</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="intro" style="margin-top:28px">Hips and valleys run diagonally across the slope, so a hip rafter is always longer than the common rafter beside it. The <strong>hip/valley factor</strong> gives that diagonal length for every foot of horizontal run — multiply it by the run (usually half the building width) to get one hip or valley, then count them: a hip roof has 4 hips, a cross-gable typically has 4 valleys. On the worked example at 5/12, one hip is 15 ft of run × 1.474 = 22.1 ft, and all four total about 88 ft.</p>
+    <div class="tblwrap">
+      <table class="data" aria-label="Hip and valley factor by pitch">
+        <thead><tr><th>Pitch</th><th class="n">Common slope factor</th><th class="n">Hip / valley factor</th><th class="n">One hip per 10 ft of run</th></tr></thead>
+        <tbody>
+          <tr><td>3/12</td><td class="n">1.031</td><td class="n">1.436</td><td class="n">14.4 ft</td></tr>
+          <tr><td>4/12</td><td class="n">1.054</td><td class="n">1.453</td><td class="n">14.5 ft</td></tr>
+          <tr class="hl"><td>5/12</td><td class="n">1.083</td><td class="n">1.474</td><td class="n">14.7 ft</td></tr>
+          <tr><td>6/12</td><td class="n">1.118</td><td class="n">1.500</td><td class="n">15.0 ft</td></tr>
+          <tr><td>8/12</td><td class="n">1.202</td><td class="n">1.563</td><td class="n">15.6 ft</td></tr>
+          <tr><td>10/12</td><td class="n">1.302</td><td class="n">1.641</td><td class="n">16.4 ft</td></tr>
+          <tr><td>12/12</td><td class="n">1.414</td><td class="n">1.732</td><td class="n">17.3 ft</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ HOUSE SIZE TABLE ============ -->
+  <section class="section" id="sizes">
+    <p class="kick">By house size</p>
+    <h2>Roof area by house size</h2>
+    <p class="intro">Four common footprints at the pitch and overhang set in the calculator above — the table re-draws itself when you change them, so you can see how fast pitch inflates a roof.</p>
+    <div class="tblwrap">
+      <table class="data" aria-label="Roof area by house size">
+        <thead><tr><th>House footprint</th><th class="n">Plan area + overhang</th><th class="n">True roof area</th><th class="n">Squares</th><th class="n">Bigger vs footprint</th></tr></thead>
+        <tbody id="sizeBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ THREE WAYS TO MEASURE ============ -->
+  <section class="section" id="methods">
+    <p class="kick">In the field</p>
+    <h2>Four ways to measure a roof</h2>
+    <div class="cards2">
+      <div class="card"><span class="num">METHOD A</span><h3>Footprint + pitch (from the ground)</h3><p>Measure the house walls, add the overhang, multiply by the slope factor. Fastest method, no ladder, and exact for any single-pitch roof — gable, hip or a shed / lean-to. This is what the footprint mode above does.</p><p>Best for: quotes, comparisons, and checking a roofer's number before you sign.</p></div>
+      <div class="card"><span class="num">METHOD B</span><h3>Section by section (mixed pitches)</h3><p>Split the roof into sections — main house, extension, porch, lean-to — and give each its own footprint, pitch and shape. Each section is factored at its own pitch, then the areas are added. One shared pitch for a two-pitch roof is the classic under-measure.</p><p>Best for: additions and porches roofed at a lower pitch than the main roof. Use the "Sections · mixed pitches" mode above.</p></div>
+      <div class="card"><span class="num">METHOD C</span><h3>Plane by plane (on the roof)</h3><p>Tape each flat section: eave length × slope length, then add them up. The most direct method for cut-up roofs — dormers measured as their own small planes, valleys split plane from plane.</p><p>Best for: complex roofs and final checks before ordering. Use the "Measured planes" mode above.</p></div>
+      <div class="card"><span class="num">METHOD D</span><h3>Direct area (satellite / aerial report)</h3><p>Paid aerial reports measure eaves, ridges and pitch from imagery and are usually within 1–2% on simple roofs. Already have a total? Paste it into the "I know the area" mode and get squares, waste and dormer additions without re-measuring — but verify the pitch and overhang the report assumed, because a wrong pitch moves the whole report.</p><p>Best for: steep or two-storey roofs you can't safely tape, and cross-checking a roofer's figure.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ WORKED EXAMPLE ============ -->
+  <section class="section" id="example">
+    <p class="kick">Worked example</p>
+    <h2>A 36 × 28 ft house, worked by hand</h2>
+    <p class="intro">The same house as the default above, done on paper — so you can check any quote, report or calculator against it, including this one. Two extensions follow: the same house with a lower-pitch addition, and with dormers.</p>
+    <div class="steps">
+      <div class="step"><span class="sk">Given</span><div class="sv">36 × 28 ft</div><p>House walls 36 ft long × 28 ft wide. Gable roof, 5/12 pitch, eaves overhang 12 in on every side. Wall footprint alone: 36 × 28 = 1,008 sq ft.</p></div>
+      <div class="step"><span class="sk">Plan + slope</span><div class="sv">1,140 × 1.083</div><p>Overhang adds 2 ft to each dimension: 38 × 30 = 1,140 sq ft of plan. Slope factor at 5/12: √(1 + (5÷12)²) = 1.083.</p></div>
+      <div class="step"><span class="sk">Answer</span><div class="sv">1,235 sq ft</div><p>1,140 × 1.083 = 1,235 sq ft = 12.4 squares. Each of the two gable planes is 38 ft at the eave × 16.25 ft up the slope = 618 sq ft — plane-by-plane measuring lands on the same total. With the 10% gable waste allowance, the order area is 1,359 sq ft (13.6 squares).</p></div>
+    </div>
+    <div class="cards2">
+      <div class="card"><span class="num">EXTENSION · MIXED PITCHES</span><h3>Add a 16 × 12 ft extension at 4/12</h3><p>Extension walls 16 × 12 ft, same 12 in overhang: plan 18 × 14 = 252 sq ft. Its own slope factor at 4/12 is 1.054, so the extension roof is 252 × 1.054 = <strong>266 sq ft</strong>.</p><p>Whole roof: 1,235 + 266 = <strong>1,501 sq ft = 15.0 squares</strong>. Sections mode above is pre-loaded with exactly these two sections — open it and the readout matches.</p></div>
+      <div class="card"><span class="num">EXTENSION · DORMERS</span><h3>Add two small gable dormers</h3><p>Each small gable dormer adds about 40 sq ft of roof surface, so two dormers add 2 × 40 = <strong>80 sq ft</strong>.</p><p>Main roof with dormers: 1,235 + 80 = <strong>1,315 sq ft = 13.2 squares</strong>. Set the dormer count to 2 in the calculator and the breakdown shows the same 80 sq ft line.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ MISTAKES ============ -->
+  <section class="section" id="mistakes">
+    <p class="kick">Watch out</p>
+    <h2>Four measuring mistakes that shrink a roof</h2>
+    <div class="cards2">
+      <div class="card"><span class="num">01</span><h3>Quoting the footprint as the roof</h3><p>A 1,008 sq ft footprint under a 5/12 roof is a 1,235 sq ft roof. Order from the footprint and you run short by more than two squares — mid-job, with the old roof already torn off.</p></div>
+      <div class="card"><span class="num">02</span><h3>Forgetting the overhang</h3><p>Twelve inches of eave on a 36 × 28 house adds 132 sq ft of plan area before pitch is even applied. Measure to the drip edge, not the wall — or add the overhang in the calculator.</p></div>
+      <div class="card"><span class="num">03</span><h3>One pitch for a two-pitch roof</h3><p>A 5/12 main roof with a 4/12 extension roof can't share one slope factor. Give each section its own pitch in Sections mode — or tape the planes directly — and add the areas together. And don't forget the dormers: at roughly 40 sq ft each, three forgotten dormers are more than a square of roof.</p></div>
+      <div class="card"><span class="num">04</span><h3>Adding the gable triangles</h3><p>The triangle on the gable end is wall, not roof. The slope factor already accounts for the full sloped surface; adding gable-end triangles on top double-counts them.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ FORMULAS ============ -->
+  <section class="section" id="formulas">
+    <p class="kick">The maths</p>
+    <h2>Roof area formulas</h2>
+    <div class="formulas">
+      <div class="formula"><span class="fk">Plan area</span><div class="fx">plan = (L + 2 × <em>overhang</em>) × (W + 2 × <em>overhang</em>)</div><p>The roof's shadow on the ground, measured to the drip edge. On the worked example: (36 + 2) × (28 + 2) = 1,140 sq ft.</p></div>
+      <div class="formula"><span class="fk">Slope factor</span><div class="fx">factor = √(1 + (<em>pitch</em> ÷ 12)²)</div><p>At 5/12: √(1 + 0.174) = 1.083. At 12/12 it's 1.414 — a 45° roof carries 41% more surface than its footprint suggests.</p></div>
+      <div class="formula"><span class="fk">True roof area</span><div class="fx">area = <em>plan area</em> × <em>slope factor</em> + <em>dormers</em></div><p>Exact whenever every slope shares the same pitch. Mixed pitches: factor each section separately and add. Dormers: add about 40 sq ft per small gable dormer.</p></div>
+      <div class="formula"><span class="fk">Squares</span><div class="fx">squares = <em>area</em> ÷ 100</div><p>The unit roofing is quoted in. 1,235 sq ft ÷ 100 = 12.4 squares. Round up to whole squares only at ordering time, after the shape waste allowance.</p></div>
+      <div class="formula"><span class="fk">Hip / valley factor</span><div class="fx">hip length = <em>run</em> × √(2 + (<em>pitch</em> ÷ 12)²)</div><p>Hips and valleys run at 45° across the plan, so their factor starts from √2 instead of 1. At 5/12 the factor is 1.474: a 15 ft run makes a 22.1 ft hip.</p></div>
+      <div class="formula"><span class="fk">Shed / lean-to</span><div class="fx">area = <em>plan area</em> × <em>slope factor</em> — one plane only</div><p>A lean-to has a single slope, high wall to low wall, so the slope length is the full plan width × the factor instead of half. The area maths is unchanged; only the drawing and the slope length differ.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <p class="kick">Questions</p>
+    <h2>Roof area questions, answered</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I calculate my roof area?</summary>
+        <div class="ans">Measure the house footprint, add the eave overhang to both dimensions, then multiply by the slope factor for your pitch: <strong>√(1 + (pitch ÷ 12)²)</strong>. A 36 × 28 ft house with 12 in overhangs at 5/12 gives 38 × 30 × 1.083 = <strong>1,235 sq ft</strong>. The roof area calculator at the top of this page runs the same maths live as you type.</div>
+      </details>
+      <details>
+        <summary>How many squares is my roof?</summary>
+        <div class="ans">Divide the true (sloped) roof area by 100 — one square covers 100 sq ft. A 1,235 sq ft roof is <strong>12.4 squares</strong>. Use the true area, not the footprint: dividing the 1,008 sq ft wall footprint would give about 10 squares and leave you more than two squares short.</div>
+      </details>
+      <details>
+        <summary>Does roof pitch change the area?</summary>
+        <div class="ans">Yes — pitch is the whole reason a roof is bigger than its footprint. The slope factor grows from <strong>1.003 at 1/12</strong> to <strong>1.083 at 5/12</strong> and <strong>1.414 at 12/12</strong>, so the same 1,000 sq ft footprint carries anywhere from 1,003 to 1,414 sq ft of roof. The chart on this page lists every pitch from 1/12 to 12/12.</div>
+      </details>
+      <details>
+        <summary>Is a hip roof bigger than a gable roof on the same house?</summary>
+        <div class="ans">No — with the same footprint, overhang and pitch, both have the <strong>same true surface area</strong>. Every plane sits at the same angle, so each plane's area is its share of the footprint times the same slope factor. Where a hip roof does grow is the order area: diagonal hip cuts waste more, so the allowance is <strong>15% for a hip vs 10% for a gable</strong> — and its four hips, sized with the hip/valley factor, add up to about 88 ft of diagonal run on the 36 × 28 example at 5/12.</div>
+      </details>
+      <details>
+        <summary>Should the overhang count in roof area?</summary>
+        <div class="ans">Yes. The roof surface extends past the walls to the drip edge, and that strip needs covering like any other. On a 36 × 28 ft house, 12 in overhangs add <strong>132 sq ft of plan area</strong> — about 143 sq ft of roof at 5/12, nearly a square and a half.</div>
+      </details>
+      <details>
+        <summary>How much waste should I add for my roof shape?</summary>
+        <div class="ans">By shape: <strong>10% for a gable</strong> (and for a simple shed / lean-to), <strong>15% for a hip roof</strong>, and <strong>20% for a cut-up roof</strong> with cross-gables, valleys and dormers. The calculator sets the allowance automatically from the shape you pick and applies it to the order area only — the true area it reports never includes waste, so quotes stay comparable.</div>
+      </details>
+      <details>
+        <summary>How do I measure a roof with sections at different pitches?</summary>
+        <div class="ans">Never average the pitches. Give each section its own footprint and pitch, factor each one separately, and add the areas. A 36 × 28 ft main roof at 5/12 is <strong>1,235 sq ft</strong>; a 16 × 12 ft extension at 4/12 is 18 × 14 × 1.054 = <strong>266 sq ft</strong>; together the roof is <strong>1,501 sq ft (15.0 squares)</strong>. The Sections mode in the calculator is pre-loaded with exactly this example.</div>
+      </details>
+      <details>
+        <summary>How much roof area does a dormer add?</summary>
+        <div class="ans">About <strong>40 sq ft for a small gable dormer</strong> — its two mini-slopes plus the side cheeks. Two dormers on the 36 × 28 example take the roof from 1,235 to <strong>1,315 sq ft (13.2 squares)</strong>. Enter the dormer count in the calculator, unless you already measured the dormers as their own planes or sections — counting them twice is the error to avoid. Large dormers are better taped as planes.</div>
+      </details>
+      <details>
+        <summary>How do I calculate the area of a shed or lean-to roof?</summary>
+        <div class="ans">The same way, with one plane instead of two: plan area (footprint plus overhang) × the slope factor for its pitch. Pick "Shed / lean-to" as the shape in the calculator — the slope length shown is then the full width up the single slope, from low eave to high wall, rather than half the width to a ridge. Waste stays at the simple-roof rate of 10%.</div>
+      </details>
+      <details>
+        <summary>I already know my roof area — can I just enter it?</summary>
+        <div class="ans">Yes. Use the "I know the area" mode and type in the true sloped area from a satellite report, building plans or a roofer's measure. The calculator converts it to squares and applies the shape waste allowance (10% gable, 15% hip, 20% cut-up) plus any dormers, so you get an order area without re-measuring. Make sure the figure you enter is the sloped roof area, not the house footprint.</div>
+      </details>
+      <details>
+        <summary>How accurate is this roof area calculator vs a roofer's measurement?</summary>
+        <div class="ans">For a single-pitch roof with honest inputs, the footprint method is mathematically exact — the same figure a roofer's tape produces. Real-world differences come from the inputs: a pitch guessed one step off moves the area about 3–5%, and unmeasured dormers or additions add area the footprint can't see. For mixed pitches use Sections mode, for a cut-up roof measure plane by plane, and treat any figure as a planning number to verify before ordering.</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ NEXT STEPS ============ -->
+  <section class="section" id="next">
+    <p class="kick">Next steps</p>
+    <h2>Area first — then pitch, then price</h2>
+    <div class="nextlinks">
+      <a class="nextcard" href="https://buildpricecalc.us/roof-pitch-calculator/">
+        <span class="k">Not sure of your pitch?</span>
+        <h3>Roof Pitch Calculator →</h3>
+        <p>Convert rise/run, angle or x/12 either way, with the slope factor and rafter length for your roof.</p>
+      </a>
+      <a class="nextcard" href="https://buildpricecalc.us/roofing-calculator/">
+        <span class="k">Ready for cost &amp; materials?</span>
+        <h3>Roofing Calculator →</h3>
+        <p>Take your squares into bundles, underlayment and a full replacement cost range — tear-off and state pricing included.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="https://buildpricecalc.us/">
+        <span class="brand-mark" aria-hidden="true" style="background:var(--flag)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>Build<span style="color:#F26B35">Price</span>Calc<small>Building Calculators</small></b>
+      </a>
+      <p style="margin-top:14px;max-width:22rem">Free building calculators that solve the whole job — count, cost and shopping list — not just one number.</p>
+    </div>
+    <div>
+      <h4>Roofing calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/roof-area-calculator/" aria-current="page">Roof Area Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>Area figures are exact for the measurements entered — verify pitch and overhang before ordering.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How do I calculate my roof area?","acceptedAnswer":{"@type":"Answer","text":"Measure the house footprint, add the eave overhang to both dimensions, then multiply by the slope factor for your pitch: √(1 + (pitch ÷ 12)²). A 36 × 28 ft house with 12 in overhangs at 5/12 gives 38 × 30 × 1.083 = 1,235 sq ft."}},
+    {"@type":"Question","name":"How many squares is my roof?","acceptedAnswer":{"@type":"Answer","text":"Divide the true (sloped) roof area by 100 — one square covers 100 sq ft. A 1,235 sq ft roof is 12.4 squares. Use the true area, not the footprint: dividing the 1,008 sq ft wall footprint would give about 10 squares and leave you more than two squares short."}},
+    {"@type":"Question","name":"Does roof pitch change the area?","acceptedAnswer":{"@type":"Answer","text":"Yes. The slope factor grows from 1.003 at 1/12 to 1.083 at 5/12 and 1.414 at 12/12, so the same 1,000 sq ft footprint carries anywhere from 1,003 to 1,414 sq ft of roof."}},
+    {"@type":"Question","name":"Is a hip roof bigger than a gable roof on the same house?","acceptedAnswer":{"@type":"Answer","text":"No — with the same footprint, overhang and pitch, both have the same true surface area, because every plane sits at the same angle and stretches its share of the footprint by the same slope factor. A hip roof's order area is bigger because diagonal hip cuts waste more: 15% waste for a hip vs 10% for a gable. Its four hips, sized with the hip/valley factor √(2 + (pitch ÷ 12)²), total about 88 ft on a 36 × 28 ft house at 5/12."}},
+    {"@type":"Question","name":"Should the overhang count in roof area?","acceptedAnswer":{"@type":"Answer","text":"Yes. The roof surface extends past the walls to the drip edge. On a 36 × 28 ft house, 12 in overhangs add 132 sq ft of plan area — about 143 sq ft of roof at 5/12."}},
+    {"@type":"Question","name":"How much waste should I add for my roof shape?","acceptedAnswer":{"@type":"Answer","text":"By shape: 10% for a gable (and for a simple shed / lean-to), 15% for a hip roof, and 20% for a cut-up roof with cross-gables, valleys and dormers. The waste allowance applies to the order area only — the true area never includes waste."}},
+    {"@type":"Question","name":"How do I measure a roof with sections at different pitches?","acceptedAnswer":{"@type":"Answer","text":"Give each section its own footprint and pitch, factor each one separately, and add the areas. A 36 × 28 ft main roof at 5/12 is 1,235 sq ft; a 16 × 12 ft extension at 4/12 is 18 × 14 × 1.054 = 266 sq ft; together the roof is 1,501 sq ft (15.0 squares)."}},
+    {"@type":"Question","name":"How much roof area does a dormer add?","acceptedAnswer":{"@type":"Answer","text":"About 40 sq ft for a small gable dormer — its two mini-slopes plus the side cheeks. Two dormers on a 1,235 sq ft roof take it to 1,315 sq ft (13.2 squares). Don't count dormers twice if you already measured them as their own planes or sections."}},
+    {"@type":"Question","name":"How do I calculate the area of a shed or lean-to roof?","acceptedAnswer":{"@type":"Answer","text":"Plan area (footprint plus overhang) × the slope factor for its pitch — the same maths as any roof, with one plane instead of two. The slope length is the full plan width × the factor, from low eave to high wall. Waste stays at the simple-roof rate of 10%."}},
+    {"@type":"Question","name":"I already know my roof area — can I just enter it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the true sloped area from a satellite report, building plans or a roofer's measure in the direct-area mode. The calculator converts it to squares and applies the shape waste allowance (10% gable, 15% hip, 20% cut-up) plus any dormers. Enter the sloped roof area, not the house footprint."}},
+    {"@type":"Question","name":"How accurate is this roof area calculator vs a roofer's measurement?","acceptedAnswer":{"@type":"Answer","text":"For a single-pitch roof with honest inputs, the footprint method is mathematically exact. Differences come from the inputs: a pitch guessed one step off moves the area about 3–5%, and unmeasured dormers or additions add area. For mixed pitches use sections mode, for cut-up roofs measure plane by plane, and verify before ordering."}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = function(n){ return Math.round(n).toLocaleString("en-US"); };
+  var fmt1 = function(n){ return n.toLocaleString("en-US",{minimumFractionDigits:1, maximumFractionDigits:1}); };
+
+  var mode = "foot";
+  var segs = [ {l:38, w:16.25}, {l:38, w:16.25} ];
+  var secs = [
+    {L:36, W:28, pitch:5, shape:"gable"},
+    {L:16, W:12, pitch:4, shape:"gable"}
+  ];
+  var SHAPE_WASTE = {gable:10, hip:15, cross:20, shed:10};
+  var SHAPE_NAME = {gable:"Gable roof", hip:"Hip roof", cross:"Cross-gable / cut-up roof", shed:"Shed / lean-to roof"};
+
+  function num(id, dflt){
+    var v = parseFloat($(id).value);
+    return isFinite(v) ? v : dflt;
+  }
+  function slopeF(p){ return Math.sqrt(1 + Math.pow(p/12, 2)); }
+  function hipF(p){ return Math.sqrt(2 + Math.pow(p/12, 2)); }
+
+  function setMode(m){
+    mode = m;
+    $("tabFoot").setAttribute("aria-pressed", m === "foot" ? "true" : "false");
+    $("tabSec").setAttribute("aria-pressed", m === "sections" ? "true" : "false");
+    $("tabPlane").setAttribute("aria-pressed", m === "plane" ? "true" : "false");
+    $("tabDirect").setAttribute("aria-pressed", m === "direct" ? "true" : "false");
+    $("footFields").hidden = m !== "foot";
+    $("secFields").hidden = m !== "sections";
+    $("planeFields").hidden = m !== "plane";
+    $("directFields").hidden = m !== "direct";
+    $("planWrap").style.display = m === "foot" ? "" : "none";
+    calc();
+  }
+  $("tabFoot").addEventListener("click", function(){ setMode("foot"); });
+  $("tabSec").addEventListener("click", function(){ setMode("sections"); });
+  $("tabPlane").addEventListener("click", function(){ setMode("plane"); });
+  $("tabDirect").addEventListener("click", function(){ setMode("direct"); });
+
+  /* waste follows shape in footprint mode */
+  function syncWasteFromShape(){
+    if (mode !== "foot") return;
+    var w = SHAPE_WASTE[$("inShape").value] || 10;
+    $("inWaste").value = String(w);
+  }
+  function wasteNoteText(){
+    var w = num("inWaste", 10);
+    var label = {0:"No waste allowance", 10:"Gable or shed / lean-to rate", 15:"Hip roof rate", 20:"Cut-up roof rate"}[w] || "Custom rate";
+    return label + " — " + w + "% waste applied to the order area only. The true area above never includes waste. Rates by shape: gable 10% · hip 15% · cut-up 20%.";
+  }
+
+  /* pitch sync: number, slider, chips */
+  function setPitch(p, src){
+    p = Math.max(0, Math.min(24, p));
+    if (src !== "n") $("inPitch").value = p;
+    if (src !== "r") $("inPitchR").value = Math.min(18, p);
+    var chips = $("pitchChips").querySelectorAll("button");
+    for (var i = 0; i < chips.length; i++){
+      chips[i].setAttribute("aria-pressed", parseFloat(chips[i].getAttribute("data-p")) === p ? "true" : "false");
+    }
+    calc();
+  }
+  $("inPitch").addEventListener("input", function(){ setPitch(num("inPitch", 6), "n"); });
+  $("inPitchR").addEventListener("input", function(){ setPitch(num("inPitchR", 6), "r"); });
+  $("pitchChips").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if (!b) return;
+    setPitch(parseFloat(b.getAttribute("data-p")), "c");
+  });
+
+  /* sections (planes mode) */
+  function renderSegs(){
+    var list = $("segList"); list.innerHTML = "";
+    segs.forEach(function(s, i){
+      var row = document.createElement("div"); row.className = "seg-row";
+      row.innerHTML =
+        '<div class="field" style="margin:0"><label>Plane ' + (i+1) + ' — eave length</label><div class="inwrap"><input type="number" min="1" max="400" step="0.5" value="' + s.l + '" data-i="' + i + '" data-k="l" /><span class="unit">FT</span></div></div>' +
+        '<div class="field" style="margin:0"><label>Slope length</label><div class="inwrap"><input type="number" min="1" max="200" step="0.5" value="' + s.w + '" data-i="' + i + '" data-k="w" /><span class="unit">FT</span></div></div>' +
+        '<button type="button" class="rm" data-rm="' + i + '" aria-label="Remove plane ' + (i+1) + '">×</button>';
+      list.appendChild(row);
+    });
+    list.querySelectorAll("input").forEach(function(inp){
+      inp.addEventListener("input", function(){
+        var v = parseFloat(inp.value); if (!isFinite(v)) v = 0;
+        segs[parseInt(inp.getAttribute("data-i"),10)][inp.getAttribute("data-k")] = v;
+        calc();
+      });
+    });
+    list.querySelectorAll("[data-rm]").forEach(function(b){
+      b.addEventListener("click", function(){
+        if (segs.length > 1) segs.splice(parseInt(b.getAttribute("data-rm"),10), 1);
+        renderSegs(); calc();
+      });
+    });
+  }
+  $("addSeg").addEventListener("click", function(){
+    segs.push({l:20, w:12}); renderSegs(); calc();
+  });
+
+  /* sections (mixed pitches mode) */
+  function renderSecs(){
+    var list = $("secList"); list.innerHTML = "";
+    secs.forEach(function(s, i){
+      var block = document.createElement("div"); block.className = "sec-block";
+      var opts = ["gable","hip","cross","shed"].map(function(k){
+        return '<option value="' + k + '"' + (s.shape === k ? " selected" : "") + '>' + SHAPE_NAME[k] + '</option>';
+      }).join("");
+      block.innerHTML =
+        '<div class="sec-head"><b>Section ' + (i+1) + '</b>' +
+        (secs.length > 1 ? '<button type="button" class="rm" data-srm="' + i + '" aria-label="Remove section ' + (i+1) + '">×</button>' : '') + '</div>' +
+        '<div class="grid2">' +
+        '<div class="field"><label>Length</label><div class="inwrap"><input type="number" min="1" max="300" step="0.5" value="' + s.L + '" data-si="' + i + '" data-sk="L" /><span class="unit">FT</span></div></div>' +
+        '<div class="field"><label>Width</label><div class="inwrap"><input type="number" min="1" max="300" step="0.5" value="' + s.W + '" data-si="' + i + '" data-sk="W" /><span class="unit">FT</span></div></div>' +
+        '<div class="field"><label>Pitch</label><div class="inwrap"><input type="number" min="0" max="24" step="0.25" value="' + s.pitch + '" data-si="' + i + '" data-sk="pitch" /><span class="unit">/ 12</span></div></div>' +
+        '<div class="field"><label>Shape</label><select data-si="' + i + '" data-sk="shape">' + opts + '</select></div>' +
+        '</div>';
+      list.appendChild(block);
+    });
+    list.querySelectorAll("input, select").forEach(function(inp){
+      inp.addEventListener("input", function(){
+        var i = parseInt(inp.getAttribute("data-si"), 10), k = inp.getAttribute("data-sk");
+        if (k === "shape") secs[i].shape = inp.value;
+        else { var v = parseFloat(inp.value); secs[i][k] = isFinite(v) ? v : 0; }
+        calc();
+      });
+      inp.addEventListener("change", function(){
+        var i = parseInt(inp.getAttribute("data-si"), 10), k = inp.getAttribute("data-sk");
+        if (k === "shape"){ secs[i].shape = inp.value; calc(); }
+      });
+    });
+    list.querySelectorAll("[data-srm]").forEach(function(b){
+      b.addEventListener("click", function(){
+        if (secs.length > 1) secs.splice(parseInt(b.getAttribute("data-srm"), 10), 1);
+        renderSecs(); calc();
+      });
+    });
+  }
+  $("addSec").addEventListener("click", function(){
+    secs.push({L:14, W:10, pitch:4, shape:"gable"}); renderSecs(); calc();
+  });
+
+  /* aerial plot (footprint mode) */
+  function drawPlan(L, W, oh, shape){
+    var pad = 64, bw = 560 - pad*2, bh = 300;
+    var sc = Math.min(bw / (L + (oh/12)*2), bh / (W + (oh/12)*2));
+    var pw = (L + (oh/12)*2) * sc, ph = (W + (oh/12)*2) * sc;
+    var x0 = (560 - pw)/2, y0 = (340 - ph)/2 + 6;
+    var ix = (oh/12) * sc, iy = (oh/12) * sc;
+    var rx = x0 + ix, ry = y0 + iy, rw = pw - ix*2, rh = ph - iy*2;
+    var cx = rx + rw/2, cy = ry + rh/2;
+    var lines = "";
+    if (shape === "gable"){
+      var inset = Math.min(rw * 0.26, rh * 1.4);
+      lines = '<line x1="' + rx + '" y1="' + cy + '" x2="' + (rx+rw) + '" y2="' + cy + '" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="' + rx + '" y1="' + ry + '" x2="' + (rx+inset) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + rx + '" y1="' + (ry+rh) + '" x2="' + (rx+inset) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + ry + '" x2="' + (rx+rw-inset) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + (ry+rh) + '" x2="' + (rx+rw-inset) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>';
+    } else if (shape === "hip"){
+      var hi = rh/2;
+      lines = '<line x1="' + (rx+hi) + '" y1="' + cy + '" x2="' + (rx+rw-hi) + '" y2="' + cy + '" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="' + rx + '" y1="' + ry + '" x2="' + (rx+hi) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + rx + '" y1="' + (ry+rh) + '" x2="' + (rx+hi) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + ry + '" x2="' + (rx+rw-hi) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + (ry+rh) + '" x2="' + (rx+rw-hi) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>';
+    } else if (shape === "cross"){
+      var ci = Math.min(rw * 0.22, rh);
+      lines = '<line x1="' + rx + '" y1="' + cy + '" x2="' + (rx+rw) + '" y2="' + cy + '" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="' + cx + '" y1="' + ry + '" x2="' + cx + '" y2="' + (ry+rh) + '" stroke="var(--ink)" stroke-width="2"/>' +
+        '<line x1="' + rx + '" y1="' + ry + '" x2="' + (rx+ci) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + rx + '" y1="' + (ry+rh) + '" x2="' + (rx+ci) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + ry + '" x2="' + (rx+rw-ci) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>' +
+        '<line x1="' + (rx+rw) + '" y1="' + (ry+rh) + '" x2="' + (rx+rw-ci) + '" y2="' + cy + '" stroke="var(--ink3)" stroke-width="1.3"/>';
+    } else { /* shed */
+      lines = '<line x1="' + rx + '" y1="' + (ry + rh*0.18) + '" x2="' + (rx+rw) + '" y2="' + (ry + rh*0.18) + '" stroke="var(--ink)" stroke-width="2"/>' +
+        '<g stroke="var(--ink3)" stroke-width="1.3"><line x1="' + (rx+rw*0.25) + '" y1="' + (ry+rh*0.18) + '" x2="' + (rx+rw*0.25) + '" y2="' + (ry+rh) + '"/><line x1="' + (rx+rw*0.5) + '" y1="' + (ry+rh*0.18) + '" x2="' + (rx+rw*0.5) + '" y2="' + (ry+rh) + '"/><line x1="' + (rx+rw*0.75) + '" y1="' + (ry+rh*0.18) + '" x2="' + (rx+rw*0.75) + '" y2="' + (ry+rh) + '"/></g>';
+    }
+    var planL = L + (oh/12)*2, planW = W + (oh/12)*2;
+    $("planSvg").innerHTML =
+      '<svg viewBox="0 0 560 340" role="img" aria-label="Aerial roof plot drawn to your measurements">' +
+      '<rect x="' + x0 + '" y="' + y0 + '" width="' + pw + '" height="' + ph + '" fill="none" stroke="var(--flag)" stroke-width="1.6" stroke-dasharray="7 5"/>' +
+      '<rect x="' + rx + '" y="' + ry + '" width="' + rw + '" height="' + rh + '" fill="var(--surface2)" stroke="var(--ink)" stroke-width="2"/>' +
+      lines +
+      '<g fill="var(--flag)"><circle cx="' + x0 + '" cy="' + y0 + '" r="4.5"/><circle cx="' + (x0+pw) + '" cy="' + y0 + '" r="4.5"/><circle cx="' + x0 + '" cy="' + (y0+ph) + '" r="4.5"/><circle cx="' + (x0+pw) + '" cy="' + (y0+ph) + '" r="4.5"/></g>' +
+      '<g font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="var(--ink2)">' +
+      '<text x="280" y="' + (y0+ph+26) + '" text-anchor="middle">' + fmt1(planL) + ' FT AT THE EAVES</text>' +
+      '<text x="' + (x0+pw+22) + '" y="' + (y0+ph/2) + '" text-anchor="middle" transform="rotate(90 ' + (x0+pw+22) + ' ' + (y0+ph/2) + ')">' + fmt1(planW) + ' FT</text>' +
+      '<text x="' + (x0+6) + '" y="' + (y0-10) + '">EAVE LINE (+' + oh + ' IN)</text></g></svg>';
+  }
+
+  function calc(){
+    var waste = num("inWaste", 10) / 100;
+    var dormers = Math.max(0, Math.round(num("inDormers", 0)));
+    var dormerArea = dormers * 40;
+    var rows = [], baseArea = 0, footArea = 0, hipTotal = 0, hipKind = "";
+
+    if (mode === "foot"){
+      var L = Math.max(0, num("inL", 36)), W = Math.max(0, num("inW", 28));
+      var oh = Math.max(0, num("inOh", 12));
+      var pitch = num("inPitch", 5);
+      var planL = L + (oh/12)*2, planW = W + (oh/12)*2;
+      footArea = planL * planW;
+      var factor = slopeF(pitch);
+      baseArea = footArea * factor;
+      var slopeLen = (planW/2) * factor;
+      var shape = $("inShape").value;
+      var shapeName = SHAPE_NAME[shape];
+      if (shape === "shed"){
+        slopeLen = planW * factor;
+        rows.push({name: shapeName + " (single plane)", plan: fmt1(planL) + " × " + fmt1(slopeLen) + " ft", area: baseArea});
+      } else if (shape === "hip"){
+        rows.push({name: shapeName + " — long slopes (×2)", plan: fmt1(planL) + " eave", area: baseArea/2});
+        rows.push({name: shapeName + " — end slopes (×2)", plan: fmt1(planW) + " eave", area: baseArea/2});
+      } else if (shape === "cross"){
+        rows.push({name: shapeName + " — main gable", plan: fmt1(planL) + " × " + fmt1(slopeLen) + " ft", area: baseArea/2});
+        rows.push({name: shapeName + " — crossing gable", plan: fmt1(planL) + " × " + fmt1(slopeLen) + " ft", area: baseArea/2});
+      } else {
+        var half = baseArea/2;
+        rows.push({name: shapeName + " — slope 1", plan: fmt1(planL) + " × " + fmt1(slopeLen) + " ft", area: half});
+        rows.push({name: shapeName + " — slope 2", plan: fmt1(planL) + " × " + fmt1(slopeLen) + " ft", area: half});
+      }
+      if (shape === "hip" || shape === "cross"){
+        var run = Math.min(planL, planW) / 2;
+        hipTotal = 4 * run * hipF(pitch);
+        hipKind = shape === "hip" ? "hips" : "valleys";
+      }
+      drawPlan(L, W, oh, shape);
+      var angle = Math.atan(pitch/12) * 180/Math.PI;
+      $("rFactor").textContent = "× " + factor.toFixed(3);
+      $("rFactorD").textContent = pitch + "/12 pitch = " + angle.toFixed(1) + "° of slope.";
+      $("rSlope").innerHTML = fmt1(slopeLen) + " <small>ft</small>";
+      $("rSlopeD").textContent = shape === "shed" ? "Low eave to high wall, up the single slope." : "Eave to ridge, up the slope.";
+      $("rFoot").innerHTML = fmt(footArea) + " <small>sq ft</small>";
+      $("rFootD").textContent = fmt1(planL) + " × " + fmt1(planW) + " ft including the overhang.";
+      var wallArea = L * W;
+      var trueWithDorm = baseArea + dormerArea;
+      var bigger = wallArea > 0 ? Math.round((trueWithDorm/wallArea - 1) * 100) : 0;
+      $("rSub").innerHTML = "The house itself is <strong>" + fmt(wallArea) + " sq ft</strong> of wall footprint. Add the overhang and the " + pitch + "/12 slope" + (dormers ? ", plus " + dormers + " dormer" + (dormers === 1 ? "" : "s") : "") + ", and the roof over it measures <strong>" + fmt(trueWithDorm) + " sq ft — " + bigger + "% bigger</strong>.";
+      $("heroPlotV").textContent = fmt(trueWithDorm) + " SQ FT";
+      /* steps */
+      $("sPlan").textContent = fmt(footArea) + " sq ft";
+      $("sFactor").textContent = "× " + factor.toFixed(3);
+      $("sSq").textContent = fmt1(trueWithDorm/100) + " squares";
+      /* factor chart highlight */
+      var trs = $("factorTable").querySelectorAll("tbody tr");
+      trs.forEach(function(tr){ tr.classList.toggle("hl", parseFloat(tr.getAttribute("data-p")) === Math.round(pitch)); });
+      /* size table */
+      var sizes = [[30,24],[36,28],[50,36],[60,40]];
+      var ohF = oh/12;
+      $("sizeBody").innerHTML = sizes.map(function(s){
+        var pa = (s[0]+ohF*2) * (s[1]+ohF*2), ta = pa * factor;
+        var pct = Math.round((ta/(s[0]*s[1]) - 1) * 100);
+        return "<tr><td>" + s[0] + " × " + s[1] + " ft</td><td class='n'>" + fmt(pa) + " sq ft</td><td class='n'>" + fmt(ta) + " sq ft</td><td class='n'>" + fmt1(ta/100) + "</td><td class='n'>+" + pct + "%</td></tr>";
+      }).join("");
+    } else if (mode === "sections"){
+      var ohS = Math.max(0, num("inSecOh", 12)) / 12;
+      var pitchList = [];
+      secs.forEach(function(s, i){
+        var pL = Math.max(0, s.L) + ohS*2, pW = Math.max(0, s.W) + ohS*2;
+        var pa = pL * pW, f = slopeF(s.pitch), a = pa * f;
+        baseArea += a; footArea += pa;
+        if (s.shape === "hip" || s.shape === "cross"){
+          hipTotal += 4 * (Math.min(pL, pW)/2) * hipF(s.pitch);
+          hipKind = s.shape === "hip" ? "hips" : "valleys";
+        }
+        pitchList.push(s.pitch + "/12");
+        rows.push({name: "Section " + (i+1) + " — " + SHAPE_NAME[s.shape] + " · " + s.pitch + "/12", plan: fmt1(pL) + " × " + fmt1(pW) + " ft plan", area: a});
+      });
+      $("rFactor").textContent = "Per section";
+      $("rFactorD").textContent = "Pitches in play: " + pitchList.join(", ") + " — each section uses its own factor.";
+      $("rSlope").innerHTML = "—";
+      $("rSlopeD").textContent = "Each section carries its own slope length.";
+      $("rFoot").innerHTML = fmt(footArea) + " <small>sq ft</small>";
+      $("rFootD").textContent = "Sum of section plan areas, overhang included.";
+      $("rSub").innerHTML = "<strong>" + secs.length + " section" + (secs.length === 1 ? "" : "s") + "</strong>, each factored at its own pitch and added — no averaged pitch, no shared factor." + (dormers ? " Includes " + dormers + " dormer" + (dormers === 1 ? "" : "s") + " at ~40 sq ft each." : "");
+    } else if (mode === "plane"){
+      segs.forEach(function(s, i){
+        var a = Math.max(0, s.l) * Math.max(0, s.w);
+        baseArea += a;
+        rows.push({name: "Plane " + (i+1), plan: fmt1(s.l) + " × " + fmt1(s.w) + " ft", area: a});
+      });
+      footArea = baseArea;
+      $("rFactor").textContent = "—";
+      $("rFactorD").textContent = "Planes are measured on the slope — no factor needed.";
+      $("rSlope").innerHTML = "—";
+      $("rSlopeD").textContent = "Each plane carries its own slope length.";
+      $("rFoot").innerHTML = fmt(baseArea + dormerArea) + " <small>sq ft</small>";
+      $("rFootD").textContent = "Sum of the planes as measured — already sloped.";
+      $("rSub").innerHTML = "<strong>" + segs.length + " plane" + (segs.length === 1 ? "" : "s") + "</strong> measured along the slope, added together — no pitch factor, no footprint shortcut." + (dormers ? " Plus " + dormers + " dormer" + (dormers === 1 ? "" : "s") + " at ~40 sq ft each." : "");
+    } else { /* direct */
+      baseArea = Math.max(0, num("inDirect", 1235));
+      footArea = baseArea;
+      rows.push({name: "Roof area as entered", plan: "Direct entry", area: baseArea});
+      $("rFactor").textContent = "—";
+      $("rFactorD").textContent = "Area entered directly — no pitch factor applied.";
+      $("rSlope").innerHTML = "—";
+      $("rSlopeD").textContent = "Not needed when the area is already known.";
+      $("rFoot").innerHTML = fmt(baseArea) + " <small>sq ft</small>";
+      $("rFootD").textContent = "The area you entered, before dormers and waste.";
+      $("rSub").innerHTML = "Your entered area, converted to squares with the shape waste allowance" + (dormers ? " and " + dormers + " dormer" + (dormers === 1 ? "" : "s") : "") + " added. Check the figure you typed is the <strong>sloped roof area</strong>, not the house footprint.";
+    }
+
+    if (dormers > 0){
+      rows.push({name: "Dormers — " + dormers + " × ~40 sq ft", plan: "Small gable dormers", area: dormerArea});
+    }
+    var trueArea = baseArea + dormerArea;
+    var orderArea = trueArea * (1 + waste);
+    $("rArea").textContent = fmt(trueArea);
+    $("rSquares").textContent = fmt1(trueArea/100);
+    $("rOrder").innerHTML = fmt(orderArea) + " <small>sq ft</small>";
+    $("rOrderD").textContent = "= " + fmt1(orderArea/100) + " squares — order " + Math.ceil(orderArea/100) + " whole squares.";
+    $("rSqm").innerHTML = fmt1(trueArea/10.764) + " <small>m²</small>";
+    $("rWaste").innerHTML = fmt(trueArea * waste) + " <small>sq ft</small>";
+    $("rWasteD").textContent = (waste*100) + "% allowance — inside the order area only, never the true area.";
+    $("wasteNote").textContent = wasteNoteText();
+    $("rDorm").innerHTML = fmt(dormerArea) + " <small>sq ft</small>";
+    $("rDormD").textContent = dormers > 0 ? dormers + " small gable dormer" + (dormers === 1 ? "" : "s") + " × ~40 sq ft, included in the true area." : "No dormers added. Each small gable dormer ≈ 40 sq ft.";
+    if (hipTotal > 0){
+      $("rHip").innerHTML = fmt(hipTotal) + " <small>ft</small>";
+      $("rHipD").textContent = "Total " + hipKind + " run, from the hip/valley factor at your pitch.";
+      $("hipNote").hidden = false;
+      $("hipNote").innerHTML = "<strong>Hips &amp; valleys:</strong> about <strong>" + fmt(hipTotal) + " ft</strong> of " + hipKind + " in total. Lengths come from the hip/valley factor — run × √(2 + (pitch ÷ 12)²) — and are tracked for flashing and cap planning; they don't change the area.";
+    } else {
+      $("rHip").textContent = "—";
+      $("rHipD").textContent = "Pick a hip or cross-gable shape to see total hip & valley length.";
+      $("hipNote").hidden = true;
+      $("hipNote").innerHTML = "";
+    }
+
+    $("bdBody").innerHTML = rows.map(function(r){
+      return "<tr><td>" + r.name + "</td><td class='n'>" + r.plan + "</td><td class='n'>" + fmt(r.area) + "</td><td class='n'>" + fmt1(r.area/100) + "</td></tr>";
+    }).join("") + "<tr class='tot'><td>Total true area</td><td class='n'></td><td class='n'>" + fmt(trueArea) + "</td><td class='n'>" + fmt1(trueArea/100) + "</td></tr>";
+  }
+
+  /* copy */
+  $("copyBtn").addEventListener("click", function(){
+    var head = "Roof area — BuildPriceCalc (area only)\n";
+    var tail = "\nTrue roof area: " + $("rArea").textContent + " sq ft = " + $("rSquares").textContent + " squares\nOrder area (with " + num("inWaste",10) + "% shape waste): " + $("rOrder").textContent.replace(/\s+/g," ") + "\nhttps://buildpricecalc.us/roof-area-calculator/";
+    var dormLine = num("inDormers",0) > 0 ? "\nDormers: " + num("inDormers",0) + " × ~40 sq ft = " + $("rDorm").textContent.replace(/\s+/g," ") : "";
+    var txt;
+    if (mode === "foot"){
+      txt = head + "House: " + num("inL",36) + " × " + num("inW",28) + " ft, " + SHAPE_NAME[$("inShape").value] + ", pitch " + num("inPitch",5) + "/12, overhang " + num("inOh",12) + " in" + dormLine + tail;
+    } else if (mode === "sections"){
+      txt = head + secs.map(function(s,i){ return "Section " + (i+1) + ": " + s.L + " × " + s.W + " ft, " + SHAPE_NAME[s.shape] + ", " + s.pitch + "/12"; }).join("\n") + dormLine + tail;
+    } else if (mode === "plane"){
+      txt = head + segs.map(function(s,i){ return "Plane " + (i+1) + ": " + s.l + " × " + s.w + " ft = " + fmt(s.l*s.w) + " sq ft"; }).join("\n") + dormLine + tail;
+    } else {
+      txt = head + "Area entered directly: " + fmt(num("inDirect",1235)) + " sq ft" + dormLine + tail;
+    }
+    function done(){ $("copyLbl").textContent = "Copied ✓"; setTimeout(function(){ $("copyLbl").textContent = "Copy measurements"; }, 1800); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(done, done);
+    } else { done(); }
+  });
+
+  ["inL","inW","inOh","inWaste","inDormers","inSecOh","inDirect"].forEach(function(id){
+    $(id).addEventListener("input", calc);
+    $(id).addEventListener("change", calc);
+  });
+  $("inShape").addEventListener("input", function(){ syncWasteFromShape(); calc(); });
+  $("inShape").addEventListener("change", function(){ syncWasteFromShape(); calc(); });
+  $("calcForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  renderSegs();
+  renderSecs();
+  calc();
+})();
+</script>
+</body>
+</html>

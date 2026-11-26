@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Concrete Slab Calculator | Cubic Yards, Bags &amp; Slab Cost (2026)</title>
+<meta name="description" content="Free concrete slab calculator: cubic yards, 60 &amp; 80 lb bags, gravel base, rebar and ready-mix cost for any slab size and thickness." />
+<link rel="canonical" href="https://buildpricecalc.us/concrete-slab-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Concrete Slab Calculator | Cubic Yards, Bags &amp; Slab Cost (2026)" />
+<meta property="og:description" content="Cubic yards, bag count, gravel base, rebar and ready-mix cost for any concrete slab — with waste included and editable 2026 prices." />
+<meta property="og:url" content="https://buildpricecalc.us/concrete-slab-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Concrete Slab Calculator | Cubic Yards, Bags &amp; Slab Cost (2026)" />
+<meta name="twitter:description" content="Work out cubic yards, bags, gravel, rebar and cost for a concrete slab in seconds." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much concrete do I need for a 20×10 slab?","acceptedAnswer":{"@type":"Answer","text":"A 20×10 ft slab at 4 inches thick needs 2.47 cubic yards of concrete before waste. Add 10% for spillage, uneven subgrade and over-excavation and you should order 2.75 cubic yards of ready-mix — a part-load in one 9 cubic yard truck — over a 4-inch gravel base (about 2.5 cubic yards) with a #4 rebar grid (about 254 linear feet) inside 60 linear feet of form boards."}},
+{"@type":"Question","name":"How does a concrete slab calculator work out cubic yards?","acceptedAnswer":{"@type":"Answer","text":"It multiplies length × width × thickness in feet to get cubic feet, then divides by 27 to convert to cubic yards. A concrete slab calculator then adds your waste percentage, because the hole you dig is never exactly the size on paper."}},
+{"@type":"Question","name":"How thick should a concrete slab be?","acceptedAnswer":{"@type":"Answer","text":"IRC R506.1 sets the code floor: a concrete floor slab supported directly on the ground must be at least 3.5 inches thick. That is a minimum, not a target — 4 inches is standard for patios, walkways and shed bases. Driveways carrying cars should be 5–6 inches, and slabs for trucks, RVs or hot tubs need 6 inches or more with rebar. Thickness matters more than concrete strength for preventing cracks."}},
+{"@type":"Question","name":"What else do I need besides concrete for a slab?","acceptedAnswer":{"@type":"Answer","text":"A slab is more than the pour. A 20×10 ft slab also needs a 4-inch compacted gravel base (about 2.5 cubic yards), a #4 rebar grid at 24 inches (about 254 linear feet, 13 × 20 ft bars) or 5 sheets of 5×10 ft wire mesh, 60 linear feet of form boards, and — under an indoor or garage floor — a 6-mil vapour retarder (220 sq ft, one 10×100 ft roll). Bag counts appear on the batch ticket as one secondary line for small hand-mixed pours; for bag-only jobs such as fence posts and footings, use the dedicated Concrete Bag Calculator."}},
+{"@type":"Question","name":"Is ready-mix or bagged concrete cheaper for a slab?","acceptedAnswer":{"@type":"Answer","text":"For slabs under about half a cubic yard, hand-mixing from bags is cheaper because ready-mix carries a delivery and short-load fee. Above 1–2 cubic yards, ready-mix is normally cheaper per yard and far faster — it places in about an hour a slab that would take a full day to mix by hand, in one continuous pour with no cold joints."}},
+{"@type":"Question","name":"Do I need gravel and rebar under a concrete slab?","acceptedAnswer":{"@type":"Answer","text":"Yes for most slabs. A 4-inch compacted gravel base stops the slab settling and cracking, and either rebar on a 24-inch grid or wire mesh holds cracks tight. Skipping the base is the most common reason a new slab fails within a few winters."}},
+{"@type":"Question","name":"How much extra concrete does a thickened edge add?","acceptedAnswer":{"@type":"Answer","text":"A thickened (turned-down) edge is a trench around the perimeter, typically 12 inches wide and 12 inches deep. On a 24×20 ft garage slab at 4 inches thick, a 12×12 inch edge adds 56 cubic feet — the slab alone is 160 cubic feet (5.93 cubic yards), the edge brings the exact total to 216 cubic feet (8.00 cubic yards), and with 10% waste you should order 9 cubic yards, not 8. Ignoring the edge under-orders the pour by more than 2 yards."}},
+{"@type":"Question","name":"Do I need a vapour retarder under a concrete slab?","acceptedAnswer":{"@type":"Answer","text":"For floor slabs inside a building, yes. IRC R506.2.3 calls for a 6-mil polyethylene vapour retarder between the base course or subgrade and the concrete floor slab, with joints lapped at least 6 inches. This calculator allows 10% extra for laps and trimming — a 24×20 ft slab needs 528 sq ft, which is one 10×100 ft roll — and includes the roll in the cost when the vapour retarder is switched on."}},
+{"@type":"Question","name":"What is a short-load fee on ready-mix concrete?","acceptedAnswer":{"@type":"Answer","text":"A short-load fee is what a ready-mix plant charges when your order is smaller than a full truck — a standard drum carries about 9 cubic yards, and many plants set their minimum well below that. Small orders can carry a fee of $50–$150 on top of delivery. This calculator includes a $95 delivery / short-load fee in its editable prices and warns you whenever the order is under a full 9 cubic yard truck; confirm the exact fee with your plant before ordering."}},
+{"@type":"Question","name":"Should I use rebar or wire mesh in a concrete slab?","acceptedAnswer":{"@type":"Answer","text":"Use a #4 rebar grid for driveways, garage floors and any slab carrying vehicles or a thickened edge — it holds cracks tight and ties the edge to the slab. 6×6 welded wire mesh in 5×10 ft sheets suits light-duty patios and walkways and is faster to place. This calculator counts both: rebar in linear feet and 20 ft bars, and mesh in 5×10 ft sheets with 10% allowed for laps and cutting, and costs whichever reinforcement you select."}},
+{"@type":"Question","name":"What is the minimum concrete slab thickness allowed by code?","acceptedAnswer":{"@type":"Answer","text":"3.5 inches. IRC R506.1 requires a concrete floor slab supported directly on the ground to be not less than 3.5 inches thick. That is the code minimum for a floor slab on ground, not a recommendation for load: this page's standard light-duty slab is 4 inches, driveways are 5–6 inches, and heavy or vehicle slabs are 6 inches or more with rebar. Exterior slabs such as patios and walkways are not all covered by R506.1, but none of the thicknesses in the guide on this page go below the 3.5 inch floor."}},
+{"@type":"Question","name":"When were the prices and assumptions on this page last reviewed?","acceptedAnswer":{"@type":"Answer","text":"26 November 2026. The sources and assumptions table on this page lists every figure the calculator uses and where it comes from: minimum thickness 3.5 inches per IRC R506.1, 6-mil vapour retarder with 6-inch laps per IRC R506.2.3, ready-mix at $165 per cubic yard and a $95 delivery / short-load fee from BuildPriceCalc 2026 US national benchmarks, bag yields of 0.60 cubic feet for an 80 lb bag and 0.45 cubic feet for a 60 lb bag, a 10% waste allowance, a 9 cubic yard standard truck, and pro labour and finishing at $4.25 per sq ft. All prices are editable — confirm them with your local plant and yard before ordering."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#e9e7e2; --bg2:#dedbd3; --panel:#f4f2ec; --panel2:#fffefa;
+  --ink:#23211d; --ink2:#57534a; --line:#c9c4b8; --line2:#a8a294;
+  --rust:#c2480d; --rust-d:#9c3807; --pine:#7a5c22; --amber:#e8a33d;
+  --ticket:#fdf6df; --ticket-ink:#2a2118; --good:#3d6b35;
+  --shadow:0 18px 40px rgba(35,33,29,.16);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#171613; --bg2:#100f0d; --panel:#22201c; --panel2:#2a2823;
+    --ink:#efeadf; --ink2:#b3ac9c; --line:#3d3a33; --line2:#575349;
+    --rust:#e86a2a; --rust-d:#ff8040; --pine:#c9a45c; --amber:#e8a33d;
+    --ticket:#f5ead0; --ticket-ink:#2a2118; --good:#8fc47e;
+    --shadow:0 18px 40px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:var(--rust)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:#23211d;color:#efeadf;border-bottom:4px solid var(--rust)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:1.15rem;color:#efeadf;text-decoration:none}
+.logo span{color:var(--amber)}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#cfc9ba;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:var(--amber)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  repeating-linear-gradient(0deg,transparent 0 27px,rgba(35,33,29,.055) 27px 28px),
+  repeating-linear-gradient(90deg,transparent 0 27px,rgba(35,33,29,.055) 27px 28px),
+  linear-gradient(160deg,var(--bg) 0%,var(--bg2) 100%);
+  border-bottom:1px solid var(--line)}
+@media (prefers-color-scheme: dark){.hero{background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(255,255,255,.04) 27px 28px),repeating-linear-gradient(90deg,transparent 0 27px,rgba(255,255,255,.04) 27px 28px),linear-gradient(160deg,var(--bg) 0%,var(--bg2) 100%)}}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin:0 0 .6rem}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.02;font-weight:900;letter-spacing:-.025em;margin:0 0 .9rem}
+h1 em{font-style:normal;color:var(--rust)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:56ch;margin:0 0 1.1rem}
+.lede strong{color:var(--ink)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:var(--ink)}
+.hero-stats div span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+/* cross-section */
+.xsec{background:var(--panel2);border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(35,33,29,.85);padding:1rem 1rem .6rem}
+@media (prefers-color-scheme: dark){.xsec{box-shadow:6px 6px 0 rgba(0,0,0,.7)}}
+.xsec h3{margin:0 0 .4rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.xsec svg{width:100%;height:auto;display:block}
+.xsec figcaption{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--ink2);padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.6rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:600}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--ink2)}
+.field input[type=number]{border-radius:4px 0 0 4px}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--rust);min-height:2.25rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:999px;padding:.4rem .8rem;font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:600;cursor:pointer;min-height:2.25rem}
+.chip[aria-pressed="true"]{background:var(--rust);border-color:var(--rust);color:#fff}
+.seg{display:flex;border:1.5px solid var(--line2);border-radius:4px;overflow:hidden}
+.seg button{flex:1;border:0;background:var(--panel2);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .4rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+details.adv{border-top:1px dashed var(--line2);padding-top:.8rem;margin-top:.2rem}
+details.adv summary{cursor:pointer;font-weight:700;font-size:.9rem;padding:.3rem 0}
+
+/* batch ticket */
+.ticket{background:var(--ticket);color:var(--ticket-ink);border-radius:4px;box-shadow:var(--shadow);position:relative;padding:1.4rem 1.4rem 1.2rem;transform:rotate(.4deg)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 8px 5px,transparent 5px,var(--bg) 5.5px);background-size:20px 10px}
+.ticket::before{top:-5px}.ticket::after{bottom:-5px;transform:scaleY(-1)}
+.ticket .t-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ticket-ink);padding-bottom:.5rem;margin-bottom:.8rem}
+.ticket .t-head b{font-family:"IBM Plex Mono",monospace;letter-spacing:.18em;font-size:.78rem}
+.ticket .t-head span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;opacity:.65}
+.big-yd{font-family:"IBM Plex Mono",monospace;font-size:2.6rem;font-weight:700;line-height:1;letter-spacing:-.02em}
+.big-yd small{font-size:1rem;font-weight:600;opacity:.7}
+.t-sub{font-size:.88rem;opacity:.8;margin:.3rem 0 1rem}
+.t-rows{border-top:1px dashed rgba(42,33,24,.45)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed rgba(42,33,24,.45);font-size:.92rem}
+.t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.t-row span{opacity:.85}
+.t-cost{margin-top:1rem;background:var(--ticket-ink);color:var(--ticket);padding:.85rem 1rem;border-radius:3px}
+.t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.t-cost .amt{font-family:"IBM Plex Mono",monospace;font-size:1.55rem;font-weight:700;line-height:1.15}
+.t-cost .per{font-size:.85rem;opacity:.85}
+.copybtn{margin-top:1rem;width:100%;background:var(--rust);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.7rem;cursor:pointer;min-height:2.75rem}
+.copybtn:hover{background:var(--rust-d)}
+.copybtn.done{background:var(--good)}
+.t-warn{margin:.9rem 0 0;background:rgba(232,163,61,.35);border:1.5px dashed rgba(42,33,24,.65);border-radius:3px;padding:.6rem .75rem;font-size:.85rem;line-height:1.45}
+.t-warn b{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.15rem}
+.planbox{margin-top:1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem}
+.planbox h3{margin:0 0 .5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.planbox svg{width:100%;height:auto;display:block}
+
+/* ---------- content sections ---------- */
+section.block{margin-top:3rem}
+section.block>h2{font-size:1.65rem;font-weight:900;letter-spacing:-.02em;margin:0 0 .6rem}
+section.block>p{color:var(--ink2);max-width:72ch}
+section.block>p strong{color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel2);border:1px solid var(--line);font-size:.93rem}
+th{background:var(--ink);color:var(--bg);text-align:left;padding:.65rem .8rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+td{padding:.6rem .8rem;border-top:1px solid var(--line)}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+tr.hl td{background:rgba(232,163,61,.22);font-weight:700}
+.tablewrap{overflow-x:auto}
+.formula{background:var(--ink);color:var(--bg);border-radius:6px;padding:1.3rem 1.4rem;font-family:"IBM Plex Mono",monospace;font-size:.92rem;line-height:1.9;overflow-x:auto}
+.formula b{color:var(--amber)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--rust);border-radius:4px;padding:1.1rem 1.15rem}
+.card h3{margin:0 0 .4rem;font-size:1rem}
+.card p{margin:0;color:var(--ink2);font-size:.9rem}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem;padding:.4rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.55rem 0}
+.faq details p{color:var(--ink2);margin:.2rem 0 .8rem}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.links-grid a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.85rem 1rem;text-decoration:none;font-weight:700;color:var(--ink)}
+.links-grid a span{display:block;font-weight:400;font-size:.82rem;color:var(--ink2)}
+.links-grid a:hover{border-color:var(--rust);color:var(--rust)}
+footer.site{background:#23211d;color:#b3ac9c;margin-top:3.5rem}
+footer.site .fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+footer.site b{color:#efeadf;display:block;margin-bottom:.5rem}
+footer.site a{color:#b3ac9c;text-decoration:none;display:block;padding:.28rem 0;font-size:.9rem;min-height:2rem}
+footer.site a:hover{color:var(--amber)}
+footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-size:.8rem;color:#8a8474}
+@media (max-width:640px){
+  .thick-table th:nth-child(4),.thick-table td:nth-child(4){display:none}
+}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+  .ticket{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="brandbar-in">
+    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
+    <nav class="brandnav" aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area</a>
+      <a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost</a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/" aria-current="page">Concrete Slab</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Batch ticket № 08 · Ready-mix · Rebar · Forms · Cost</p>
+      <h1>Concrete Slab <em>Calculator</em></h1>
+      <p class="lede">This <strong>concrete slab calculator</strong> works out exactly how much concrete a slab takes — <strong>cubic yards of ready-mix to order and the truck loads to carry it</strong>, the gravel base underneath it, the 6-mil vapour retarder, rebar and wire mesh, the form boards around it, and what the pour should cost in 2026. It also adds the <strong>thickened-edge volume</strong> most calculators miss — on a garage slab that edge alone is about a quarter of the whole pour. Waste is added for you, because the hole you dig is never the size on the drawing. Bag counts are kept to one secondary line on the ticket, for small hand-mixed pours only.</p>
+      <div class="hero-stats">
+        <div><b class="mono" id="hs-yd">2.75 yd³</b><span>To order · default slab</span></div>
+        <div><b class="mono" id="hs-truck">1 load</b><span>Mixer truck · 9 yd³ drum</span></div>
+        <div><b class="mono" id="hs-cost">$1,894</b><span>Pro pour · mid estimate</span></div>
+      </div>
+    </div>
+    <figure class="xsec" style="margin:0">
+      <h3>Slab cross-section — not to scale</h3>
+      <svg viewBox="0 0 420 190" role="img" aria-label="Cross-section of a concrete slab showing concrete layer, rebar, gravel base and timber form boards">
+        <rect x="30" y="150" width="360" height="26" fill="none" stroke="var(--line2)" stroke-width="1" stroke-dasharray="5 4"/>
+        <text x="34" y="167" font-family="IBM Plex Mono" font-size="9" fill="var(--ink2)">SUBGRADE · COMPACTED SOIL</text>
+        <rect x="70" y="118" width="280" height="32" fill="var(--amber)" opacity=".45"/>
+        <rect x="70" y="118" width="280" height="32" fill="none" stroke="var(--ink2)" stroke-width="1"/>
+        <text x="78" y="138" font-family="IBM Plex Mono" font-size="9" fill="var(--ink2)">GRAVEL 4″</text>
+        <line x1="70" y1="116" x2="350" y2="116" stroke="var(--ink)" stroke-width="3"/>
+        <text x="344" y="108" text-anchor="end" font-family="IBM Plex Mono" font-size="8" fill="var(--ink2)">6-MIL POLY</text>
+        <rect x="70" y="66" width="280" height="52" id="xs-slab" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="110" cy="92" r="4" fill="var(--rust)"/><circle cx="170" cy="92" r="4" fill="var(--rust)"/><circle cx="230" cy="92" r="4" fill="var(--rust)"/><circle cx="290" cy="92" r="4" fill="var(--rust)"/>
+        <line x1="70" y1="92" x2="350" y2="92" stroke="var(--rust)" stroke-width="2"/>
+        <text x="78" y="84" font-family="IBM Plex Mono" font-size="9" fill="var(--rust)">REBAR GRID</text>
+        <text x="296" y="84" font-family="IBM Plex Mono" font-size="9" fill="var(--ink2)" id="xs-thick">SLAB 4″</text>
+        <rect x="56" y="58" width="14" height="92" fill="var(--pine)" opacity=".8"/>
+        <rect x="350" y="58" width="14" height="92" fill="var(--pine)" opacity=".8"/>
+        <text x="30" y="50" font-family="IBM Plex Mono" font-size="9" fill="var(--ink2)">2× FORM BOARDS + STAKES</text>
+      </svg>
+      <figcaption>Concrete on a 6-mil vapour retarder over a compacted gravel base, steel in the middle third, forms staked level — the build-up this calculator prices. Garage and footing slabs add a thickened edge below the perimeter.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <div class="calc-grid">
+    <!-- INPUTS -->
+    <form class="panel" id="calc" autocomplete="off">
+      <h2>Slab size &amp; pour</h2>
+      <p class="sub">Everything recalculates as you type. Prices are editable 2026 national benchmarks — check them against your local yard before ordering.</p>
+
+      <fieldset>
+        <span class="flabel">Slab dimensions</span>
+        <div class="row2">
+          <div class="field"><label for="len">Length</label><div class="unit-in"><input type="number" id="len" value="20" min="1" max="200" step="0.5"><span class="unit">ft</span></div></div>
+          <div class="field"><label for="wid">Width</label><div class="unit-in"><input type="number" id="wid" value="10" min="1" max="200" step="0.5"><span class="unit">ft</span></div></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Thickness — <span id="thickLab" class="mono">4 in</span></span>
+        <input type="range" id="thick" min="3" max="12" step="0.5" value="4" aria-label="Slab thickness in inches">
+        <div class="chips" role="group" aria-label="Common thicknesses">
+          <button type="button" class="chip" data-thick="4" aria-pressed="true">4″ patio / shed</button>
+          <button type="button" class="chip" data-thick="5" aria-pressed="false">5″ driveway</button>
+          <button type="button" class="chip" data-thick="6" aria-pressed="false">6″ heavy / RV</button>
+        </div>
+        <p class="hint">Code minimum for a concrete floor slab supported directly on the ground is 3.5 in (IRC R506.1) — the 4 in default above sits above that floor. 4″ suits patios and shed bases. Cars want 5–6″; hot tubs and trucks, 6″ plus rebar.</p>
+      </fieldset>
+
+      <div class="row2">
+        <div class="field"><label for="count">Number of slabs</label><div class="unit-in"><input type="number" id="count" value="1" min="1" max="50" step="1"><span class="unit">×</span></div></div>
+        <div class="field"><label for="waste">Waste allowance</label><div class="unit-in"><input type="number" id="waste" value="10" min="0" max="30" step="1"><span class="unit">%</span></div></div>
+      </div>
+      <p class="hint" style="margin-bottom:1.15rem">10% covers spillage, pump priming and a subgrade that dips. Never order the exact maths — a short pour costs far more than a spare quarter yard.</p>
+
+      <fieldset>
+        <span class="flabel">Thickened (turned-down) edge</span>
+        <div class="seg" role="group" aria-label="Thickened edge on or off">
+          <button type="button" id="segEdgeOff" aria-pressed="true">No edge</button>
+          <button type="button" id="segEdgeOn" aria-pressed="false">Add thickened edge</button>
+        </div>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="edgeW">Edge width</label><div class="unit-in"><input type="number" id="edgeW" value="12" min="6" max="24" step="1"><span class="unit">in</span></div></div>
+          <div class="field"><label for="edgeD">Edge depth (total)</label><div class="unit-in"><input type="number" id="edgeD" value="12" min="6" max="36" step="1"><span class="unit">in</span></div></div>
+        </div>
+        <p class="hint">Garage, shed and footing slabs are poured with a deeper trench around the perimeter. Only the part below the slab counts as extra concrete — a 12 × 12 in edge on a 24 × 20 ft slab adds 56 ft³ (about a quarter of the total pour). The width and depth only count when the edge is switched on.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Vapour retarder — 6-mil poly (IRC R506.2.3)</span>
+        <div class="seg" role="group" aria-label="Vapour retarder included or skipped">
+          <button type="button" id="segPolyOn" aria-pressed="true">Include 6-mil poly</button>
+          <button type="button" id="segPolyOff" aria-pressed="false">No vapour retarder</button>
+        </div>
+        <p class="hint">IRC R506.2.3 calls for a 6-mil polyethylene vapour retarder between the base and the floor slab, joints lapped at least 6 in. The calculator allows 10% extra for laps and trimming and counts 10 × 100 ft rolls. Essential under indoor and garage floors; optional under an outdoor patio.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Reinforcement</span>
+        <div class="seg" role="group" aria-label="Reinforcement type">
+          <button type="button" id="segRebar" aria-pressed="true">Rebar grid</button>
+          <button type="button" id="segMesh" aria-pressed="false">Wire mesh</button>
+          <button type="button" id="segBoth" aria-pressed="false">Rebar + mesh</button>
+        </div>
+        <p class="hint">The ticket always counts both materials — #4 rebar in linear feet and bars, and 6×6 wire mesh in 5 × 10 ft sheets with 10% for laps — and the cost includes the reinforcement you select here.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">How the concrete arrives</span>
+        <div class="seg" role="group" aria-label="Concrete supply method">
+          <button type="button" id="segTruck" aria-pressed="true">Ready-mix truck</button>
+          <button type="button" id="segBags" aria-pressed="false">Bags + mixer</button>
+        </div>
+        <p class="hint" id="supplyHint">Delivered ready-mix, charged per cubic yard plus a delivery / short-load fee.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Who does the work</span>
+        <div class="seg" role="group" aria-label="DIY or professional">
+          <button type="button" id="segPro" aria-pressed="true">Pro pour &amp; finish</button>
+          <button type="button" id="segDiy" aria-pressed="false">DIY</button>
+        </div>
+      </fieldset>
+
+      <details class="adv">
+        <summary>Prices, base &amp; steel (editable)</summary>
+        <div style="margin-top:.9rem">
+          <div class="row2">
+            <div class="field"><label for="pYd">Ready-mix price</label><div class="unit-in"><input type="number" id="pYd" value="165" min="0" step="5"><span class="unit">$/yd³</span></div></div>
+            <div class="field"><label for="pDeliv">Delivery / short-load fee</label><div class="unit-in"><input type="number" id="pDeliv" value="95" min="0" step="5"><span class="unit">$</span></div></div>
+          </div>
+          <div class="row2" style="margin-top:.7rem">
+            <div class="field"><label for="pBag80">80 lb bag price</label><div class="unit-in"><input type="number" id="pBag80" value="5.60" min="0" step="0.1"><span class="unit">$</span></div></div>
+            <div class="field"><label for="pGravel">Gravel base depth</label><div class="unit-in"><input type="number" id="pGravel" value="4" min="0" max="12" step="1"><span class="unit">in</span></div></div>
+          </div>
+          <div class="row2" style="margin-top:.7rem">
+            <div class="field"><label for="pRebar">Rebar grid spacing</label><div class="unit-in"><input type="number" id="pRebar" value="24" min="12" max="48" step="6"><span class="unit">in</span></div></div>
+            <div class="field"><label for="pLab">Pro labour &amp; finishing</label><div class="unit-in"><input type="number" id="pLab" value="4.25" min="0" step="0.25"><span class="unit">$/sq ft</span></div></div>
+          </div>
+          <div class="row2" style="margin-top:.7rem">
+            <div class="field"><label for="pPoly">6-mil poly roll (10 × 100 ft)</label><div class="unit-in"><input type="number" id="pPoly" value="65" min="0" step="1"><span class="unit">$/roll</span></div></div>
+            <div class="field"><label for="pMesh">Wire mesh sheet (5 × 10 ft)</label><div class="unit-in"><input type="number" id="pMesh" value="13" min="0" step="0.5"><span class="unit">$/sheet</span></div></div>
+          </div>
+        </div>
+      </details>
+    </form>
+
+    <!-- RESULTS -->
+    <div>
+      <div class="ticket" aria-live="polite">
+        <div class="t-head"><b>BATCH TICKET</b><span id="t-date">PLANT 07 · 2026 RATES</span></div>
+        <div class="big-yd"><span id="r-order">2.75</span> <small>cubic yards to order</small></div>
+        <p class="t-sub" id="r-sub">20 × 10 ft slab · 4 in thick · 2.47 yd³ exact + 10% waste, rounded up to the nearest ¼ yard.</p>
+        <div class="t-rows">
+          <div class="t-row"><span>Exact volume</span><b id="r-exact">2.47 yd³ (66.7 ft³)</b></div>
+          <div class="t-row"><span>Thickened edge volume</span><b id="r-edge">Off — no edge included</b></div>
+          <div class="t-row"><span>Mixer truck loads (9 yd³ drum)</span><b id="r-truck">1 load</b></div>
+          <div class="t-row"><span>Gravel base, 4 in compacted</span><b id="r-gravel">2.5 yd³</b></div>
+          <div class="t-row"><span>Vapour retarder, 6-mil poly</span><b id="r-poly">220 sq ft · 1 roll (10 × 100 ft)</b></div>
+          <div class="t-row"><span>Rebar #4 on 24 in grid</span><b id="r-rebar">254 LF · 13 × 20 ft bars</b></div>
+          <div class="t-row"><span>Wire mesh sheets, 5 × 10 ft</span><b id="r-mesh">5 sheets (alternative to rebar)</b></div>
+          <div class="t-row"><span>Form boards (2× lumber, perimeter)</span><b id="r-forms">60 LF</b></div>
+          <div class="t-row"><span>Slab area</span><b id="r-area">200 sq ft</b></div>
+          <div class="t-row"><span>Secondary — bags if hand-mixing (80 lb / 60 lb)</span><b id="r-bags">123 × 80 lb · 163 × 60 lb</b></div>
+        </div>
+        <p class="t-warn" id="r-warn"><b>Short-load warning</b><span id="r-warn-txt">2.75 yd³ is under a full 9 yd³ truck, so the plant may charge a short-load fee. The $95 delivery / short-load fee in the editable prices is included in this estimate — confirm the exact fee with your plant before ordering.</span></p>
+        <div class="t-cost">
+          <div class="lab" id="r-costlab">Estimated cost — pro pour, ready-mix</div>
+          <div class="amt" id="r-cost">$1,667 – $2,121</div>
+          <div class="per" id="r-per">$1,894 mid · $9.47 per sq ft · ready-mix $549 delivered incl. fee</div>
+        </div>
+        <button class="copybtn" id="copyBtn" type="button">Copy this estimate</button>
+      </div>
+
+      <div class="planbox">
+        <h3>Plan view — drawn to scale</h3>
+        <svg id="planSvg" viewBox="0 0 460 240" role="img" aria-label="Top-down plan of the slab with dimensions"></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Concrete Slab Calculator Works</h2>
+    <p>The maths is simple; the judgement is in the allowances. The <strong>concrete slab calculator</strong> multiplies length × width × thickness to get cubic feet, adds the thickened-edge trench volume when the edge is switched on, divides by 27 for cubic yards, then adds your waste percentage and rounds ready-mix orders up to the nearest quarter yard — the smallest step most plants will batch. The single bag line on the ticket is a secondary figure worked from that same volume with waste, using the true yield of each bag size (0.60 ft³ for 80 lb, 0.45 ft³ for 60 lb) — it is there for small hand-mixed pours, not as the way to order a slab.</p>
+    <p>Underneath the slab it also sizes the parts people forget to order: the <strong>compacted gravel base</strong> (same footprint, at the depth you set), the <strong>6-mil vapour retarder</strong> required under floor slabs by IRC R506.2.3 (slab area plus 10% for the 6-inch laps, counted in 10 × 100 ft rolls), a <strong>#4 rebar grid</strong> at your chosen spacing with lap allowance, <strong>wire mesh sheets</strong> as the light-duty alternative, and <strong>form boards</strong> around the full perimeter. Cost combines the concrete itself, delivery, base, vapour retarder, the reinforcement you select and forms — plus pro labour and finishing when you select a pro pour — and shows a range, because soil, access and local plant prices move the real number.</p>
+    <p><strong>The thickened edge is the volume most calculators leave out.</strong> A garage or footing slab is not a flat plate: a trench around the perimeter — typically 12 inches wide and 12 inches deep — carries the load down to firm soil. Only the part of the trench below the slab's own thickness is extra concrete, and the corners are counted once, not twice. On a 24 × 20 ft slab that edge adds <strong>56 ft³</strong> — about a quarter of the whole pour — and leave it out and the truck runs dry before the last bay is filled.</p>
+    <div class="formula">
+      <b>Slab volume (ft³)</b> = length (ft) × width (ft) × thickness (in) ÷ 12<br>
+      <b>Edge volume (ft³)</b> = (perimeter − 4 × edge width) × edge width × (edge depth − slab thickness), all in feet<br>
+      <b>Cubic yards</b> = (slab + edge) ft³ ÷ 27 &nbsp;·&nbsp; <b>Order yards</b> = exact yards × (1 + waste %) rounded ↑ to nearest 0.25<br>
+      <b>Gravel base (yd³)</b> = length × width × base depth (in) ÷ 12 ÷ 27 &nbsp;·&nbsp; <b>Forms (LF)</b> = 2 × (length + width)<br>
+      <b>Vapour retarder</b> = slab area × 1.10 for laps, in 10 × 100 ft rolls &nbsp;·&nbsp; <b>Mesh sheets</b> = area × 1.10 ÷ 50 sq ft (5 × 10 ft sheet)<br>
+      <b>Rebar (LF)</b> = rows both directions × bar length, + 10% for laps and chairs
+    </div>
+  </section>
+
+  <!-- THICKNESS GUIDE -->
+  <section class="block">
+    <h2>How Thick Should the Slab Be?</h2>
+    <p>Thickness is the cheapest insurance you can buy — one extra inch on a 20×10 slab is only about 0.6 of a yard. Match the thickness to what the slab will carry, and put steel in anything a vehicle will touch.</p>
+    <p><strong>Code minimum — IRC R506.1:</strong> a concrete floor slab supported directly on the ground must be <strong>not less than 3.5 inches thick</strong>. That 3.5 in figure is a floor, not a design target: every recommendation in the table below sits at or above it, and the calculator's standard slab is 4 in. Exterior flatwork such as patios and walkways is not all covered by R506.1, and local amendments can require more — but no slab in this guide goes below the code floor.</p>
+    <div class="tablewrap"><table class="thick-table">
+      <thead><tr><th>Use</th><th class="num">Thickness</th><th>Reinforcement</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>Code minimum — floor slab on ground (IRC R506.1)</td><td class="num">3.5 in min</td><td>As designed</td><td>Legal floor for a slab supported directly on ground — not a load recommendation</td></tr>
+        <tr><td>Walkway, patio, shed base</td><td class="num">4 in</td><td>Wire mesh or fibre</td><td>The standard light-duty slab</td></tr>
+        <tr><td>Hot tub pad</td><td class="num">6 in</td><td>#4 rebar, 18 in grid</td><td>A filled tub can weigh 2 tons</td></tr>
+        <tr><td>Driveway — cars &amp; SUVs</td><td class="num">5–6 in</td><td>#4 rebar, 24 in grid</td><td>Thickened edge where wheels turn in</td></tr>
+        <tr><td>Garage floor</td><td class="num">4–6 in</td><td>#4 rebar, 18–24 in grid</td><td>Thickened edge 12 in deep + 6-mil vapour retarder (IRC R506.2.3)</td></tr>
+        <tr><td>RV pad, trucks, dumpster pad</td><td class="num">6–8 in</td><td>#4–#5 rebar, 12–18 in grid</td><td>Point loads crack thin slabs</td></tr>
+        <tr><td>Basketball / sport court</td><td class="num">4 in</td><td>Wire mesh</td><td>Control joints every 8–10 ft</td></tr>
+      </tbody>
+    </table></div>
+    <h3 style="margin:1.4rem 0 .5rem;font-size:1.05rem">Code Thickness Guide — IRC R506.1 in Plain Terms</h3>
+    <p>Section R506 covers concrete floors (slabs on ground). Read with R506.2, it sets the build-up this calculator prices: a prepared base, the 3.5 in minimum slab, and — for floor slabs inside a building — the 6-mil vapour retarder of R506.2.3.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>What the code covers</th><th>Requirement</th><th>What this page uses</th></tr></thead>
+      <tbody>
+        <tr><td>Minimum slab thickness — IRC R506.1</td><td>Not less than 3.5 in for a concrete floor slab supported directly on the ground</td><td>4 in standard default; 5–6 in driveways; 6 in or more for heavy loads — all above the minimum</td></tr>
+        <tr><td>Base course — IRC R506.2.2</td><td>4 in base course of clean graded sand, gravel, crushed stone or similar under the slab (exceptions apply)</td><td>4 in compacted gravel base by default (editable depth)</td></tr>
+        <tr><td>Vapour retarder — IRC R506.2.3</td><td>6-mil polyethylene (or equivalent) between the base or subgrade and the floor slab, joints lapped at least 6 in</td><td>6-mil poly allowed at slab area + 10% for laps, counted in 10 × 100 ft rolls</td></tr>
+        <tr><td>Thickened edge / footing slabs</td><td>Edge depth and width are set by the footing and frost requirements for the building, not by R506.1</td><td>Optional 12 × 12 in edge by default (editable width and depth), volume added before waste</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.7rem">Code is a minimum standard, not a guarantee against cracking: soil, drainage, steel placement and curing decide how a slab performs. Where a local amendment or an engineer's design calls for a thicker slab, that thicker figure governs.</p>
+  </section>
+
+  <!-- TRUCK VS BAGS -->
+  <section class="block">
+    <h2>Ready-Mix Truck First — Live Cost Comparison</h2>
+    <p>These figures follow your slab above, and the ready-mix truck is the default way to pour one. The crossover is usually around <strong>1 cubic yard</strong>: below it, the delivery and short-load fee makes the truck expensive and hand-mixing is the sensible secondary route; above it, hand-mixing costs more per yard and a big slab can go cold before you finish mixing it.</p>
+    <p><strong>Short-load fees:</strong> a standard mixer drum carries about 9 cubic yards, and most plants charge a short-load fee — commonly $50–$150 — when an order falls well short of a full load, on top of the delivery charge. The ticket above warns you whenever your order is under a full 9 yd³ truck, and the $95 delivery / short-load fee in the editable prices is already included in the estimate; confirm the exact fee with your plant, because minimum-load rules vary.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Route</th><th class="num">Concrete cost</th><th class="num">Mixing time</th><th>Best for</th></tr></thead>
+      <tbody>
+        <tr class="hl" id="cmp-truck-row"><td>Ready-mix truck</td><td class="num" id="cmp-truck">$549</td><td class="num">Placed in ~1 hr</td><td>Slabs over 1 yd³, driveways, anything structural</td></tr>
+        <tr id="cmp-bag-row"><td>Hand-mixing from bags + rented mixer (secondary route)</td><td class="num" id="cmp-bag">$689 + mixer hire</td><td class="num" id="cmp-time">≈ 6–8 hrs mixing</td><td>Small pads, remote sites, no truck access</td></tr>
+      </tbody>
+    </table></div>
+    <p id="cmp-verdict"><strong>Verdict for this slab:</strong> the truck wins — hand-mixing this volume is a full day of work, and a slab this size needs to be placed and finished in one continuous pour.</p>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: a 24 × 20 ft Garage Slab With a Thickened Edge</h2>
+    <p><strong>Slab volume:</strong> 24 × 20 × (4 ÷ 12) = <strong>160 ft³</strong> (5.93 yd³). <strong>Thickened edge:</strong> the trench is 12 in wide and 12 in deep, so it adds 8 in of depth below the slab around an effective perimeter of 84 ft (88 ft of perimeter, corners counted once): 84 × 1 × (8 ÷ 12) = <strong>56 ft³</strong> — a 35% increase on the slab alone, and about 26% of the total pour. <strong>Total exact volume:</strong> 160 + 56 = 216 ft³ → 216 ÷ 27 = <strong>8.00 yd³</strong>. Add 10% waste → 237.6 ft³ (8.80 yd³), rounded up to the nearest quarter yard: <strong>order 9 yd³, not 8</strong>. Ordering the exact 8 leaves nothing for a dipping subgrade — and ignoring the edge entirely would have you order just 6.75 yd³ and run more than 2 yards short mid-pour. Set the calculator above to 24 × 20 ft with the thickened edge switched on and it returns exactly these figures.</p>
+    <p>At 9 yd³ the order fills one standard drum, so no short-load fee applies beyond the standard delivery charge. <strong>Underneath:</strong> a 4-inch gravel base over 480 sq ft is 5.9 yd³; the 6-mil vapour retarder (IRC R506.2.3) needs 480 × 1.10 = <strong>528 sq ft, one 10 × 100 ft roll</strong>; a #4 rebar grid at 24 inches takes <strong>577 LF (29 × 20 ft bars)</strong> — or, if you run 6×6 wire mesh instead, <strong>11 sheets of 5 × 10 ft</strong>; form boards run the full 88 ft perimeter. <strong>Cost:</strong> 9 yd³ at $165 plus the $95 delivery fee is $1,580 of concrete; gravel, vapour retarder, rebar and forms bring materials to <strong>$2,561</strong>, and a pro pour-and-finish at $4.25/sq ft ($2,040) puts the estimate at <strong>$4,049 – $5,153, with a $4,601 mid ($9.58/sq ft)</strong>. <strong>Secondary line only:</strong> the same volume with waste ÷ 0.60 = <strong>396 × 80 lb bags</strong> (÷ 0.45 = <strong>528 × 60 lb bags</strong>) — nearly 16 tons of dry mix to mix by hand, which is why this slab goes on a truck. For bag-only jobs like fence posts and footings, use the Concrete Bag Calculator instead.</p>
+  </section>
+
+  <!-- MISTAKES -->
+  <section class="block">
+    <h2>Six Slab Mistakes That Cost Real Money</h2>
+    <div class="cards">
+      <div class="card"><h3>Ordering the exact maths</h3><p>The excavated hole is always deeper somewhere. Exact-volume orders run short mid-pour, and a second short load costs more than the spare quarter yard would have. Keep 10% waste on every order.</p></div>
+      <div class="card"><h3>Skipping the gravel base</h3><p>Concrete poured on bare soil settles unevenly and wicks moisture. Four inches of compacted gravel is cheap, drains the slab, and is the difference between a 5-year and a 25-year patio.</p></div>
+      <div class="card"><h3>Steel lying on the ground</h3><p>Rebar or mesh sitting on the base does nothing — it has to sit in the middle third of the slab on chairs or dobies. Mesh that gets walked down during the pour is the most common wasted material on site.</p></div>
+      <div class="card"><h3>No control joints</h3><p>Concrete will crack; joints decide where. Cut or tool joints every 8–12 ft (and within 24 hours if saw-cutting) so shrinkage cracks run in straight lines instead of across the middle of your slab.</p></div>
+      <div class="card"><h3>Forgetting the thickened edge</h3><p>A flat-plate calculation under-orders any slab with a turned-down edge. On a 24 × 20 ft garage slab the 12 × 12 in edge trench holds 56 ft³ — running short by that much, mid-pour, means a second delivery, a short-load fee and a cold joint across your floor.</p></div>
+      <div class="card"><h3>No vapour retarder indoors</h3><p>Flooring laid over a slab with no 6-mil poly under it (IRC R506.2.3) can fail from moisture vapour within a year — cupped timber, lifting vinyl, musty carpet. The roll costs little; it cannot be added once the concrete is down.</p></div>
+    </div>
+  </section>
+
+  <!-- SOURCES & ASSUMPTIONS -->
+  <section class="block">
+    <h2>Sources &amp; Assumptions — Reviewed 26 November 2026</h2>
+    <p>Every number this calculator produces rests on the figures below. Prices are 2026 US national benchmarks for planning, all of them editable in the calculator — confirm the ones that matter with your local ready-mix plant and yard before ordering. <strong>Last reviewed: 26 November 2026.</strong></p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Item</th><th>Figure used on this page</th><th>Source / basis</th></tr></thead>
+      <tbody>
+        <tr><td>Minimum slab thickness</td><td>3.5 in minimum; 4 in standard default</td><td>IRC R506.1 — concrete floor slab supported directly on ground, not less than 3.5 in</td></tr>
+        <tr><td>Vapour retarder</td><td>6-mil poly, area + 10% for laps, 10 × 100 ft rolls at $65</td><td>IRC R506.2.3 — 6-mil polyethylene, joints lapped at least 6 in; roll price is a 2026 benchmark</td></tr>
+        <tr><td>Base course</td><td>4 in compacted gravel (editable), priced at about $48 per yd³ placed in the estimate</td><td>IRC R506.2.2 — 4 in base course under the slab; price is a 2026 benchmark</td></tr>
+        <tr><td>Ready-mix concrete</td><td>$165 per yd³, orders rounded up to the nearest 0.25 yd³</td><td>BuildPriceCalc 2026 US national benchmark, reviewed 26 November 2026</td></tr>
+        <tr><td>Delivery / short-load fee</td><td>$95 included per load; typical short-load fees run $50–$150</td><td>BuildPriceCalc 2026 benchmark range; exact fee varies by plant — confirm before ordering</td></tr>
+        <tr><td>Truck capacity</td><td>9 yd³ standard drum; short-load warning below 9 yd³ ordered</td><td>Standard ready-mix drum size used across this page</td></tr>
+        <tr><td>Waste allowance</td><td>10% default (editable 0–30%)</td><td>Industry practice for spillage, pump priming and uneven subgrade</td></tr>
+        <tr><td>Bag yields (secondary line only)</td><td>80 lb bag = 0.60 ft³; 60 lb bag = 0.45 ft³</td><td>Standard manufacturer yields for pre-mixed concrete bags</td></tr>
+        <tr><td>Reinforcement</td><td>#4 rebar on a 24 in grid + 10% for laps; mesh in 5 × 10 ft sheets + 10% for laps at $13 per sheet</td><td>Calculator defaults (grid spacing and sheet price editable); sheet size is the standard retail size</td></tr>
+        <tr><td>Thickened edge</td><td>12 in wide × 12 in deep default; only the depth below the slab counts as extra volume, corners counted once</td><td>Typical turned-down edge dimensions; width and depth editable in the calculator</td></tr>
+        <tr><td>Pro labour &amp; finishing</td><td>$4.25 per sq ft; estimate shown as mid ± 12% range</td><td>BuildPriceCalc 2026 US national benchmark, reviewed 26 November 2026</td></tr>
+        <tr><td>Worked example check</td><td>24 × 20 ft garage slab, 12 × 12 in edge: 8.00 yd³ exact, order 9 yd³</td><td>Worked through in full in the example above; the calculator returns the same figures at those settings</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.7rem">Assumptions the calculator does <strong>not</strong> make: it does not price excavation, demolition of an old slab, permits, pumping beyond standard placement, coloured or stamped finishes, or frost-depth footings deeper than the edge depth you enter. Add those locally where they apply.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq">
+    <h2>Concrete Slab Calculator — Frequently Asked Questions</h2>
+    <details><summary>How much concrete do I need for a 20×10 slab?</summary><p>At 4 inches thick, 2.47 cubic yards before waste. With the standard 10% allowance this concrete slab calculator rounds the order to 2.75 cubic yards of ready-mix — a part-load in one 9 yd³ truck — over a 4-inch gravel base (about 2.5 yd³) with a #4 rebar grid (about 254 LF) inside 60 LF of form boards.</p></details>
+    <details><summary>How does a concrete slab calculator work out cubic yards?</summary><p>Length × width × thickness in feet gives cubic feet; dividing by 27 converts to cubic yards. The calculator then adds waste and rounds up to the nearest quarter yard, because subgrades are never perfectly level and plants batch in quarter-yard steps.</p></details>
+    <details><summary>How thick should a concrete slab be?</summary><p>Start from the code floor: IRC R506.1 requires a concrete floor slab supported directly on the ground to be at least 3.5 inches thick — a minimum, not a target. In practice, 4 inches for patios, walkways and shed bases; 5–6 inches for driveways; 6 inches or more with rebar for garages, RV pads and hot tubs. Going one inch thicker costs little — on a 20×10 slab, roughly 0.6 of a yard — and prevents most load cracks.</p></details>
+    <details><summary>What else do I need besides concrete for a slab?</summary><p>A slab is more than the pour. A 20×10 ft slab also needs a 4-inch compacted gravel base (about 2.5 yd³), a #4 rebar grid at 24 inches (about 254 LF, 13 × 20 ft bars) or 5 sheets of 5 × 10 ft wire mesh, 60 LF of form boards, and — under an indoor or garage floor — a 6-mil vapour retarder (220 sq ft, one 10 × 100 ft roll). Bag counts appear on the batch ticket as one secondary line for small hand-mixed pours; for bag-only jobs such as fence posts and footings, use the dedicated Concrete Bag Calculator.</p></details>
+    <details><summary>Is ready-mix or bagged concrete cheaper?</summary><p>Hand-mixing from bags wins under about half a cubic yard, because ready-mix carries a delivery and short-load fee. Above 1–2 yards the truck is cheaper per yard and places in about an hour what hand-mixing takes all day — and a slab placed in one continuous pour is stronger than one built up in cold joints.</p></details>
+    <details><summary>Do I need gravel and rebar under a concrete slab?</summary><p>For almost every slab, yes. A 4-inch compacted gravel base prevents settling and frost heave, and rebar or mesh held in the middle third of the slab keeps shrinkage cracks tight. The calculator includes both in the material list and the cost.</p></details>
+    <details><summary>How much extra concrete does a thickened edge add?</summary><p>More than most people expect. The edge is a trench around the perimeter — typically 12 in wide and 12 in deep — and only the part below the slab's own thickness is extra. On a 24 × 20 ft garage slab at 4 in thick, a 12 × 12 in edge adds 56 ft³: the slab alone is 160 ft³ (5.93 yd³), the exact total becomes 216 ft³ (8.00 yd³), and with 10% waste you should order 9 yd³, not 8. Switch the thickened edge on in the calculator and set its width and depth to match your trench.</p></details>
+    <details><summary>Do I need a vapour retarder under a concrete slab?</summary><p>For floor slabs inside a building, yes. IRC R506.2.3 calls for a 6-mil polyethylene vapour retarder between the base course or subgrade and the concrete floor slab, with joints lapped at least 6 in. This calculator allows 10% extra for laps and trimming — a 24 × 20 ft slab needs 528 sq ft, which is one 10 × 100 ft roll — and includes the roll in the cost when the vapour retarder is switched on. Under an outdoor patio it is optional.</p></details>
+    <details><summary>What is a short-load fee on ready-mix concrete?</summary><p>It is the fee a ready-mix plant charges when your order is smaller than a full truck. A standard drum carries about 9 yd³, and many plants set their minimum load well below that; small orders commonly carry a $50–$150 short-load fee on top of delivery. This calculator includes a $95 delivery / short-load fee in its editable prices and warns you on the batch ticket whenever the order is under a full 9 yd³ truck — confirm the exact fee with your plant before ordering.</p></details>
+    <details><summary>Should I use rebar or wire mesh in a concrete slab?</summary><p>Use a #4 rebar grid for driveways, garage floors and any slab carrying vehicles or a thickened edge — it holds cracks tight and ties the edge into the slab. 6×6 welded wire mesh in 5 × 10 ft sheets suits light-duty patios and walkways and is faster to place, as long as it is chaired up into the middle third of the slab rather than left on the base. The calculator counts both — rebar in linear feet and 20 ft bars, mesh in 5 × 10 ft sheets with 10% for laps and cutting — and costs whichever you select, or both together.</p></details>
+    <details><summary>What is the minimum concrete slab thickness allowed by code?</summary><p>3.5 inches. IRC R506.1 requires a concrete floor slab supported directly on the ground to be not less than 3.5 inches thick. That is the code minimum for a floor slab on ground, not a recommendation for load: this page's standard light-duty slab is 4 inches, driveways are 5–6 inches, and heavy or vehicle slabs are 6 inches or more with rebar. Exterior slabs such as patios and walkways are not all covered by R506.1, but none of the thicknesses in the guide on this page go below the 3.5 inch floor.</p></details>
+    <details><summary>When were the prices and assumptions on this page last reviewed?</summary><p>26 November 2026. The sources and assumptions table above lists every figure the calculator uses and where it comes from: minimum thickness 3.5 inches per IRC R506.1, 6-mil vapour retarder with 6-inch laps per IRC R506.2.3, ready-mix at $165 per cubic yard and a $95 delivery / short-load fee from BuildPriceCalc 2026 US national benchmarks, bag yields of 0.60 ft³ for an 80 lb bag and 0.45 ft³ for a 60 lb bag, a 10% waste allowance, a 9 yd³ standard truck, and pro labour and finishing at $4.25 per sq ft. All prices are editable — confirm them with your local plant and yard before ordering.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator<span>Bag counts for posts, footings and small pours</span></a>
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator<span>Posts, pickets, concrete footings and total fence cost</span></a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator<span>Squares, bundles and full roof replacement cost</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
+    <div><b>Concrete</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — concrete, gravel and labour rates vary by region and supplier. Always confirm your order quantity and price with your local ready-mix plant or yard before pouring.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var supply='truck', crew='pro', edgeOn=false, polyOn=true, reinf='rebar';
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+
+  function setSeg(btnOn,btnOff,on){btnOn.setAttribute('aria-pressed',on?'true':'false');btnOff.setAttribute('aria-pressed',on?'false':'true');}
+  $('segTruck').addEventListener('click',function(){supply='truck';setSeg($('segTruck'),$('segBags'),true);calc();});
+  $('segBags').addEventListener('click',function(){supply='bags';setSeg($('segBags'),$('segTruck'),true);calc();});
+  $('segPro').addEventListener('click',function(){crew='pro';setSeg($('segPro'),$('segDiy'),true);calc();});
+  $('segDiy').addEventListener('click',function(){crew='diy';setSeg($('segDiy'),$('segPro'),true);calc();});
+  $('segEdgeOff').addEventListener('click',function(){edgeOn=false;setSeg($('segEdgeOff'),$('segEdgeOn'),true);calc();});
+  $('segEdgeOn').addEventListener('click',function(){edgeOn=true;setSeg($('segEdgeOn'),$('segEdgeOff'),true);calc();});
+  $('segPolyOn').addEventListener('click',function(){polyOn=true;setSeg($('segPolyOn'),$('segPolyOff'),true);calc();});
+  $('segPolyOff').addEventListener('click',function(){polyOn=false;setSeg($('segPolyOff'),$('segPolyOn'),true);calc();});
+  function setReinf(mode,btn){
+    reinf=mode;
+    [$('segRebar'),$('segMesh'),$('segBoth')].forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false')});
+    calc();
+  }
+  $('segRebar').addEventListener('click',function(){setReinf('rebar',this)});
+  $('segMesh').addEventListener('click',function(){setReinf('mesh',this)});
+  $('segBoth').addEventListener('click',function(){setReinf('both',this)});
+  document.querySelectorAll('.chip[data-thick]').forEach(function(c){
+    c.addEventListener('click',function(){
+      $('thick').value=c.getAttribute('data-thick');
+      document.querySelectorAll('.chip[data-thick]').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+      calc();
+    });
+  });
+
+  function drawPlan(L,W){
+    var svg=$('planSvg'), maxW=380, maxH=160, s=Math.min(maxW/L,maxH/W);
+    var w=L*s, h=W*s, x=(460-w)/2, y=(240-h)/2;
+    var ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,txt){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);if(txt)e.textContent=txt;svg.appendChild(e);return e;}
+    el('rect',{x:x,y:y,width:w,height:h,fill:'var(--bg2)',stroke:'var(--ink)','stroke-width':2});
+    // rebar grid lines
+    var step=Math.max(14,w/10);
+    for(var gx=x+step;gx<x+w-2;gx+=step)el('line',{x1:gx,y1:y,x2:gx,y2:y+h,stroke:'var(--rust)','stroke-width':.7,opacity:.55});
+    for(var gy=y+step;gy<y+h-2;gy+=step)el('line',{x1:x,y1:gy,x2:x+w,y2:gy,stroke:'var(--rust)','stroke-width':.7,opacity:.55});
+    el('line',{x1:x,y1:y+h+22,x2:x+w,y2:y+h+22,stroke:'var(--ink2)','stroke-width':1});
+    el('text',{x:x+w/2,y:y+h+40,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':12,fill:'var(--ink)'},L+' ft');
+    el('text',{x:x+w+14,y:y+h/2,'font-family':'IBM Plex Mono','font-size':12,fill:'var(--ink)'},W+' ft');
+    el('text',{x:x+w/2,y:y-10,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':10,fill:'var(--ink2)'},'REBAR GRID SHOWN IN RUST');
+  }
+
+  function calc(){
+    var L=Math.max(0.5,num('len',20)), W=Math.max(0.5,num('wid',10));
+    var T=parseFloat($('thick').value)||4, count=Math.max(1,Math.round(num('count',1)));
+    var waste=Math.max(0,num('waste',10))/100;
+    $('thickLab').textContent=T+' in';
+    document.querySelectorAll('.chip[data-thick]').forEach(function(x){x.setAttribute('aria-pressed',parseFloat(x.getAttribute('data-thick'))===T?'true':'false')});
+    $('xs-thick').textContent='SLAB '+T+'″';
+
+    var area=L*W*count;
+    var slabCuft=L*W*(T/12)*count;
+    // thickened (turned-down) edge: trench below slab depth, corners counted once
+    var ewIn=num('edgeW',12), edIn=num('edgeD',12);
+    var ewFt=ewIn/12, extraIn=Math.max(0,edIn-T);
+    var effPerim=Math.max(0,2*(L-ewFt)+2*(W-ewFt));
+    var edgeCuft=edgeOn?effPerim*ewFt*(extraIn/12)*count:0;
+    var cuft=slabCuft+edgeCuft;
+    var exactYd=cuft/27;
+    var orderYd=Math.ceil(exactYd*(1+waste)*4)/4;
+    var cuftW=cuft*(1+waste);
+    var b80=Math.ceil(cuftW/0.60-1e-6), b60=Math.ceil(cuftW/0.45-1e-6);
+    var trucks=Math.max(1,Math.ceil(orderYd/9));
+    var gravelIn=num('pGravel',4), gravelYd=(L*W*(gravelIn/12)*count)/27;
+    var spacing=Math.max(12,num('pRebar',24))/12; // ft
+    var rowsL=Math.floor(W/spacing)+1, rowsW=Math.floor(L/spacing)+1;
+    var rebarLF=Math.ceil((rowsL*L+rowsW*W)*count*1.10);
+    var bars=Math.ceil(rebarLF/20);
+    var formsLF=Math.ceil(2*(L+W)*count);
+    // vapour retarder: area + 10% for 6 in laps, in 10 x 100 ft (1,000 sq ft) rolls
+    var polySqft=Math.ceil(area*1.10-1e-6), polyRolls=Math.max(1,Math.ceil(polySqft/1000));
+    // wire mesh: 5 x 10 ft (50 sq ft) sheets + 10% for laps and cutting
+    var meshSheets=Math.ceil(area*1.10/50-1e-6);
+
+    // costs
+    var pYd=num('pYd',165), pDeliv=num('pDeliv',95), pBag=num('pBag80',5.60), pLab=num('pLab',4.25);
+    var pPoly=num('pPoly',65), pMesh=num('pMesh',13);
+    var truckConcrete=orderYd*pYd+pDeliv*trucks;
+    var bagConcrete=b80*pBag;
+    var gravelCost=gravelYd*48, formsCost=formsLF*1.60;
+    var rebarCost=(reinf==='rebar'||reinf==='both')?rebarLF*0.85:0;
+    var meshCost=(reinf==='mesh'||reinf==='both')?meshSheets*pMesh:0;
+    var polyCost=polyOn?polyRolls*pPoly:0;
+    var materials=(supply==='truck'?truckConcrete:bagConcrete)+gravelCost+rebarCost+meshCost+polyCost+formsCost;
+    var labour=crew==='pro'?area*pLab:0;
+    var mid=materials+labour, low=mid*0.88, high=mid*1.12;
+
+    $('r-order').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'');
+    $('r-sub').textContent=L+' × '+W+' ft slab'+(count>1?' × '+count:'')+' · '+T+' in thick'+(edgeOn?' · with '+ewIn+' × '+edIn+' in thickened edge':'')+' · '+exactYd.toFixed(2)+' yd³ exact + '+Math.round(waste*100)+'% waste, rounded up to the nearest ¼ yard.';
+    $('r-exact').textContent=exactYd.toFixed(2)+' yd³ ('+cuft.toFixed(1)+' ft³)';
+    $('r-edge').textContent=edgeOn?(edgeCuft.toFixed(1)+' ft³ ('+(edgeCuft/27).toFixed(2)+' yd³) of the total'):'Off — no edge included';
+    $('r-bags').textContent=b80.toLocaleString()+' × 80 lb · '+b60.toLocaleString()+' × 60 lb';
+    $('r-truck').textContent=trucks+(trucks===1?' load':' loads');
+    $('r-gravel').textContent=gravelYd.toFixed(1)+' yd³';
+    $('r-poly').textContent=polySqft.toLocaleString()+' sq ft · '+polyRolls+(polyRolls===1?' roll':' rolls')+' (10 × 100 ft)'+(polyOn?'':' — not in cost');
+    $('r-rebar').textContent=rebarLF.toLocaleString()+' LF · '+bars+' × 20 ft bars'+(reinf==='mesh'?' (not in cost)':'');
+    $('r-mesh').textContent=meshSheets+' sheets (5 × 10 ft)'+(reinf==='rebar'?' (alternative to rebar)':(reinf==='mesh'?' (instead of rebar)':' (with rebar)'));
+    // short-load warning: order under one full 9 yd3 truck
+    var shortLoad=orderYd<9;
+    $('r-warn').hidden=!shortLoad;
+    if(shortLoad)$('r-warn-txt').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'')+' yd³ is under a full 9 yd³ truck, so the plant may charge a short-load fee. The '+fmt$(pDeliv)+' delivery / short-load fee in the editable prices is included in this estimate — confirm the exact fee with your plant before ordering.';
+    $('r-forms').textContent=formsLF.toLocaleString()+' LF';
+    $('r-area').textContent=area.toLocaleString()+' sq ft';
+    $('r-costlab').textContent='Estimated cost — '+(crew==='pro'?'pro pour':'DIY')+', '+(supply==='truck'?'ready-mix':'bags');
+    $('r-cost').textContent=fmt$(low)+' – '+fmt$(high);
+    $('r-per').textContent=fmt$(mid)+' mid · $'+(mid/area).toFixed(2)+' per sq ft · '+(supply==='truck'?('ready-mix '+fmt$(truckConcrete)+' delivered incl. fee'):('truck route would be '+fmt$(truckConcrete)+' delivered'));
+    $('hs-yd').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'')+' yd³';
+    $('hs-truck').textContent=trucks+(trucks===1?' load':' loads');
+    $('hs-cost').textContent=fmt$(crew==='pro'?mid:materials);
+
+    // comparison table
+    $('cmp-truck').textContent=fmt$(truckConcrete);
+    $('cmp-bag').textContent=fmt$(bagConcrete)+' + mixer hire';
+    var hrs=b80/18; $('cmp-time').textContent='≈ '+Math.max(1,Math.round(hrs))+' hrs mixing';
+    $('cmp-truck-row').className=orderYd>=1?'hl':'';
+    $('cmp-bag-row').className=orderYd<1?'hl':'';
+    $('cmp-verdict').innerHTML=orderYd>=1
+      ? '<strong>Verdict for this slab:</strong> the truck wins — hand-mixing this volume is a full day of work, and a slab this size needs to be placed and finished in one continuous pour.'
+      : '<strong>Verdict for this slab:</strong> hand-mixing wins — under a cubic yard, the delivery and short-load fee costs more than the concrete itself, and mixing this volume by hand is a manageable morning of work.';
+    drawPlan(L,W);
+    window._last={L:L,W:W,T:T,count:count,orderYd:orderYd,exactYd:exactYd,b80:b80,b60:b60,low:low,high:high,mid:mid,supply:supply,crew:crew,edgeOn:edgeOn,edgeCuft:edgeCuft,ewIn:ewIn,edIn:edIn,polyOn:polyOn,polySqft:polySqft,polyRolls:polyRolls,reinf:reinf,meshSheets:meshSheets,rebarLF:rebarLF,shortLoad:shortLoad};
+  }
+
+  ['len','wid','count','waste','edgeW','edgeD','pYd','pDeliv','pBag80','pGravel','pRebar','pLab','pPoly','pMesh'].forEach(function(id){$(id).addEventListener('input',calc)});
+  $('thick').addEventListener('input',calc);
+
+  $('copyBtn').addEventListener('click',function(){
+    var r=window._last; if(!r)return;
+    var txt='Concrete Slab Estimate (BuildPriceCalc)\n'+
+      'Slab: '+r.L+' × '+r.W+' ft × '+r.T+' in'+(r.count>1?' × '+r.count+' slabs':'')+'\n'+
+      (r.edgeOn?('Thickened edge: '+r.ewIn+' × '+r.edIn+' in — adds '+r.edgeCuft.toFixed(1)+' ft³\n'):('Thickened edge: none\n'))+
+      'Order: '+r.orderYd+' cubic yards ready-mix (exact '+r.exactYd.toFixed(2)+' yd³ + waste)\n'+
+      'Vapour retarder (6-mil poly): '+(r.polyOn?(r.polySqft+' sq ft · '+r.polyRolls+' × 10×100 ft roll(s)'):'not included')+'\n'+
+      'Reinforcement: '+(r.reinf==='mesh'?('wire mesh — '+r.meshSheets+' × 5×10 ft sheets'):(r.rebarLF+' LF #4 rebar'+(r.reinf==='both'?(' + wire mesh — '+r.meshSheets+' × 5×10 ft sheets'):'')))+'\n'+
+      'Secondary — bags if hand-mixing: '+r.b80+' × 80 lb / '+r.b60+' × 60 lb\n'+
+      (r.shortLoad?('Short-load warning: order is under a full 9 yd³ truck — a short-load fee may apply; the delivery / short-load fee in the estimate is included, confirm with your plant.\n'):'')+
+      'Estimated cost: '+fmt$(r.low)+' – '+fmt$(r.high)+' ('+fmt$(r.mid)+' mid, '+(r.crew==='pro'?'pro pour':'DIY')+', '+(r.supply==='truck'?'ready-mix':'bags')+')\n'+
+      '2026 benchmark prices — verify locally before ordering.';
+    var btn=$('copyBtn');
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this estimate';btn.classList.remove('done')},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done);}else{done();}
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

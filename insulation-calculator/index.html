@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Insulation Calculator | R-Value, Bags, Batts &amp; Cost (2026)</title>
+<meta name="description" content="Free insulation calculator: how many bags or batts to buy to reach your target R-value in an attic, wall or floor, by climate zone — plus DIY vs pro cost." />
+<link rel="canonical" href="https://buildpricecalc.us/insulation-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Insulation Calculator | R-Value, Bags, Batts &amp; Cost (2026)" />
+<meta property="og:description" content="How much insulation do you need? Bags, batts and boards to hit your target R-value — counting what you already have — with DIY vs pro installed cost." />
+<meta property="og:url" content="https://buildpricecalc.us/insulation-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Insulation Calculator | R-Value, Bags, Batts &amp; Cost (2026)" />
+<meta name="twitter:description" content="Bags, batts and boards to buy to reach your target R-value in an attic, wall or floor — by climate zone, with DIY vs pro cost." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many bags of blown-in insulation do I need for a 1,200 sq ft attic?","acceptedAnswer":{"@type":"Answer","text":"It depends on how much R-value you are adding. Topping a typical 1,200 sq ft attic up from R-11 to the R-60 recommended for an uninsulated attic in climate zone 5 means adding R-49. Blown-in fiberglass covers about 27.6 sq ft per bag at that depth, so with a 5% waste allowance the job takes 46 bags (28 lb). The same attic insulated from empty (R-0 to R-60) takes 56 bags, and in cellulose — which packs more R per inch but less per bag — the top-up takes 89 bags. By Owens Corning's AttiCat chart the same R-49 top-up takes about 30 bags of AttiCat (32 with waste), because AttiCat bags cover more per bag."}},
+{"@type":"Question","name":"How does an insulation calculator work out how many bags or batts to buy?","acceptedAnswer":{"@type":"Answer","text":"It multiplies the area by the R-value you still need — target R minus the R you already have — and divides by what one package delivers. For loose fill, one bag of blown fiberglass delivers roughly 1,350 sq ft of R-1 coverage, so bags = area × R to add ÷ 1,350. It then adds a waste allowance — 5% by default, 5–10% is the typical range — and rounds up to whole packages. For batts and boards it divides the area plus waste by the square feet printed on the package, rounding up, and multiplies by the number of layers if one layer cannot reach the target. A heat-loss model (area × heating degree days × 24 × the change in 1/R) estimates the annual heating saving and simple payback."}},
+{"@type":"Question","name":"What R-value should my attic, walls and floor have?","acceptedAnswer":{"@type":"Answer","text":"Recommended levels rise with climate zone. Attics (uninsulated): R-30 in zone 1, R-49 in zones 2–3 and R-60 in zones 4–8, per ENERGY STAR recommended levels aligned with IECC 2021. Wall cavities: R-13 in zones 1–2, R-20 in zones 3–5 and R-21 in zones 6–8. Floors over unheated space: R-13 in zones 1–2, R-19 in zones 3–4, R-30 in zones 5–6 and R-38 in zones 7–8. Local code for new work can differ."}},
+{"@type":"Question","name":"How much does it cost to insulate a 1,200 sq ft attic in 2026?","acceptedAnswer":{"@type":"Answer","text":"Topping up from R-11 to R-60 with blown-in fiberglass costs about $2,648 professionally: 46 bags at $38 is $1,748 of material (including a 5% waste allowance), plus $900 of labour at $0.75 per sq ft — labour is 34% of the total, which works out to $2.21 per sq ft all-in. Done DIY the same job is about $1,748, materials only, and most big-box stores lend the blowing machine free with a minimum bag purchase (standalone rental runs about $75 a day). Rates are 2026 national benchmarks; local quotes vary."}},
+{"@type":"Question","name":"Can I put new insulation on top of old insulation?","acceptedAnswer":{"@type":"Answer","text":"Yes — and you usually should. R-values add: R-11 of old batts plus R-49 of new blown-in gives R-60. Leave sound, dry existing insulation in place and add on top; blown-in over batts is the standard attic top-up because it fills the gaps around joists. Only remove old insulation if it is wet, mouldy, pest-damaged or fire-damaged. Never compress insulation to make it fit — a squeezed batt loses R-value."}},
+{"@type":"Question","name":"How deep will my insulation be, in inches?","acceptedAnswer":{"@type":"Answer","text":"Depth is R-value divided by the material's R per inch. Blown fiberglass gives about R-2.5 per inch, so adding R-49 means blowing about 19.6 inches deep. Blown cellulose gives about R-3.7 per inch (R-49 ≈ 13.2 in), fiberglass batts about R-3.4 per inch, mineral wool about R-4.2 per inch and XPS foam board R-5 per inch. Manufacturer depth charts govern for their own products — Owens Corning AttiCat reaches R-49 at 17 inches. Depth markers stapled to the trusses are how installers prove the depth was reached."}},
+{"@type":"Question","name":"How much money will attic insulation save, and how fast does it pay back?","acceptedAnswer":{"@type":"Answer","text":"It depends mostly on what you start from, because heat loss follows 1/R. Adding R-19 over a 400 sq ft ceiling in zone 4 (about 4,600 heating degree days, heat at $1.30 per therm) saves about $166 a year over an empty cavity — a $420 job pays back in about 2.5 years. The same R-19 layer over existing R-11 saves only about $32 a year, a payback of about 13 years. The first R you add does the heavy lifting; each further layer saves less than the one before."}},
+{"@type":"Question","name":"How much waste should I allow, and how much of the cost is labour?","acceptedAnswer":{"@type":"Answer","text":"Allow 5% waste as a floor and up to 10% for cut-up spaces with many small bays — the calculator applies 5% by default to every package count before rounding up, and you can edit it. On the default 1,200 sq ft pro job, labour is $900 of the $2,648 total — 34% — at $0.75 per sq ft for blown-in. Batt labour runs $0.85 per sq ft and rigid board $1.15, because every piece is cut and fitted by hand."}},
+{"@type":"Question","name":"Do I need to rent a blowing machine for blown-in insulation?","acceptedAnswer":{"@type":"Answer","text":"Yes for loose fill — batts are the only no-machine route. Most big-box stores lend the blower free for 24 hours with a minimum bag purchase (often 10 bags); if you buy fewer, standalone rental runs about $75 a day plus a refundable deposit. Blowing is a two-person job: one person feeds bags into the hopper, the other works the hose in the attic."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#f3eded; --bg2:#e9dede; --panel:#fffdfd; --panel2:#f7eff1;
+  --ink:#2b1d24; --ink2:#715864; --line:#ddccd2; --line2:#bda3ae;
+  --deep:#221319; --deep2:#331e28;
+  --accent:#b02a5b; --accent-d:#8c1d45; --good:#2e7d43;
+  --cold:#2f6fb2; --heat:#dd7a1e;
+  --shadow:0 16px 36px rgba(43,29,36,.18);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#161013; --bg2:#0f0a0c; --panel:#231a1f; --panel2:#2c2128;
+    --ink:#f3e8ed; --ink2:#bb9fab; --line:#3d2c35; --line2:#5c4450;
+    --deep:#120a0e; --deep2:#1d1218;
+    --accent:#ec7ba4; --accent-d:#f09bb9; --good:#9ccb8f;
+    --cold:#7db1e0; --heat:#f0a04e;
+    --shadow:0 16px 36px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:var(--accent-d)}
+@media (prefers-color-scheme: dark){a{color:var(--accent)}}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:var(--deep);color:#f6e9ee;border-bottom:4px solid var(--accent)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-family:"Sora",sans-serif;font-weight:800;font-size:1.2rem;color:#f6e9ee;text-decoration:none;letter-spacing:.01em}
+.logo span{color:#ec7ba4}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#d8bcc7;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- hero: batt-stripe loft ---------- */
+.hero{background:var(--deep);color:#f6e9ee;border-bottom:1px solid var(--deep2);
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 46px),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:auto,100% 46px}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2.2rem;display:grid;grid-template-columns:1.02fr .98fr;gap:2rem;align-items:center}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin:0 0 .6rem;color:#e79bb6}
+h1{font-family:"Sora",sans-serif;font-size:clamp(2.2rem,4.8vw,3.3rem);line-height:1.02;margin:0 0 .9rem;font-weight:800;letter-spacing:.005em}
+.lede{font-size:1.06rem;max-width:56ch;margin:0 0 1.1rem;color:#ecdde3}
+.lede strong{font-weight:800;color:#fff}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:#fff}
+.hero-stats div span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#e79bb6}
+.cutcard{background:#faf3f0;color:#2b1d24;border-radius:3px;box-shadow:12px 12px 0 rgba(0,0,0,.4);padding:1rem 1rem .6rem;margin:0;border:2px solid #170a10}
+.cutcard h3{margin:0 0 .4rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#715864;display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.cutcard h3 b{color:#2b1d24}
+.cutcard svg{width:100%;height:auto;display:block}
+.cutcard figcaption{font-size:.8rem;color:#715864;padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.5rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-family:"Sora",sans-serif;font-size:1.35rem;font-weight:800}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px 0 0 4px;padding:.5rem .6rem;font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:700;min-width:0}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--ink2);white-space:nowrap}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.seg3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.4rem}
+.seg button,.seg3 button{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .2rem;cursor:pointer;min-height:2.75rem}
+.seg button[aria-pressed="true"],.seg3 button[aria-pressed="true"]{background:var(--deep);color:#f6e9ee;border-color:var(--deep)}
+@media (prefers-color-scheme: dark){.seg button[aria-pressed="true"],.seg3 button[aria-pressed="true"]{background:var(--accent);color:#22101a;border-color:var(--accent)}}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+[hidden]{display:none !important}
+
+/* product-label results */
+.plabel{background:var(--panel);border:1.5px solid var(--line2);border-radius:4px;box-shadow:var(--shadow);overflow:hidden}
+.plabel-band{background:var(--accent);color:#fff;padding:1rem 1.3rem .85rem}
+@media (prefers-color-scheme: dark){.plabel-band{background:var(--accent-d);color:#fff}}
+.plabel-band .pb-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.plabel-band b{font-family:"IBM Plex Mono",monospace;letter-spacing:.16em;font-size:.74rem}
+.plabel-band span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:#ffd7e6}
+.plabel-band .pb-type{font-family:"Sora",sans-serif;font-size:1.4rem;font-weight:800;margin-top:.25rem}
+.plabel-band .pb-sub{font-size:.82rem;font-weight:600;color:#ffe3ee}
+.plabel-body{padding:1.15rem 1.3rem 1.25rem}
+.big-buy{font-family:"Sora",sans-serif;font-size:2.9rem;font-weight:800;line-height:1}
+.big-buy small{font-family:"Source Sans 3",sans-serif;font-size:1rem;font-weight:700;color:var(--ink2)}
+.b-sub{font-size:.9rem;color:var(--ink2);margin:.4rem 0 1rem}
+.t-rows{border-top:1.5px dashed var(--line2)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.t-row span{color:var(--ink2)}
+.t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.t-note{font-size:.85rem;background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin-top:.9rem}
+.t-cost{margin-top:1.05rem;background:var(--panel2);border:1.5px solid var(--line2);border-radius:4px;padding:.95rem 1.05rem}
+.t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.t-cost .amt{font-family:"Sora",sans-serif;font-size:2.2rem;font-weight:800;line-height:1.15}
+.t-cost .per{font-size:.85rem;color:var(--ink2)}
+.barcode{height:34px;margin-top:1rem;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 11px,var(--ink) 11px 14px,transparent 14px 17px,var(--ink) 17px 18px,transparent 18px 23px);opacity:.75}
+.barcode-lab{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink2);text-align:center;margin-top:.3rem}
+.copybtn{margin-top:1rem;width:100%;background:var(--accent);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.8rem 1rem;cursor:pointer;min-height:3rem}
+.copybtn:hover{background:var(--accent-d)}
+.copybtn.done{background:var(--good);color:#fff}
+@media (prefers-color-scheme: dark){.copybtn{color:#22101a}.copybtn.done{color:#0e1a0c}}
+
+/* ---------- content blocks ---------- */
+.block{margin-top:2.6rem;max-width:860px}
+.block h2{font-family:"Sora",sans-serif;font-size:1.55rem;font-weight:800;margin:0 0 .7rem;line-height:1.2}
+.block p{margin:0 0 .9rem}
+.formula{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:4px;padding:1rem 1.15rem;font-family:"IBM Plex Mono",monospace;font-size:.86rem;line-height:1.9;overflow-wrap:anywhere}
+.tablewrap{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:.6rem .7rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);background:var(--panel2)}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+td.num{white-space:nowrap}
+tr.hl td{background:var(--bg2);font-weight:700}
+td.hlcell{background:var(--bg2);font-weight:700}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.15rem}
+.card h3{font-family:"Sora",sans-serif;margin:0 0 .4rem;font-size:1.08rem;font-weight:800}
+.card p{margin:0;font-size:.92rem;color:var(--ink2)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.2rem 1.15rem;margin-bottom:.6rem}
+.faq summary{font-weight:700;cursor:pointer;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.2rem;color:var(--accent-d);flex:none}
+.faq details[open ] summary::after{content:"–"}
+.faq details p{margin:0 0 1rem;color:var(--ink2);font-size:.94rem}
+.faq details p strong{color:var(--ink)}
+.links-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.links-grid a{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.15rem;text-decoration:none;font-weight:800;color:var(--ink);display:block}
+.links-grid a span{display:block;font-weight:500;font-size:.86rem;color:var(--ink2);margin-top:.25rem}
+.links-grid a:hover{border-color:var(--accent)}
+
+/* ---------- footer ---------- */
+footer.site{background:var(--deep);color:#d8bcc7;margin-top:3rem}
+.fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem 1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.fin b{display:block;font-family:"Sora",sans-serif;color:#f6e9ee;font-size:1rem;margin-bottom:.55rem}
+.fin a{display:block;color:#d8bcc7;text-decoration:none;font-size:.88rem;padding:.28rem 0}
+.fin a:hover{color:#fff}
+.fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 2rem;font-size:.8rem;color:#a37f90}
+
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+  .cards,.links-grid{grid-template-columns:1fr}
+  .fin{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .row3{grid-template-columns:1fr 1fr}
+  .fin{grid-template-columns:1fr}
+  table{font-size:.78rem}
+  th,td{padding:.5rem .4rem}
+  .big-buy{font-size:2.4rem}
+  .zone-table th:nth-child(3),.zone-table td:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="brandbar">
+  <div class="brandbar-in">
+    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
+    <nav class="brandnav" aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/flooring-calculator/">Flooring</a>
+      <a href="https://buildpricecalc.us/paint-calculator/">Paint</a>
+      <a href="https://buildpricecalc.us/tile-calculator/">Tile</a>
+      <a href="https://buildpricecalc.us/insulation-calculator/" aria-current="page">Insulation</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Attics · walls · floors — R-value &amp; cost</p>
+      <h1>Insulation Calculator</h1>
+      <p class="lede">This <strong>insulation calculator</strong> works out how much insulation to buy to reach the R-value your climate zone calls for — bags of blown-in, packages of batts or sheets of foam board. It counts <strong>what you already have</strong> first, so a top-up job is not priced like an empty attic, and it prices the work both ways: <strong>DIY materials only, or professionally installed</strong>.</p>
+      <div class="hero-stats">
+        <div><b id="hs-area">1,200 sq ft</b><span>Attic area (default)</span></div>
+        <div><b id="hs-r">R-11 → R-60</b><span>Top-up, Zone 5</span></div>
+        <div><b id="hs-cost">$2,648</b><span>Pro cost (default)</span></div>
+      </div>
+    </div>
+    <figure class="cutcard">
+      <h3><span id="cut-title">Attic cross-section — insulation depth</span><b id="cut-r">TARGET R-60</b></h3>
+      <svg id="cutSvg" viewBox="0 0 460 300" role="img" aria-label="Cross-section diagram showing existing insulation and the new insulation depth needed to reach the target R-value"></svg>
+      <figcaption id="cutCap">Existing R-11 stays in place; new blown-in fiberglass is added on top to reach R-60. R-values add — sound old insulation is an asset, not waste.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="calc-grid">
+
+    <!-- INPUTS -->
+    <form class="panel" id="calcForm" autocomplete="off">
+      <h2>Your space</h2>
+      <p class="sub">Pick the space and your climate zone and the target R-value fills in from ENERGY STAR / IECC recommendations. Override it if your local code or your energy audit says different.</p>
+
+      <fieldset>
+        <legend>Space to insulate</legend>
+        <div class="seg3" role="group" aria-label="Space to insulate">
+          <button type="button" id="spAttic" aria-pressed="true">Attic</button>
+          <button type="button" id="spWall" aria-pressed="false">Wall</button>
+          <button type="button" id="spFloor" aria-pressed="false">Floor</button>
+        </div>
+        <p class="hint" id="spaceHint">Attic floor, measured across the ceiling joists. The single highest-payback insulation job in most houses.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Climate zone &amp; R-values</legend>
+        <select id="zone">
+          <option value="1">Zone 1 — Miami, Hawaii (hot)</option>
+          <option value="2">Zone 2 — Houston, Phoenix (hot)</option>
+          <option value="3">Zone 3 — Atlanta, Las Vegas (warm)</option>
+          <option value="4">Zone 4 — New York, Kansas City (mixed)</option>
+          <option value="5" selected>Zone 5 — Chicago, Boston (cool)</option>
+          <option value="6">Zone 6 — Minneapolis, Denver foothills (cold)</option>
+          <option value="7">Zone 7 — Duluth, northern Maine (very cold)</option>
+          <option value="8">Zone 8 — Fairbanks (subarctic)</option>
+        </select>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="targetR">Target R-value</label><div class="unit-in"><input type="number" id="targetR" value="60" min="0" max="100" step="1" inputmode="numeric" /><span class="unit">R</span></div></div>
+          <div class="field"><label for="existR">Existing R-value</label><div class="unit-in"><input type="number" id="existR" value="11" min="0" max="100" step="1" inputmode="numeric" /><span class="unit">R</span></div></div>
+        </div>
+        <p class="hint" id="rHint">Zone 5 attic target is R-60. Existing R-11 is the classic 3½ in of old fiberglass batt. Not sure what you have? Measure the depth and use the depth fields below — depth comes first, R follows from it.</p>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="existDepth">Existing depth (if measured)</label><div class="unit-in"><input type="number" id="existDepth" value="" placeholder="e.g. 4.4" min="0" max="40" step="0.1" inputmode="decimal" /><span class="unit">in</span></div></div>
+          <div class="field"><label for="existMat">Existing material</label>
+            <select id="existMat">
+              <option value="2.5" selected>Blown fiberglass — R-2.5/in</option>
+              <option value="3.7">Blown cellulose — R-3.7/in</option>
+              <option value="3.4">Fiberglass batt — R-3.4/in</option>
+              <option value="4.2">Mineral wool — R-4.2/in</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint">Depth-first entry: type the depth you measured and pick what it is made of — existing R fills in as depth × R per inch (4.4 in of blown fiberglass = R-11). Leave it blank to type R directly.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Area size</legend>
+        <div class="row2">
+          <div class="field"><label for="dimL" id="dimLlab">Length</label><div class="unit-in"><input type="number" id="dimL" value="40" min="1" max="300" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div>
+          <div class="field"><label for="dimW" id="dimWlab">Width</label><div class="unit-in"><input type="number" id="dimW" value="30" min="1" max="300" step="0.5" inputmode="decimal" /><span class="unit">ft</span></div></div>
+        </div>
+        <p class="hint">For an attic, measure the house footprint — wall to outside wall. Sloped ceilings and knee walls are separate areas; run each one and add the package counts.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Insulation material</legend>
+        <select id="matSel">
+          <optgroup label="Blown-in (loose fill)">
+            <option value="blownFG" selected>Blown-in fiberglass — 28 lb bags</option>
+            <option value="blownCel">Blown-in cellulose — 25 lb bags</option>
+            <option value="atticat">Owens Corning AttiCat — blown fiberglass bags</option>
+          </optgroup>
+          <optgroup label="Batts &amp; rolls (packages)">
+            <option value="fb13">Fiberglass batt — R-13 (2×4 walls)</option>
+            <option value="fb15">Fiberglass batt — R-15 high-density</option>
+            <option value="fb19">Fiberglass batt — R-19 (2×6 / floors)</option>
+            <option value="fb21">Fiberglass batt — R-21 high-density</option>
+            <option value="fb30">Fiberglass batt — R-30 (attics)</option>
+            <option value="fb38">Fiberglass batt — R-38 (attics)</option>
+            <option value="mw15">Mineral wool batt — R-15</option>
+            <option value="mw23">Mineral wool batt — R-23</option>
+          </optgroup>
+          <optgroup label="Rigid foam board (4 × 8 ft sheets)">
+            <option value="xps">XPS board — 2 in, R-10 per sheet</option>
+            <option value="polyiso">Polyiso board — 2 in, R-13 per sheet</option>
+          </optgroup>
+        </select>
+        <p class="hint" id="matHint">The attic standard: blown fiberglass fills around joists and wiring with no cutting, and it can go straight over existing batts. About R-2.5 per inch.</p>
+        <div class="row3" style="margin-top:.7rem">
+          <div class="field"><label for="pkgPrice" id="pkgPriceLab">Price per bag</label><div class="unit-in"><input type="number" id="pkgPrice" value="38" min="0" max="500" step="0.5" inputmode="decimal" /><span class="unit">$</span></div></div>
+          <div class="field"><label for="labRate">Labour rate</label><div class="unit-in"><input type="number" id="labRate" value="0.75" min="0" max="10" step="0.05" inputmode="decimal" /><span class="unit">$/sq ft</span></div></div>
+          <div class="field"><label for="wastePct">Waste allowance</label><div class="unit-in"><input type="number" id="wastePct" value="5" min="0" max="30" step="1" inputmode="numeric" /><span class="unit">%</span></div></div>
+        </div>
+        <p class="hint">Waste is stated, not hidden: the allowance is applied to every package count before rounding up. 5% is the floor — allow up to 10% for cut-up spaces with many small bays (rival calculators work to the same 5–10% range). Labour is charged per sq ft and shown as a dollar figure and a % of the total on the label. Package coverage is for 16 in on-centre framing where batts apply. Prices are 2026 national benchmarks — edit them to match your store or quote.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Energy saving &amp; payback</legend>
+        <div class="row2">
+          <div class="field"><label for="heatPrice">Heat price (delivered)</label><div class="unit-in"><input type="number" id="heatPrice" value="1.30" min="0" max="10" step="0.05" inputmode="decimal" /><span class="unit">$/therm</span></div></div>
+          <div class="field"><label>Heating degree days</label><div class="unit-in"><input type="number" id="hddShow" value="6100" readonly aria-readonly="true" /><span class="unit">HDD/yr</span></div></div>
+        </div>
+        <p class="hint" id="hddHint">Zone 5 runs about 6,100 heating degree days a year. The label estimates the heating saving from a heat-loss model — area × HDD × 24 × (1/R before − 1/R after) — and the simple payback on the job. Cooling savings in hot zones come on top.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Who installs it?</legend>
+        <div class="seg" role="group" aria-label="DIY or professional">
+          <button type="button" id="segDiy" aria-pressed="false">DIY — I install it</button>
+          <button type="button" id="segPro" aria-pressed="true">Pro installer</button>
+        </div>
+        <p class="hint">Blown-in is a two-person DIY job (one feeds the machine, one holds the hose). Blower rental note: most big-box stores lend the blower free for 24 hours with a minimum bag purchase (often 10 bags); buy fewer and standalone rental runs about $75 a day plus a refundable deposit. Batts are slower but need no machine.</p>
+      </fieldset>
+    </form>
+
+    <!-- RESULTS : product label -->
+    <div>
+      <div class="plabel" aria-live="polite">
+        <div class="plabel-band">
+          <div class="pb-top"><b>PRODUCT LABEL — INSULATION ORDER</b><span id="pb-zone">ZONE 5 · ATTIC</span></div>
+          <div class="pb-type" id="pb-type">Blown-In Fiberglass</div>
+          <div class="pb-sub" id="pb-sub">Top-up over existing R-11 · target R-60</div>
+        </div>
+        <div class="plabel-body">
+          <div class="big-buy"><span id="r-buy">46</span> <small id="r-unit">bags to buy</small></div>
+          <p class="b-sub" id="r-sub">40 × 30 ft attic · 1,200 sq ft · adding R-49.</p>
+          <div class="t-rows">
+            <div class="t-row"><span>Area to insulate</span><b id="r-area">1,200 sq ft</b></div>
+            <div class="t-row"><span>R-value — existing → target</span><b id="r-rvals">R-11 → R-60 (add R-49)</b></div>
+            <div class="t-row"><span id="r-depthlab">Depth to add</span><b id="r-depth">19.6 in (24.0 in total)</b></div>
+            <div class="t-row"><span id="r-covlab">Coverage per bag at R-49</span><b id="r-cov">27.6 sq ft</b></div>
+            <div class="t-row"><span>Waste allowance</span><b id="r-waste">5% — in the count</b></div>
+            <div class="t-row"><span>Material cost</span><b id="r-mcost">$1,748</b></div>
+            <div class="t-row"><span>Labour</span><b id="r-lab">$900</b></div>
+            <div class="t-row"><span>Labour share of total</span><b id="r-labshare">34%</b></div>
+            <div class="t-row"><span>Est. heating saving</span><b id="r-save">$170 / yr</b></div>
+            <div class="t-row"><span>Simple payback</span><b id="r-payback">15.6 yr pro · 10.3 yr DIY</b></div>
+          </div>
+          <div class="t-note" id="r-note" hidden></div>
+          <div class="t-cost">
+            <div class="lab" id="r-totlab">Total — pro installed</div>
+            <div class="amt" id="r-total">$2,648</div>
+            <div class="per" id="r-per">$2.21 per sq ft insulated · typical range $2,436–$3,125 · DIY would be $1,748</div>
+          </div>
+          <button class="copybtn" id="copyBtn" type="button">Copy this insulation estimate</button>
+          <div class="barcode" aria-hidden="true"></div>
+          <div class="barcode-lab" id="barcodeLab">R-60 · ZONE 5 · DO NOT COMPRESS</div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:.8rem">Air-seal before you insulate. An hour with a foam gun sealing top plates, pipe penetrations and the attic hatch stops warm air leaking <em>around</em> the insulation — bypasses can waste more heat than thin insulation does. And keep blown insulation back from soffit vents with baffles, or the roof deck grows mould.</p>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Insulation Calculator Works</h2>
+    <p>Insulation is bought to deliver an <strong>R-value over an area</strong>, so this <strong>insulation calculator</strong> starts with the only subtraction that matters: the R you need minus the R you already have. R-values stack — sound R-11 batts under R-49 of new blown-in give you R-60, and removing the old layer would buy you nothing but a skip hire. The calculator then divides the job by what one package actually delivers: for loose fill, a bag's coverage shrinks as the target depth grows, so bags are worked out from the bag's total R-coverage, not a fixed sq ft figure. For batts and boards it divides the area by the package coverage and adds a second layer when one product cannot reach the target alone. Every count then gets your <strong>waste allowance — 5% by default</strong>, the bottom of the 5–10% range installers work to — before it is rounded up to whole packages. If you measured your existing insulation with a ruler rather than a label, use the depth fields: existing R is worked out depth-first, as depth × R per inch.</p>
+    <p>Cost follows the same split as the material: packages times the package price, plus labour per square foot if a pro installs it — stated both ways, as a rate and as a share of the total (on the default job, labour is $900 of $2,648, or <strong>34%</strong>). Blown-in labour is the cheapest per sq ft because a machine does the placing; rigid board is the dearest because every sheet is cut, fitted and taped by hand. A heat-loss model then turns the R-change into an estimated annual heating saving and a simple payback, set out in the savings section below.</p>
+    <div class="formula">
+      <b>Area</b> = length × width<br />
+      <b>R to add</b> = target R − existing R &nbsp;·&nbsp; existing R (depth-first) = measured depth × R per inch<br />
+      <b>Depth to add</b> (loose fill) = R to add ÷ R per inch<br />
+      <b>Bags</b> (blown-in) = area × R to add ÷ bag yield × (1 + waste %) — rounded UP<br />
+      <b>Packages</b> (batts) = area × (1 + waste %) ÷ coverage per package × layers — rounded UP<br />
+      <b>Sheets</b> (boards) = area × (1 + waste %) ÷ 32 sq ft per sheet × layers — rounded UP<br />
+      <b>Total</b> = packages × price + (area × labour $/sq ft if pro)<br />
+      <b>Heat saved</b> (therms/yr) = area × HDD × 24 × (1/R before − 1/R after) ÷ 100,000<br />
+      <b>Payback</b> (years) = total cost ÷ (heat saved × heat price $/therm)
+    </div>
+  </section>
+
+  <!-- ZONE TABLE -->
+  <section class="block" style="max-width:100%">
+    <h2>Recommended R-Value by Climate Zone</h2>
+    <p>These are the ENERGY STAR recommended levels (aligned with IECC 2021) that the <strong>insulation calculator</strong> above loads when you pick a zone — your zone's row is highlighted, and the column for the space you selected is marked. The attic column is the level for an <strong>uninsulated attic</strong>: R-30 in Zone 1, R-49 in Zones 2–3 and R-60 in Zones 4–8. The calculator subtracts whatever R you already have from that target, so a top-up is only ever priced for the R still missing. New-build code minimums and local amendments can differ; when they do, the code figure wins.</p>
+    <div class="tablewrap"><table class="zone-table">
+      <thead><tr><th>Climate zone</th><th class="num">Attic</th><th class="num">Wall cavity</th><th class="num">Floor</th></tr></thead>
+      <tbody id="zoneBody">
+        <tr data-zone="1"><td>Zone 1 — Miami, Hawaii</td><td class="num" data-sp="attic">R-30</td><td class="num" data-sp="wall">R-13</td><td class="num" data-sp="floor">R-13</td></tr>
+        <tr data-zone="2"><td>Zone 2 — Houston, Phoenix</td><td class="num" data-sp="attic">R-49</td><td class="num" data-sp="wall">R-13</td><td class="num" data-sp="floor">R-13</td></tr>
+        <tr data-zone="3"><td>Zone 3 — Atlanta, Las Vegas</td><td class="num" data-sp="attic">R-49</td><td class="num" data-sp="wall">R-20</td><td class="num" data-sp="floor">R-19</td></tr>
+        <tr data-zone="4"><td>Zone 4 — New York, Kansas City</td><td class="num" data-sp="attic">R-60</td><td class="num" data-sp="wall">R-20</td><td class="num" data-sp="floor">R-19</td></tr>
+        <tr data-zone="5"><td>Zone 5 — Chicago, Boston</td><td class="num" data-sp="attic">R-60</td><td class="num" data-sp="wall">R-20</td><td class="num" data-sp="floor">R-30</td></tr>
+        <tr data-zone="6"><td>Zone 6 — Minneapolis</td><td class="num" data-sp="attic">R-60</td><td class="num" data-sp="wall">R-21</td><td class="num" data-sp="floor">R-30</td></tr>
+        <tr data-zone="7"><td>Zone 7 — Duluth</td><td class="num" data-sp="attic">R-60</td><td class="num" data-sp="wall">R-21</td><td class="num" data-sp="floor">R-38</td></tr>
+        <tr data-zone="8"><td>Zone 8 — Fairbanks</td><td class="num" data-sp="attic">R-60</td><td class="num" data-sp="wall">R-21</td><td class="num" data-sp="floor">R-38</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- MATERIAL TABLE -->
+  <section class="block" style="max-width:100%">
+    <h2>R-Value per Inch, by Material</h2>
+    <p>R per inch is what turns a target R-value into a depth — and depths are what joist bays, wall cavities and bags-per-job are made of. The last two columns are live: they use the R you still need and the area currently set in the calculator.</p>
+    <div class="tablewrap"><table class="mat-table">
+      <thead><tr><th>Material</th><th class="num">R per inch</th><th class="num">Depth for your R to add</th><th class="num">Packages for your job</th></tr></thead>
+      <tbody>
+        <tr data-mat="fb19"><td>Fiberglass batt (R-19 product)</td><td class="num">3.4</td><td class="num js-depth">14.4 in</td><td class="num js-pkg">33 packages</td></tr>
+        <tr data-mat="blownFG" class="hl"><td>Blown-in fiberglass</td><td class="num">2.5</td><td class="num js-depth">19.6 in</td><td class="num js-pkg">46 bags</td></tr>
+        <tr data-mat="atticat"><td>Owens Corning AttiCat (blown fiberglass)</td><td class="num">2.9</td><td class="num js-depth">16.9 in</td><td class="num js-pkg">32 bags</td></tr>
+        <tr data-mat="blownCel"><td>Blown-in cellulose</td><td class="num">3.7</td><td class="num js-depth">13.2 in</td><td class="num js-pkg">89 bags</td></tr>
+        <tr data-mat="mw23"><td>Mineral wool batt (R-23 product)</td><td class="num">4.2</td><td class="num js-depth">11.7 in</td><td class="num js-pkg">96 packages</td></tr>
+        <tr data-mat="xps"><td>XPS foam board</td><td class="num">5.0</td><td class="num js-depth">9.8 in</td><td class="num js-pkg">200 sheets</td></tr>
+        <tr data-mat="polyiso"><td>Polyiso foam board</td><td class="num">6.5</td><td class="num js-depth">7.5 in</td><td class="num js-pkg">160 sheets</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.7rem">Board insulation wins on R per inch and loses on labour and price per R — it earns its place on basement walls, rim joists and cathedral ceilings where depth is limited, not spread across a whole attic. Loose fill is the opposite trade: the lowest R per inch, the lowest cost per R over a big open area.</p>
+  </section>
+
+  <!-- MANUFACTURER CHART -->
+  <section class="block" style="max-width:100%">
+    <h2>Manufacturer Coverage Chart — Owens Corning AttiCat</h2>
+    <p>Bag counts are only as good as the chart on the bag, and bags are not interchangeable: an AttiCat bag covers far more than the standard 28 lb bag the calculator prices by default (about 1,960 sq ft of R-1 coverage per bag, against 1,350). This is Owens Corning's published AttiCat chart for blown fiberglass in an open attic — the calculator's AttiCat material option works to the same figures, before the waste allowance.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Target R-value</th><th class="num">Blown depth</th><th class="num">Bags per 1,000 sq ft</th><th class="num">Bags per 1,200 sq ft</th></tr></thead>
+      <tbody>
+        <tr><td>R-38</td><td class="num">13.5 in</td><td class="num">19 bags</td><td class="num">23 bags</td></tr>
+        <tr><td>R-49</td><td class="num">17.0 in</td><td class="num">25 bags</td><td class="num">30 bags</td></tr>
+        <tr><td>R-60</td><td class="num">20.5 in</td><td class="num">31.5 bags</td><td class="num">38 bags</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.7rem">Two lessons in that chart. First, depth and bag count rise together — R-60 is not a rounding-up of R-49, it is 26% more bags. Second, AttiCat reaches R-49 at 17 in where generic blown fiberglass at R-2.5 per inch needs 19.6 in: the products are blown to different densities, which is why the manufacturer's own chart — never a generic R-per-inch rule — governs the product you actually buy. For a top-up, read the chart for the R you are <em>adding</em>: adding R-49 over 1,200 sq ft takes the R-49 row, 30 bags (32 with the 5% waste allowance).</p>
+  </section>
+
+  <!-- COST BY AREA -->
+  <section class="block" style="max-width:100%">
+    <h2>Cost to Insulate by Area (Pro, 2026)</h2>
+    <p>Each row is priced with the space, zone, R-values, material and prices currently set in the calculator — change any of them and this table updates with it. The row nearest your area is highlighted.</p>
+    <div class="tablewrap"><table class="area-table">
+      <thead><tr><th>Area</th><th class="num">R to add</th><th class="num">Packages</th><th class="num">Material</th><th class="num">Total pro cost</th></tr></thead>
+      <tbody>
+        <tr data-area="500"><td>500 sq ft — small attic / one floor</td><td class="num js-radd">R-49</td><td class="num js-pkg">20 bags</td><td class="num js-mat">$760</td><td class="num js-tot">$1,135</td></tr>
+        <tr data-area="800"><td>800 sq ft — bungalow</td><td class="num js-radd">R-49</td><td class="num js-pkg">31 bags</td><td class="num js-mat">$1,178</td><td class="num js-tot">$1,778</td></tr>
+        <tr data-area="1200" class="hl"><td>1,200 sq ft — average house</td><td class="num js-radd">R-49</td><td class="num js-pkg">46 bags</td><td class="num js-mat">$1,748</td><td class="num js-tot">$2,648</td></tr>
+        <tr data-area="1800"><td>1,800 sq ft — large house</td><td class="num js-radd">R-49</td><td class="num js-pkg">69 bags</td><td class="num js-mat">$2,622</td><td class="num js-tot">$3,972</td></tr>
+        <tr data-area="2500"><td>2,500 sq ft — two-storey footprint</td><td class="num js-radd">R-49</td><td class="num js-pkg">96 bags</td><td class="num js-mat">$3,648</td><td class="num js-tot">$5,523</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: Topping Up a 40 × 30 ft Attic in Zone 5</h2>
+    <p><strong>Area:</strong> 40 × 30 = <strong>1,200 sq ft</strong>. <strong>Target:</strong> Zone 5 attic (uninsulated basis, ENERGY STAR / IECC) = <strong>R-60</strong>. The attic already holds old 3½ in batts worth <strong>R-11</strong>, dry and sound, so they stay: <strong>R to add = 60 − 11 = R-49</strong>. <strong>Material:</strong> blown-in fiberglass at R-2.5 per inch → <strong>depth to add = 49 ÷ 2.5 = 19.6 in</strong>, for 24.0 in total over the ceiling. <strong>Bags:</strong> one 28 lb bag delivers about 1,350 sq ft of R-1 coverage, so at R-49 it covers 1,350 ÷ 49 = 27.6 sq ft → 1,200 ÷ 27.6 = 43.6 bags, plus the <strong>5% waste allowance</strong> = 45.7 → <strong>buy 46 bags</strong>. <strong>Material cost:</strong> 46 × $38 = <strong>$1,748</strong>. <strong>Labour:</strong> 1,200 × $0.75 = <strong>$900 — 34% of the total</strong>. <strong>Total with a pro: $2,648</strong> — $2.21 per sq ft. Done DIY the same attic is <strong>$1,748</strong>, and the blower is typically lent free with the bag purchase (standalone rental ≈ $75 a day). Insulating the same attic from empty (R-0) would take 56 bags and cost $3,028 installed — the existing R-11 is worth $380 of bags and an hour of removal labour you never spend. The heat-loss model below puts this job's heating saving at about <strong>$170 a year</strong> in Zone 5 — a simple payback of <strong>15.6 years pro, 10.3 years DIY</strong>, before counting summer cooling savings and comfort.</p>
+  </section>
+
+  <!-- SAVINGS & PAYBACK -->
+  <section class="block">
+    <h2>Annual Saving &amp; Payback — the Heat-Loss Model</h2>
+    <p>Heat flows through a ceiling in proportion to its U-value, 1/R — which is why the <em>first</em> insulation you add saves far more than the last. The model is the standard degree-day heat-loss calculation, run with the heating degree days for your zone and the heat price you set in the calculator:</p>
+    <div class="formula">
+      <b>Heat loss</b> (therms/yr) = area × HDD × 24 × (1 ÷ R) ÷ 100,000<br />
+      <b>Annual saving</b> = (heat loss before − heat loss after) × heat price<br />
+      <b>Simple payback</b> = job cost ÷ annual saving
+    </div>
+    <p style="margin-top:.9rem"><strong>Worked savings example — 400 sq ft ceiling, Zone 4, adding R-19:</strong> Zone 4 runs about 4,600 HDD and heat is priced at $1.30 per therm; the job costs <strong>$420</strong>. Over an <strong>empty cavity</strong> (the bare ceiling assembly counts as ≈ R-3, so the model runs R-3 → R-22) the saving is about <strong>$166 per year</strong> — the $420 pays back in <strong>about 2.5 years</strong>. Over <strong>existing R-11</strong> (R-11 → R-30) the same layer saves only about <strong>$32 per year</strong> — payback stretches to <strong>about 13 years</strong>. Same bags, same attic, five times the saving: what you start from matters more than what you add. That is also why the Zone 5 worked example above — already starting at R-11 and pushing all the way to R-60 — shows a longer payback: it is buying the last, least-productive R on the curve, for comfort, condensation control and code-level performance as much as for the energy bill. The model counts heating only; in Zones 1–3 the same insulation also cuts cooling, which shortens real paybacks there.</p>
+  </section>
+
+  <!-- SOURCES & ASSUMPTIONS -->
+  <section class="block" style="max-width:100%">
+    <h2>Sources &amp; Assumptions</h2>
+    <p>Every figure this page uses, where it came from, and the date it was last checked. <strong>Reviewed 26 November 2026.</strong></p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Item</th><th>Assumption used</th><th>Source / basis</th></tr></thead>
+      <tbody>
+        <tr><td>Attic R targets</td><td>R-30 Zone 1 · R-49 Zones 2–3 · R-60 Zones 4–8 (uninsulated attic)</td><td>ENERGY STAR recommended insulation levels, aligned with IECC 2021</td></tr>
+        <tr><td>Wall &amp; floor R targets</td><td>Wall R-13 / R-20 / R-21 and floor R-13 / R-19 / R-30 / R-38 by zone, as tabled above</td><td>ENERGY STAR / IECC guidance for existing homes</td></tr>
+        <tr><td>Heating degree days</td><td>Z1 700 · Z2 1,700 · Z3 2,800 · Z4 4,600 · Z5 6,100 · Z6 7,500 · Z7 8,800 · Z8 11,500 per year</td><td>Representative city per zone, NOAA climate normals</td></tr>
+        <tr><td>Heat price</td><td>$1.30 per therm delivered (editable)</td><td>2026 US residential natural-gas benchmark</td></tr>
+        <tr><td>Empty-cavity assembly</td><td>≈ R-3 (ceiling board + air films) in the heat-loss model</td><td>Standard assembly values used in degree-day models</td></tr>
+        <tr><td>Labour rates</td><td>Blown-in $0.75/sq ft · batts $0.85 · rigid board $1.15 — 34% of the default pro total</td><td>2026 national installer benchmarks</td></tr>
+        <tr><td>Waste allowance</td><td>5% default, applied to all package counts; typical range 5–10%</td><td>Installer practice; rival calculators allow the same 5–10%</td></tr>
+        <tr><td>Generic bag yields</td><td>Fiberglass 1,350 sq ft·R per 28 lb bag · cellulose 700 per 25 lb bag</td><td>Standard manufacturer coverage charts</td></tr>
+        <tr><td>AttiCat coverage</td><td>R-38: 19 bags/1,000 sq ft at 13.5 in · R-49: 25 at 17 in · R-60: 31.5 at 20.5 in</td><td>Owens Corning AttiCat published coverage chart</td></tr>
+        <tr><td>Blower rental</td><td>Free 24 h with minimum bag purchase (often 10 bags); ≈ $75/day standalone + deposit</td><td>Big-box rental desks, 2026 benchmark</td></tr>
+        <tr><td>Package prices</td><td>As labelled per material in the calculator, all editable</td><td>2026 national retail benchmarks</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- MISTAKES -->
+  <section class="block" style="max-width:100%">
+    <h2>Four Insulation Mistakes That Waste the Money You Just Spent</h2>
+    <div class="cards">
+      <div class="card"><h3>Ripping out sound old insulation</h3><p>R-values add. Dry, undisturbed batts or loose fill still deliver every R they ever did, and new insulation goes straight over the top — blown-in over batts is the standard top-up. Removal only makes sense for insulation that is wet, mouldy, smoke- or pest-damaged. Everything else is paying to throw away R you already own.</p></div>
+      <div class="card"><h3>Compressing batts into a smaller cavity</h3><p>A batt's R-value lives in its loft. An R-19 batt made for a 6¼ in cavity squeezed behind pipes into 3½ in performs closer to R-13 — you paid for 19 and installed 13. Match the batt to the cavity depth, or split the R across two thinner batts. The same goes for storage boards laid over attic insulation: they crush the layer beneath them.</p></div>
+      <div class="card"><h3>Blocking the soffit vents</h3><p>Blown insulation drifts, and without baffles (vent chutes) it piles into the eaves and seals the soffit vents the roof depends on. A starved attic ventilation system means condensation on the roof deck, mould, and ice dams in cold zones. Baffles cost a couple of dollars each and are stapled in before the hose comes out — not after.</p></div>
+      <div class="card"><h3>Insulating before air-sealing</h3><p>Insulation slows heat moving <em>through</em> a ceiling; it does nothing about warm air flowing <em>around</em> it through gaps at top plates, plumbing stacks, recessed lights and the attic hatch. Those bypasses can carry more heat than the ceiling itself. Seal them with foam and caulk first — it is the cheapest hour of the whole job and the one most often skipped.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq">
+    <h2>Insulation Calculator — Frequently Asked Questions</h2>
+    <details><summary>How many bags of blown-in insulation do I need for a 1,200 sq ft attic?</summary><p>It depends on the R you are adding. Topping up from <strong>R-11 to the R-60</strong> recommended for an uninsulated attic in Zone 5 means adding R-49: blown fiberglass covers about 27.6 sq ft per bag at that depth, so with a 5% waste allowance the job takes <strong>46 bags</strong>. From empty (R-0 → R-60) it takes <strong>56 bags</strong>, and the same top-up in cellulose takes <strong>89 bags</strong> — cellulose packs more R per inch but far less coverage per bag. By Owens Corning's AttiCat chart the same R-49 top-up takes about <strong>30 bags</strong> of AttiCat (32 with waste), because AttiCat bags cover more per bag. The insulation calculator above runs this for your area and zone.</p></details>
+    <details><summary>How does an insulation calculator work out how many bags or batts to buy?</summary><p>It multiplies the area by the R-value you still need — <strong>target R minus existing R</strong> — and divides by what one package delivers. For loose fill, one bag of blown fiberglass delivers roughly <strong>1,350 sq ft of R-1 coverage</strong>, so bags = area × R to add ÷ 1,350. It then adds a <strong>waste allowance — 5% by default</strong>, 5–10% is the typical range — and rounds up to whole packages. For batts and boards it divides the area plus waste by the package coverage, rounds up, and multiplies by the number of layers when one layer cannot reach the target. A heat-loss model (area × heating degree days × 24 × the change in 1/R) then estimates the annual heating saving and simple payback.</p></details>
+    <details><summary>What R-value should my attic, walls and floor have?</summary><p>Recommended levels rise with climate zone. <strong>Attics (uninsulated):</strong> R-30 in Zone 1, R-49 in Zones 2–3 and R-60 in Zones 4–8, per <strong>ENERGY STAR</strong> recommended levels aligned with IECC 2021. <strong>Wall cavities:</strong> R-13 in Zones 1–2, R-20 in Zones 3–5, R-21 in Zones 6–8. <strong>Floors</strong> over unheated space: R-13 in Zones 1–2, R-19 in Zones 3–4, R-30 in Zones 5–6, R-38 in Zones 7–8. Local code for new work can differ.</p></details>
+    <details><summary>How much does it cost to insulate a 1,200 sq ft attic in 2026?</summary><p>Topping up from R-11 to R-60 with blown-in fiberglass costs about <strong>$2,648 professionally</strong>: 46 bags at $38 is $1,748 of material (including a 5% waste allowance) plus $900 of labour at $0.75 per sq ft — <strong>labour is 34% of the total</strong>, which works out to $2.21 per sq ft all-in. <strong>DIY, the same job is about $1,748</strong>, materials only, and most big-box stores lend the blowing machine free with a minimum bag purchase (standalone rental runs about $75 a day). Rates are 2026 national benchmarks — local quotes vary.</p></details>
+    <details><summary>Can I put new insulation on top of old insulation?</summary><p>Yes — and you usually should. <strong>R-values add</strong>: R-11 of old batts plus R-49 of new blown-in gives R-60. Leave sound, dry insulation in place; blown-in over batts is the standard attic top-up because it fills the gaps around joists. Remove old insulation only if it is wet, mouldy, pest- or fire-damaged. And never compress insulation to make it fit — a squeezed batt loses R-value.</p></details>
+    <details><summary>How deep will my insulation be, in inches?</summary><p>Depth is R-value divided by the material's R per inch. Blown fiberglass gives about <strong>R-2.5 per inch</strong>, so adding R-49 means blowing about <strong>19.6 in</strong> deep. Blown cellulose ≈ R-3.7 per inch (R-49 ≈ 13.2 in), fiberglass batts ≈ R-3.4, mineral wool ≈ R-4.2 and XPS board R-5 per inch. Manufacturer depth charts govern for their own products — Owens Corning AttiCat reaches R-49 at 17 in. Installers staple depth markers to the trusses so the blown depth can be checked at a glance. If you are measuring what you already have, enter the depth in the calculator's depth fields and it works the R out for you.</p></details>
+    <details><summary>How much money will attic insulation save, and how fast does it pay back?</summary><p>It depends mostly on what you start from, because heat loss follows 1/R. Adding R-19 over a <strong>400 sq ft ceiling in Zone 4</strong> (about 4,600 heating degree days, heat at $1.30 per therm) saves about <strong>$166 a year over an empty cavity</strong> — a $420 job pays back in <strong>about 2.5 years</strong>. The same R-19 layer over <strong>existing R-11</strong> saves only about <strong>$32 a year</strong>, a payback of <strong>about 13 years</strong>. The first R you add does the heavy lifting; each further layer saves less than the one before. The calculator runs this model live for your zone, area and R-values.</p></details>
+    <details><summary>How much waste should I allow, and how much of the cost is labour?</summary><p>Allow <strong>5% waste as a floor and up to 10%</strong> for cut-up spaces with many small bays — the calculator applies 5% by default to every package count before rounding up, and you can edit it. On the default 1,200 sq ft pro job, <strong>labour is $900 of the $2,648 total — 34%</strong> — at $0.75 per sq ft for blown-in. Batt labour runs $0.85 per sq ft and rigid board $1.15, because every piece is cut and fitted by hand.</p></details>
+    <details><summary>Do I need to rent a blowing machine for blown-in insulation?</summary><p>Yes for loose fill — batts are the only no-machine route. Most big-box stores lend the blower <strong>free for 24 hours with a minimum bag purchase</strong> (often 10 bags); buy fewer and standalone rental runs about <strong>$75 a day</strong> plus a refundable deposit. Blowing is a two-person job: one person feeds bags into the hopper, the other works the hose in the attic.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block" style="max-width:100%">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator<span>Squares, materials and replacement cost for the roof above the attic</span></a>
+      <a href="https://buildpricecalc.us/paint-calculator/">Paint Calculator<span>Gallons, primer and room painting cost once the walls are warm</span></a>
+      <a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator<span>Boxes, waste and installed cost for the floor over the insulation</span></a>
+      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator<span>Cubic yards and bags for slabs, patios and pads</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
+    <div><b>Concrete, Floors &amp; Finishes</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator</a><a href="https://buildpricecalc.us/paint-calculator/">Paint Calculator</a><a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a><a href="https://buildpricecalc.us/insulation-calculator/">Insulation Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices and package coverages shown are 2026 national benchmark estimates for planning only — bag yields, batt coverage and labour rates vary by product and region. Always check the coverage chart printed on the package for your target R-value before ordering, and follow local code for vapour barriers and vent clearance. Sources and assumptions reviewed 26 November 2026.</p>
+</footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var ZONES={1:{attic:30,wall:13,floor:13},2:{attic:49,wall:13,floor:13},3:{attic:49,wall:20,floor:19},
+             4:{attic:60,wall:20,floor:19},5:{attic:60,wall:20,floor:30},6:{attic:60,wall:21,floor:30},
+             7:{attic:60,wall:21,floor:38},8:{attic:60,wall:21,floor:38}};
+  var HDD={1:700,2:1700,3:2800,4:4600,5:6100,6:7500,7:8800,8:11500};
+  var MATS={
+    blownFG:{name:'Blown-In Fiberglass',form:'blown',rPerIn:2.5,yieldK:1350,price:38,unit:'bags',unitOne:'bag',pkgLab:'Price per bag (28 lb)',lab:0.75,
+      hint:'The attic standard: blown fiberglass fills around joists and wiring with no cutting, and it can go straight over existing batts. About R-2.5 per inch.'},
+    blownCel:{name:'Blown-In Cellulose',form:'blown',rPerIn:3.7,yieldK:700,price:16,unit:'bags',unitOne:'bag',pkgLab:'Price per bag (25 lb)',lab:0.75,
+      hint:'Recycled-paper loose fill. More R per inch than fiberglass (R-3.7) and it settles into gaps well — but a bag covers far less, so the bag count climbs. Expect ~10% settling over the first year.'},
+    atticat:{name:'Owens Corning AttiCat',form:'blown',rPerIn:2.9,yieldK:1960,price:46,unit:'bags',unitOne:'bag',pkgLab:'Price per bag (AttiCat)',lab:0.75,
+      hint:'Owens Corning AttiCat blown fiberglass, worked to the manufacturer chart: R-38 = 19 bags per 1,000 sq ft at 13.5 in, R-49 = 25 bags at 17 in, R-60 = 31.5 bags at 20.5 in. Each bag covers far more than a standard 28 lb bag — never mix the two charts.'},
+    fb13:{name:'Fiberglass Batt — R-13',form:'batt',r:13,cov:107,price:56,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'The 2×4 wall batt: 3½ in thick for a 3½ in cavity. In an attic it is a first layer only — reaching R-38+ means stacking layers.'},
+    fb15:{name:'Fiberglass Batt — R-15',form:'batt',r:15,cov:78,price:60,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'High-density R-15 in the same 3½ in as R-13 — the upgrade pick for 2×4 walls where every R counts and the cavity cannot grow.'},
+    fb19:{name:'Fiberglass Batt — R-19',form:'batt',r:19,cov:119,price:74,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'The 2×6 wall and floor batt, 6¼ in thick. Never squeeze it into a 2×4 cavity — compressed to 3½ in it performs near R-13.'},
+    fb21:{name:'Fiberglass Batt — R-21',form:'batt',r:21,cov:68,price:66,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'High-density R-21 for 2×6 walls in cold zones — the batt that meets Zone 6–8 wall targets in a single layer.'},
+    fb30:{name:'Fiberglass Batt — R-30',form:'batt',r:30,cov:58,price:70,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'9½ in attic and cathedral-ceiling batt. In open attics a second layer run across the joists buries the joist thermal bridges.'},
+    fb38:{name:'Fiberglass Batt — R-38',form:'batt',r:38,cov:43,price:78,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'12 in thick — the single-layer attic batt for Zones 2–3, and the base layer under a blown top-up in colder zones.'},
+    mw15:{name:'Mineral Wool Batt — R-15',form:'batt',r:15,cov:60,price:74,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'Stone wool: R-4.2 per inch, friction-fit, and it shrugs off water and fire. The soundproofing pick for interior walls and floors.'},
+    mw23:{name:'Mineral Wool Batt — R-23',form:'batt',r:23,cov:40,price:76,unit:'packages',unitOne:'package',pkgLab:'Price per package',lab:0.85,
+      hint:'5½ in mineral wool for 2×6 walls — R-23 in one layer, with the fire and sound performance fiberglass cannot match.'},
+    xps:{name:'XPS Foam Board — 2 in',form:'board',r:10,cov:32,price:58,unit:'sheets',unitOne:'sheet',pkgLab:'Price per sheet (4 × 8 ft)',lab:1.15,
+      hint:'Pink/blue extruded polystyrene, R-5 per inch, moisture-proof. Basement walls, rim joists and exterior continuous insulation — every seam taped.'},
+    polyiso:{name:'Polyiso Board — 2 in',form:'board',r:13,cov:32,price:64,unit:'sheets',unitOne:'sheet',pkgLab:'Price per sheet (4 × 8 ft)',lab:1.15,
+      hint:'The highest R per inch of any board (about R-6.5) — the pick where depth is tight. Foil-faced polyiso also works as its own air barrier with taped seams.'}
+  };
+  var RIN={fb19:3.4,blownFG:2.5,blownCel:3.7,atticat:2.9,mw23:4.2,xps:5.0,polyiso:6.5};
+  var SPACE_HINT={
+    attic:'Attic floor, measured across the ceiling joists. The single highest-payback insulation job in most houses.',
+    wall:'Exterior wall cavities. The target is what the cavity must hold — a 2×4 wall fits R-13 to R-15, a 2×6 wall R-19 to R-23.',
+    floor:'Floor over a vented crawlspace, garage or cantilever. Batts must be held up tight against the subfloor — sagging batts barely work.'
+  };
+  var space='attic', matKey='blownFG', pro=true;
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+  var f1=function(n){return (Math.round(n*10)/10).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})};
+
+  function packagesFor(key,area,radd,waste){
+    var m=MATS[key], w=1+(waste||0)/100;
+    if(radd<=0)return {count:0,layers:0,covPer:0};
+    if(m.form==='blown'){
+      return {count:Math.ceil(area*radd/m.yieldK*w-1e-9),layers:1,covPer:m.yieldK/radd};
+    }
+    var layers=Math.max(1,Math.ceil(radd/m.r));
+    var per=Math.ceil(area*w/m.cov-1e-9);
+    return {count:per*layers,layers:layers,covPer:m.cov};
+  }
+  function jobFor(key,area,radd,price,labRate,waste){
+    var p=packagesFor(key,area,radd,waste);
+    var mat=p.count*price;
+    return {count:p.count,layers:p.layers,covPer:p.covPer,mat:mat,total:mat+area*labRate};
+  }
+
+  /* ---------- cross-section diagram ---------- */
+  function drawCut(area,target,exist,radd){
+    var svg=$('cutSvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,parent){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);(parent||svg).appendChild(e);return e;}
+    function txt(x,y,s,size,fill,anchor,weight){
+      var e=el('text',{x:x,y:y,'text-anchor':anchor||'middle','font-family':'IBM Plex Mono','font-size':size||11,'font-weight':weight||700,fill:fill||'#2b1d24'});
+      e.textContent=s;return e;
+    }
+    var m=MATS[matKey];
+    var refRin=(m.form==='blown')?m.rPerIn:(m.form==='board'?5.0:3.4);
+    var existIn=exist/refRin, addIn=(m.form==='blown')?(radd/m.rPerIn):(radd/refRin);
+    var L=num('dimL',40), W=num('dimW',30);
+    var INK='#2b1d24', WOOD='#8a6844', OLD='#c3ae9c', NEW='#e0658f', NEW2='#c94f7c';
+    $('cut-r').textContent='TARGET R-'+target;
+
+    if(space==='attic'){
+      $('cut-title').textContent='Attic cross-section — insulation depth';
+      var ceilY=216, topSpace=150;
+      var totalIn=Math.max(existIn+addIn,1);
+      var sc=Math.min(topSpace/totalIn,7);
+      var eH=existIn*sc, aH=addIn*sc;
+      /* roof */
+      el('path',{d:'M30 96 L230 26 L430 96',fill:'none',stroke:INK,'stroke-width':3});
+      el('path',{d:'M30 108 L230 38 L430 108',fill:'none',stroke:WOOD,'stroke-width':2,opacity:.55});
+      txt(64,84,'ATTIC AIR',10,'#2f6fb2','start');
+      /* new insulation (top layer) */
+      if(aH>0.5)el('rect',{x:52,y:ceilY-eH-aH,width:356,height:aH,fill:NEW});
+      if(aH>0.5){for(var bx=66;bx<400;bx+=26)el('circle',{cx:bx,cy:ceilY-eH-aH,r:5,fill:NEW});}
+      /* existing insulation */
+      if(eH>0.5)el('rect',{x:52,y:ceilY-eH,width:356,height:eH,fill:OLD});
+      /* joists + ceiling */
+      for(var jx=52;jx<=398;jx+=49)el('rect',{x:jx,y:ceilY-16,width:9,height:16,fill:WOOD});
+      el('rect',{x:44,y:ceilY,width:372,height:7,fill:'#d8cfc4',stroke:INK,'stroke-width':1.4});
+      txt(64,ceilY+34,'LIVING SPACE — HEATED',10,'#dd7a1e','start');
+      /* depth labels */
+      if(aH>10)txt(230,ceilY-eH-aH/2+4,'NEW — ADD R-'+radd+' · '+f1(addIn)+' IN',11,'#ffffff');
+      else if(aH>0.5)txt(230,ceilY-eH-aH-6,'NEW — ADD R-'+radd+' · '+f1(addIn)+' IN',10,NEW2);
+      if(eH>10)txt(230,ceilY-eH/2+4,'EXISTING R-'+exist+' · '+f1(existIn)+' IN',11,'#5d4a3a');
+      else if(eH>0.5)txt(230,ceilY+52,'EXISTING R-'+exist+' · '+f1(existIn)+' IN',10,'#5d4a3a');
+      txt(230,282,L+' FT × '+W+' FT — '+area.toLocaleString()+' SQ FT · TOTAL DEPTH '+f1(existIn+addIn)+' IN',11,INK);
+      $('cutCap').textContent='Existing R-'+exist+' stays in place; new insulation is added on top to reach R-'+target+'. R-values add — sound old insulation is an asset, not waste.';
+    } else if(space==='wall'){
+      $('cut-title').textContent='Wall cross-section — cavity fill';
+      var wy=52, wh=196;
+      el('rect',{x:120,y:wy,width:220,height:wh,fill:NEW});
+      el('rect',{x:120,y:wy,width:220,height:wh,fill:'none',stroke:INK,'stroke-width':2});
+      for(var sx=120;sx<=318;sx+=44){el('rect',{x:sx,y:wy,width:13,height:wh,fill:WOOD,stroke:INK,'stroke-width':1});}
+      el('rect',{x:104,y:wy,width:10,height:wh,fill:'#b9c4c9'});
+      el('rect',{x:346,y:wy,width:10,height:wh,fill:'#e5ddd2'});
+      txt(109,wy-12,'OUT',10,'#2f6fb2'); txt(351,wy-12,'IN',10,'#dd7a1e');
+      txt(230,wy+wh+26,'STUD WALL — CAVITY TARGET R-'+target,11,INK);
+      txt(230,wy+wh+46,(exist>0?('EXISTING R-'+exist+' IN CAVITY · ADD R-'+radd):('EMPTY CAVITY · FILL TO R-'+target))+' · '+L+' FT × '+W+' FT = '+area.toLocaleString()+' SQ FT',10,'#715864');
+      $('cutCap').textContent='A wall cavity holds one batt, sized to the stud depth — 2×4 walls take R-13 to R-15, 2×6 walls R-19 to R-23. Targets above the cavity size need continuous board insulation outside the sheathing.';
+    } else {
+      $('cut-title').textContent='Floor cross-section — joist bays';
+      var dy=64;
+      el('rect',{x:52,y:dy,width:356,height:10,fill:WOOD,stroke:INK,'stroke-width':1.2});
+      txt(64,dy-12,'HEATED ROOM ABOVE',10,'#dd7a1e','start');
+      var bayH=Math.min(120,Math.max(28,(existIn+addIn)*6));
+      el('rect',{x:52,y:dy+10,width:356,height:bayH,fill:NEW});
+      if(exist>0&&radd>0)el('rect',{x:52,y:dy+10,width:356,height:Math.max(8,bayH*exist/Math.max(1,exist+radd)),fill:OLD,opacity:.85});
+      for(var fx=52;fx<=398;fx+=51)el('rect',{x:fx,y:dy+10,width:10,height:bayH+18,fill:WOOD});
+      txt(230,dy+10+bayH/2+4,'INSULATION R-'+target+' BETWEEN JOISTS',11,'#ffffff');
+      txt(230,dy+10+bayH+44,'CRAWLSPACE / UNHEATED BELOW',10,'#2f6fb2');
+      txt(230,282,L+' FT × '+W+' FT — '+area.toLocaleString()+' SQ FT',11,INK);
+      $('cutCap').textContent='Floor insulation only works held tight against the subfloor. Batts that sag even an inch leave an air gap that quietly cancels much of their R-value — support them with wire or netting.';
+    }
+  }
+
+  function calc(){
+    var m=MATS[matKey];
+    var zone=parseInt($('zone').value,10)||5;
+    var target=Math.max(0,Math.round(num('targetR',49)));
+    var exist=Math.max(0,Math.round(num('existR',11)));
+    var radd=Math.max(0,target-exist);
+    var L=Math.max(0.5,num('dimL',40)), W=Math.max(0.5,num('dimW',30));
+    var area=L*W;
+    var price=Math.max(0,num('pkgPrice',m.price));
+    var labRate=Math.max(0,num('labRate',m.lab));
+    var waste=Math.max(0,num('wastePct',5));
+    var heatPrice=Math.max(0,num('heatPrice',1.30));
+    var job=jobFor(matKey,area,radd,price,labRate,waste);
+    var lab=pro?area*labRate:0;
+    var total=job.mat+lab;
+    var spName=space==='attic'?'Attic':(space==='wall'?'Wall':'Floor');
+
+    /* label band */
+    $('pb-zone').textContent='ZONE '+zone+' · '+spName.toUpperCase();
+    $('pb-type').textContent=m.name;
+    $('pb-sub').textContent=(exist>0?('Top-up over existing R-'+exist+' · target R-'+target):('From empty · target R-'+target))+' · '+spName.toLowerCase()+' · climate zone '+zone;
+    $('barcodeLab').textContent='R-'+target+' · ZONE '+zone+' · DO NOT COMPRESS';
+
+    /* big number */
+    $('r-buy').textContent=job.count.toLocaleString();
+    $('r-unit').textContent=m.unit+' to buy';
+    $('r-sub').textContent=L+' × '+W+' ft '+spName.toLowerCase()+' · '+area.toLocaleString()+' sq ft · '+(radd>0?('adding R-'+radd+'.'):('already at target.'));
+    $('r-area').textContent=area.toLocaleString()+' sq ft';
+    $('r-rvals').textContent='R-'+exist+' → R-'+target+' (add R-'+radd+')';
+    if(m.form==='blown'){
+      $('r-depthlab').textContent='Depth to add';
+      var addIn=radd/m.rPerIn, totIn=exist/m.rPerIn+addIn;
+      $('r-depth').textContent=f1(addIn)+' in ('+f1(totIn)+' in total)';
+      $('r-covlab').textContent='Coverage per bag at R-'+radd;
+      $('r-cov').textContent=radd>0?f1(job.covPer)+' sq ft':'—';
+    } else if(m.form==='batt'){
+      $('r-depthlab').textContent='Layers needed';
+      $('r-depth').textContent=radd>0?(job.layers+' × R-'+m.r+' batt'+(job.layers>1?'s':'')+' (R-'+(job.layers*m.r)+' total)'):'0';
+      $('r-covlab').textContent='Coverage per package';
+      $('r-cov').textContent=m.cov+' sq ft';
+    } else {
+      $('r-depthlab').textContent='Layers needed';
+      $('r-depth').textContent=radd>0?(job.layers+' × R-'+m.r+' sheet'+(job.layers>1?'s':'')+' (R-'+(job.layers*m.r)+' total)'):'0';
+      $('r-covlab').textContent='Coverage per sheet';
+      $('r-cov').textContent=m.cov+' sq ft';
+    }
+    $('r-mcost').textContent=fmt$(job.mat);
+    $('r-lab').textContent=pro?fmt$(lab):'$0 — DIY';
+    $('r-waste').textContent=waste+'% — in the count';
+
+    /* labour share, heating saving & payback (heat-loss model) */
+    var proTotal=job.mat+area*labRate;
+    $('r-labshare').textContent=(pro&&total>0)?(Math.round(lab/total*100)+'% of total'):'0% — DIY';
+    var hdd=HDD[zone]||6100;
+    $('hddShow').value=hdd.toLocaleString();
+    $('hddHint').textContent='Zone '+zone+' runs about '+hdd.toLocaleString()+' heating degree days a year. The label estimates the heating saving from a heat-loss model — area × HDD × 24 × (1/R before − 1/R after) — and the simple payback on the job. Cooling savings in hot zones come on top.';
+    var rBefore=exist>0?exist:3, rAfter=exist>0?target:target+3;
+    var saveYr=(radd>0&&rAfter>rBefore)?area*hdd*24*(1/rBefore-1/rAfter)/100000*heatPrice:0;
+    $('r-save').textContent=saveYr>0?(fmt$(saveYr)+' / yr'):'$0 / yr';
+    $('r-payback').textContent=saveYr>0?(f1(proTotal/saveYr)+' yr pro · '+f1(job.mat/saveYr)+' yr DIY'):'—';
+
+    /* note */
+    var note='';
+    if(radd<=0){note='Your existing R-'+exist+' already meets the R-'+target+' target for this space and zone — nothing to buy. If some areas are thinner than others, level those up instead.';}
+    else if(m.form==='batt'&&job.layers>1&&space==='wall'){note='A wall cavity fits ONE batt — '+job.layers+' layers will not go in. Hit R-'+target+' with a cavity batt plus continuous rigid board outside the sheathing, or accept the highest-R batt the cavity holds.';}
+    else if(m.form==='batt'&&job.layers>1){note='Reaching R-'+target+' takes '+job.layers+' layers of R-'+m.r+'. Run the second layer across the joists, perpendicular to the first — it buries the joist thermal bridges and fills the gaps.';}
+    else if(m.form==='board'){note='Foam board must be covered by a thermal barrier (drywall) indoors in most codes, and every seam taped or foamed — an untaped board wall leaks air at every joint.';}
+    else if(m.form==='blown'&&space==='attic'){note='Fit vent baffles at the eaves before blowing, and mark the target depth ('+f1(radd/m.rPerIn+exist/m.rPerIn)+' in total) on the trusses — depth is how the job is checked.';}
+    if(m.form==='blown'&&!pro&&radd>0){var rental='Blower rental: free for 24 h with a minimum bag purchase (often 10 bags) at most big-box stores — standalone rental runs about $75 a day plus a deposit, so budget it if you are buying fewer bags.';note=note?(note+' '+rental):rental;}
+    var noteEl=$('r-note');
+    if(note){noteEl.textContent=note;noteEl.hidden=false;}else{noteEl.hidden=true;}
+
+    /* total box */
+    $('r-totlab').textContent=pro?'Total — pro installed':'Total — DIY (materials only)';
+    $('r-total').textContent=fmt$(total);
+    var lo=total*0.92, hi=total*1.18;
+    var per=area>0?total/area:0;
+    $('r-per').textContent='$'+per.toFixed(2)+' per sq ft insulated · typical range '+fmt$(lo)+'–'+fmt$(hi)+(pro?(' · DIY would be '+fmt$(job.mat)):(' · pro installed would be '+fmt$(job.mat+area*labRate)));
+
+    /* hero stats */
+    $('hs-area').textContent=area.toLocaleString()+' sq ft';
+    document.querySelector('#hs-area + span').textContent=spName+' area (default)';
+    $('hs-r').textContent='R-'+exist+' → R-'+target;
+    document.querySelector('#hs-r + span').textContent=(exist>0?'Top-up':'From empty')+', Zone '+zone;
+    $('hs-cost').textContent=fmt$(pro?total:(job.mat+area*labRate));
+    document.querySelector('#hs-cost + span').textContent='Pro cost (default)';
+
+    drawCut(area,target,exist,radd);
+
+    /* zone table highlight */
+    var zrows=document.querySelectorAll('#zoneBody tr');
+    for(var i=0;i<zrows.length;i++){
+      var on=parseInt(zrows[i].getAttribute('data-zone'),10)===zone;
+      zrows[i].className=on?'hl':'';
+      var cells=zrows[i].querySelectorAll('td');
+      for(var c=0;c<cells.length;c++){
+        if(cells[c].getAttribute('data-sp')===space&&on)cells[c].classList.add('hlcell');
+        else cells[c].classList.remove('hlcell');
+      }
+    }
+    /* material table (live) */
+    var mrows=document.querySelectorAll('.mat-table tbody tr');
+    for(var j=0;j<mrows.length;j++){
+      var key=mrows[j].getAttribute('data-mat'), mm=MATS[key];
+      mrows[j].className=(key===matKey)?'hl':'';
+      mrows[j].querySelector('.js-depth').textContent=radd>0?f1(radd/RIN[key])+' in':'0 in';
+      var pj=packagesFor(key,area,radd,waste);
+      mrows[j].querySelector('.js-pkg').textContent=pj.count.toLocaleString()+' '+mm.unit;
+    }
+    /* area table (live) */
+    var arows=document.querySelectorAll('.area-table tbody tr'), best=null, bestD=1e18;
+    for(var k=0;k<arows.length;k++){
+      var a=parseFloat(arows[k].getAttribute('data-area'));
+      var jj=jobFor(matKey,a,radd,price,labRate,waste);
+      arows[k].querySelector('.js-radd').textContent='R-'+radd;
+      arows[k].querySelector('.js-pkg').textContent=jj.count.toLocaleString()+' '+m.unit;
+      arows[k].querySelector('.js-mat').textContent=fmt$(jj.mat);
+      arows[k].querySelector('.js-tot').textContent=fmt$(jj.total);
+      var d=Math.abs(a-area); if(d<bestD){bestD=d;best=arows[k];}
+      arows[k].className='';
+    }
+    if(best)best.className='hl';
+
+    lastText='Insulation estimate — BuildPriceCalc\n'+
+      spName+' · '+L+' × '+W+' ft · '+area.toLocaleString()+' sq ft · Climate zone '+zone+'\n'+
+      'R-value: existing R-'+exist+' → target R-'+target+' (add R-'+radd+')\n'+
+      'Material: '+m.name+'\n'+
+      'Buy: '+job.count.toLocaleString()+' '+m.unit+' (incl. '+waste+'% waste allowance) — material '+fmt$(job.mat)+'\n'+
+      'Labour: '+(pro?(fmt$(lab)+' ('+Math.round(lab/total*100)+'% of total)'):'$0 (DIY)')+'\n'+
+      'Total ('+(pro?'pro installed':'DIY')+'): '+fmt$(total)+' ('+'$'+per.toFixed(2)+'/sq ft)\n'+
+      'Est. heating saving: '+(saveYr>0?(fmt$(saveYr)+' / yr · payback '+f1(proTotal/saveYr)+' yr pro · '+f1(job.mat/saveYr)+' yr DIY'):'$0 / yr');
+  }
+  var lastText='';
+
+  function setTargetFromZone(){
+    var zone=parseInt($('zone').value,10)||5;
+    $('targetR').value=ZONES[zone][space];
+    $('rHint').textContent='Zone '+zone+' '+space+' target is R-'+ZONES[zone][space]+'. '+(space==='attic'?'Existing R-11 is the classic 3½ in of old fiberglass batt. Not sure what you have? Enter its depth below — R is worked out depth-first.':(space==='wall'?'An empty cavity is R-0; most insulated 2×4 walls hold R-11 to R-13, 2×6 walls R-19.':'Floors over vented crawlspaces are very often R-0 — worth a look with a torch before assuming.'));
+  }
+  function setSpace(s,btn){
+    space=s;
+    var ids={attic:'spAttic',wall:'spWall',floor:'spFloor'};
+    for(var k in ids)$(ids[k]).setAttribute('aria-pressed',k===s?'true':'false');
+    $('spaceHint').textContent=SPACE_HINT[s];
+    $('dimLlab').textContent=(s==='wall')?'Wall length':'Length';
+    $('dimWlab').textContent=(s==='wall')?'Wall height':'Width';
+    setTargetFromZone();
+    calc();
+  }
+  function setMat(){
+    matKey=$('matSel').value;
+    var m=MATS[matKey];
+    $('pkgPrice').value=m.price;
+    $('pkgPriceLab').textContent=m.pkgLab;
+    $('labRate').value=m.lab;
+    $('matHint').textContent=m.hint;
+    calc();
+  }
+  function setPro(p){
+    pro=p;
+    $('segDiy').setAttribute('aria-pressed',p?'false':'true');
+    $('segPro').setAttribute('aria-pressed',p?'true':'false');
+    calc();
+  }
+
+  $('spAttic').addEventListener('click',function(){setSpace('attic')});
+  $('spWall').addEventListener('click',function(){setSpace('wall')});
+  $('spFloor').addEventListener('click',function(){setSpace('floor')});
+  $('zone').addEventListener('change',function(){setTargetFromZone();calc()});
+  $('matSel').addEventListener('change',setMat);
+  $('segDiy').addEventListener('click',function(){setPro(false)});
+  $('segPro').addEventListener('click',function(){setPro(true)});
+  var inputs=['targetR','existR','dimL','dimW','pkgPrice','labRate','wastePct','heatPrice'];
+  for(var i=0;i<inputs.length;i++)$(inputs[i]).addEventListener('input',calc);
+  function depthToR(){
+    var d=parseFloat($('existDepth').value);
+    if(!isNaN(d)&&d>0){var rpi=parseFloat($('existMat').value)||2.5;$('existR').value=Math.round(d*rpi);}
+    calc();
+  }
+  $('existDepth').addEventListener('input',depthToR);
+  $('existMat').addEventListener('change',depthToR);
+  $('calcForm').addEventListener('submit',function(e){e.preventDefault()});
+  $('copyBtn').addEventListener('click',function(){
+    var btn=this;
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this insulation estimate';btn.classList.remove('done')},1800);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastText).then(done,function(){fallback()});}else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=lastText;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+  setTargetFromZone();
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Deck Cost Calculator — estimate total deck building cost with state pricing, DIY vs pro, material vs labour split, shopping list and 10-year cost." />
+<link rel="canonical" href="https://buildpricecalc.us/deck-cost-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://buildpricecalc.us/deck-cost-calculator/" />
+<meta property="og:title" content="Deck Cost Calculator | Estimate Deck Building Cost (2026)" />
+<meta property="og:description" content="Deck Cost Calculator — estimate total deck building cost with state pricing, DIY vs pro, material vs labour split, shopping list and 10-year cost." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Deck Cost Calculator | Estimate Deck Building Cost (2026)" />
+<meta name="twitter:description" content="Deck Cost Calculator — estimate total deck building cost with state pricing, DIY vs pro, material vs labour split, shopping list and 10-year cost." />
+<link rel="icon" href="data:," />
+<title>Deck Cost Calculator | Estimate Deck Building Cost (2026)</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does a 12×16 deck cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About $8,126 as a midpoint for pressure-treated pine, professionally built, with railing, a short flight of stairs and the $250 permit included — realistically $7,151–$9,589 depending on your state and contractor. In composite, expect about $12,294 for the same deck. The worked example above shows every line of that maths."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does a deck cost per square foot in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Professionally built, deck and frame only: about $26/sq ft for pressure-treated pine, $33 for cedar, $42 for composite, $49 for premium composite and $46 for PVC — before railing, stairs and state differences. DIY roughly halves the pine figure because labour disappears."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is composite worth the extra cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On day one, composite costs about $3,200 more than pine on a 12×16 deck. Over 10 years, pine's staining, sealing and board repairs claw back roughly $1,800 of that, and composite still has most of its 25-year life left when pine is wearing out. If you plan to stay in the house 10+ years, composite usually wins; for a quick resale spruce-up, pine does."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much cheaper is DIY, really?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Labour is 40–55% of a pro quote, so DIY typically saves 35–45% of the total after you add back tool hire and disposal. On the 12×16 pine example above that is $1,862 saved ($2,112 of labour, minus $250 of tool hire) — pro $8,126 vs DIY $6,264, both including the $250 permit — in exchange for 3–5 weekends and carrying the risk on footings, flashing and code yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many deck boards do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As a rough guide, add 10–15% for waste, then divide your deck area by the area one board covers. For the full board-by-board count for your exact size, board length and layout, use the Deck Material Calculator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a permit to build a deck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually, yes — most US jurisdictions require a permit for an attached deck or any deck over a certain height or size (often 200 sq ft or 30″ off the ground, but it varies). Permits typically cost $150–$600. This calculator includes a permit as a priced input at $250 by default — edit it to match your local fee. Check your local building department before you dig; an unpermitted deck can stall a house sale years later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much extra does a second-story deck cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A second-story deck adds $9–$14 per sq ft for taller posts, bracing, longer stairs and extra inspection. This calculator uses $11.50 per sq ft, so on a 12×16 ft (192 sq ft) deck that is $2,208 for height — $1,776 more than a raised deck at $2.25 per sq ft — for a midpoint total of $9,902 in pressure-treated pine, pro build, including the $250 permit."
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#F6F5F1; --bg2:#EFEDE7;
+  --surface:#FFFFFF; --surface2:#F7F6F2; --surface3:#EDEBE4;
+  --ink:#131E18; --ink2:#52635A; --ink3:#8A978F;
+  --line:#E3E0D6; --line2:#D8D5CA;
+  --accent:#E4571D; --accent2:#C7430F; --accent-soft:#FFF1E8; --accent-ring:rgba(228,87,29,.18);
+  --forest:#12251C; --forest2:#1A3427; --forest-line:rgba(255,255,255,.12);
+  --good:#1B7A43; --good-soft:#E6F4EB;
+  --gold:#F2B84B;
+  --radius:18px; --radius-sm:12px;
+  --shadow-sm:0 1px 2px rgba(19,30,24,.05),0 4px 16px rgba(19,30,24,.04);
+  --shadow:0 2px 4px rgba(19,30,24,.05),0 16px 40px -12px rgba(19,30,24,.14);
+  --shadow-lg:0 24px 64px -16px rgba(18,37,28,.28),0 4px 16px rgba(18,37,28,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0D130F; --bg2:#111915;
+    --surface:#16211A; --surface2:#1B2820; --surface3:#223128;
+    --ink:#F0F3F0; --ink2:#A9B8AE; --ink3:#7E8F84;
+    --line:#26362C; --line2:#304439;
+    --accent:#FF7A3D; --accent2:#FF8F5C; --accent-soft:#2E1E13; --accent-ring:rgba(255,122,61,.22);
+    --forest:#0A1710; --forest2:#12251C;
+    --good:#4ADE80; --good-soft:#142A1C;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 40px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 24px 64px -16px rgba(0,0,0,.6),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.025em;font-weight:800}
+h1{font-size:clamp(2.75rem,6.2vw,4.35rem)}
+h2{font-size:clamp(1.9rem,3.8vw,2.6rem)}
+h3{font-size:1.12rem;letter-spacing:-.015em;font-weight:700}
+p{margin:0 0 1rem}
+a{color:var(--accent2);text-underline-offset:3px;font-weight:600}
+@media (prefers-color-scheme: dark){a{color:var(--accent2)}}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--accent);color:#fff}
+
+/* ---------- Header ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--forest);display:grid;place-items:center;flex:none;box-shadow:var(--shadow-sm)}
+@media (prefers-color-scheme: dark){.brand-mark{background:var(--accent)}}
+.brand b span{color:var(--accent)}
+.brand small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:9px 13px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;transition:background .15s,color .15s}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.nav-cta{background:var(--ink)!important;color:var(--bg)!important}
+.nav-cta:hover{background:var(--accent)!important;color:#fff!important}
+
+/* ---------- Hero ---------- */
+.hero{padding:56px 0 10px;display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:.83rem;font-weight:700;color:var(--ink2);box-shadow:var(--shadow-sm);margin-bottom:22px}
+.pill .dotlive{width:22px;height:22px;border-radius:50%;background:var(--good-soft);display:grid;place-items:center}
+.pill .dotlive i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:1.14rem;line-height:1.65;color:var(--ink2);max-width:34rem;margin-top:18px}
+.lede strong{color:var(--ink);font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn-primary{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;box-shadow:0 10px 24px -8px rgba(228,87,29,.55);transition:transform .15s,background .15s}
+.btn-primary:hover{background:var(--accent2);color:#fff;transform:translateY(-1px)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:var(--surface);color:var(--ink);text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid var(--line2);transition:border-color .15s}
+.btn-ghost:hover{border-color:var(--ink3)}
+.hero-meta{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:22px;font-size:.88rem;color:var(--ink3);font-weight:600}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta svg{color:var(--good);flex:none}
+/* Blueprint card */
+.plan{background:var(--forest);border-radius:22px;padding:22px 22px 18px;color:#EDF3EE;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+.plan:before{content:"";position:absolute;inset:0;background:radial-gradient(420px 220px at 85% -10%,rgba(242,184,75,.22),transparent 65%),radial-gradient(360px 260px at -10% 110%,rgba(228,87,29,.20),transparent 60%);pointer-events:none}
+.plan-head{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
+.plan-head .t{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9DB4A6}
+.plan-head .v{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:1.02rem;margin-top:3px}
+.plan-badge{position:relative;background:rgba(255,255,255,.08);border:1px solid var(--forest-line);border-radius:999px;padding:6px 12px;font-size:.78rem;font-weight:700;color:#F6C87E;white-space:nowrap}
+.plan svg{position:relative;width:100%;height:auto;display:block}
+.plan-foot{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
+.plan-foot div{background:rgba(255,255,255,.06);border:1px solid var(--forest-line);border-radius:12px;padding:10px 12px}
+.plan-foot .k{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9DB4A6}
+.plan-foot .n{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:1.02rem;margin-top:2px}
+
+/* ---------- Calculator ---------- */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-lg);margin:34px 0 14px;display:grid;grid-template-columns:1.02fr .98fr;overflow:hidden}
+.calc-form{padding:32px 32px 26px}
+.calc-form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:6px}
+.calc-form h2{font-size:1.5rem;letter-spacing:-.02em}
+.calc-form .sub{color:var(--ink2);font-size:.94rem;margin-bottom:8px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.76rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap;margin-top:4px}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+fieldset{border:0;margin:0;padding:20px 0 2px;border-top:1px solid var(--line)}
+fieldset:first-of-type{border-top:0;padding-top:14px}
+legend{font-size:.78rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:var(--ink);padding:0;margin-bottom:14px;display:flex;align-items:center;gap:9px;float:left;width:100%}
+legend .step{width:22px;height:22px;border-radius:7px;background:var(--accent-soft);color:var(--accent2);display:inline-grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:0}
+@media (prefers-color-scheme: dark){legend .step{color:var(--accent2)}}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;clear:both}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;clear:both}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px;letter-spacing:-.01em}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.8rem}
+input[type=number],input[type=text],select{width:100%;min-height:50px;padding:11px 14px;font:inherit;font-size:1rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);transition:border-color .15s,box-shadow .15s,background .15s;appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2352635A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:40px}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--accent);background:var(--surface);box-shadow:0 0 0 4px var(--accent-ring)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.input-unit{position:relative}
+.input-unit input{padding-right:48px}
+.input-unit .unit{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ink3);font-size:.85rem;font-weight:700;pointer-events:none}
+.seg{display:flex;background:var(--surface3);border-radius:999px;padding:4px;gap:4px;clear:both}
+.seg button{flex:1;min-height:46px;border:0;background:transparent;color:var(--ink2);font:inherit;font-weight:700;font-size:.95rem;cursor:pointer;padding:9px 8px;border-radius:999px;transition:background .15s,color .15s,box-shadow .15s}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 2px 8px rgba(19,30,24,.14)}
+.checkline{display:flex;gap:12px;align-items:flex-start;padding:14px 15px;background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);cursor:pointer;min-height:50px;transition:border-color .15s,background .15s}
+.checkline:hover{border-color:var(--line2)}
+.checkline:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.checkline input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none;cursor:pointer}
+.checkline span{font-size:.9rem;color:var(--ink2);line-height:1.45}
+.checkline b{display:block;font-size:.95rem;color:var(--ink)}
+details.prices{border:1.5px dashed var(--line2);border-radius:var(--radius-sm);padding:2px 16px 12px;margin-top:18px;background:var(--surface2)}
+details.prices summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:46px;display:flex;align-items:center;font-size:.95rem}
+details.prices .grid3{margin-top:4px}
+/* Results */
+.calc-out{background:linear-gradient(165deg,var(--forest2) 0%,var(--forest) 55%);color:#EDF3EE;padding:32px;display:flex;flex-direction:column;position:relative}
+.calc-out:before{content:"";position:absolute;inset:0;background:radial-gradient(480px 240px at 90% -5%,rgba(242,184,75,.16),transparent 65%);pointer-events:none}
+.calc-out>*{position:relative}
+.calc-out .out-label{font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#9DB4A6}
+.range{font-size:clamp(2.15rem,4.6vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:10px 0 4px;color:#fff}
+.range-note{color:#B9CABE;font-size:.9rem;line-height:1.55;margin-bottom:20px}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.stat{background:rgba(255,255,255,.055);border:1px solid var(--forest-line);border-radius:14px;padding:13px 15px}
+.stat .k{font-size:.7rem;color:#9DB4A6;font-weight:800;text-transform:uppercase;letter-spacing:.09em}
+.stat .v{font-family:"JetBrains Mono",monospace;font-size:1.24rem;font-weight:700;margin-top:3px;color:#fff}
+.splitbar{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:8px 0 10px;background:rgba(255,255,255,.1)}
+.splitbar .mat{background:var(--accent);transition:width .35s ease}
+.splitbar .lab{background:#E9E4D8;transition:width .35s ease}
+.split-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem;color:#B9CABE;margin-bottom:18px}
+.split-legend b{color:#fff}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.breakdown{border-top:1px solid var(--forest-line)}
+.breakdown .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:.95rem}
+.breakdown .row span:first-child{color:#B9CABE}
+.breakdown .row .mono{font-weight:600;white-space:nowrap;color:#fff}
+.breakdown .row.total{font-weight:800;font-size:1.06rem;border-bottom:0;padding-top:12px}
+.breakdown .row.total span:first-child{color:#fff}
+.shop{margin-top:16px;background:#fff;color:var(--ink);border-radius:16px;padding:18px 19px;box-shadow:0 12px 28px -10px rgba(0,0,0,.35)}
+.shop h3{margin-bottom:10px;font-size:1.02rem;display:flex;align-items:center;gap:9px}
+.shop h3 svg{color:var(--accent);flex:none}
+.shop ul{margin:0;padding:0;list-style:none}
+.shop li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;font-size:.94rem;border-bottom:1px dashed var(--line)}
+.shop li:last-child{border-bottom:0}
+.shop li span:first-child{color:var(--ink2)}
+.shop li b{font-family:"JetBrains Mono",monospace;font-weight:700;white-space:nowrap;font-size:.9rem}
+.shop .fine{font-size:.82rem;color:var(--ink3);margin-top:9px;line-height:1.5}
+.tenyr{margin-top:16px;font-size:.94rem;color:#B9CABE;line-height:1.6;background:rgba(255,255,255,.055);border:1px solid var(--forest-line);border-radius:14px;padding:13px 15px}
+.tenyr b{color:#F6C87E}
+.copy-btn{margin-top:16px;min-height:52px;width:100%;border:0;border-radius:999px;background:var(--accent);color:#fff;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;padding:13px;display:inline-flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 12px 26px -8px rgba(228,87,29,.55);transition:background .15s,transform .15s}
+.copy-btn:hover{background:var(--accent2);transform:translateY(-1px)}
+.copy-msg{font-size:.88rem;color:#4ADE80;min-height:1.3em;margin-top:9px;text-align:center;font-weight:600}
+
+/* ---------- Sections ---------- */
+section.block{padding:52px 0 4px}
+.sec-head{max-width:46rem;margin-bottom:24px}
+.sec-tag{display:flex;align-items:center;gap:10px;font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--accent2);margin-bottom:12px}
+.sec-tag:before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.sec-intro{color:var(--ink2);margin-top:12px;font-size:1.02rem;line-height:1.65}
+.sec-intro strong{color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:26px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow-sm)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.97rem}
+caption{text-align:left;font-weight:700;padding:18px 20px 6px;font-size:1.06rem;letter-spacing:-.01em}
+th,td{padding:12px 20px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);font-weight:800;border-bottom:1px solid var(--line2);background:var(--surface2)}
+tbody tr{transition:background .12s}
+tbody tr:hover td{background:var(--surface2)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.hl td{background:var(--accent-soft);font-weight:700}
+td.num,th.num{font-family:"JetBrains Mono",monospace;font-size:.9rem}
+.note{font-size:.9rem;color:var(--ink2);margin-top:12px;line-height:1.6}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.driver-list{list-style:none;margin:0;padding:0}
+.driver-list li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:start}
+.driver-list li:first-child{padding-top:2px}
+.driver-list li:last-child{border-bottom:0;padding-bottom:2px}
+.driver-list .impact{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--accent2);font-size:.86rem;background:var(--accent-soft);border-radius:999px;padding:5px 10px;text-align:center;white-space:nowrap}
+.driver-list b{display:block;margin-bottom:3px;font-size:1rem}
+.driver-list p{margin:0;color:var(--ink2);font-size:.95rem;line-height:1.6}
+.example-lines{width:100%;border-collapse:collapse;min-width:0}
+.example-lines td,.example-lines th{border-bottom:1px solid var(--line);padding:10px 4px}
+.example-lines tr:last-child td{border-bottom:0;font-weight:800;font-size:1.03rem;color:var(--ink)}
+.bar-row{display:grid;grid-template-columns:118px 1fr 92px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem;font-weight:600}
+.bar-row:last-child{border-bottom:0}
+.bar-track{height:14px;background:var(--surface3);border-radius:999px;overflow:hidden;display:flex}
+.bar-init{background:var(--forest)}
+@media (prefers-color-scheme: dark){.bar-init{background:#D8E2DA}}
+.bar-maint{background:var(--accent)}
+.bar-val{font-family:"JetBrains Mono",monospace;font-weight:700;text-align:right;font-size:.9rem}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:2px 20px;box-shadow:var(--shadow-sm);transition:border-color .15s}
+.faq details[open]{border-color:var(--line2)}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.04rem;padding:16px 0;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-family:"JetBrains Mono",monospace;font-weight:600;font-size:1.3rem;color:var(--accent);flex:none;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--ink2);padding-bottom:16px;line-height:1.65}
+.formula{background:var(--forest);color:#EDF3EE;border-radius:var(--radius);padding:26px;font-family:"JetBrains Mono",monospace;font-size:.9rem;line-height:1.95;white-space:pre-wrap;word-break:break-word;box-shadow:var(--shadow)}
+.formula .c{color:#8FA89A}
+.trap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm);transition:transform .15s,box-shadow .15s}
+.trap:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.trap .tnum{font-family:"JetBrains Mono",monospace;font-size:.78rem;font-weight:700;color:var(--accent2);background:var(--accent-soft);width:34px;height:34px;border-radius:10px;display:grid;place-items:center;margin-bottom:14px}
+.trap h3{margin-bottom:7px}
+.trap p{color:var(--ink2);font-size:.94rem;margin:0;line-height:1.6}
+footer{margin-top:64px;background:var(--forest);color:#B9CABE;padding:38px 0 44px;font-size:.92rem}
+footer .wrap{display:grid;gap:8px}
+footer strong{color:#fff}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;gap:30px;padding-top:38px}
+  .calc{grid-template-columns:1fr}
+  .two-col,.trap-grid{grid-template-columns:1fr}
+  .sitebar nav a:not(.nav-cta){display:none}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .grid2{grid-template-columns:1fr 1fr}
+  .grid3{grid-template-columns:1fr}
+  .calc-form,.calc-out{padding:24px 20px}
+  .calc{border-radius:20px}
+  .bar-row{grid-template-columns:92px 1fr 80px}
+  th,td{padding:11px 14px}
+  .plan-foot{grid-template-columns:1fr 1fr 1fr;gap:7px}
+  .plan-foot div{padding:8px 9px}
+  .plan-foot .n{font-size:.88rem}
+  .table-scroll{overflow-x:visible}
+  .table-scroll table{min-width:0}
+  .table-scroll thead{display:none}
+  .table-scroll tbody tr{display:block;padding:10px 16px 12px;border-bottom:2px solid var(--line2)}
+  .table-scroll tbody tr:last-child{border-bottom:0}
+  .table-scroll tbody td{display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-align:right;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .table-scroll tbody tr td:last-child{border-bottom:0}
+  .table-scroll tbody td::before{content:attr(data-label);font-weight:700;text-align:left;color:var(--ink3);font-size:.76rem;text-transform:uppercase;letter-spacing:.05em}
+  .table-scroll tbody td:first-child{font-weight:800;font-size:1.03rem}
+  .table-scroll tbody td:first-child::before{content:""}
+  .driver-list li{grid-template-columns:88px 1fr}
+}
+@media print{
+  .sitebar nav,.copy-btn,.hero-actions{display:none}
+  .calc{grid-template-columns:1fr}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="#calculator" aria-label="BuildPriceCalc — home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2B84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3v-4Z"/><path d="m13 7 4 4"/><path d="M8 12l1.5 1.5M11 9l1.5 1.5M14 6l1.5 1.5"/></svg></span>
+      <span><b>Build<span>Price</span>Calc</b><small>Building calculators</small></span>
+    </a>
+    <nav aria-label="On this page">
+      <a href="#cost-by-material">Materials</a>
+      <a href="#cost-by-size">Cost by size</a>
+      <a href="#ten-year">10-year cost</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#calculator">Use calculator</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div>
+      <div class="pill"><span class="dotlive"><i></i></span> 2026 US rates · Reviewed 26 November 2026</div>
+      <h1>Deck Cost <em>Calculator</em></h1>
+      <p class="lede">Most deck calculators give you one half of the answer — a price with no board count, or a board count with no price. This deck cost calculator gives you <strong>both</strong>: a realistic total cost <strong>range</strong> for your state and build style, plus the <strong>shopping list</strong> — deck boards, joists, posts and screws — and what the deck really costs over 10 years.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#calculator">Calculate my deck <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
+        <a class="btn-ghost" href="#worked-example">See a worked example</a>
+      </div>
+      <div class="hero-meta">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No signup</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Answer in under 10 seconds</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All 50 states</span>
+      </div>
+    </div>
+    <div class="plan" aria-hidden="true">
+      <div class="plan-head">
+        <div><div class="t">Worked example · Top view</div><div class="v">16 × 12 ft deck plan</div></div>
+        <div class="plan-badge">29 boards · 13 joists</div>
+      </div>
+      <svg viewBox="0 0 460 252" role="img" aria-label="Top-down plan of a 16 by 12 foot deck">
+        <defs><pattern id="boards" width="460" height="14" patternUnits="userSpaceOnUse"><rect width="460" height="14" fill="#1E3D2C"/><line x1="0" y1="13" x2="460" y2="13" stroke="#0E1F16" stroke-width="2"/></pattern></defs>
+        <rect x="52" y="30" width="356" height="176" rx="6" fill="url(#boards)" stroke="#F2B84B" stroke-width="2"/>
+        <g stroke="#E4571D" stroke-width="2" stroke-dasharray="5 5" opacity=".9"><line x1="52" y1="30" x2="52" y2="206"/><line x1="408" y1="30" x2="408" y2="206"/></g>
+        <g fill="#F2B84B"><circle cx="52" cy="30" r="5"/><circle cx="230" cy="30" r="5"/><circle cx="408" cy="30" r="5"/><circle cx="52" cy="206" r="5"/><circle cx="230" cy="206" r="5"/><circle cx="408" cy="206" r="5"/></g>
+        <g font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#EDF3EE">
+          <text x="230" y="18" text-anchor="middle">16 ft — length</text>
+          <text x="428" y="122">12 ft</text>
+          <text x="66" y="196" font-size="11" fill="#9DB4A6">HOUSE →</text>
+        </g>
+        <rect x="330" y="206" width="78" height="30" fill="none" stroke="#9DB4A6" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <text x="369" y="226" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#9DB4A6">STAIRS</text>
+      </svg>
+      <div class="plan-foot">
+        <div><div class="k">Area</div><div class="n">192 sq ft</div></div>
+        <div><div class="k">Midpoint</div><div class="n">$8,126</div></div>
+        <div><div class="k">Per sq ft</div><div class="n">$42.32</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CALCULATOR ============ -->
+  <div class="calc" id="calculator">
+    <form class="calc-form" id="calcForm" autocomplete="off">
+      <div class="calc-form-head">
+        <div><h2>Your deck</h2><p class="sub">Change anything — the estimate updates instantly.</p></div>
+        <span class="live-tag"><i></i> LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend><span class="step">01</span> Size &amp; height</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="len">Length <span class="hint">(along the house)</span></label>
+            <div class="input-unit"><input type="number" id="len" value="16" min="4" max="60" step="1" inputmode="decimal" /><span class="unit">ft</span></div>
+          </div>
+          <div class="field">
+            <label for="wid">Width <span class="hint">(out from the house)</span></label>
+            <div class="input-unit"><input type="number" id="wid" value="12" min="4" max="60" step="1" inputmode="decimal" /><span class="unit">ft</span></div>
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px">
+          <label for="height">Height off the ground</label>
+          <select id="height">
+            <option value="0">Ground level — under 2 ft (+$0/sq ft)</option>
+            <option value="2.25" selected>Raised — 2 to 6 ft (+$2.25/sq ft)</option>
+            <option value="5">High — 6 to 10 ft (+$5.00/sq ft, taller posts &amp; bracing)</option>
+            <option value="11.5">Second-story — over 10 ft (+$11.50/sq ft, within the $9–$14/sq ft range)</option>
+          </select>
+          <p class="note" style="margin-top:8px">Height changes the price: the adder is per sq ft, so switching from Raised to Second-story adds $9.25/sq ft — $1,776 on a 192 sq ft deck.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">02</span> Material &amp; location</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="material">Deck surface</label>
+            <select id="material">
+              <option value="pt" selected>Pressure-treated pine</option>
+              <option value="cedar">Cedar</option>
+              <option value="composite">Composite</option>
+              <option value="trex">Premium composite (Trex-grade)</option>
+              <option value="pvc">PVC</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="state">State</label>
+            <select id="state"></select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">03</span> Who builds it?</legend>
+        <div class="seg" role="group" aria-label="DIY or professional">
+          <button type="button" id="btnPro" aria-pressed="true">Hire a pro</button>
+          <button type="button" id="btnDiy" aria-pressed="false">DIY — I build it</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">04</span> Layout, railing &amp; stairs</legend>
+        <div class="field" style="margin-bottom:12px">
+          <label for="layout">Board layout</label>
+          <select id="layout">
+            <option value="0.10" selected>Straight boards — 10% waste</option>
+            <option value="0.12">Picture frame border — 12% waste</option>
+            <option value="0.15">Diagonal (45°) — 15% waste, joists at 12″ spacing</option>
+          </select>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="railing">Railing <span class="hint">(linear ft)</span></label>
+            <div class="input-unit"><input type="number" id="railing" value="40" min="0" max="300" step="1" inputmode="decimal" /><span class="unit">LF</span></div>
+          </div>
+          <div class="field">
+            <label for="steps">Stair steps</label>
+            <div class="input-unit"><input type="number" id="steps" value="4" min="0" max="20" step="1" inputmode="numeric" /><span class="unit">steps</span></div>
+          </div>
+        </div>
+        <div class="grid2" style="margin-top:12px">
+          <div class="field">
+            <label for="permit">Building permit <span class="hint">(flat fee)</span></label>
+            <div class="input-unit"><input type="number" id="permit" value="250" min="0" max="5000" step="10" inputmode="decimal" /><span class="unit">$</span></div>
+          </div>
+          <div class="field">
+            <label aria-hidden="true">&nbsp;</label>
+            <p class="hint" style="font-size:.85rem;color:var(--ink2);line-height:1.5;margin:0;padding-top:2px">Priced input, included in the total. Typical range $150–$600 — set it to your local fee, or 0 if no permit is required.</p>
+          </div>
+        </div>
+        <label class="checkline" style="margin-top:12px">
+          <input type="checkbox" id="autoRail" checked />
+          <span><b>Estimate my railing for me</b>Three open sides — both ends plus the outer edge. Untick to type your own.</span>
+        </label>
+        <label class="checkline" style="margin-top:10px">
+          <input type="checkbox" id="tearout" />
+          <span><b>Remove an old deck first</b>Adds tear-out and disposal at $6.50 per sq ft.</span>
+        </label>
+      </fieldset>
+
+      <details class="prices">
+        <summary>Adjust the prices (2026 defaults)</summary>
+        <div class="grid3">
+          <div class="field">
+            <label for="priceMat">Materials <span class="hint">$/sq ft</span></label>
+            <input type="number" id="priceMat" step="0.25" min="1" max="120" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceLab">Labour <span class="hint">$/sq ft</span></label>
+            <input type="number" id="priceLab" step="0.25" min="0" max="120" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceRail">Railing <span class="hint">$/linear ft</span></label>
+            <input type="number" id="priceRail" step="1" min="0" max="300" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note">Got a local quote? Type its per-sq-ft rates in here and the whole estimate — including the 10-year cost — follows your numbers, not ours.</p>
+      </details>
+    </form>
+
+    <div class="calc-out" aria-live="polite">
+      <div class="out-label">Estimated total · <span id="outContext">16 × 12 ft · pressure-treated · pro build</span></div>
+      <div class="range" id="outRange">$0 – $0</div>
+      <div class="range-note">A range, not a single number — real quotes vary by contractor, site access and lumber prices. Budget for the middle, be pleased if you land low.</div>
+
+      <div class="stat-row">
+        <div class="stat"><div class="k">Midpoint total</div><div class="v" id="outMid">$0</div></div>
+        <div class="stat"><div class="k">Per sq ft</div><div class="v" id="outSqft">$0</div></div>
+        <div class="stat"><div class="k">Deck area</div><div class="v" id="outArea">0 sq ft</div></div>
+        <div class="stat"><div class="k" id="outSaveK">If you DIY instead</div><div class="v" id="outSave">$0</div></div>
+      </div>
+
+      <div class="out-label">Where the money goes</div>
+      <div class="splitbar" aria-hidden="true"><div class="mat" id="splitMat" style="width:60%"></div><div class="lab" id="splitLab" style="width:40%"></div></div>
+      <div class="split-legend">
+        <span><span class="dot" style="background:var(--accent)"></span>Materials <b id="splitMatV">$0</b></span>
+        <span><span class="dot" style="background:#E9E4D8"></span>Labour <b id="splitLabV">$0</b></span>
+      </div>
+
+      <div class="breakdown" id="breakdown"></div>
+
+      <div class="shop">
+        <h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Shopping list — what to actually buy</h3>
+        <ul id="shopList"></ul>
+        <div class="fine" id="shopNote"></div>
+      </div>
+
+      <div class="tenyr" id="tenYr"></div>
+
+      <button type="button" class="copy-btn" id="copyBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy this estimate</button>
+      <div class="copy-msg" id="copyMsg" role="status"></div>
+    </div>
+  </div>
+  <p class="note">Estimates use the 2026 benchmark rates in <a href="#how-it-works">How this deck cost calculator works</a> and the <a href="#sources-benchmarks">sources &amp; benchmarks table (reviewed 26 November 2026)</a>. They are planning numbers, not quotes — lumber prices move, and only a contractor who has seen your yard can give you a firm price.</p>
+
+  <!-- ============ COST BY MATERIAL ============ -->
+  <section class="block" id="cost-by-material">
+    <div class="sec-head"><div class="sec-tag">Compare materials</div><h2>Deck Cost by Material in 2026</h2>
+    <p class="sec-intro">The frame underneath — joists, beams, posts, footings — costs about the same whatever you walk on: roughly <strong>$8.50 per sq ft</strong>. What changes the price is the surface. Here is the full picture for a typical 12×16 ft deck, professionally built, before state adjustment:</p></div>
+    <div class="table-scroll">
+      <table>
+        <caption>Material comparison — 12×16 ft (192 sq ft), pro build</caption>
+        <thead><tr><th>Material</th><th class="num">Materials $/sq ft</th><th class="num">Labour $/sq ft</th><th class="num">Total for 12×16</th><th class="num">Lifespan</th><th class="num">Cost per year</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Pressure-treated pine</td><td class="num" data-label="Materials $/sq ft">$14.75</td><td class="num" data-label="Labour $/sq ft">$11.00</td><td class="num" data-label="Total for 12×16">$4,944</td><td class="num" data-label="Lifespan">~15 yrs</td><td class="num" data-label="Cost per year">$330</td></tr>
+          <tr><td data-label="">Cedar</td><td class="num" data-label="Materials $/sq ft">$20.90</td><td class="num" data-label="Labour $/sq ft">$12.00</td><td class="num" data-label="Total for 12×16">$6,317</td><td class="num" data-label="Lifespan">~20 yrs</td><td class="num" data-label="Cost per year">$316</td></tr>
+          <tr><td data-label="">Composite</td><td class="num" data-label="Materials $/sq ft">$29.25</td><td class="num" data-label="Labour $/sq ft">$13.00</td><td class="num" data-label="Total for 12×16">$8,112</td><td class="num" data-label="Lifespan">~25 yrs</td><td class="num" data-label="Cost per year">$324</td></tr>
+          <tr><td data-label="">Premium composite (Trex-grade)</td><td class="num" data-label="Materials $/sq ft">$35.00</td><td class="num" data-label="Labour $/sq ft">$14.00</td><td class="num" data-label="Total for 12×16">$9,408</td><td class="num" data-label="Lifespan">~30 yrs</td><td class="num" data-label="Cost per year">$314</td></tr>
+          <tr><td data-label="">PVC</td><td class="num" data-label="Materials $/sq ft">$32.00</td><td class="num" data-label="Labour $/sq ft">$13.50</td><td class="num" data-label="Total for 12×16">$8,736</td><td class="num" data-label="Lifespan">~30 yrs</td><td class="num" data-label="Cost per year">$291</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Deck surface and frame only — railing, stairs, tear-out and the permit ($250 by default in the calculator) are extra, and the calculator above adds them. Rates reviewed 26 November 2026 — see the <a href="#sources-benchmarks">benchmark table</a> for sources. The surprise in this table: once you divide by lifespan, the “expensive” materials cost about the same per year as pressure-treated pine — before you even count staining and sealing.</p>
+  </section>
+
+  <!-- ============ COST BY SIZE ============ -->
+  <section class="block" id="cost-by-size">
+    <div class="sec-head"><div class="sec-tag">Live from your calculator</div><h2>Deck Cost by Size</h2>
+    <p class="sec-intro">These figures follow the calculator: <strong id="sizeContext">pressure-treated pine, hired pro, national-average pricing</strong>, deck and frame only. Change the material, state or DIY setting above and this table updates with it.</p></div>
+    <div class="table-scroll">
+      <table>
+        <caption>Estimated cost by deck size</caption>
+        <thead><tr><th>Deck size</th><th class="num">Area</th><th class="num">Materials</th><th class="num">Labour</th><th class="num">Total</th><th class="num">Per sq ft</th></tr></thead>
+        <tbody id="sizeBody"></tbody>
+      </table>
+    </div>
+    <p class="note">Bigger decks cost less per square foot in real life — the crew and footings are already there. This table keeps the rate flat so you can compare sizes fairly; treat the largest sizes as slight overestimates.</p>
+  </section>
+
+  <!-- ============ WHAT DRIVES COST ============ -->
+  <section class="block" id="drivers">
+    <div class="sec-head"><div class="sec-tag">Know the levers</div><h2>What Drives Deck Cost?</h2>
+    <p class="sec-intro">Two decks the same size can differ by $5,000. These are the levers, in the order they usually bite:</p></div>
+    <div class="card">
+      <ul class="driver-list">
+        <li><span class="impact">±40%</span><span><b>Surface material</b><p>Pressure-treated pine to premium composite more than doubles the materials bill. It is the single biggest decision you will make.</p></span></li>
+        <li><span class="impact">±45%</span><span><b>DIY vs hiring a pro</b><p>Labour is typically 40–55% of a pro quote. Building it yourself removes most of that — and adds your weekends, tool hire, and the risk of a footing poured in the wrong place.</p></span></li>
+        <li><span class="impact">±28%</span><span><b>Where you live</b><p>Labour rates in coastal California and the Northeast run roughly 25–30% above the national average; much of the Southeast and Midwest runs 5–10% below. That is why this calculator asks for your state.</p></span></li>
+        <li><span class="impact">+$40–65/LF</span><span><b>Railing</b><p>The line item people forget. A 12×16 deck with three open sides needs about 40 LF of railing — $1,600 in wood at $40/LF, $2,600+ in composite or metal at $65/LF, before you add a gate.</p></span></li>
+        <li><span class="impact">+$225</span><span><b>Each stair step</b><p>Stringers, treads, a handrail and often a concrete pad at the bottom. A high deck with 8–10 steps can add $2,000 or more.</p></span></li>
+        <li><span class="impact">+$250</span><span><b>Permit</b><p>A priced input in the calculator, $250 by default (typical range $150–$600). Edit it to your local building department fee — it is added as a flat fee after the state multiplier, not per sq ft.</p></span></li>
+        <li><span class="impact">+$9–$14/sq ft</span><span><b>Height &amp; second-story</b><p>Ground level adds $0/sq ft, raised (2–6 ft) $2.25/sq ft, high (6–10 ft) $5.00/sq ft, and second-story (over 10 ft) $11.50/sq ft in this calculator — inside the $9–$14/sq ft benchmark range for taller posts, bracing, longer stairs and extra inspection. Diagonal boards need joists at 12″ spacing and waste 15% instead of 10%.</p></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ WORKED EXAMPLE ============ -->
+  <section class="block" id="worked-example">
+    <div class="sec-head"><div class="sec-tag">Worked example</div><h2>How Much Does a 12×16 Deck Cost?</h2>
+    <p class="sec-intro">The most common deck in America, worked through in full: 12×16 ft, pressure-treated pine, raised about 3 ft, hired pro, national-average pricing (state multiplier ×1.00), 40 LF of railing, 4 stair steps and the $250 permit.</p></div>
+    <div class="two-col">
+      <div class="card">
+        <h3 style="margin-bottom:12px">The worked example</h3>
+        <table class="example-lines">
+          <tr><td>Decking + frame materials (192 sq ft × $14.75)</td><td class="num">$2,832</td></tr>
+          <tr><td>Labour (192 sq ft × $11.00)</td><td class="num">$2,112</td></tr>
+          <tr><td>Railing (40 LF × $40)</td><td class="num">$1,600</td></tr>
+          <tr><td>Stairs (4 steps × $225)</td><td class="num">$900</td></tr>
+          <tr><td>Height adder — raised deck (192 × $2.25)</td><td class="num">$432</td></tr>
+          <tr><td>Building permit (flat fee, default)</td><td class="num">$250</td></tr>
+          <tr><td>Total (midpoint)</td><td class="num">$8,126</td></tr>
+        </table>
+        <p class="note">As a range: <strong>$7,151 – $9,589</strong> (midpoint × 0.88 to × 1.18). The same deck in composite is $12,294; built DIY in pine, $6,264 including the $250 tool hire and the $250 permit. As a second-story deck the height line becomes 192 × $11.50 = $2,208 and the midpoint rises to <strong>$9,902</strong>. Run it above with your own state to see your version.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:12px">And the shopping list for it</h3>
+        <table class="example-lines">
+          <tr><td>Deck boards (5/4×6, 16 ft, run along the length)</td><td class="num">29</td></tr>
+          <tr><td>Joists (2×8, 12 ft, 16″ on-centre)</td><td class="num">13</td></tr>
+          <tr><td>Beams (2×10, 16 ft)</td><td class="num">2</td></tr>
+          <tr><td>Posts (6×6) &amp; concrete footings</td><td class="num">6</td></tr>
+          <tr><td>Deck screws (~2 per board–joist crossing)</td><td class="num">≈754</td></tr>
+        </table>
+        <p class="note">Boards include 10% waste for a straight layout: 192 sq ft × 1.10 ÷ (16 ft × 0.469 ft per board) = 29 boards. Order the screws by the box — a deck this size eats roughly two 5 lb boxes, and running out mid-Saturday costs more than the extra box. For a board-by-board count in other sizes and board lengths, use the <a href="/deck-material-calculator/">Deck Material Calculator</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIY VS PRO ============ -->
+  <section class="block" id="diy-vs-pro">
+    <div class="sec-head"><div class="sec-tag">Build it or hire it</div><h2>DIY vs Hire a Pro</h2></div>
+    <div class="two-col">
+      <div class="card">
+        <h3 style="margin-bottom:9px">DIY — you keep the labour money</h3>
+        <p style="color:var(--ink2)">On the 12×16 pine example, DIY drops the bill from $8,126 to $6,264 — $5,764 in materials, railing, stairs and height costs, plus $250 tool hire and the $250 permit. Tool hire covers a post-hole auger, a mitre saw if you don't own one, and a dump run. Realistic time for a competent first-timer: <strong>3–5 weekends</strong>, not the two days the videos suggest.</p>
+        <p style="color:var(--ink2);margin:0">You still need a permit in most jurisdictions, and footings still have to go below the frost line. The two mistakes that cost DIYers real money: footings too shallow (the deck heaves) and a ledger board flashed wrong (water rots the house wall, not the deck).</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:9px">Pro — you buy speed and a warranty</h3>
+        <p style="color:var(--ink2)">A two-person crew builds that same deck in <strong>3–5 working days</strong>. You are paying for layout speed, footing accuracy, and someone else carrying the liability if a railing fails. Most reputable builders warranty workmanship for 1–5 years; composite manufacturers' 25–30 year warranties often require the deck to be built to their spec.</p>
+        <p style="color:var(--ink2);margin:0">Get three quotes, expect them to spread by 20–30%, and be suspicious of the one that is half the others — it is usually missing footings, flashing, or the permit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10-YEAR COST ============ -->
+  <section class="block" id="ten-year">
+    <div class="sec-head"><div class="sec-tag">The long view</div><h2>Composite vs Wood: 10-Year Cost, Not Just Today</h2>
+    <p class="sec-intro">Pressure-treated pine wins on day one and loses slowly every year after. Wood needs cleaning, staining and sealing roughly every two years — about $480 a cycle for pine, $520 for cedar, in materials and weekend labour value, plus board replacements. Composite and PVC need a wash. For a 12×16 deck, pro build, deck and frame only:</p></div>
+    <div class="card">
+      <div id="tenYearBars"></div>
+      <div class="split-legend" style="color:var(--ink2);margin-top:14px;margin-bottom:0">
+        <span><span class="dot" style="background:var(--ink)"></span>Build cost</span>
+        <span><span class="dot" style="background:var(--accent)"></span>10 years of maintenance</span>
+      </div>
+      <p class="note">Maintenance assumptions: pine — $2,400 over 10 years and cedar — $2,600 (five clean-and-seal cycles each, plus minor board swaps); composite — $600 (annual wash, occasional clip and fastener fixes); PVC — $500. By year 10 the gap between pine and standard composite has narrowed from $3,168 to about $1,368 — and composite still has 15 years of life left when pine is near the end of its.</p>
+    </div>
+  </section>
+
+  <!-- ============ HIDDEN COSTS ============ -->
+  <section class="block" id="hidden-costs">
+    <div class="sec-head"><div class="sec-tag">Don't get caught out</div><h2>Hidden Costs Most Calculators Miss</h2></div>
+    <div class="trap-grid">
+      <div class="trap"><div class="tnum">01</div><h3>Permit &amp; inspection — $150–$600</h3><p>Most attached decks need one. The calculator now includes it as a priced input at $250 by default — edit it to your local fee. Skipping it can mean tearing the deck out to sell the house. Budget the fee and one re-inspection.</p></div>
+      <div class="trap"><div class="tnum">02</div><h3>Tear-out &amp; disposal — $5–$8 / sq ft</h3><p>Removing the old deck is real work plus a dumpster. The calculator adds it at $6.50/sq ft when you tick the box — most calculators pretend the old deck vanishes free.</p></div>
+      <div class="trap"><div class="tnum">03</div><h3>Footings below the frost line</h3><p>In cold states footings go 36–48″ deep. That is more concrete, more digging, and sometimes a mini-excavator day at $300–$500.</p></div>
+      <div class="trap"><div class="tnum">04</div><h3>Ledger flashing</h3><p>$40 of metal flashing and tape is the difference between a 20-year deck and water rotting your house rim joist — a repair in the thousands.</p></div>
+      <div class="trap"><div class="tnum">05</div><h3>Under-deck drainage — $8–$14 / sq ft</h3><p>If you want dry storage or a patio under a raised deck, the drainage system costs nearly as much as the decking itself. Decide before the boards go down; it cannot be retrofitted cheaply.</p></div>
+      <div class="trap"><div class="tnum">06</div><h3>The traps in the lumber itself</h3><p>Pressure-treated boards shrink as they dry — up to ⅜″ across a wide board — so gaps open in the first season. Long 20 ft boards warp and crown; check every board for crown and install crown-up, or the deck will pond water.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="block" id="how-it-works">
+    <div class="sec-head"><div class="sec-tag">Open maths, no black box</div><h2>How This Deck Cost Calculator Works</h2>
+    <p class="sec-intro">No black box. Every number this deck cost calculator shows comes from these formulas, with the 2026 benchmark rates shown — and you can override any of them in the calculator.</p></div>
+    <div class="formula">area        = length × width
+materials   = area × material rate        <span class="c"># frame ≈ $8.50/sq ft + surface rate</span>
+labour      = area × labour rate          <span class="c"># $0 if DIY (plus $250 tool hire)</span>
+railing     = railing LF × railing rate   <span class="c"># auto-estimate = 2 × width + length</span>
+stairs      = steps × $225
+height      = area × height adder         <span class="c"># $0 ground · $2.25 raised · $5.00 high · $11.50 second-story ($9–$14 range)</span>
+tear-out    = area × $6.50                <span class="c"># only if replacing an old deck</span>
+permit      = flat fee                    <span class="c"># priced input, $250 default ($150–$600 typical)</span>
+total       = (materials + labour + railing + stairs + height + tear-out) × state multiplier + permit
+range       = total × 0.88  to  total × 1.18
+boards      = ceil( area × (1 + waste) ÷ (board length × 0.469 ft) )  <span class="c"># 5/4×6 board + ⅛″ gap</span>
+joists      = floor( length × 12 ÷ spacing ) + 1                     <span class="c"># 16″ OC · 12″ OC diagonal</span>
+screws      = boards × joists × 2</div>
+    <p class="note">Benchmark rates were cross-checked against published 2026 US deck pricing from contractor calculators and cost guides, reviewed 26 November 2026, then rounded — treat them as national planning figures. State pricing is applied as a <strong>multiplier</strong> (for example California ×1.28, New York ×1.26, Mississippi ×0.89, US average ×1.00) — see the sources table below for the source and date. Lumber is a commodity: if prices spike, edit the rates in the calculator rather than trusting any website, including this one.</p>
+  </section>
+
+  <!-- ============ SOURCES & BENCHMARKS ============ -->
+  <section class="block" id="sources-benchmarks">
+    <div class="sec-head"><div class="sec-tag">Dated sources</div><h2>Sources, Assumptions &amp; Benchmarks</h2>
+    <p class="sec-intro">Every rate in the calculator, where it comes from, and when it was last checked. All figures on this page were <strong>reviewed 26 November 2026</strong>. If a rate has moved since then, edit it in the calculator — the estimate follows your numbers.</p></div>
+
+    <div class="table-scroll" style="margin-bottom:20px">
+      <table>
+        <caption>2026 benchmark rates — reviewed 26 November 2026</caption>
+        <thead><tr><th>Material</th><th class="num">Materials $/sq ft</th><th class="num">Labour $/sq ft</th><th class="num">Railing $/LF</th><th>Source</th><th>Reviewed</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">Pressure-treated pine</td><td class="num" data-label="Materials $/sq ft">$14.75</td><td class="num" data-label="Labour $/sq ft">$11.00</td><td class="num" data-label="Railing $/LF">$40</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Cedar</td><td class="num" data-label="Materials $/sq ft">$20.90</td><td class="num" data-label="Labour $/sq ft">$12.00</td><td class="num" data-label="Railing $/LF">$48</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Composite</td><td class="num" data-label="Materials $/sq ft">$29.25</td><td class="num" data-label="Labour $/sq ft">$13.00</td><td class="num" data-label="Railing $/LF">$65</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Premium composite (Trex-grade)</td><td class="num" data-label="Materials $/sq ft">$35.00</td><td class="num" data-label="Labour $/sq ft">$14.00</td><td class="num" data-label="Railing $/LF">$70</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">PVC</td><td class="num" data-label="Materials $/sq ft">$32.00</td><td class="num" data-label="Labour $/sq ft">$13.50</td><td class="num" data-label="Railing $/LF">$65</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-scroll">
+      <table>
+        <caption>Sources &amp; assumptions — reviewed 26 November 2026</caption>
+        <thead><tr><th>Assumption</th><th>Value used in calculator</th><th>Source</th><th>Reviewed</th></tr></thead>
+        <tbody>
+          <tr><td data-label="">State pricing</td><td data-label="Value used">Multiplier × — US average ×1.00; e.g. California ×1.28, New York ×1.26, Hawaii ×1.30, Mississippi ×0.89, Arkansas ×0.90. Full multiplier for all 50 states is in the State dropdown; applied to materials, labour, railing, stairs, height and tear-out, before the permit is added.</td><td data-label="Source">BuildPriceCalc 2026 regional labour &amp; material index</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Building permit</td><td data-label="Value used">$250 default, flat fee (typical range $150–$600). Priced input — editable in the calculator, added after the state multiplier.</td><td data-label="Source">Local building department fee schedules, summarised in BuildPriceCalc 2026 benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Height — ground / raised / high</td><td data-label="Value used">+$0 / +$2.25 / +$5.00 per sq ft</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Height — second-story (over 10 ft)</td><td data-label="Value used">+$11.50 per sq ft, within the $9–$14 per sq ft benchmark range</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Stairs</td><td data-label="Value used">$225 per step</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Tear-out &amp; disposal</td><td data-label="Value used">$6.50 per sq ft, only when replacing an old deck</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">DIY tool hire</td><td data-label="Value used">$250 flat, DIY builds only</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Estimate range</td><td data-label="Value used">Midpoint × 0.88 to × 1.18</td><td data-label="Source">BuildPriceCalc estimating method</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Board waste</td><td data-label="Value used">10% straight, 12% picture frame, 15% diagonal</td><td data-label="Source">BuildPriceCalc 2026 US national benchmarks</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Worked example check, 26 November 2026: 192 sq ft × ($14.75 + $11.00) = $4,944 deck &amp; frame, + $1,600 railing + $900 stairs + $432 raised-height adder = $7,876, × state multiplier ×1.00 + $250 permit = <strong>$8,126 midpoint</strong>. Switching that deck to second-story changes only the height line to $2,208 and the midpoint to $9,902 — try it in the calculator to verify the height input changes the price.</p>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="block faq" id="faq">
+    <div class="sec-head"><div class="sec-tag">Common questions</div><h2>FAQ</h2>
+    <p class="sec-intro">The questions people ask this deck cost calculator most often — deck costs, DIY savings, permits and board counts, answered briefly.</p></div>
+    <details>
+      <summary>How much does a 12×16 deck cost?</summary>
+      <p>About $8,126 as a midpoint for pressure-treated pine, professionally built, with railing, a short flight of stairs and the $250 permit included — realistically $7,151–$9,589 depending on your state and contractor. In composite, expect about $12,294 for the same deck. The worked example above shows every line of that maths.</p>
+    </details>
+    <details>
+      <summary>How much does a deck cost per square foot in 2026?</summary>
+      <p>Professionally built, deck and frame only: about $26/sq ft for pressure-treated pine, $33 for cedar, $42 for composite, $49 for premium composite and $46 for PVC — before railing, stairs and state differences. DIY roughly halves the pine figure because labour disappears.</p>
+    </details>
+    <details>
+      <summary>Is composite worth the extra cost?</summary>
+      <p>On day one, composite costs about $3,200 more than pine on a 12×16 deck. Over 10 years, pine's staining, sealing and board repairs claw back roughly $1,800 of that, and composite still has most of its 25-year life left when pine is wearing out. If you plan to stay in the house 10+ years, composite usually wins; for a quick resale spruce-up, pine does.</p>
+    </details>
+    <details>
+      <summary>How much cheaper is DIY, really?</summary>
+      <p>Labour is 40–55% of a pro quote, so DIY typically saves 35–45% of the total after you add back tool hire and disposal. On the 12×16 pine example above that is $1,862 saved ($2,112 of labour, minus $250 of tool hire) — pro $8,126 vs DIY $6,264, both including the $250 permit — in exchange for 3–5 weekends and carrying the risk on footings, flashing and code yourself.</p>
+    </details>
+    <details>
+      <summary>How many deck boards do I need?</summary>
+      <p>As a rough guide, add 10–15% for waste, then divide your deck area by the area one board covers. For the full board-by-board count for your exact size, board length and layout, use the <a href="/deck-material-calculator/">Deck Material Calculator</a>.</p>
+    </details>
+    <details>
+      <summary>Do I need a permit to build a deck?</summary>
+      <p>Usually, yes — most US jurisdictions require a permit for an attached deck or any deck over a certain height or size (often 200 sq ft or 30″ off the ground, but it varies). Permits typically cost $150–$600. This calculator includes a permit as a priced input at $250 by default — edit it to match your local fee. Check your local building department before you dig; an unpermitted deck can stall a house sale years later.</p>
+    </details>
+    <details>
+      <summary>How much extra does a second-story deck cost?</summary>
+      <p>A second-story deck adds $9–$14 per sq ft for taller posts, bracing, longer stairs and extra inspection. This calculator uses $11.50 per sq ft, so on a 12×16 ft (192 sq ft) deck that is $2,208 for height — $1,776 more than a raised deck at $2.25 per sq ft — for a midpoint total of $9,902 in pressure-treated pine, pro build, including the $250 permit.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>BuildPriceCalc</strong> — Deck Cost Calculator · Phase 1</div>
+    <div>Estimates for planning only, based on 2026 US benchmark rates reviewed 26 November 2026. Always confirm with local quotes and your building department before you buy materials or sign a contract.</div>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var MATERIALS = {
+    pt:        { label:"pressure-treated pine",        mat:14.75, lab:11.00, rail:40, life:15, maint10:2400 },
+    cedar:     { label:"cedar",                        mat:20.90, lab:12.00, rail:48, life:20, maint10:2600 },
+    composite: { label:"composite",                    mat:29.25, lab:13.00, rail:65, life:25, maint10:600 },
+    trex:      { label:"premium composite (Trex-grade)", mat:35.00, lab:14.00, rail:70, life:30, maint10:600 },
+    pvc:       { label:"PVC",                          mat:32.00, lab:13.50, rail:65, life:30, maint10:500 }
+  };
+  var STATES = [
+    ["US — national average",1.00],["Alabama",0.92],["Alaska",1.22],["Arizona",0.97],["Arkansas",0.90],
+    ["California",1.28],["Colorado",1.08],["Connecticut",1.21],["Delaware",1.04],["Florida",0.99],
+    ["Georgia",0.94],["Hawaii",1.30],["Idaho",0.96],["Illinois",1.05],["Indiana",0.94],
+    ["Iowa",0.93],["Kansas",0.92],["Kentucky",0.91],["Louisiana",0.92],["Maine",1.02],
+    ["Maryland",1.12],["Massachusetts",1.24],["Michigan",0.97],["Minnesota",1.03],["Mississippi",0.89],
+    ["Missouri",0.93],["Montana",0.99],["Nebraska",0.93],["Nevada",1.03],["New Hampshire",1.08],
+    ["New Jersey",1.20],["New Mexico",0.94],["New York",1.26],["North Carolina",0.93],["North Dakota",0.98],
+    ["Ohio",0.95],["Oklahoma",0.91],["Oregon",1.10],["Pennsylvania",1.02],["Rhode Island",1.15],
+    ["South Carolina",0.92],["South Dakota",0.95],["Tennessee",0.92],["Texas",0.96],["Utah",1.00],
+    ["Vermont",1.05],["Virginia",1.04],["Washington",1.15],["West Virginia",0.90],["Wisconsin",0.99],
+    ["Wyoming",0.97]
+  ];
+  var STAIR_RATE = 225, TEAROUT_RATE = 6.50, DIY_TOOL_HIRE = 250;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var els = {
+    len:$("len"), wid:$("wid"), height:$("height"), material:$("material"), state:$("state"),
+    layout:$("layout"), railing:$("railing"), steps:$("steps"), autoRail:$("autoRail"),
+    tearout:$("tearout"), permit:$("permit"), priceMat:$("priceMat"), priceLab:$("priceLab"), priceRail:$("priceRail"),
+    btnPro:$("btnPro"), btnDiy:$("btnDiy"),
+    outContext:$("outContext"), outRange:$("outRange"), outMid:$("outMid"), outSqft:$("outSqft"),
+    outArea:$("outArea"), outSaveK:$("outSaveK"), outSave:$("outSave"),
+    splitMat:$("splitMat"), splitLab:$("splitLab"), splitMatV:$("splitMatV"), splitLabV:$("splitLabV"),
+    breakdown:$("breakdown"), shopList:$("shopList"), shopNote:$("shopNote"), tenYr:$("tenYr"),
+    sizeBody:$("sizeBody"), sizeContext:$("sizeContext"), copyBtn:$("copyBtn"), copyMsg:$("copyMsg")
+  };
+  var diy = false;
+  var lastSummary = "";
+
+  STATES.forEach(function(s){
+    var o = document.createElement("option");
+    o.value = s[1]; o.textContent = s[0];
+    els.state.appendChild(o);
+  });
+  els.state.selectedIndex = 0;
+
+  function money(n){ return "$" + Math.round(n).toLocaleString("en-US"); }
+  function num(id, fallback){
+    var v = parseFloat(els[id].value);
+    return (isFinite(v) && v >= 0) ? v : fallback;
+  }
+  function setPricesFromMaterial(){
+    var m = MATERIALS[els.material.value];
+    els.priceMat.value = m.mat.toFixed(2);
+    els.priceLab.value = m.lab.toFixed(2);
+    els.priceRail.value = m.rail;
+  }
+
+  function compute(o){
+    var area = o.len * o.wid;
+    var matCost = area * o.matRate;
+    var labCost = o.diy ? 0 : area * o.labRate;
+    var railCost = o.railing * o.railRate;
+    var stairCost = o.steps * STAIR_RATE;
+    var heightCost = area * o.heightAdder;
+    var tearCost = o.tearout ? area * TEAROUT_RATE : 0;
+    var toolCost = o.diy ? DIY_TOOL_HIRE : 0;
+    var permitCost = (typeof o.permit === "number" && isFinite(o.permit) && o.permit >= 0) ? o.permit : 250;
+    var subtotal = matCost + labCost + railCost + stairCost + heightCost + tearCost + toolCost;
+    var total = subtotal * o.stateIdx + permitCost;
+    return { area:area, matCost:matCost, labCost:labCost, railCost:railCost, stairCost:stairCost,
+             heightCost:heightCost, tearCost:tearCost, toolCost:toolCost, permitCost:permitCost, subtotal:subtotal, total:total };
+  }
+
+  function takeoff(len, wid, area, waste, diagonal){
+    var boardLen = len; // boards run along the length
+    var coverage = boardLen * 0.469; // 5.5in board + 1/8in gap
+    var boards = Math.max(1, Math.ceil(area * (1 + waste) / coverage));
+    var spacing = diagonal ? 12 : 16;
+    var joists = Math.floor(len * 12 / spacing) + 1;
+    var beamRows = Math.floor(wid / 8) + 1;
+    var beams = beamRows; // each beam runs the length of the deck
+    var postsPerBeam = Math.floor(len / 6) + 1;
+    var posts = beamRows * postsPerBeam;
+    var screws = boards * joists * 2;
+    var screwBoxes = Math.max(1, Math.ceil(screws / 400));
+    return { boards:boards, joists:joists, beams:beams, posts:posts, screws:screws, screwBoxes:screwBoxes, spacing:spacing, boardLen:boardLen };
+  }
+
+  function render(){
+    var m = MATERIALS[els.material.value];
+    var len = Math.min(60, Math.max(1, num("len", 16)));
+    var wid = Math.min(60, Math.max(1, num("wid", 12)));
+    if (els.autoRail.checked){
+      els.railing.value = Math.round(2 * wid + len);
+      els.railing.disabled = true;
+    } else {
+      els.railing.disabled = false;
+    }
+    var o = {
+      len:len, wid:wid, diy:diy,
+      matRate:num("priceMat", m.mat), labRate:num("priceLab", m.lab), railRate:num("priceRail", m.rail),
+      railing:num("railing", 0), steps:Math.round(num("steps", 0)),
+      heightAdder:parseFloat(els.height.value) || 0,
+      tearout:els.tearout.checked,
+      permit:num("permit", 250),
+      stateIdx:parseFloat(els.state.value) || 1
+    };
+    var r = compute(o);
+    var waste = parseFloat(els.layout.value) || 0.10;
+    var diagonal = waste >= 0.15;
+    var t = takeoff(len, wid, r.area, waste, diagonal);
+    var stateName = els.state.options[els.state.selectedIndex].textContent;
+
+    var low = r.total * 0.88, high = r.total * 1.18;
+    els.outContext.textContent = len + " × " + wid + " ft · " + m.label + " · " + (diy ? "DIY" : "pro build");
+    els.outRange.textContent = money(low) + " – " + money(high);
+    els.outMid.textContent = money(r.total);
+    els.outSqft.textContent = money(r.total / r.area);
+    els.outArea.textContent = Math.round(r.area) + " sq ft";
+
+    // DIY / pro comparison
+    var alt = compute({ len:len, wid:wid, diy:!diy, matRate:o.matRate, labRate:o.labRate, railRate:o.railRate,
+      railing:o.railing, steps:o.steps, heightAdder:o.heightAdder, tearout:o.tearout, permit:o.permit, stateIdx:o.stateIdx });
+    if (diy){
+      els.outSaveK.textContent = "Same deck, hired out";
+      els.outSave.textContent = money(alt.total);
+    } else {
+      els.outSaveK.textContent = "You save by DIY";
+      els.outSave.textContent = money(r.total - alt.total);
+    }
+
+    // Split bar (materials incl. railing/stairs materials share vs labour) — use decking materials vs labour for clarity
+    var splitTotal = r.matCost + r.labCost;
+    var matPct = splitTotal > 0 ? (r.matCost / splitTotal) * 100 : 100;
+    els.splitMat.style.width = matPct + "%";
+    els.splitLab.style.width = (100 - matPct) + "%";
+    els.splitMatV.textContent = money(r.matCost * o.stateIdx);
+    els.splitLabV.textContent = diy ? "$0 (your time)" : money(r.labCost * o.stateIdx);
+
+    // Breakdown
+    var rows = [];
+    rows.push(["Decking + frame materials", r.matCost]);
+    rows.push([diy ? "Labour — DIY (tool hire only)" : "Labour", diy ? r.toolCost : r.labCost]);
+    if (r.railCost > 0) rows.push(["Railing (" + o.railing + " LF)", r.railCost]);
+    if (r.stairCost > 0) rows.push(["Stairs (" + o.steps + " steps)", r.stairCost]);
+    if (r.heightCost > 0) rows.push(["Height adder (" + money(o.heightAdder) + "/sq ft)", r.heightCost]);
+    if (r.tearCost > 0) rows.push(["Tear-out & disposal", r.tearCost]);
+    if (r.permitCost > 0) rows.push(["Building permit", r.permitCost]);
+    if (o.stateIdx !== 1) rows.push(["Regional adjustment — " + stateName + " (×" + o.stateIdx.toFixed(2) + ")", r.total - r.subtotal - r.permitCost]);
+    var html = "";
+    rows.forEach(function(row){
+      var isFlat = (row[0].indexOf("Regional") === 0 || row[0].indexOf("Building permit") === 0);
+      html += '<div class="row"><span>' + row[0] + '</span><span class="mono">' + money(row[1] * (isFlat ? 1 : o.stateIdx)) + "</span></div>";
+    });
+    html += '<div class="row total"><span>Midpoint total</span><span class="mono">' + money(r.total) + "</span></div>";
+    els.breakdown.innerHTML = html;
+
+    // Shopping list
+    var shop = [
+      ["Deck boards 5/4×6 × " + t.boardLen + " ft", t.boards + " boards"],
+      ["Joists 2×8 × " + wid + " ft (" + t.spacing + "″ on-centre)", t.joists + " joists"],
+      ["Beams 2×10 × " + len + " ft", t.beams + (t.beams === 1 ? " beam" : " beams")],
+      ["Posts 6×6 + concrete footings", t.posts + " posts"],
+      ["Deck screws", "≈" + t.screws.toLocaleString("en-US") + " (" + t.screwBoxes + " × 5 lb boxes)"]
+    ];
+    els.shopList.innerHTML = shop.map(function(s){
+      return "<li><span>" + s[0] + "</span><b>" + s[1] + "</b></li>";
+    }).join("");
+    els.shopNote.textContent = "Boards include " + Math.round(waste * 100) + "% waste for your layout. Footings must go below your local frost line — check the depth before you order concrete.";
+
+    // 10-year cost
+    var tenTotal = r.total + m.maint10;
+    els.tenYr.innerHTML = "<b>10-year cost of this deck:</b> " + money(tenTotal) + " — " + money(r.total) +
+      " to build plus about " + money(m.maint10) + " of maintenance for " + m.label + ". That is " +
+      money(tenTotal / 10) + " per year of owning it.";
+
+    // Cost by size table (deck + frame only, follows current settings)
+    var sizes = [[10,10],[12,12],[12,16],[16,20],[20,20]];
+    els.sizeBody.innerHTML = sizes.map(function(s){
+      var a = s[0] * s[1];
+      var mat = a * o.matRate * o.stateIdx;
+      var lab = diy ? 0 : a * o.labRate * o.stateIdx;
+      var tot = mat + lab;
+      var hl = (s[0] === len && s[1] === wid) ? ' class="hl"' : "";
+      return "<tr" + hl + "><td data-label=\"\">" + s[0] + " × " + s[1] + " ft</td><td class=\"num\" data-label=\"Area\">" + a + " sq ft</td><td class=\"num\" data-label=\"Materials\">" +
+        money(mat) + "</td><td class=\"num\" data-label=\"Labour\">" + (diy ? "DIY" : money(lab)) + "</td><td class=\"num\" data-label=\"Total\">" + money(tot) +
+        "</td><td class=\"num\" data-label=\"Per sq ft\">" + money(tot / a) + "</td></tr>";
+    }).join("");
+    els.sizeContext.textContent = m.label + ", " + (diy ? "DIY build" : "hired pro") + ", " +
+      (o.stateIdx === 1 ? "national-average pricing" : stateName + " pricing (×" + o.stateIdx.toFixed(2) + ")");
+
+    lastSummary =
+      "Deck estimate — " + len + " × " + wid + " ft (" + Math.round(r.area) + " sq ft), " + m.label + ", " +
+      (diy ? "DIY" : "pro build") + ", " + stateName + "\n" +
+      "Total: " + money(low) + " – " + money(high) + " (midpoint " + money(r.total) + ", " + money(r.total / r.area) + "/sq ft)\n" +
+      "Materials " + money(r.matCost * o.stateIdx) + " · Labour " + (diy ? "$0" : money(r.labCost * o.stateIdx)) +
+      " · Height " + money(r.heightCost * o.stateIdx) + " · Permit " + money(r.permitCost) + "\n" +
+      "Shopping list: " + t.boards + " deck boards (" + t.boardLen + " ft), " + t.joists + " joists, " +
+      t.beams + " beams, " + t.posts + " posts/footings, ~" + t.screws.toLocaleString("en-US") + " screws\n" +
+      "10-year cost incl. maintenance: " + money(tenTotal) + "\n" +
+      "Estimate from BuildPriceCalc Deck Cost Calculator (2026 benchmark rates, reviewed 26 November 2026 — planning figures, not a quote).";
+  }
+
+  function renderTenYearBars(){
+    var area = 192;
+    var keys = ["pt","cedar","composite","trex","pvc"];
+    var names = { pt:"Pine (PT)", cedar:"Cedar", composite:"Composite", trex:"Premium comp.", pvc:"PVC" };
+    var data = keys.map(function(k){
+      var mm = MATERIALS[k];
+      var build = area * (mm.mat + mm.lab);
+      return { name:names[k], build:build, maint:mm.maint10, total:build + mm.maint10 };
+    });
+    var max = Math.max.apply(null, data.map(function(d){ return d.total; }));
+    $("tenYearBars").innerHTML = data.map(function(d){
+      return '<div class="bar-row"><span>' + d.name + '</span><span class="bar-track">' +
+        '<span class="bar-init" style="width:' + (d.build / max * 100) + '%"></span>' +
+        '<span class="bar-maint" style="width:' + (d.maint / max * 100) + '%"></span></span>' +
+        '<span class="bar-val">' + money(d.total) + "</span></div>";
+    }).join("");
+  }
+
+  // Events
+  ["len","wid","height","layout","railing","steps","autoRail","tearout","permit","priceMat","priceLab","priceRail","state"]
+    .forEach(function(id){
+      els[id].addEventListener("input", render);
+      els[id].addEventListener("change", render);
+    });
+  els.material.addEventListener("change", function(){ setPricesFromMaterial(); render(); });
+  els.btnPro.addEventListener("click", function(){
+    diy = false;
+    els.btnPro.setAttribute("aria-pressed","true");
+    els.btnDiy.setAttribute("aria-pressed","false");
+    render();
+  });
+  els.btnDiy.addEventListener("click", function(){
+    diy = true;
+    els.btnDiy.setAttribute("aria-pressed","true");
+    els.btnPro.setAttribute("aria-pressed","false");
+    render();
+  });
+  els.copyBtn.addEventListener("click", function(){
+    function done(ok){
+      els.copyMsg.textContent = ok ? "Copied — paste it into a note, email or message." : "Copy was blocked by the browser — the figures are all on screen above.";
+      setTimeout(function(){ els.copyMsg.textContent = ""; }, 5000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(lastSummary).then(function(){ done(true); }, function(){ done(false); });
+    } else { done(false); }
+  });
+  els.autoRail.addEventListener("change", render);
+
+  setPricesFromMaterial();
+  renderTenYearBars();
+  render();
+})();
+</script>
+</body>
+</html>

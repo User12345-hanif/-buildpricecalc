@@ -1,0 +1,1067 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Metal roof cost calculator — price standing seam, corrugated and metal shingles for your roof, with panel count, tear-off and state labour rates in 2026." />
+<link rel="canonical" href="https://buildpricecalc.us/metal-roof-cost-calculator/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BuildPriceCalc" />
+<meta property="og:title" content="Metal Roof Cost Calculator | Panels, Cost Per Sq Ft &amp; 50-Year Value (2026)" />
+<meta property="og:description" content="Metal roof cost calculator — price standing seam, corrugated and metal shingles for your roof, with panel count, tear-off and state labour rates in 2026." />
+<meta property="og:url" content="https://buildpricecalc.us/metal-roof-cost-calculator/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Metal Roof Cost Calculator | Panels, Cost Per Sq Ft &amp; 50-Year Value (2026)" />
+<meta name="twitter:description" content="Metal roof cost calculator — price standing seam, corrugated and metal shingles for your roof, with panel count, tear-off and state labour rates in 2026." />
+<link rel="icon" href="data:," />
+<title>Metal Roof Cost Calculator | Panels, Cost Per Sq Ft &amp; 50-Year Value (2026)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#E9EBED; --bg2:#DFE2E5;
+  --surface:#FFFFFF; --surface2:#F3F4F5; --surface3:#E4E7E9;
+  --ink:#181B1E; --ink2:#4D565E; --ink3:#828C94;
+  --line:#D3D8DC; --line2:#B4BDC4;
+  --mill:#141619; --mill2:#0C0E10; --mill3:#22262B; --mill-line:rgba(255,255,255,.13); --mill-mut:#9AA4AD;
+  --safety:#F5B301; --safety2:#B97F00; --safety-bright:#FFC61A; --safety-soft:#FBF0CE; --safety-ring:rgba(245,179,1,.28);
+  --zinc:#5F7183; --zinc-soft:#E6EBEF;
+  --good:#1E7A46; --good-soft:#E0F0E4;
+  --radius:8px; --radius-sm:6px;
+  --shadow-sm:0 1px 2px rgba(24,27,30,.06),0 4px 14px rgba(24,27,30,.05);
+  --shadow:0 2px 4px rgba(24,27,30,.06),0 16px 38px -12px rgba(24,27,30,.18);
+  --shadow-lg:0 26px 60px -18px rgba(12,14,16,.5),0 4px 16px rgba(24,27,30,.1);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0E1013; --bg2:#121418;
+    --surface:#191C20; --surface2:#1F2329; --surface3:#282D34;
+    --ink:#F0F1EC; --ink2:#B3BBC2; --ink3:#7D868F;
+    --line:#2B3037; --line2:#3D444E;
+    --mill:#08090B; --mill2:#050607; --mill3:#1B1E23; --mill-mut:#8B959F;
+    --safety:#FFC61A; --safety2:#FFC61A; --safety-bright:#FFC61A; --safety-soft:#33270A; --safety-ring:rgba(255,198,26,.3);
+    --zinc:#8FA6BB; --zinc-soft:#17222C;
+    --good:#4CC07E; --good-soft:#122A1C;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
+    --shadow:0 2px 4px rgba(0,0,0,.35),0 16px 38px -12px rgba(0,0,0,.5);
+    --shadow-lg:0 26px 60px -18px rgba(0,0,0,.7),0 4px 16px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Archivo",system-ui,sans-serif;line-height:1.0;margin:0;font-weight:900;letter-spacing:-.02em;text-transform:none}
+h1{font-size:clamp(2.6rem,6.6vw,4.4rem)}
+h2{font-size:clamp(1.75rem,3.7vw,2.55rem)}
+h3{font-size:1.05rem;font-weight:800;margin:0;line-height:1.25}
+p{margin:0 0 1rem}
+a{color:var(--zinc);text-underline-offset:3px;font-weight:600}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+::selection{background:var(--safety);color:#141414}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+
+/* ---------- Header (brand — shared across BuildPriceCalc) ---------- */
+.sitebar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:8px;background:var(--mill);display:grid;place-items:center;flex:none}
+.brand b span{color:var(--safety2)}
+.brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
+.sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
+.sitebar nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.9rem;padding:9px 11px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+.sitebar nav a:hover{background:var(--surface3);color:var(--ink)}
+.sitebar nav a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+
+/* ---------- Hero — mill charcoal, corrugation ribs, seam profile ---------- */
+.hero{background:var(--mill);color:#EFF1F2;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.032) 0 22px,transparent 22px 44px);pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:repeating-linear-gradient(90deg,var(--safety) 0 26px,#141414 26px 40px)}
+.hero .wrap{padding-top:54px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+.stencil{display:inline-flex;align-items:center;gap:9px;border:1.5px dashed rgba(255,198,26,.55);border-radius:4px;padding:7px 13px;font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--safety-bright);margin-bottom:22px}
+.stencil i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
+.hero h1 em{font-style:normal;color:var(--safety-bright)}
+.lede{font-size:1.12rem;line-height:1.65;color:#BCC4CB;max-width:34rem;margin-top:18px}
+.lede strong{color:#fff;font-weight:700}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:52px}
+.btn-safety{display:inline-flex;align-items:center;gap:9px;background:var(--safety);color:#1A1400;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:6px;transition:transform .15s,background .15s}
+.btn-safety:hover{background:var(--safety-bright);color:#1A1400;transform:translateY(-1px)}
+.btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#EFF1F2;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:6px;border:1px solid rgba(255,255,255,.3)}
+.btn-line:hover{border-color:#fff;color:#fff}
+.profile-card{border:1px solid var(--mill-line);border-radius:8px;background:rgba(255,255,255,.03);padding:20px 20px 14px;margin-bottom:52px}
+.profile-card .pc-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.profile-card .pc-head .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--mill-mut)}
+.profile-card .pc-head .v{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.92rem;color:#fff}
+.profile-card svg{width:100%;height:auto;display:block}
+.specrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.specrow span{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;border:1px solid var(--mill-line);border-radius:4px;padding:5px 9px;color:#C7CFD6}
+
+/* ---------- Tool layout ---------- */
+.tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.form{padding:26px 26px 20px;position:sticky;top:88px}
+.form h2{font-size:1.5rem}
+.form .sub{color:var(--ink2);font-size:.92rem;margin:6px 0 4px}
+.live-tag{display:inline-flex;align-items:center;gap:7px;background:var(--good-soft);color:var(--good);font-size:.74rem;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:6px 11px;white-space:nowrap}
+.live-tag i{width:7px;height:7px;border-radius:50%;background:var(--good);display:block}
+.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
+fieldset:first-of-type{border-top:0}
+legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--safety2);padding:0;margin-bottom:12px;float:left;width:100%}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
+.field{margin-bottom:11px}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
+.field .hint{font-weight:500;color:var(--ink3);font-size:.78rem}
+input[type=number],select{width:100%;min-height:48px;padding:10px 13px;font:inherit;font-size:.99rem;font-weight:600;color:var(--ink);background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);appearance:none}
+input:hover,select:hover{border-color:var(--line2)}
+input:focus,select:focus{outline:none;border-color:var(--safety);background:var(--surface);box-shadow:0 0 0 4px var(--safety-ring)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface3);border-radius:8px;padding:5px;clear:both}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;font-size:.9rem;color:var(--ink2);border-radius:5px;padding:10px 6px;cursor:pointer;min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-sm)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;clear:both}
+.chips button{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink2);font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;border-radius:999px;padding:8px 12px;cursor:pointer;min-height:40px}
+.chips button:hover{border-color:var(--line2);color:var(--ink)}
+.chips button[aria-pressed="true"]{background:var(--mill);border-color:var(--mill);color:var(--safety-bright)}
+.checks{display:grid;gap:8px;clear:both}
+.check{display:flex;gap:11px;align-items:flex-start;background:var(--surface2);border:1.5px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;cursor:pointer;min-height:48px}
+.check input{width:20px;height:20px;accent-color:var(--safety2);flex:none;margin-top:2px}
+.check b{font-size:.92rem;display:block;line-height:1.3}
+.check span{font-size:.8rem;color:var(--ink2);display:block;line-height:1.35}
+.note{font-size:.85rem;color:var(--ink2);background:var(--surface2);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;margin-top:6px}
+.note strong{color:var(--ink)}
+
+/* ---------- Results — coil tag ---------- */
+.stage{display:flex;flex-direction:column;gap:22px;min-width:0}
+.results{background:var(--mill);color:#EFF1F2;border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:28px 28px 24px;position:relative;overflow:hidden}
+.results::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 22px,transparent 22px 44px);pointer-events:none}
+.results>*{position:relative}
+.res-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.res-label{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--mill-mut)}
+.big-cost{font-size:clamp(2.4rem,5.4vw,3.7rem);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+.big-cost em{font-style:normal;color:var(--safety-bright)}
+.big-sub{color:#BCC4CB;font-size:.98rem;margin-top:6px;max-width:31rem}
+.coil-tag{display:inline-flex;flex-direction:column;gap:2px;background:var(--safety);color:#1A1400;border-radius:6px;padding:11px 16px;white-space:nowrap;transform:rotate(1.2deg)}
+.coil-tag .n{font-family:"IBM Plex Mono",monospace;font-size:1.3rem;font-weight:700;line-height:1.1}
+.coil-tag .t{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--mill-line);border:1px solid var(--mill-line);border-radius:8px;overflow:hidden;margin-top:22px}
+.res-cell{background:var(--mill3);padding:15px 17px}
+.res-cell .k{font-family:"IBM Plex Mono",monospace;font-size:.64rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--mill-mut);display:block;margin-bottom:4px}
+.res-cell .v{font-family:"IBM Plex Mono",monospace;font-size:1.22rem;font-weight:700;line-height:1.15}
+.res-cell .v small{font-size:.78rem;color:#BCC4CB;font-weight:500}
+.res-cell .d{font-size:.8rem;color:#98A2AB;margin-top:3px;line-height:1.4}
+.split{margin-top:20px}
+.split .bar{display:flex;height:16px;border-radius:4px;overflow:hidden;gap:2px}
+.split .bar i{display:block;height:100%}
+.split-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;font-size:.86rem;color:#BCC4CB}
+.split-legend b{color:#fff;font-family:"IBM Plex Mono",monospace}
+.split-legend .dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn-copy{display:inline-flex;align-items:center;gap:9px;background:var(--safety);color:#1A1400;border:0;font:inherit;font-weight:800;font-size:.93rem;padding:12px 20px;border-radius:6px;cursor:pointer;min-height:48px}
+.btn-copy:hover{background:var(--safety-bright)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#EFF1F2;border:1px solid rgba(255,255,255,.3);font:inherit;font-weight:700;font-size:.93rem;padding:12px 20px;border-radius:6px;cursor:pointer;min-height:48px;text-decoration:none}
+.btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* Cut list */
+.shop{padding:0;overflow:hidden}
+.shop-head{background:var(--surface3);border-bottom:1px dashed var(--line2);padding:18px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.shop-head h3{font-size:1.22rem;font-weight:900;letter-spacing:-.01em}
+.shop-head span{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--safety2)}
+.shop table{box-shadow:none;border:0;border-radius:0}
+.shop td,.shop th{border-bottom:1px dashed var(--line)}
+.shop tbody tr:last-child td{border-bottom:0}
+.shop-note{padding:14px 24px 18px;font-size:.86rem;color:var(--ink2);border-top:1px solid var(--line)}
+.shop-note strong{color:var(--ink)}
+
+/* ---------- Sections ---------- */
+section.block{padding:52px 0 6px}
+.sec-head{max-width:44rem;margin-bottom:26px}
+.sec-head .kick{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--safety2);display:block;margin-bottom:10px}
+.sec-head p{color:var(--ink2);font-size:1.05rem;margin-top:12px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);font-size:.97rem}
+th,td{padding:12px 16px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--mill);color:#EFF1F2;font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;border-bottom:0}
+tbody tr:last-child td{border-bottom:0}
+tbody td{font-family:"IBM Plex Mono",monospace;font-weight:600}
+tbody td:first-child{font-family:"Archivo",sans-serif;font-weight:700}
+tbody tr.hl td{background:var(--safety-soft)}
+tbody tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--safety)}
+.table-scroll{overflow-x:auto;border-radius:var(--radius)}
+.table-scroll table{border-radius:0;box-shadow:none;border:0}
+.table-frame{border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px}
+.card .num{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:700;color:var(--safety2);letter-spacing:.08em;display:block;margin-bottom:10px}
+.card p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+.card p strong{color:var(--ink)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vs-card{border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+.vs-pro{background:var(--mill);color:#E7EBEE}
+.vs-diy{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.vs-card .vk{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.vs-card .vv{font-size:2.05rem;font-weight:900;margin:6px 0 2px;letter-spacing:-.02em}
+.vs-card ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.94rem}
+.vs-card ul li{padding-left:22px;position:relative}
+.vs-card ul li::before{content:"—";position:absolute;left:0;opacity:.6}
+.vs-pro ul{color:#BCC4CB}.vs-diy ul{color:var(--ink2)}
+.horizon{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hor-card{border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+.hor-metal{background:var(--safety);color:#241B00}
+.hor-shingle{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.hor-card .vk{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.hor-card .vv{font-size:2.05rem;font-weight:900;margin:6px 0 2px;letter-spacing:-.02em}
+.hor-card p{font-size:.94rem;margin:8px 0 0}
+.hor-metal p{color:#4A3A05}.hor-shingle p{color:var(--ink2)}
+.hor-card p strong{color:inherit}
+.formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.formula{background:var(--mill);color:#D5DBE0;border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow)}
+.formula .fk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mill-mut);display:block;margin-bottom:10px}
+.formula .fx{font-family:"IBM Plex Mono",monospace;font-size:1.03rem;font-weight:600;color:#fff;line-height:1.55}
+.formula .fx em{font-style:normal;color:var(--safety-bright)}
+.formula p{color:#98A2AB;font-size:.9rem;margin:10px 0 0}
+.example{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+.example .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.example .step .sk{font-family:"IBM Plex Mono",monospace;font-size:.66rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--zinc);display:block;margin-bottom:6px}
+.example .step .sv{font-family:"IBM Plex Mono",monospace;font-size:1.24rem;font-weight:700}
+.example .step p{color:var(--ink2);font-size:.88rem;margin:5px 0 0}
+.trap-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.trap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm)}
+.trap h3{display:flex;gap:10px;align-items:baseline}
+.trap h3 .x{color:var(--safety2);font-family:"IBM Plex Mono",monospace;font-weight:700}
+.trap p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:10px;box-shadow:var(--shadow-sm)}
+details summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--safety2);flex:none}
+details[open ] summary::after{content:"–"}
+details .ans{padding:0 20px 18px;color:var(--ink2);font-size:.98rem}
+details .ans strong{color:var(--ink)}
+.fineprint{color:var(--ink3);font-size:.85rem;margin-top:14px}
+.nextlinks{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.nextcard{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow-sm)}
+.nextcard .k{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--safety2)}
+.nextcard h3{margin:8px 0 6px;color:var(--ink)}
+.nextcard p{color:var(--ink2);font-size:.93rem;margin:0}
+
+/* ---------- Footer (brand — shared across BuildPriceCalc) ---------- */
+footer{background:var(--mill2);color:#BCC4CB;margin-top:64px}
+footer .wrap{padding-top:38px;padding-bottom:34px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer .brand{color:#EFF1F2}
+footer .brand small{color:var(--mill-mut)}
+footer p{font-size:.9rem;color:var(--mill-mut)}
+footer h4{margin:0 0 12px;color:#fff;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+footer ul a{color:#BCC4CB;text-decoration:none;font-weight:500;font-size:.93rem;padding:6px 0;display:inline-block;min-height:36px}
+footer ul a:hover{color:#fff}
+.foot-base{border-top:1px solid var(--mill-line)}
+.foot-base .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:16px;padding-bottom:18px;font-size:.84rem;color:var(--mill-mut)}
+
+@media (max-width:1020px){
+  .tool{grid-template-columns:1fr}
+  .form{position:static}
+  .cards3{grid-template-columns:1fr 1fr}
+  .example .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .hero .wrap{padding-top:40px}
+  .profile-card{margin-bottom:40px}
+  .hero-actions{padding-bottom:12px}
+  .res-grid{grid-template-columns:1fr 1fr}
+  .formula-grid,.trap-grid,.vs,.horizon,.nextlinks{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  .sitebar nav{display:none}
+}
+@media (max-width:640px){
+  .stack-table thead{display:none}
+  .stack-table,.stack-table tbody,.stack-table tr,.stack-table td{display:block;width:100%}
+  .stack-table tr{padding:14px 16px 6px;border-bottom:1px solid var(--line)}
+  .stack-table tr:last-child{border-bottom:0}
+  .stack-table td{border-bottom:0;padding:0 0 10px;text-align:left!important}
+  .stack-table td::before{content:attr(data-label);display:block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink3);margin-bottom:3px}
+  .stack-table td:first-child{font-size:1.05rem}
+  #sizeTable th,#sizeTable td{padding:10px 9px;font-size:.85rem}
+}
+@media (max-width:560px){
+  .cards3{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+  .example .steps{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr}
+  .wrap{padding:0 16px}
+  .form{padding:22px 18px 16px}
+  .results{padding:24px 18px 20px}
+  .coil-tag{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="https://buildpricecalc.us/" aria-label="BuildPriceCalc home">
+      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFC61A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
+    </a>
+    <nav aria-label="Calculators">
+      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
+      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
+      <a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch</a>
+      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
+      <a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area</a>
+      <a href="https://buildpricecalc.us/metal-roof-cost-calculator/" aria-current="page">Metal Roof</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="stencil"><i></i> Mill-direct pricing · Panels · 50-year value</span>
+        <h1>Metal Roof<br />Cost <em>Calculator</em></h1>
+        <p class="lede">Metal is priced by the panel, not the bundle — and judged over 50 years, not 20. This metal roof cost calculator works out your <strong>panel count and cut lengths</strong>, the <strong>installed cost per square foot</strong> for standing seam, corrugated and metal shingles, and what that roof <strong>costs per year of life</strong> next to shingles.</p>
+        <div class="hero-actions">
+          <a class="btn-safety" href="#tool">Price my metal roof
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+          <a class="btn-line" href="#costs">Compare metal types</a>
+        </div>
+      </div>
+      <div class="profile-card" aria-label="Standing seam panel profile diagram">
+        <div class="pc-head"><span class="k">Panel profile — standing seam</span><span class="v" id="heroSpec">26 GA · 16 IN COVERAGE</span></div>
+        <svg viewBox="0 0 560 250" role="img" aria-label="Cross-section of standing seam metal panels showing concealed clips and high-temperature underlayment">
+          <line x1="30" y1="196" x2="530" y2="196" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+          <rect x="30" y="188" width="500" height="8" fill="rgba(255,255,255,.14)"/>
+          <path d="M40 188 V120 H58 V104 H74 V120 H92 V188 M132 188 V120 H150 V104 H166 V120 H184 V188 M224 188 V120 H242 V104 H258 V120 H276 V188 M316 188 V120 H334 V104 H350 V120 H368 V188 M408 188 V120 H426 V104 H442 V120 H460 V188" fill="none" stroke="#FFC61A" stroke-width="3" stroke-linejoin="round"/>
+          <g fill="#EFF1F2"><circle cx="83" cy="150" r="4"/><circle cx="175" cy="150" r="4"/><circle cx="267" cy="150" r="4"/><circle cx="359" cy="150" r="4"/><circle cx="451" cy="150" r="4"/></g>
+          <g font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#9AA4AD">
+            <text x="40" y="226">CONCEALED CLIP — NO EXPOSED SCREWS</text>
+            <text x="392" y="86">1.75 IN SEAM</text>
+            <text x="40" y="86">HIGH-TEMP UNDERLAYMENT</text>
+          </g>
+          <line x1="442" y1="92" x2="450" y2="102" stroke="#9AA4AD" stroke-width="1.4"/>
+          <line x1="120" y1="92" x2="180" y2="184" stroke="#9AA4AD" stroke-width="1.2" stroke-dasharray="4 4"/>
+        </svg>
+        <div class="specrow"><span>SNAP-LOCK / MECH. SEAM</span><span>KYNAR 500® FINISH</span><span>40–50 YR LIFE</span><span id="heroPanels">64 PANELS @ 17.9 FT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="tool" id="tool">
+    <form class="panel form" id="calcForm" novalidate>
+      <div class="form-head">
+        <div>
+          <h2>Your roof</h2>
+          <p class="sub">This metal roof cost calculator updates as you type — no button to press.</p>
+        </div>
+        <span class="live-tag"><i></i>LIVE</span>
+      </div>
+
+      <fieldset>
+        <legend>A · Size &amp; slope</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="rlen">House length <span class="hint">(ft)</span></label>
+            <input type="number" id="rlen" value="40" min="5" max="300" step="1" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="rwid">House width <span class="hint">(ft)</span></label>
+            <input type="number" id="rwid" value="30" min="5" max="300" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="pitch">Pitch <span class="hint">(rise per 12)</span></label>
+            <input type="number" id="pitch" value="6" min="0" max="24" step="0.5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="overhang">Eave overhang <span class="hint">(in, each side)</span></label>
+            <input type="number" id="overhang" value="12" min="0" max="36" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <div class="chips" id="pitchChips" role="group" aria-label="Common pitches" style="margin-bottom:6px"></div>
+        <p class="note">Metal has a minimum slope: <strong>standing seam needs 3/12 or steeper</strong> (1/12 for mechanically seamed), corrugated needs 3/12 with sealed laps. Below that, panels leak at the laps no matter how good the install is.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>B · Shape, metal &amp; finish</legend>
+        <div class="field">
+          <label for="shape">Roof shape</label>
+          <select id="shape">
+            <option value="gable" selected>Gable — two slopes, simple</option>
+            <option value="hip">Hip — slopes on all four sides</option>
+            <option value="complex">Cross-gable / complex — valleys &amp; dormers</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="material">Metal roofing type</label>
+          <select id="material"></select>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="gauge">Metal gauge <span class="hint">(thickness)</span></label>
+            <select id="gauge">
+              <option value="0.85">29 ga — thinner, ×0.85 material</option>
+              <option value="1" selected>26 ga — standard, ×1.00 material</option>
+              <option value="1.2">24 ga — thicker, ×1.20 material</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="coverage">Panel coverage <span class="hint">(in wide)</span></label>
+            <input type="number" id="coverage" value="16" min="0" max="48" step="1" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note" style="margin:-2px 0 10px">Coverage width drives the panel count: <strong>standing seam covers 16 in</strong> per panel, <strong>corrugated covers 36 in</strong> per sheet. Changing the metal type resets the coverage to its standard width — edit it if your panel differs. Gauge runs backwards: 24 ga is thicker than 26 ga, which is thicker than 29 ga.</p>
+        <div class="field">
+          <label for="finish">Finish</label>
+          <select id="finish">
+            <option value="1" selected>Standard painted (SMP) — included</option>
+            <option value="1.1">Kynar 500® / Hylar — +10% material, best fade warranty</option>
+            <option value="1.16">Premium matte / textured — +16% material</option>
+          </select>
+        </div>
+        <div class="field" style="margin-bottom:4px">
+          <label for="state">State <span class="hint">(labour rates vary)</span></label>
+          <select id="state"></select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>C · The job</legend>
+        <div class="seg" role="group" aria-label="Who does the work" style="margin-bottom:12px">
+          <button type="button" id="modePro" aria-pressed="true">Hire a pro</button>
+          <button type="button" id="modeDiy" aria-pressed="false">DIY</button>
+        </div>
+        <div class="field">
+          <label for="layers">Old roof to tear off</label>
+          <select id="layers">
+            <option value="0">None — new build or already stripped</option>
+            <option value="1" selected>1 layer of shingles (most common)</option>
+            <option value="2">2 layers (heavier, costs more)</option>
+          </select>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="storeys">Storeys</label>
+            <select id="storeys">
+              <option value="1" selected>1 storey — ×1.00 labour</option>
+              <option value="1.05">2+ storeys — ×1.05 labour</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="permit">Permit <span class="hint">($)</span></label>
+            <input type="number" id="permit" value="300" min="0" max="5000" step="10" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note" style="margin:-2px 0 10px">Labour also follows pitch: <strong>×1.00 up to 6/12, ×1.15 at 7–9/12, ×1.30 at 10/12 and steeper</strong>. A second storey adds <strong>×1.05</strong> for access and staging. The permit is a priced input — <strong>$300 by default</strong>; replace it with your city's actual fee if you know it.</p>
+        <label class="check">
+          <input type="checkbox" id="chkDeck" />
+          <span><b>Replace damaged decking</b><span>Allow 5% of the deck area for rotted sheathing — metal shows every dip in a bad deck.</span></span>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>D · Your prices ($ per square)</legend>
+        <div class="grid2">
+          <div class="field">
+            <label for="priceMat">Material <span class="hint">$/100 sq ft</span></label>
+            <input type="number" id="priceMat" value="385" min="0" max="4000" step="5" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="priceLab">Labour <span class="hint">$/100 sq ft</span></label>
+            <input type="number" id="priceLab" value="415" min="0" max="4000" step="5" inputmode="decimal" />
+          </div>
+        </div>
+        <p class="note" style="margin-bottom:4px">Pre-filled with <strong>2026 national benchmarks</strong> for the metal and finish you picked — changing either resets them. Got a local quote? Type its per-square rates in and the whole estimate follows.</p>
+      </fieldset>
+    </form>
+
+    <div class="stage">
+      <div class="results" aria-live="polite">
+        <div class="res-top">
+          <div>
+            <span class="res-label" id="resLabel">Estimated installed cost — pro install</span>
+            <div class="big-cost" id="bigCost">$13,565 <em>– $18,190</em></div>
+            <p class="big-sub" id="bigSub">Midpoint $15,415 · $10.26 per sq ft of roof. Metal quotes spread wider than shingle quotes — panel gauge, seam type and trim scope differ a lot between bids.</p>
+          </div>
+          <span class="coil-tag"><span class="n" id="tagPanels">64 panels</span><span class="t" id="tagSub">16 in × 17.9 ft · standing seam</span></span>
+        </div>
+
+        <div class="res-grid">
+          <div class="res-cell"><span class="k">Roof area</span><span class="v" id="rArea">1,503 <small>sq ft</small></span><div class="d" id="rAreaD">15.0 squares · footprint × slope factor 1.118.</div></div>
+          <div class="res-cell"><span class="k">Order quantity</span><span class="v" id="rOrder">16.5 <small>squares</small></span><div class="d" id="rOrderD">Includes 10% waste for a gable roof.</div></div>
+          <div class="res-cell"><span class="k">Cost per sq ft</span><span class="v" id="rPerFt">$10.26</span><div class="d" id="rPerYear">≈ $308 per year over a 50-year life.</div></div>
+          <div class="res-cell"><span class="k">Material incl. trim</span><span class="v" id="rMatCost">$7,128</span><div class="d" id="rMatCostD">Panels $6,364 + trim &amp; flashing $764 (12% of panel cost).</div></div>
+          <div class="res-cell"><span class="k">Labour</span><span class="v" id="rLabCost">$6,860</span><div class="d" id="rLabCostD">At $415 per square, national rate.</div></div>
+          <div class="res-cell"><span class="k">Tear-off &amp; disposal</span><span class="v" id="rTearCost">$1,427</span><div class="d" id="rTearCostD">1 layer over 15.0 squares, plus $300 permit.</div></div>
+        </div>
+
+        <div class="split" aria-label="Where the money goes">
+          <div class="bar" aria-hidden="true">
+            <i id="barMat" style="background:#FFC61A;width:46%"></i>
+            <i id="barLab" style="background:#8FA6BB;width:45%"></i>
+            <i id="barTear" style="background:#5E6B76;width:9%"></i>
+          </div>
+          <div class="split-legend">
+            <span><span class="dot" style="background:#FFC61A"></span>Material incl. trim <b id="legMat">46%</b></span>
+            <span><span class="dot" style="background:#8FA6BB"></span>Labour <b id="legLab">45%</b></span>
+            <span><span class="dot" style="background:#5E6B76"></span>Tear-off, disposal &amp; permit <b id="legTear">9%</b></span>
+          </div>
+        </div>
+
+        <div class="res-actions">
+          <button type="button" class="btn-copy" id="copyBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyLbl">Copy estimate &amp; cut list</span>
+          </button>
+          <a class="btn-ghost" href="#example">Check the worked example</a>
+        </div>
+      </div>
+
+      <div class="panel shop">
+        <div class="shop-head">
+          <h3>Panel Cut List — What to Order</h3>
+          <span id="shopMeta">Standing seam steel · 16.5 squares to order</span>
+        </div>
+        <table>
+          <thead><tr><th>Item</th><th>Buy</th><th>Based on</th></tr></thead>
+          <tbody id="shopBody"></tbody>
+        </table>
+        <p class="shop-note" id="shopNote"><strong>Panels are cut to length at the mill — measure twice.</strong> A panel ordered 2 inches short cannot be stretched, and a re-cut panel plus freight usually costs more than the whole eave trim package. Confirm slope lengths on the roof, not from the drawings, before the order goes in.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block" id="costs">
+    <div class="sec-head">
+      <span class="kick">Compare metals</span>
+      <h2>Metal roof cost by type — on your roof</h2>
+      <p>This metal roof cost calculator holds everything else constant — same roof, same tear-off, same state — so only the metal changes. The last column is the one that matters most with metal: what each roof costs for every year it actually lasts.</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table class="stack-table" id="matTable">
+          <thead><tr><th>Metal type</th><th>Installed total</th><th>Per sq ft</th><th>Material $/square</th><th>Labour $/square</th><th>Lifespan</th><th>Cost / year</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="fineprint">Installed totals include the waste allowance for your roof shape, the gauge factor and finish you picked, trim &amp; flashing at 12% of panel cost on a gable roof (20% hip, 30% complex), tear-off of the layers you selected, disposal and the permit amount you entered, at your state's labour rate with the pitch and storeys multipliers applied. Cost per year is the installed midpoint divided by the typical lifespan — no inflation, no maintenance, just the honest long-run comparison.</p>
+  </section>
+
+  <section class="block" id="sizes">
+    <div class="sec-head">
+      <span class="kick">Scale it</span>
+      <h2>Cost by house size — at your pitch &amp; metal</h2>
+      <p>Panel mills charge by the coil and crews by the day, so bigger roofs get cheaper per square: setup, trim bending and tear-off spread over more area. These figures follow the metal, gauge, pitch, state, storeys and tear-off set in the metal roof cost calculator above, footprint only (no overhang).</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table id="sizeTable" class="stack-table">
+          <thead><tr><th>House footprint</th><th>Roof area</th><th>Squares</th><th>Installed range</th><th>Per sq ft</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="horizon">
+    <div class="sec-head">
+      <span class="kick">The 50-year question</span>
+      <h2>Metal vs shingles over 50 years</h2>
+      <p>A metal roof looks expensive next to one shingle roof. It looks different next to the two-and-a-half shingle roofs you would buy in the same 50 years. These cards price your roof both ways, at today's rates, with no inflation on either side.</p>
+    </div>
+    <div class="horizon">
+      <div class="hor-card hor-metal">
+        <span class="vk">Metal — buy it once</span>
+        <div class="vv" id="horMetal">$15,415</div>
+        <span id="horMetalSub">Standing seam, installed once</span>
+        <p id="horMetalP">One install, one tear-off, and a roof that is still under its finish warranty at year 35. Budget a fastener and sealant inspection around year 25 — that is the whole maintenance story.</p>
+      </div>
+      <div class="hor-card hor-shingle">
+        <span class="vk">Architectural shingles — buy it 2–3 times</span>
+        <div class="vv" id="horShingle">$18,857</div>
+        <span id="horShingleSub">Same roof in shingles, replaced on a 20-year cycle</span>
+        <p id="horShingleP">Priced as 50 years of shingle service — 2.5 × the $7,543 install cost for this roof = $18,857 in today's money, pro-rated: installs at years 0, 20 and 40, with the third only partly used by year 50. Cheaper this year, more expensive this half-century.</p>
+      </div>
+    </div>
+    <p class="fineprint">Shingle figure: 2.5 installs at the architectural-shingle midpoint for the same roof size, pitch and tear-off, at 2026 rates with no inflation. If you plan to sell within 10 years, the shingle maths can still win — metal's payback needs time in the house.</p>
+  </section>
+
+  <section class="block" id="drivers">
+    <div class="sec-head">
+      <span class="kick">What moves the price</span>
+      <h2>Six things that actually change a metal roofing quote</h2>
+    </div>
+    <div class="cards3">
+      <div class="card"><span class="num">01</span><h3>Seam type — the biggest lever</h3><p>Snap-lock standing seam installs fast and needs no seaming machine. <strong>Mechanically seamed</strong> panels cost about <strong>15–20% more labour</strong> but seal on low slopes and in hurricane zones. Corrugated exposed-fastener is cheapest because every screw is driven from the top — speed is the saving.</p></div>
+      <div class="card"><span class="num">02</span><h3>Gauge — thicker costs, thinner dents</h3><p>Steel gauge runs backwards: <strong>24 ga is thicker than 26 ga</strong>, which is thicker than 29 ga. This calculator prices gauge as a straight factor on panel material: <strong>29 ga ×0.85, 26 ga ×1.00, 24 ga ×1.20</strong> — so going 26 → 24 ga adds <strong>20% to panel material</strong> and buys real hail and foot-traffic resistance, while 29 ga saves 15%. 29 ga is farm-grade — fine on a barn, a false economy on a house.</p></div>
+      <div class="card"><span class="num">03</span><h3>Finish — Kynar vs SMP paint</h3><p>Standard SMP paint is warranted about 25–30 years against fade; <strong>Kynar 500® (PVDF)</strong> carries 30–40 year fade warranties and holds colour in southern sun. The upgrade is about <strong>10% on material</strong> — cheap insurance on a 50-year roof, pointless on a 25-year one.</p></div>
+      <div class="card"><span class="num">04</span><h3>Shape — valleys are hand work</h3><p>A gable roof is two rectangles: panels run full length, waste is <strong>10%</strong>. Hips waste <strong>15%</strong> and cross-gables <strong>20%+</strong>, because every valley panel is cut on a diagonal on site and the offcut rarely fits anywhere. Trim and flashing follows the same curve — this calculator allows <strong>12% of panel cost on a gable, 20% on a hip and 30% on a complex roof</strong>.</p></div>
+      <div class="card"><span class="num">05</span><h3>High-temp underlayment</h3><p>Metal gets hot — dark panels can pass <strong>180°F</strong> to the deck. Standard felt and cheap synthetics soften and stick to the panels; metal needs <strong>high-temperature underlayment</strong> and ice-and-water at the eaves. It adds a few hundred dollars and skipping it voids most panel warranties.</p></div>
+      <div class="card"><span class="num">06</span><h3>Pitch — steep and low both cost</h3><p>Crews slow down and stage everything as pitch rises, so labour is multiplied: <strong>×1.00 up to 6/12, ×1.15 at 7–9/12 and ×1.30 at 10/12+</strong>, with a further <strong>×1.05 on a two-storey house</strong> for access and staging. At the other end, pitches under <strong>3/12</strong> force mechanical seaming, sealed laps and wider pans — low-slope metal is a different, pricier system, not a discount.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="example">
+    <div class="sec-head">
+      <span class="kick">Worked example</span>
+      <h2>A 40 × 30 ft house, 6/12 gable, standing seam — by hand</h2>
+      <p>The metal roof cost calculator's default numbers, worked step by step so you can check every figure with a pencil.</p>
+    </div>
+    <div class="example">
+      <div class="steps">
+        <div class="step"><span class="sk">1 · True area</span><span class="sv">1,503 sq ft</span><p>With a 12 in overhang the roof footprint is 42 × 32 = <strong>1,344 sq ft</strong>. Slope factor for 6/12 is √(1 + 0.5²) = <strong>1.118</strong>. 1,344 × 1.118 = 1,503 sq ft = <strong>15.0 squares</strong>.</p></div>
+        <div class="step"><span class="sk">2 · Panels &amp; order</span><span class="sv">64 panels</span><p>Slope length is (15 ft half-span + 1 ft overhang) × 1.118 = <strong>17.9 ft</strong>. Each slope's eave is 42 ft ÷ 16 in standing-seam coverage = 32 panels, so <strong>64 panels × 17.9 ft</strong>. With 10% gable waste you order <strong>16.53 squares</strong> of material (16.5 rounded).</p></div>
+        <div class="step"><span class="sk">3 · The build-up</span><span class="sv">$15,415</span><p>Panels 16.53 × $385 × 1.00 (26 ga) = <strong>$6,364</strong>. Trim &amp; flashing at 12% of panel cost = <strong>$764</strong>, so material totals <strong>$7,128</strong>. Labour 16.53 × $415 × 1.00 pitch × 1.00 storeys = <strong>$6,860</strong>. Tear-off, 1 layer: 15.03 × $75 = <strong>$1,127</strong>, plus the $300 permit. Total midpoint <strong>$15,415</strong>.</p></div>
+        <div class="step"><span class="sk">4 · Range &amp; per year</span><span class="sv">$13,565 – $18,190</span><p>Real quotes spread <strong>−12% to +18%</strong> around the midpoint: <strong>$10.26 per sq ft</strong>. Over a 50-year life that is <strong>≈ $308 a year</strong> — the number to compare against any other roof, not the sticker price.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="diy">
+    <div class="sec-head">
+      <span class="kick">Who should do it</span>
+      <h2>DIY vs pro — on your roof, live</h2>
+      <p>These two cards follow the calculator above, so they price the same roof two ways. Corrugated panels are a realistic DIY job on a simple gable; standing seam is a different conversation — read both cards before deciding.</p>
+    </div>
+    <div class="vs">
+      <div class="vs-card vs-pro">
+        <span class="vk">Hire a pro</span>
+        <div class="vv" id="vsPro">$15,415</div>
+        <span id="vsProSub">Midpoint of $13,565 – $18,190</span>
+        <ul>
+          <li>Manufacturer finish and weathertight warranties usually require a certified installer</li>
+          <li>Crew brings the brake, seamer and staging — trim is bent on site to fit your roof exactly</li>
+          <li>A simple gable this size takes 2–4 days including tear-off</li>
+          <li>Workmanship warranty (typically 10–25 years) on top of the 30–40 year finish warranty</li>
+        </ul>
+      </div>
+      <div class="vs-card vs-diy">
+        <span class="vk">Do it yourself</span>
+        <div class="vv" id="vsDiy">$8,429</div>
+        <span id="vsDiySub">You save about $6,986 — if nothing goes wrong</span>
+        <ul>
+          <li>Material, disposal, permit and tool rental only — your labour is the saving</li>
+          <li>Panels at 17.9 ft are a two-person carry and cannot be creased — one kink scraps the panel</li>
+          <li>Exposed-fastener corrugated is genuinely DIY-able; mechanically seamed standing seam is not</li>
+          <li>Cut edges are razor sharp and panels are sails in wind — gloves, calm weather, roof jacks</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="hidden">
+    <div class="sec-head">
+      <span class="kick">Budget for these too</span>
+      <h2>Hidden costs that surprise metal roof buyers</h2>
+    </div>
+    <div class="trap-grid">
+      <div class="trap"><h3><span class="x">!</span> Trim and flashing — 12% simple, 20–30% cut-up</h3><p>Ridge, eave, rake, valley and transition flashing is custom-bent and priced by the foot. This calculator allows <strong>12% of panel cost on a gable roof, 20% on a hip and 30% on a complex roof</strong> — $764 on the worked example. Quotes that list "panels only" are missing it entirely.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Furring or deck repairs before panels</h3><p>Metal telegraphs every dip and hump in the deck below it. Wavy decking means furring strips or sheeting replacement first — <strong>$70–$100 per 4×8 sheet</strong> installed. Get the per-sheet rate in the contract before tear-off day.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Snow guards and gutter upgrades</h3><p>Snow slides off metal in sheets, not sprinkles. Snow guards run <strong>$15–$25 per linear foot of eave</strong> installed, and lightweight gutters often need replacing with heavy-gauge — budget both in snow country, neither appears in panel pricing.</p></div>
+      <div class="trap"><h3><span class="x">!</span> Freight and panel-length limits</h3><p>Panels over about <strong>40 ft</strong> need special freight or an on-site roll former, and rural delivery of full-length panels adds real money. Long freight and a second delivery for a mis-measured panel are the two most common surprise line items.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="formulas">
+    <div class="sec-head">
+      <span class="kick">The maths, in the open</span>
+      <h2>How this metal roof cost calculator works — the formulas it uses</h2>
+      <p>Every number this metal roof cost calculator shows comes from these formulas — area and squares exactly as the roofing trade counts them, panels exactly as the mill cuts them.</p>
+    </div>
+    <div class="formula-grid">
+      <div class="formula"><span class="fk">Roof area</span><div class="fx">area = (length + 2 × overhang) × (width + 2 × overhang) × <em>slope factor</em></div><p>Measure the house, add the overhang on every side, then correct for slope. The footprint alone under-orders every sloped roof.</p></div>
+      <div class="formula"><span class="fk">Panel count</span><div class="fx">panels per slope = ⌈ eave length ÷ <em>panel coverage</em> ⌉</div><p>Coverage width sets the count: standing seam covers 16 in, corrugated covers 36 in. A 42 ft eave ÷ 16 in coverage = 31.5, so 32 panels per slope, 64 on a gable (in corrugated at 36 in it would be 14 sheets per slope, 28 total). Panel length = (half-span + overhang) × slope factor — here (15 + 1) × 1.118 = 17.9 ft. Exposed-fastener screws run ≈ 80 per square ordered.</p></div>
+      <div class="formula"><span class="fk">Installed cost</span><div class="fx">cost = panels + <em>trim</em> + labour + <em>tear-off</em> + permit</div><p>Panels = order squares × material × gauge factor (29 ga ×0.85, 26 ga ×1.00, 24 ga ×1.20). Trim &amp; flashing = 12% of panel cost on a gable, 20% hip, 30% complex. Order squares include waste (10% gable, 15% hip, 20% complex). Labour = order squares × labour × state rate × pitch multiplier (×1.00 to 6/12, ×1.15 at 7–9/12, ×1.30 at 10/12+) × storeys (×1.05 for 2+ storeys). Permit is the amount you enter — $300 by default. Range shown is midpoint −12% / +18%.</p></div>
+      <div class="formula"><span class="fk">Cost per year</span><div class="fx">per year = installed midpoint ÷ <em>typical lifespan</em></div><p>The only fair way to compare a 50-year roof with a 20-year roof. Standing seam at $15,415 over 50 years is ≈ $308/yr; shingles at $7,543 over 20 years are ≈ $377/yr.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="sources">
+    <div class="sec-head">
+      <span class="kick">Sources &amp; assumptions</span>
+      <h2>Where every factor in this calculator comes from</h2>
+      <p>Every multiplier and allowance above is listed here, with the basis it was taken from. <strong>Last reviewed 26 November 2026</strong> — if a manufacturer's current spec sheet disagrees with a figure below, the spec sheet wins and the calculator inputs let you override it.</p>
+    </div>
+    <div class="table-frame">
+      <div class="table-scroll">
+        <table class="stack-table">
+          <thead><tr><th>Item</th><th>Assumption used</th><th>Basis</th><th>Reviewed</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Item">Metal gauge factor (on panel material)</td><td data-label="Assumption used">29 ga ×0.85 · 26 ga ×1.00 · 24 ga ×1.20</td><td data-label="Basis">Coil and panel pricing steps by gauge in 2026 US supplier pricing; 26 ga is the residential standard the base rates are quoted at</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Panel coverage width</td><td data-label="Assumption used">Standing seam 16 in · Corrugated 36 in</td><td data-label="Basis">Manufacturer panel specifications — standard residential standing-seam pan width and standard corrugated sheet coverage after laps</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Exposed-fastener screws</td><td data-label="Assumption used">≈ 80 screws per square (100 sq ft) ordered</td><td data-label="Basis">Manufacturer fastening schedules for corrugated exposed-fastener panels, eave / lap / field pattern combined</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Trim &amp; flashing allowance</td><td data-label="Assumption used">12% of panel cost (gable) · 20% (hip) · 30% (complex)</td><td data-label="Basis">Installer quote breakdowns: trim packages run about 12% of panel cost on a simple gable and 20–30% on cut-up roofs with valleys and transitions</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Permit</td><td data-label="Assumption used">$300 default, editable input</td><td data-label="Basis">Typical US residential re-roofing permit fees, 2026 — actual fees vary by city and are entered by the user when known</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Pitch labour multiplier</td><td data-label="Assumption used">×1.00 to 6/12 · ×1.15 at 7–9/12 · ×1.30 at 10/12+</td><td data-label="Basis">Crew productivity and staging allowances in 2026 installer pricing for steep-slope work</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Storeys labour multiplier</td><td data-label="Assumption used">×1.05 for 2+ storeys (×1.00 for 1 storey)</td><td data-label="Basis">Access, material hoisting and staging allowance for two-storey work in 2026 installer pricing</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Waste allowance</td><td data-label="Assumption used">10% gable · 15% hip · 20% complex</td><td data-label="Basis">Standard metal roofing ordering practice — diagonal valley cuts drive the higher figures</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+            <tr><td data-label="Item">Material &amp; labour rates</td><td data-label="Assumption used">Per-square rates in the calculator, by metal type, with state labour factors</td><td data-label="Basis">BuildPriceCalc 2026 US national benchmarks, checked against published 2026 installer pricing ranges</td><td data-label="Reviewed">26 Nov 2026</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="sec-head">
+      <span class="kick">Questions</span>
+      <h2>Metal roofing — frequently asked questions</h2>
+    </div>
+    <details>
+      <summary>How much does a metal roof cost in 2026?</summary>
+      <div class="ans">Installed, expect roughly <strong>$6–$9 per sq ft for corrugated exposed-fastener</strong>, <strong>$9–$14 for standing seam steel</strong>, and <strong>$16+ for copper</strong>, tear-off included. Our worked example — standing seam, 26 ga, on a 40 × 30 ft house at 6/12 — lands at <strong>$10.26 per sq ft ($15,415 for 15 squares)</strong>, including trim &amp; flashing at 12% of panel cost and a $300 permit. Enter your own measurements in the metal roof cost calculator above to price your roof, metal and state.</div>
+    </details>
+    <details>
+      <summary>Is a metal roof worth it vs shingles?</summary>
+      <div class="ans">On sticker price, no; on cost per year, usually yes — if you stay in the house. Standing seam at ≈ <strong>$308 per year</strong> over a 50-year life beats architectural shingles at ≈ <strong>$377 per year</strong> over 20 years, and over 50 years the shingle roof is bought 2–3 times. Selling within a decade flips the answer: you pay metal prices and the next owner collects the remaining decades.</div>
+    </details>
+    <details>
+      <summary>How many metal panels do I need?</summary>
+      <div class="ans">Divide each slope's eave length by the panel's coverage width and round up. A 42 ft eave with 16 in standing-seam panels needs <strong>32 panels per slope — 64 on a gable roof</strong> — each cut to the slope length (17.9 ft on the worked example). Corrugated sheets cover 36 in, so the same eave needs only <strong>14 sheets per slope — 28 total</strong>, fastened with roughly <strong>80 screws per square</strong>. The cut list at the top of this page works it out for your roof and metal.</div>
+    </details>
+    <details>
+      <summary>How long does a metal roof last?</summary>
+      <div class="ans">Corrugated exposed-fastener steel typically lasts <strong>25–30 years</strong> before its screws and washers need systematic replacement; metal shingles and stone-coated steel run <strong>40 years</strong>; standing seam steel and aluminium run <strong>40–50 years</strong>; copper can pass <strong>70 years</strong>. In every case the finish warranty (30–40 years for Kynar) expires before the metal itself does.</div>
+    </details>
+    <details>
+      <summary>Can metal roofing go over existing shingles?</summary>
+      <div class="ans">Often yes — many codes allow metal over <strong>one layer of shingles</strong>, sometimes on furring strips, which saves the tear-off cost in this calculator (set layers to "None"). The trade-offs: deck problems stay hidden, some manufacturers shorten the warranty, and the eventual tear-off is heavier. On a roof with soft or wavy decking, strip it and start flat.</div>
+    </details>
+    <details>
+      <summary>How does metal gauge affect the cost?</summary>
+      <div class="ans">Gauge is priced as a factor on panel material in this calculator: <strong>29 ga ×0.85, 26 ga ×1.00 and 24 ga ×1.20</strong>. On the worked example, switching the panels from 26 ga to 24 ga raises the panel cost from $6,364 to about $7,637 (and the trim allowance with it, since trim is a percentage of panel cost); 29 ga drops it to about $5,409. Remember the numbering runs backwards — 24 ga is the thickest and most hail-resistant of the three, 29 ga the thinnest.</div>
+    </details>
+    <details>
+      <summary>What do trim, flashing and the permit add?</summary>
+      <div class="ans">Trim &amp; flashing is allowed at <strong>12% of panel cost on a gable roof, 20% on a hip and 30% on a complex roof</strong> — $764 on the worked example — because ridge, eave, rake and valley metal is custom-bent and easy to under-quote. The permit is a separate priced input, <strong>$300 by default</strong>; change it to your city's actual fee. Steep pitches and taller houses also raise labour: <strong>×1.15 at 7–9/12, ×1.30 at 10/12+, and ×1.05 for a two-storey house</strong>.</div>
+    </details>
+    <details>
+      <summary>Is a metal roof noisy in the rain, and does it attract lightning?</summary>
+      <div class="ans">No to both, on a normal house. Metal over a solid deck with underlayment and an insulated attic is <strong>no louder than shingles</strong> in rain — the "barn roof" sound comes from metal on open framing. And metal does not attract lightning; it is non-combustible and safely disperses a strike, which is why insurers sometimes discount it in fire and storm zones.</div>
+    </details>
+  </section>
+
+  <section class="block" id="next">
+    <div class="sec-head">
+      <span class="kick">Next steps</span>
+      <h2>Price it against the alternatives</h2>
+    </div>
+    <div class="nextlinks">
+      <a class="nextcard" href="https://buildpricecalc.us/roofing-calculator/">
+        <span class="k">Same roof in shingles, tile &amp; more</span>
+        <h3>Roofing Calculator →</h3>
+        <p>Squares, a full material order sheet and a replacement cost range for nine roofing materials — the shingle numbers used in the 50-year comparison above.</p>
+      </a>
+      <a class="nextcard" href="https://buildpricecalc.us/roof-area-calculator/">
+        <span class="k">Check the area first</span>
+        <h3>Roof Area Calculator →</h3>
+        <p>True sloped area from your footprint and pitch, or plane by plane — the measurement every metal panel order starts from.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="https://buildpricecalc.us/">
+        <span class="brand-mark" aria-hidden="true" style="background:var(--safety)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <b>Build<span style="color:#FFC61A">Price</span>Calc<small>Building Calculators</small></b>
+      </a>
+      <p style="margin-top:14px;max-width:22rem">Free building calculators that solve the whole job — count, cost and shopping list — not just one number.</p>
+    </div>
+    <div>
+      <h4>Roofing calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/metal-roof-cost-calculator/" aria-current="page">Metal Roof Cost Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More calculators</h4>
+      <ul>
+        <li><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></li>
+        <li><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>Rates are 2026 national benchmarks — verify with local quotes before ordering.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much does a metal roof cost in 2026?","acceptedAnswer":{"@type":"Answer","text":"Installed, expect roughly $6-$9 per sq ft for corrugated exposed-fastener, $9-$14 for standing seam steel, and $16+ for copper, tear-off included. The worked example — standing seam, 26 ga, on a 40 x 30 ft house at 6/12 — is $10.26 per sq ft, $15,415 for 15 squares, including trim and flashing at 12% of panel cost and a $300 permit."}},
+{"@type":"Question","name":"Is a metal roof worth it vs shingles?","acceptedAnswer":{"@type":"Answer","text":"On cost per year, usually yes if you stay in the house: standing seam is about $308 per year over a 50-year life vs architectural shingles at about $377 per year over 20 years, and over 50 years the shingle roof is bought 2-3 times."}},
+{"@type":"Question","name":"How many metal panels do I need?","acceptedAnswer":{"@type":"Answer","text":"Divide each slope's eave length by the panel coverage width and round up. A 42 ft eave with 16 in standing-seam panels needs 32 panels per slope, 64 on a gable roof, each cut to the slope length of 17.9 ft. Corrugated sheets cover 36 in, so the same eave needs 14 sheets per slope, 28 total, fastened with roughly 80 screws per square."}},
+{"@type":"Question","name":"How does metal gauge affect the cost?","acceptedAnswer":{"@type":"Answer","text":"Gauge is priced as a factor on panel material: 29 ga x0.85, 26 ga x1.00 and 24 ga x1.20. On the worked example, 24 ga raises the panel cost from $6,364 to about $7,637; 29 ga drops it to about $5,409. 24 ga is the thickest of the three, 29 ga the thinnest."}},
+{"@type":"Question","name":"What do trim, flashing and the permit add?","acceptedAnswer":{"@type":"Answer","text":"Trim and flashing is allowed at 12% of panel cost on a gable roof, 20% on a hip and 30% on a complex roof — $764 on the worked example. The permit is a separate priced input, $300 by default. Labour also rises on steep pitches (x1.15 at 7-9/12, x1.30 at 10/12+) and by x1.05 for a two-storey house."}},
+{"@type":"Question","name":"How long does a metal roof last?","acceptedAnswer":{"@type":"Answer","text":"Corrugated exposed-fastener steel lasts 25-30 years, metal shingles and stone-coated steel about 40 years, standing seam steel and aluminium 40-50 years, and copper 70+ years."}},
+{"@type":"Question","name":"Can metal roofing go over existing shingles?","acceptedAnswer":{"@type":"Answer","text":"Often yes over one layer of shingles, sometimes on furring strips, which saves the tear-off cost. Trade-offs: deck problems stay hidden, some manufacturers shorten the warranty, and the eventual tear-off is heavier."}},
+{"@type":"Question","name":"Is a metal roof noisy in the rain, and does it attract lightning?","acceptedAnswer":{"@type":"Answer","text":"No to both on a normal house. Metal over a solid deck with underlayment and an insulated attic is no louder than shingles in rain, and metal does not attract lightning — it is non-combustible and safely disperses a strike."}}
+]}
+</script>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var MATERIALS = {
+    corrugated:{label:"Corrugated Steel — Exposed Fastener", short:"Corrugated steel", mat:185, lab:265, life:30, lifeLabel:"25–30 yrs", coverage:36/12, unit:"sheets", fastener:"screws"},
+    standing:{label:"Standing Seam Steel — Concealed Fastener", short:"Standing seam", mat:385, lab:415, life:50, lifeLabel:"40–50 yrs", coverage:16/12, unit:"panels", fastener:"clips"},
+    shingle:{label:"Metal Shingles / Stone-Coated Steel", short:"Metal shingles", mat:295, lab:355, life:40, lifeLabel:"40 yrs", coverage:0, unit:"packs", fastener:"clips"},
+    aluminum:{label:"Aluminum Standing Seam", short:"Aluminum seam", mat:465, lab:435, life:50, lifeLabel:"50 yrs", coverage:16/12, unit:"panels", fastener:"clips"},
+    copper:{label:"Copper Standing Seam", short:"Copper seam", mat:980, lab:620, life:75, lifeLabel:"70+ yrs", coverage:16/12, unit:"panels", fastener:"clips"}
+  };
+  var SHAPES = { gable:{label:"gable", waste:0.10}, hip:{label:"hip", waste:0.15}, complex:{label:"cross-gable / complex", waste:0.20} };
+  var STATES = [["US","National average",1],["AL","Alabama",0.85],["AK","Alaska",1.35],["AZ","Arizona",1.0],["AR","Arkansas",0.82],["CA","California",1.35],["CO","Colorado",1.12],["CT","Connecticut",1.25],["DE","Delaware",1.05],["FL","Florida",1.02],["GA","Georgia",0.92],["HI","Hawaii",1.4],["ID","Idaho",0.95],["IL","Illinois",1.08],["IN","Indiana",0.9],["IA","Iowa",0.88],["KS","Kansas",0.88],["KY","Kentucky",0.88],["LA","Louisiana",0.85],["ME","Maine",1.05],["MD","Maryland",1.15],["MA","Massachusetts",1.3],["MI","Michigan",0.98],["MN","Minnesota",1.05],["MS","Mississippi",0.8],["MO","Missouri",0.9],["MT","Montana",1.0],["NE","Nebraska",0.9],["NV","Nevada",1.05],["NH","New Hampshire",1.1],["NJ","New Jersey",1.3],["NM","New Mexico",0.9],["NY","New York",1.35],["NC","North Carolina",0.92],["ND","North Dakota",0.95],["OH","Ohio",0.92],["OK","Oklahoma",0.85],["OR","Oregon",1.12],["PA","Pennsylvania",1.05],["RI","Rhode Island",1.2],["SC","South Carolina",0.9],["SD","South Dakota",0.88],["TN","Tennessee",0.88],["TX","Texas",0.95],["UT","Utah",1.02],["VT","Vermont",1.08],["VA","Virginia",1.05],["WA","Washington",1.2],["WV","West Virginia",0.85],["WI","Wisconsin",1.0],["WY","Wyoming",0.95]];
+  var TEAR_PER_SQ = 75, DISPOSAL_PER_SQ = 35, DIY_RENTAL = 475;
+  var TRIM_RATES = { gable:0.12, hip:0.20, complex:0.30 };
+  var GAUGE_LABELS = { "0.85":"29 GA", "1":"26 GA", "1.2":"24 GA" };
+
+  var els = { len:$("rlen"), wid:$("rwid"), pitch:$("pitch"), oh:$("overhang"), shape:$("shape"), mat:$("material"), gauge:$("gauge"), coverage:$("coverage"), finish:$("finish"), state:$("state"), layers:$("layers"), storeys:$("storeys"), permit:$("permit"), deck:$("chkDeck"), pMat:$("priceMat"), pLab:$("priceLab"), pro:$("modePro"), diy:$("modeDiy") };
+  var mode = "pro", lastMatKey = "standing", lastFinish = "1";
+
+  Object.keys(MATERIALS).forEach(function(k){
+    var o = document.createElement("option"); o.value = k; o.textContent = MATERIALS[k].label;
+    if (k === "standing") o.selected = true;
+    els.mat.appendChild(o);
+  });
+  STATES.forEach(function(s){
+    var o = document.createElement("option"); o.value = s[0]; o.textContent = s[0] === "US" ? s[1] : s[1] + " (" + s[0] + ")";
+    els.state.appendChild(o);
+  });
+  var chipWrap = $("pitchChips");
+  [3,4,5,6,8,10,12].forEach(function(p){
+    var b = document.createElement("button"); b.type = "button"; b.textContent = p + "/12"; b.setAttribute("data-p", p);
+    if (p === 6) b.setAttribute("aria-pressed","true");
+    b.addEventListener("click", function(){ els.pitch.value = p; syncChips(); calc(); });
+    chipWrap.appendChild(b);
+  });
+  function syncChips(){
+    var p = parseFloat(els.pitch.value);
+    Array.prototype.forEach.call(chipWrap.children, function(b){
+      if (parseFloat(b.getAttribute("data-p")) === p) b.setAttribute("aria-pressed","true"); else b.removeAttribute("aria-pressed");
+    });
+  }
+  function fmt(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function money(n){ return "$" + fmt(n); }
+  function num(el, d){ var v = parseFloat(el.value); return isNaN(v) ? d : v; }
+  function stateRow(){ for (var i=0;i<STATES.length;i++){ if (STATES[i][0] === els.state.value) return STATES[i]; } return STATES[0]; }
+  function pitchFactor(p){ return p >= 10 ? 1.3 : (p >= 7 ? 1.15 : 1); }
+
+  function compute(inp){
+    var factor = Math.sqrt(1 + Math.pow(inp.pitch/12, 2));
+    var planL = inp.len + 2*inp.oh/12, planW = inp.wid + 2*inp.oh/12;
+    var planArea = planL * planW;
+    var area = planArea * factor;
+    var squares = area / 100;
+    var waste = SHAPES[inp.shape].waste;
+    var orderSq = squares * (1 + waste);
+    var orderArea = orderSq * 100;
+    var slopeLen = (inp.wid/2 + inp.oh/12) * factor;
+    var M = MATERIALS[inp.matKey];
+    var matPanelCost = Math.round(orderSq * inp.matPrice * inp.gaugeF);
+    var trimRate = TRIM_RATES[inp.shape] || 0.12;
+    var trimCost = Math.round(matPanelCost * trimRate);
+    var matCost = matPanelCost + trimCost;
+    var labCost = Math.round(orderSq * inp.labPrice * inp.stateF * pitchFactor(inp.pitch) * inp.storeysF);
+    var tearCost = Math.round(inp.layers * squares * TEAR_PER_SQ);
+    var deckCost = inp.deck ? Math.ceil(area * 0.05 / 32) * 95 : 0;
+    var proMid = matCost + labCost + tearCost + deckCost + inp.permit;
+    var diyMid = matCost + Math.round(inp.layers * squares * DISPOSAL_PER_SQ) + deckCost + inp.permit + DIY_RENTAL;
+    return { factor:factor, planL:planL, planW:planW, planArea:planArea, area:area, squares:squares, waste:waste, orderSq:orderSq, orderArea:orderArea, slopeLen:slopeLen, matPanelCost:matPanelCost, trimRate:trimRate, trimCost:trimCost, matCost:matCost, labCost:labCost, tearCost:tearCost, deckCost:deckCost, proMid:proMid, diyMid:diyMid, M:M };
+  }
+  function readInputs(){
+    return { len:Math.max(1,num(els.len,40)), wid:Math.max(1,num(els.wid,30)), pitch:Math.min(24,Math.max(0,num(els.pitch,6))), oh:Math.min(36,Math.max(0,num(els.oh,12))), shape:els.shape.value, matKey:els.mat.value, gaugeF:parseFloat(els.gauge.value)||1, coverageIn:Math.max(0,num(els.coverage,16)), finishF:parseFloat(els.finish.value)||1, stateF:stateRow()[2], layers:parseInt(els.layers.value,10)||0, storeysF:parseFloat(els.storeys.value)||1, permit:Math.max(0,num(els.permit,300)), deck:els.deck.checked, matPrice:Math.max(0,num(els.pMat,385)), labPrice:Math.max(0,num(els.pLab,415)) };
+  }
+  function panelsFor(inp, r){
+    var M = r.M;
+    if (M.unit === "packs") return { count: Math.ceil(r.orderSq * 3), label: Math.ceil(r.orderSq * 3) + " packs", detail: "3 packs per square ordered" };
+    var cov = inp.coverageIn > 0 ? inp.coverageIn/12 : M.coverage;
+    var count;
+    if (inp.shape === "gable" || inp.shape === "shed") count = Math.ceil(r.planL / cov) * 2;
+    else count = Math.ceil(r.orderArea / (cov * r.slopeLen));
+    return { count: count, label: count + " " + M.unit, detail: "Eave " + r.planL.toFixed(0) + " ft ÷ " + (cov*12).toFixed(0) + " in coverage, both slopes" };
+  }
+
+  function calc(){
+    var inp = readInputs();
+    var r = compute(inp);
+    var mid = mode === "pro" ? r.proMid : r.diyMid;
+    var low = mid * (mode === "pro" ? 0.88 : 0.92), high = mid * (mode === "pro" ? 1.18 : 1.15);
+    var perFt = r.area > 0 ? r.proMid / r.area : 0;
+    var perYear = r.M.life > 0 ? r.proMid / r.M.life : 0;
+    var panels = panelsFor(inp, r);
+
+    $("resLabel").textContent = mode === "pro" ? "Estimated installed cost — pro install" : "Estimated cost — DIY (materials & fees)";
+    $("bigCost").innerHTML = money(low) + " <em>– " + money(high) + "</em>";
+    $("bigSub").textContent = "Midpoint " + money(mid) + " · $" + perFt.toFixed(2) + " per sq ft of roof" + (mode === "pro" ? ". Metal quotes spread wider than shingle quotes — panel gauge, seam type and trim scope differ a lot between bids." : " (pro midpoint) — DIY total is materials, disposal, permit and tool rental only.");
+    var covIn = inp.coverageIn > 0 ? inp.coverageIn : (r.M.coverage ? r.M.coverage*12 : 0);
+    if (r.M.unit === "packs"){
+      $("tagPanels").textContent = panels.count + " packs";
+      $("tagSub").textContent = "metal shingles · " + r.orderSq.toFixed(1) + " squares to order";
+      $("heroPanels").textContent = panels.count + " PACKS TO ORDER";
+    } else {
+      $("tagPanels").textContent = panels.count + " " + r.M.unit;
+      $("tagSub").textContent = covIn.toFixed(0) + " in × " + r.slopeLen.toFixed(1) + " ft · " + r.M.short.toLowerCase();
+      $("heroPanels").textContent = panels.count + " " + r.M.unit.toUpperCase() + " @ " + r.slopeLen.toFixed(1) + " FT";
+    }
+    $("heroSpec").textContent = (GAUGE_LABELS[els.gauge.value] || "26 GA") + " · " + (covIn ? covIn.toFixed(0) + " IN COVERAGE" : "SHINGLE PROFILE") + (inp.finishF > 1.05 ? " · KYNAR / PREMIUM" : "");
+
+    $("rArea").innerHTML = fmt(r.area) + " <small>sq ft</small>";
+    $("rAreaD").textContent = r.squares.toFixed(1) + " squares · footprint × slope factor " + r.factor.toFixed(3) + ".";
+    $("rOrder").innerHTML = r.orderSq.toFixed(1) + " <small>squares</small>";
+    $("rOrderD").textContent = "Includes " + Math.round(r.waste*100) + "% waste for a " + SHAPES[inp.shape].label + " roof.";
+    $("rPerFt").textContent = "$" + perFt.toFixed(2);
+    $("rPerYear").textContent = "≈ " + money(perYear) + " per year over a " + r.M.life + "-year life.";
+    $("rMatCost").textContent = money(r.matCost);
+    $("rMatCostD").textContent = "Panels " + money(r.matPanelCost) + " at " + money(inp.matPrice) + "/sq × " + inp.gaugeF.toFixed(2) + " gauge + trim & flashing " + money(r.trimCost) + " (" + Math.round(r.trimRate*100) + "% of panel cost).";
+    $("rLabCost").textContent = mode === "pro" ? money(r.labCost) : money(0);
+    $("rLabCostD").textContent = mode === "pro" ? ("At " + money(inp.labPrice) + " per square" + (inp.stateF !== 1 ? ", " + stateRow()[1] + " rate" : ", national rate") + ", pitch ×" + pitchFactor(inp.pitch).toFixed(2) + (inp.storeysF > 1 ? ", storeys ×1.05" : "") + ".") : "Your labour — the DIY saving.";
+    var tearShown = mode === "pro" ? (r.tearCost + r.deckCost + inp.permit) : (Math.round(inp.layers * r.squares * DISPOSAL_PER_SQ) + r.deckCost + inp.permit + DIY_RENTAL);
+    $("rTearCost").textContent = money(tearShown);
+    $("rTearCostD").textContent = inp.layers > 0 ? (inp.layers + (inp.layers === 1 ? " layer" : " layers") + " over " + r.squares.toFixed(1) + " squares, plus " + money(inp.permit) + " permit" + (r.deckCost ? " and decking" : "") + ".") : ("No tear-off — " + money(inp.permit) + " permit" + (r.deckCost ? " and decking allowance" : "") + " only.");
+
+    var tot = r.matCost + r.labCost + r.tearCost + r.deckCost + inp.permit;
+    var pM = tot > 0 ? r.matCost/tot*100 : 0, pL = tot > 0 ? r.labCost/tot*100 : 0, pT = 100 - pM - pL;
+    $("barMat").style.width = pM + "%"; $("barLab").style.width = pL + "%"; $("barTear").style.width = pT + "%";
+    $("legMat").textContent = Math.round(pM) + "%"; $("legLab").textContent = Math.round(pL) + "%"; $("legTear").textContent = Math.round(pT) + "%";
+
+    // Cut list
+    $("shopMeta").textContent = r.M.label + " · " + r.orderSq.toFixed(1) + " squares to order";
+    var eaveLF = inp.shape === "gable" ? r.planL * 2 : Math.round(2 * (r.planL + r.planW));
+    var rakeLF = Math.round(r.slopeLen * 4);
+    var ridgeLF = inp.shape === "hip" ? Math.round(r.planL * 0.6 + r.slopeLen * 2) : Math.round(r.planL);
+    var rows = [];
+    if (r.M.unit === "packs"){
+      rows.push([r.M.label, panels.label, panels.detail]);
+    } else {
+      rows.push([r.M.short + " " + r.M.unit + " — " + covIn.toFixed(0) + " in coverage × " + r.slopeLen.toFixed(1) + " ft, " + (GAUGE_LABELS[els.gauge.value] || "26 ga").toLowerCase(), panels.label, panels.detail + (inp.shape !== "gable" ? " (field-cut estimate)" : "")]);
+    }
+    rows.push(["Trim & flashing package — ridge, eave, rake, valley metal", money(r.trimCost), Math.round(r.trimRate*100) + "% of panel cost (" + money(r.matPanelCost) + ") for a " + SHAPES[inp.shape].label + " roof — custom-bent"]);
+    rows.push(["High-temp underlayment (synthetic)", Math.ceil(r.orderArea/1000) + " rolls", "Metal-rated, 1,000 sq ft per roll over " + fmt(r.orderArea) + " sq ft"]);
+    rows.push(["Ice & water shield (eaves)", Math.ceil(eaveLF*3/200) + " rolls", eaveLF + " LF of eave × 3 ft wide, 200 sq ft per roll"]);
+    rows.push(["Ridge cap", Math.ceil(ridgeLF/10) + " × 10 ft", ridgeLF + " LF of ridge"]);
+    rows.push(["Eave & rake trim / flashing", Math.ceil((eaveLF+rakeLF)/10) + " × 10 ft", (eaveLF+rakeLF) + " LF total trim — custom-bent"]);
+    if (r.M.fastener === "clips" && r.M.unit === "panels"){
+      rows.push(["Concealed clips & screws", "≈ " + fmt(Math.round(panels.count * Math.max(6, Math.round(r.slopeLen/1.5)) / 10) * 10), "One clip row every 18 in up each panel"]);
+    } else if (r.M.fastener === "screws"){
+      rows.push(["Exposed screws with EPDM washers", "≈ " + fmt(Math.round(r.orderSq * 80 / 10) * 10), "≈ 80 screws per square × " + r.orderSq.toFixed(1) + " squares ordered"]);
+    } else {
+      rows.push(["Shingle clips & fasteners", "≈ " + fmt(Math.round(r.orderSq * 220 / 10) * 10), "Per manufacturer's nailing pattern"]);
+    }
+    rows.push(["Butyl sealant & closures", Math.ceil(r.orderSq/5) + " tubes", "Seams, laps and eave closures"]);
+    var html = "";
+    rows.forEach(function(row){ html += "<tr><td>" + row[0] + "</td><td>" + row[1] + "</td><td style='font-family:Archivo,sans-serif;font-weight:500;color:var(--ink2)'>" + row[2] + "</td></tr>"; });
+    $("shopBody").innerHTML = html;
+
+    // VS cards
+    $("vsPro").textContent = money(r.proMid);
+    $("vsProSub").textContent = "Midpoint of " + money(r.proMid*0.88) + " – " + money(r.proMid*1.18);
+    $("vsDiy").textContent = money(r.diyMid);
+    $("vsDiySub").textContent = "You save about " + money(r.proMid - r.diyMid) + " — if nothing goes wrong";
+
+    // 50-year horizon: shingle benchmark for same roof (arch shingles $150/$220, 20-yr cycle)
+    var shingleMid = r.orderSq * (150 + 220 * inp.stateF * pitchFactor(inp.pitch) * inp.storeysF) + r.tearCost + inp.permit;
+    var horShingleTotal = shingleMid * 2.5;
+    $("horMetal").textContent = money(r.proMid);
+    $("horMetalSub").textContent = r.M.short + ", installed once · ≈ " + money(perYear) + "/yr over " + r.M.life + " years";
+    $("horShingle").textContent = money(horShingleTotal);
+    $("horShingleSub").textContent = "Same roof in shingles (" + money(shingleMid) + " per install), replaced on a 20-year cycle";
+    $("horShingleP").innerHTML = "Priced as 50 years of shingle service — 2.5 × the " + money(shingleMid) + " install cost = <strong>" + money(horShingleTotal) + "</strong> in today's money, pro-rated across installs at years 0, 20 and 40. Cheaper this year, more expensive this half-century.";
+
+    renderMatTable(inp);
+    renderSizeTable(inp);
+    lastResult = { inp:inp, r:r, panels:panels, mid:mid, low:low, high:high, perFt:perFt };
+  }
+  var lastResult = null;
+
+  function totalFor(inp, matKey, matPrice, labPrice){
+    var save = { k:inp.matKey, m:inp.matPrice, l:inp.labPrice };
+    inp.matKey = matKey; inp.matPrice = matPrice; inp.labPrice = labPrice;
+    var r = compute(inp); inp.matKey = save.k; inp.matPrice = save.m; inp.labPrice = save.l;
+    return r;
+  }
+  function renderMatTable(inp){
+    var html = "";
+    Object.keys(MATERIALS).forEach(function(k){
+      var M = MATERIALS[k];
+      var mP = Math.round(M.mat * inp.finishF), lP = M.lab;
+      var r = totalFor(inp, k, mP, lP);
+      html += "<tr" + (k === inp.matKey ? " class=\"hl\"" : "") + "><td data-label=\"Metal type\">" + M.label + "</td>" +
+        "<td data-label=\"Installed total\">" + money(r.proMid) + "</td>" +
+        "<td data-label=\"Per sq ft\">$" + (r.area > 0 ? (r.proMid/r.area).toFixed(2) : "0.00") + "</td>" +
+        "<td data-label=\"Material $/square\">$" + mP + "</td>" +
+        "<td data-label=\"Labour $/square\">$" + lP + "</td>" +
+        "<td data-label=\"Lifespan\">" + M.lifeLabel + "</td>" +
+        "<td data-label=\"Cost / year\">" + money(r.proMid / M.life) + "</td></tr>";
+    });
+    $("matTable").querySelector("tbody").innerHTML = html;
+  }
+  function renderSizeTable(inp){
+    var sizes = [[30,24],[40,30],[50,35],[60,40]];
+    var html = "";
+    sizes.forEach(function(s){
+      var sub = Object.assign({}, inp, { len:s[0], wid:s[1], oh:0 });
+      var r = compute(sub);
+      html += "<tr><td data-label=\"House footprint\">" + s[0] + " × " + s[1] + " ft</td><td data-label=\"Roof area\">" + fmt(r.area) + " sq ft</td><td data-label=\"Squares\">" + r.squares.toFixed(1) + "</td><td data-label=\"Installed range\">" + money(r.proMid*0.88) + " – " + money(r.proMid*1.18) + "</td><td data-label=\"Per sq ft\">$" + (r.proMid/r.area).toFixed(2) + "</td></tr>";
+    });
+    $("sizeTable").querySelector("tbody").innerHTML = html;
+  }
+
+  function resetPrices(){
+    var M = MATERIALS[els.mat.value];
+    els.pMat.value = Math.round(M.mat * (parseFloat(els.finish.value)||1));
+    els.pLab.value = M.lab;
+    if (M.coverage > 0){ els.coverage.disabled = false; els.coverage.value = Math.round(M.coverage * 12); }
+    else { els.coverage.disabled = true; els.coverage.value = 0; }
+  }
+  els.mat.addEventListener("change", function(){ lastMatKey = els.mat.value; resetPrices(); calc(); });
+  els.finish.addEventListener("change", function(){ lastFinish = els.finish.value; resetPrices(); calc(); });
+  ["rlen","rwid","pitch","overhang","shape","gauge","coverage","state","layers","storeys","permit","priceMat","priceLab"].forEach(function(id){
+    $(id).addEventListener("input", function(){ if (id === "pitch") syncChips(); calc(); });
+    $(id).addEventListener("change", function(){ calc(); });
+  });
+  els.deck.addEventListener("change", calc);
+  els.pro.addEventListener("click", function(){ mode = "pro"; els.pro.setAttribute("aria-pressed","true"); els.diy.setAttribute("aria-pressed","false"); calc(); });
+  els.diy.addEventListener("click", function(){ mode = "diy"; els.diy.setAttribute("aria-pressed","true"); els.pro.setAttribute("aria-pressed","false"); calc(); });
+  $("calcForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  $("copyBtn").addEventListener("click", function(){
+    if (!lastResult) return;
+    var inp = lastResult.inp, r = lastResult.r;
+    var lines = [
+      "Metal Roof Cost Estimate — BuildPriceCalc",
+      "Roof: " + inp.len + " x " + inp.wid + " ft house, " + inp.pitch + "/12 pitch, " + SHAPES[inp.shape].label + ", " + inp.oh + " in overhang",
+      "Metal: " + r.M.label + ", " + (GAUGE_LABELS[els.gauge.value] || "26 ga").toLowerCase() + " (gauge factor x" + inp.gaugeF.toFixed(2) + "), " + (inp.coverageIn > 0 ? inp.coverageIn.toFixed(0) + " in coverage" : "shingle profile"),
+      "True roof area: " + fmt(r.area) + " sq ft (" + r.squares.toFixed(1) + " squares), order " + r.orderSq.toFixed(1) + " squares with waste",
+      "Panels: " + lastResult.panels.label + " at " + r.slopeLen.toFixed(1) + " ft",
+      "Estimate (" + mode + "): " + money(lastResult.low) + " - " + money(lastResult.high) + " (midpoint " + money(lastResult.mid) + ", $" + lastResult.perFt.toFixed(2) + "/sq ft)",
+      "Panels " + money(r.matPanelCost) + " · Trim & flashing " + money(r.trimCost) + " (" + Math.round(r.trimRate*100) + "% of panel cost) · Labour " + money(r.labCost) + " · Tear-off " + money(r.tearCost + r.deckCost) + " · Permit " + money(inp.permit),
+      "Rates are 2026 national benchmarks — verify with local quotes."
+    ];
+    var txt = lines.join("\n");
+    function done(){ $("copyLbl").textContent = "Copied ✓"; setTimeout(function(){ $("copyLbl").textContent = "Copy estimate & cut list"; }, 2200); }
+    if (navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, done); } else { done(); }
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

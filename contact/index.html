@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Contact — BuildPriceCalc</title>
+<meta name="description" content="Contact BuildPriceCalc at hu397776@gmail.com about a calculator, a price figure, or a new tool idea. Send your message from your own email app — nothing is stored here." />
+<link rel="canonical" href="https://buildpricecalc.us/contact/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contact — BuildPriceCalc" />
+<meta property="og:description" content="Questions about a calculator or a figure? Get in touch with BuildPriceCalc." />
+<meta property="og:url" content="https://buildpricecalc.us/contact/" />
+<meta name="twitter:card" content="summary" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f8fafc; --bg-panel:#ffffff; --bg-input:#ffffff;
+  --ink:#0f172a; --ink-2:#334155; --muted:#64748b; --muted-2:#94a3b8;
+  --line:#e2e8f0; --line-strong:#cbd5e1;
+  --blue:#2563eb; --blue-dark:#1d4ed8; --blue-soft:#eff6ff; --blue-border:#bfdbfe;
+  --navy:#0b1e3f; --navy-2:#0f2a52;
+  --green:#15803d; --green-soft:#f0fdf4;
+  --amber:#b45309; --amber-soft:#fffbeb;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 8px 24px rgba(15,23,42,.06);
+  --shadow-lg:0 2px 4px rgba(15,23,42,.05),0 20px 44px rgba(15,23,42,.09);
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b1220; --bg-soft:#0f172a; --bg-panel:#111c30; --bg-input:#0f1b2e;
+    --ink:#f1f5f9; --ink-2:#cbd5e1; --muted:#94a3b8; --muted-2:#64748b;
+    --line:#1e293b; --line-strong:#334155;
+    --blue:#3b82f6; --blue-dark:#60a5fa; --blue-soft:#172554; --blue-border:#1e3a8a;
+    --navy:#081426; --navy-2:#0b1e3f;
+    --green:#4ade80; --green-soft:#052e16;
+    --amber:#fbbf24; --amber-soft:#451a03;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3);
+    --shadow-lg:0 2px 4px rgba(0,0,0,.3),0 20px 44px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:800;font-size:1.13rem;letter-spacing:-.02em;flex-shrink:0}
+.logo:hover{text-decoration:none}
+.logo-tile{width:36px;height:36px;border-radius:9px;background:var(--blue);display:grid;place-items:center;flex-shrink:0;box-shadow:0 4px 12px rgba(37,99,235,.35)}
+.logo-tile svg{display:block}
+.logo b{font-weight:800}
+.logo .price{color:var(--blue)}
+.nav-links{display:flex;gap:4px;margin-left:12px}
+.nav-links a{color:var(--ink-2);font-weight:600;font-size:.92rem;padding:9px 12px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{background:var(--bg-soft);text-decoration:none;color:var(--ink)}
+.nav-links a[aria-current="page"]{color:var(--blue);background:var(--blue-soft)}
+.nav-cta{margin-left:auto;display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:.93rem;border-radius:10px;padding:0 18px;min-height:44px;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s,transform .1s;font-family:inherit}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-dark);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--bg-panel);color:var(--ink);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--muted);text-decoration:none}
+.menu-btn{display:none;background:var(--bg-panel);border:1px solid var(--line);border-radius:9px;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 20px 16px;background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:flex;align-items:center;min-height:44px;padding:6px 8px;color:var(--ink-2);font-weight:600;border-radius:8px}
+.mobile-menu a:hover{background:var(--bg-soft);text-decoration:none}
+
+/* Hero */
+.hero{border-bottom:1px solid var(--line);background:var(--bg-soft);background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+.hero-inner{padding:44px 0 40px;max-width:720px}
+.crumb{font-size:.85rem;font-weight:600;color:var(--muted);margin:0 0 14px}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--blue)}
+.crumb span{margin:0 6px;color:var(--muted-2)}
+h1{font-size:2.35rem;line-height:1.12;letter-spacing:-.03em;margin:0 0 14px;font-weight:800}
+.lede{font-size:1.08rem;color:var(--ink-2);margin:0;max-width:620px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--bg-panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.84rem;font-weight:600;color:var(--ink-2)}
+.chip svg{flex-shrink:0}
+
+/* Layout */
+.main-grid{display:grid;grid-template-columns:380px 1fr;gap:28px;padding:40px 0 8px;align-items:start}
+.side{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--bg-panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.side-card{padding:22px}
+.side-card h2{font-size:1rem;margin:0 0 6px;letter-spacing:-.01em}
+.side-card p{margin:0;color:var(--muted);font-size:.92rem}
+.topic-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column}
+.topic-list li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.topic-list li:first-child{border-top:0;padding-top:4px}
+.topic-ic{width:38px;height:38px;border-radius:9px;background:var(--blue-soft);border:1px solid var(--blue-border);display:grid;place-items:center;flex-shrink:0}
+.topic-list strong{display:block;font-size:.93rem}
+.topic-list span{font-size:.86rem;color:var(--muted);line-height:1.5;display:block}
+.check-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.check-list li{display:flex;gap:10px;font-size:.92rem;color:var(--ink-2);align-items:flex-start}
+.check-list svg{flex-shrink:0;margin-top:3px}
+.note-card{padding:18px 20px;background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 30%,transparent);border-radius:var(--radius);display:flex;gap:12px}
+.note-card svg{flex-shrink:0;margin-top:2px}
+.note-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.note-card strong{color:var(--ink)}
+.email-card{padding:22px;border-color:var(--blue-border);background:var(--blue-soft)}
+.email-card h2{font-size:1rem;margin:0 0 6px;letter-spacing:-.01em}
+.email-card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.email-link{display:inline-flex;align-items:center;gap:9px;margin:14px 0 10px;padding:12px 14px;background:var(--bg-panel);border:1px solid var(--blue-border);border-radius:10px;font-weight:800;font-size:1.02rem;color:var(--blue);word-break:break-all;line-height:1.3}
+.email-link:hover{border-color:var(--blue);text-decoration:none}
+.email-link svg{flex-shrink:0}
+.email-card .email-note{font-size:.86rem;color:var(--muted)}
+
+/* Form */
+.form-card{padding:28px;box-shadow:var(--shadow-lg)}
+.form-card h2{font-size:1.3rem;letter-spacing:-.02em;margin:0 0 4px}
+.form-card .sub{color:var(--muted);font-size:.94rem;margin:0 0 22px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px}
+.field label .req{color:var(--blue)}
+.field label .opt{color:var(--muted);font-weight:600;font-size:.82rem}
+.field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:.96rem;color:var(--ink);background:var(--bg-input);border:1px solid var(--line-strong);border-radius:10px;padding:12px 14px;min-height:48px;appearance:none}
+.field textarea{min-height:150px;resize:vertical;line-height:1.55}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.field .hint{font-size:.82rem;color:var(--muted);margin-top:6px}
+.field .err{display:none;font-size:.84rem;color:#dc2626;font-weight:600;margin-top:6px}
+.field.invalid input,.field.invalid textarea{border-color:#dc2626}
+.field.invalid .err{display:block}
+.char-count{text-align:right;font-size:.8rem;color:var(--muted);margin-top:6px}
+.storage-note{display:flex;gap:11px;background:var(--blue-soft);border:1px solid var(--blue-border);border-radius:10px;padding:14px 16px;margin:4px 0 20px}
+.storage-note svg{flex-shrink:0;margin-top:2px}
+.storage-note p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.storage-note strong{color:var(--ink)}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.form-status{display:none;margin-top:16px;border-radius:10px;padding:13px 16px;font-size:.92rem;font-weight:600}
+.form-status.ok{display:block;background:var(--green-soft);border:1px solid color-mix(in srgb,var(--green) 35%,transparent);color:var(--ink-2)}
+.form-status.bad{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+@media (prefers-color-scheme: dark){.form-status.bad{background:#450a0a;border-color:#7f1d1d;color:#fca5a5}}
+
+/* FAQ */
+.faq{padding:36px 0 56px}
+.faq h2{font-size:1.55rem;letter-spacing:-.02em;margin:0 0 6px}
+.faq .sub{color:var(--muted);margin:0 0 20px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+details.faq-item{background:var(--bg-panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+details.faq-item summary{cursor:pointer;font-weight:700;font-size:.97rem;padding:17px 20px;min-height:52px;display:flex;align-items:center;list-style:none}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";margin-left:auto;font-size:1.25rem;color:var(--blue);font-weight:700;line-height:1;padding-left:12px}
+details.faq-item[open ] summary::after{content:"–"}
+details.faq-item p{margin:0;padding:0 20px 18px;color:var(--muted);font-size:.93rem}
+
+/* Footer */
+footer.site{background:var(--navy);color:#cbd5e1;margin-top:8px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:44px 0 30px}
+.foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
+.foot-logo .price{color:#60a5fa}
+.foot-logo-tile{width:36px;height:36px;border-radius:9px;background:#fff;display:grid;place-items:center;flex-shrink:0}
+footer.site p.tag{color:#94a3b8;font-size:.9rem;margin:12px 0 0;max-width:300px}
+footer.site h3{color:#fff;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase;margin:4px 0 12px}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+footer.site ul a{color:#cbd5e1;font-size:.92rem;display:inline-flex;align-items:center;min-height:36px;padding:4px 0}
+footer.site ul a:hover{color:#fff}
+.foot-bottom{border-top:1px solid var(--navy-2);padding:18px 0 24px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.85rem;color:#94a3b8}
+
+@media (max-width:900px){
+  .main-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .faq-grid{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .nav-links{display:none}
+  .nav-cta .btn{display:none}
+  .menu-btn{display:inline-flex}
+  h1{font-size:1.85rem}
+  .hero-inner{padding:32px 0 30px}
+  .f-row{grid-template-columns:1fr}
+  .form-card{padding:22px 18px}
+  .form-actions .btn{flex:1 1 100%}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="https://buildpricecalc.us/" aria-label="BuildPriceCalc home">
+      <span class="logo-tile" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5" stroke="#fff" stroke-width="1.8"/><rect x="8" y="5.5" width="8" height="3.4" rx="1" fill="#fff"/><circle cx="8.6" cy="12.4" r="1.15" fill="#fff"/><circle cx="12" cy="12.4" r="1.15" fill="#fff"/><circle cx="15.4" cy="12.4" r="1.15" fill="#fff"/><circle cx="8.6" cy="15.9" r="1.15" fill="#fff"/><circle cx="12" cy="15.9" r="1.15" fill="#fff"/><circle cx="15.4" cy="15.9" r="1.15" fill="#fff"/></svg>
+      </span>
+      <span>Build<span class="price">Price</span>Calc</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="https://buildpricecalc.us/building-calculators/">Calculators</a>
+      <a href="https://buildpricecalc.us/about/">About</a>
+      <a href="https://buildpricecalc.us/contact/" aria-current="page">Contact</a>
+      <a href="https://buildpricecalc.us/privacy-policy/">Privacy Policy</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://buildpricecalc.us/building-calculators/">Browse calculators</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="https://buildpricecalc.us/building-calculators/">Calculators</a>
+    <a href="https://buildpricecalc.us/about/">About</a>
+    <a href="https://buildpricecalc.us/contact/" aria-current="page">Contact</a>
+    <a href="https://buildpricecalc.us/privacy-policy/">Privacy Policy</a>
+    <a href="https://buildpricecalc.us/building-calculators/" style="color:var(--blue);font-weight:700">Browse calculators →</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="crumb"><a href="https://buildpricecalc.us/">Home</a><span>›</span>Contact</p>
+    <h1>Contact BuildPriceCalc</h1>
+    <p class="lede">Found a price that looks wrong, a calculator that misbehaves, or a tool we should build next? Send us the details — the more specific you are, the faster we can act on it. You can reach BuildPriceCalc directly at <a href="mailto:hu397776@gmail.com">hu397776@gmail.com</a>.</p>
+    <div class="hero-chips">
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> We read every message</span>
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No account needed</span>
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Sent from your own email app</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="main-grid">
+
+    <aside class="side">
+      <div class="card side-card email-card">
+        <h2>Email BuildPriceCalc</h2>
+        <p>The email address to reach BuildPriceCalc is:</p>
+        <a class="email-link" href="mailto:hu397776@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>hu397776@gmail.com</a>
+        <p class="email-note">Tap or click the address to open your email app and write to us directly — no form needed.</p>
+      </div>
+
+      <div class="card side-card">
+        <h2>What to contact us about</h2>
+        <p>Pick the closest topic in the form so your message lands with the right context.</p>
+        <ul class="topic-list">
+          <li>
+            <span class="topic-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 6.5h7M8.6 12h.01M12 12h.01M15.4 12h.01M8.6 15.5h.01M12 15.5h.01M15.4 15.5h.01"/></svg></span>
+            <div><strong>A calculator result</strong><span>A total, material count or range that looks off for your project.</span></div>
+          </li>
+          <li>
+            <span class="topic-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></span>
+            <div><strong>A wrong price or figure</strong><span>A rate, worked example or table value you believe is out of date.</span></div>
+          </li>
+          <li>
+            <span class="topic-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3Z"/></svg></span>
+            <div><strong>A new calculator idea</strong><span>A building job you price often that we don’t cover yet.</span></div>
+          </li>
+          <li>
+            <span class="topic-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+            <div><strong>Business &amp; partnerships</strong><span>Linking, data, or working with BuildPriceCalc in another way.</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card side-card">
+        <h2>Before you write</h2>
+        <p>Messages with these details get fixed first:</p>
+        <ul class="check-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>The calculator’s name or page link</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>The numbers you entered — size, finish level, region</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>The result you got, and what you expected instead</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>For price corrections: where you saw the current price</span></li>
+        </ul>
+      </div>
+
+      <div class="note-card" role="note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11v5"/></svg>
+        <p><strong>Need a project quote?</strong> BuildPriceCalc gives estimates, not quotes, and we can’t price your specific job by email. Run the matching calculator for a range, then compare it against local contractor quotes.</p>
+      </div>
+    </aside>
+
+    <section class="card form-card" aria-labelledby="formHeading">
+      <h2 id="formHeading">Send a message</h2>
+      <p class="sub">Fill this in and we’ll open a ready-to-send draft in your own email app, addressed to <a href="mailto:hu397776@gmail.com">hu397776@gmail.com</a> and sent from you — so replies come straight back to your inbox. You can also email that address directly without using this form.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="f-row">
+          <div class="field" id="fName">
+            <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required />
+            <p class="err">Please add your name so we know who we’re replying to.</p>
+          </div>
+          <div class="field" id="fEmail">
+            <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <p class="err">Please add a valid email address — it’s where our reply will go.</p>
+          </div>
+        </div>
+
+        <div class="field" id="fSubject">
+          <label for="subject">Subject <span class="req" aria-hidden="true">*</span></label>
+          <select id="subject" name="subject" required>
+            <option value="">Choose a topic…</option>
+            <option>Calculator result looks wrong</option>
+            <option>Price or figure needs updating</option>
+            <option>Suggest a new calculator</option>
+            <option>Question about how a calculator works</option>
+            <option>Business / partnership</option>
+            <option>Something else</option>
+          </select>
+          <p class="err">Please choose a subject so we can route your message.</p>
+        </div>
+
+        <div class="field" id="fDetail" style="display:none">
+          <label for="subjectDetail">Subject detail <span class="opt">(optional)</span></label>
+          <input id="subjectDetail" name="subjectDetail" type="text" placeholder="e.g. Deck Cost Calculator — 12×16 ft result" maxlength="120" />
+          <p class="hint">Naming the calculator here helps us find the issue faster.</p>
+        </div>
+
+        <div class="field" id="fMessage">
+          <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" placeholder="Tell us what you found, what you entered, and what you expected…" required maxlength="3000"></textarea>
+          <p class="err">Please write a short message — even two sentences helps.</p>
+          <p class="char-count"><span id="charCount">0</span> / 3,000</p>
+        </div>
+
+        <div class="storage-note" role="note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <p><strong>This page does not store your message.</strong> Nothing you type here is saved, logged, or sent to a server by this page. Your text stays in this tab until you choose “Open in my email app” — then it leaves only through your own email account, like any email you send yourself.</p>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Open in my email app
+          </button>
+          <button type="button" class="btn btn-ghost" id="copyBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy message text
+          </button>
+        </div>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </div>
+
+  <section class="faq" aria-labelledby="faqHeading">
+    <h2 id="faqHeading">Contact questions</h2>
+    <p class="sub">What happens after you write, and what this form can and can’t do.</p>
+    <div class="faq-grid">
+      <details class="faq-item">
+        <summary>How quickly will I get a reply?</summary>
+        <p>We read every message. Replies depend on volume, and reports about a wrong figure or a broken calculator are handled first because they affect everyone using that page. If your message needs a fix, we may correct the page before we reply.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is my message stored when I use this form?</summary>
+        <p>No. This page does not store, log, or transmit anything you type. The form only prepares a draft in your own email app — your message is sent by you, from your email account, and any copy lives in your own Sent folder like any other email.</p>
+      </details>
+      <details class="faq-item">
+        <summary>I found a wrong price. What should I include?</summary>
+        <p>The calculator name, the figure you believe is wrong, the price you’re seeing locally or from a supplier, and where you saw it. A dated quote or a supplier link makes a correction much faster to verify.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can you give me a quote for my project?</summary>
+        <p>No — BuildPriceCalc publishes estimating tools, not contracting services, and we can’t quote individual jobs. Each calculator gives you a cost range, a material list, and the rates behind it, which is the right starting point for checking quotes you get locally.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <span class="foot-logo-tile" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5" stroke="#0b1e3f" stroke-width="1.8"/><rect x="8" y="5.5" width="8" height="3.4" rx="1" fill="#0b1e3f"/><circle cx="8.6" cy="12.4" r="1.15" fill="#2563eb"/><circle cx="12" cy="12.4" r="1.15" fill="#2563eb"/><circle cx="15.4" cy="12.4" r="1.15" fill="#2563eb"/><circle cx="8.6" cy="15.9" r="1.15" fill="#2563eb"/><circle cx="12" cy="15.9" r="1.15" fill="#2563eb"/><circle cx="15.4" cy="15.9" r="1.15" fill="#2563eb"/></svg>
+          </span>
+          <span>Build<span class="price">Price</span>Calc</span>
+        </div>
+        <p class="tag">Free building calculators that price the job and list the materials — no sign-up, no paywall.</p>
+      </div>
+      <div>
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="https://buildpricecalc.us/building-calculators/">All 15 calculators</a></li>
+          <li><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a></li>
+          <li><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a></li>
+          <li><a href="https://buildpricecalc.us/kitchen-remodel-cost-calculator/">Kitchen Remodel Cost Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="https://buildpricecalc.us/">Home</a></li>
+          <li><a href="https://buildpricecalc.us/building-calculators/">Building Calculators</a></li>
+          <li><a href="https://buildpricecalc.us/about/">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help</h3>
+        <ul>
+          <li><a href="https://buildpricecalc.us/contact/">Contact</a></li>
+          <li><a href="https://buildpricecalc.us/privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 BuildPriceCalc. Estimates only — check local quotes before you buy materials.</span>
+      <span class="mono">15 calculators · Free to use</span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ContactPage","name":"Contact — BuildPriceCalc","url":"https://buildpricecalc.us/contact/","description":"Contact BuildPriceCalc about a calculator, a price figure, or a new tool idea.","isPartOf":{"@type":"WebSite","name":"BuildPriceCalc","url":"https://buildpricecalc.us/"},"mainEntity":{"@type":"Organization","name":"BuildPriceCalc","url":"https://buildpricecalc.us/","email":"hu397776@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"hu397776@gmail.com"}},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://buildpricecalc.us/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://buildpricecalc.us/contact/"}]}}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var mobileMenu=document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click',function(){
+    var open=mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+
+  var form=document.getElementById('contactForm');
+  var nameEl=document.getElementById('name');
+  var emailEl=document.getElementById('email');
+  var subjectEl=document.getElementById('subject');
+  var detailWrap=document.getElementById('fDetail');
+  var detailEl=document.getElementById('subjectDetail');
+  var messageEl=document.getElementById('message');
+  var charCount=document.getElementById('charCount');
+  var status=document.getElementById('formStatus');
+  var copyBtn=document.getElementById('copyBtn');
+
+  subjectEl.addEventListener('change',function(){
+    detailWrap.style.display = subjectEl.value ? 'block' : 'none';
+    validateField('fSubject', !!subjectEl.value);
+  });
+  messageEl.addEventListener('input',function(){ charCount.textContent = messageEl.value.length; });
+
+  function validateField(id, ok){
+    var el=document.getElementById(id);
+    if(el) el.classList.toggle('invalid', !ok);
+    return ok;
+  }
+  function emailOk(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); }
+
+  function buildText(){
+    var subj = subjectEl.value + (detailEl.value.trim() ? ' — ' + detailEl.value.trim() : '');
+    return { subject: subj,
+      body: 'Name: ' + nameEl.value.trim() + '\nEmail: ' + emailEl.value.trim() + '\n\n' + messageEl.value.trim() };
+  }
+  function validateAll(){
+    var ok = true;
+    ok = validateField('fName', nameEl.value.trim().length >= 2) && ok;
+    ok = validateField('fEmail', emailOk(emailEl.value)) && ok;
+    ok = validateField('fSubject', !!subjectEl.value) && ok;
+    ok = validateField('fMessage', messageEl.value.trim().length >= 10) && ok;
+    return ok;
+  }
+  [nameEl,emailEl,messageEl].forEach(function(el){
+    el.addEventListener('input',function(){ el.closest('.field').classList.remove('invalid'); });
+  });
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    status.className='form-status';
+    if(!validateAll()){
+      status.className='form-status bad';
+      status.textContent='Please fix the highlighted fields above, then try again.';
+      var firstBad=form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+      if(firstBad) firstBad.focus();
+      return;
+    }
+    var t=buildText();
+    var href='mailto:hu397776@gmail.com?subject='+encodeURIComponent('[BuildPriceCalc] '+t.subject)+'&body='+encodeURIComponent(t.body);
+    var mailLink=document.createElement('a');
+    mailLink.href=href;
+    mailLink.style.display='none';
+    document.body.appendChild(mailLink);
+    mailLink.click();
+    document.body.removeChild(mailLink);
+    status.className='form-status ok';
+    status.textContent='Your email app should now open with your message addressed to hu397776@gmail.com and ready to send. Nothing was stored by this page — the message only leaves when you press Send in your email app. No email app opened? Use “Copy message text” instead.';
+  });
+
+  copyBtn.addEventListener('click',function(){
+    status.className='form-status';
+    if(!validateAll()){
+      status.className='form-status bad';
+      status.textContent='Please complete the highlighted fields first — then the full message can be copied.';
+      return;
+    }
+    var t=buildText();
+    var text='Subject: '+t.subject+'\n\n'+t.body;
+    function done(){
+      status.className='form-status ok';
+      status.textContent='Message copied. Paste it into an email to hu397776@gmail.com — nothing was stored by this page.';
+      copyBtn.lastChild.textContent=' Copied — copy again ';
+    }
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){
+        status.className='form-status bad';
+        status.textContent='Copy didn’t work in this browser. Select the text in the Message box and copy it manually.';
+      }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
