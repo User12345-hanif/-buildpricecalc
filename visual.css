@@ -121,3 +121,9 @@ body .bHead{background:#0b1828;color:white;border-bottom:1px solid #ffffff21}
 .newPage .chip .n,.newPage .seg .n,.newPage .chipbar .lbl,.newPage .badge{color:#47566c}
 @media(max-width:700px){.building-calculators .hero{background-size:cover;background-position:center;background-image:linear-gradient(90deg,#0b1828f7,#0b1828ad),url(/twilight.webp)}.building-calculators .hero-points{font-size:12px;gap:8px}}
 @media(min-width:1720px){.vHome .vCover{width:min(85%,1700px)}.vHome:before{background:linear-gradient(90deg,#0b1828 0%,#0b1828 max(25%,100% - 1680px),transparent 75%)}}
+
+/* A single, readable heading with the same two-line color treatment. */
+.vHome .vCopy h1{max-width:7.28em;color:var(--gold);text-wrap:balance}
+.vHome .vCopy h1::first-line{color:#fff}
+.building-calculators [data-directory-bid][hidden]{display:none}
+.building-calculators [data-directory-bid]{width:100%;margin:24px 0}
