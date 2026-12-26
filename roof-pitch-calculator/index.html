@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+
+<meta charset="utf-8" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V5VE5HVKHD"></script>
 <script>
@@ -10,24 +13,23 @@
   gtag('config', 'G-V5VE5HVKHD');
 </script>
 
-<meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Roof Pitch Calculator — find roof slope, pitch to angle and rise for any roof, with a roof pitch chart and minimum-pitch table by covering." />
-<link rel="canonical" href="https://buildpricecalc.us/roof-pitch-calculator/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="BuildPriceCalc" />
-<meta property="og:title" content="Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)" />
-<meta property="og:description" content="Roof Pitch Calculator — turn rise and run into pitch (x/12), angle in degrees, slope %, slope factor and common rafter length. Live roof diagram, full 1/12 to 24/12 pitch chart, and which roofing materials your pitch allows." />
-<meta property="og:url" content="https://buildpricecalc.us/roof-pitch-calculator/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)" />
-<meta name="twitter:description" content="Roof Pitch Calculator — turn rise and run into pitch (x/12), angle in degrees, slope %, slope factor and common rafter length. Live roof diagram, full 1/12 to 24/12 pitch chart, and which roofing materials your pitch allows." />
-<link rel="icon" href="data:," />
-<title>Roof Pitch Calculator | Pitch, Angle, Slope % &amp; Rafter Length (2026)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<meta name="color-scheme" content="light" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
 :root{
   --bg:#F2EFE9; --bg2:#E9E5DB;
@@ -44,7 +46,7 @@
   --shadow:0 2px 4px rgba(32,36,43,.05),0 16px 38px -12px rgba(32,36,43,.16);
   --shadow-lg:0 26px 60px -18px rgba(29,32,38,.36),0 4px 16px rgba(32,36,43,.08);
 }
-@media (prefers-color-scheme: dark){
+@media (min-width: 99999px){
   :root{
     --bg:#111317; --bg2:#15181D;
     --surface:#1C1F25; --surface2:#23262D; --surface3:#2B2F37;
@@ -80,7 +82,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;font-family:"Barlow",sans-serif;text-transform:none}
 .brand-mark{width:38px;height:38px;border-radius:9px;background:var(--asphalt);display:grid;place-items:center;flex:none}
-@media (prefers-color-scheme: dark){.brand-mark{background:var(--chalk)}}
+@media (min-width: 99999px){.brand-mark{background:var(--chalk)}}
 .brand b span{color:var(--chalk)}
 .brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
 .sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
@@ -100,13 +102,13 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .tagrow .sq{width:20px;height:20px;border-radius:50%;background:rgba(76,192,126,.16);display:grid;place-items:center}
 .tagrow .sq i{width:7px;height:7px;border-radius:50%;background:#4CC07E;display:block}
 .hero h1 em{font-style:normal;color:var(--chalk)}
-@media (prefers-color-scheme: dark){.hero h1 em{color:#FF7A3C}}
+@media (min-width: 99999px){.hero h1 em{color:#FF7A3C}}
 .lede{font-size:1.13rem;line-height:1.65;color:#CFC9BB;max-width:34rem;margin-top:18px}
 .lede strong{color:#fff;font-weight:700}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-bottom:42px}
 .btn-chalk{display:inline-flex;align-items:center;gap:9px;background:var(--chalk);color:#fff;text-decoration:none;font-weight:800;font-size:.98rem;padding:14px 22px;border-radius:999px;transition:transform .15s,background .15s;font-family:"Barlow",sans-serif}
 .btn-chalk:hover{background:var(--chalk2);color:#fff;transform:translateY(-1px)}
-@media (prefers-color-scheme: dark){.btn-chalk{background:#FF7A3C;color:#1D2026}.btn-chalk:hover{background:#FF9A66;color:#1D2026}}
+@media (min-width: 99999px){.btn-chalk{background:#FF7A3C;color:#1D2026}.btn-chalk:hover{background:#FF9A66;color:#1D2026}}
 .btn-line{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#F4F1EA;text-decoration:none;font-weight:700;font-size:.98rem;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
 .btn-line:hover{border-color:#fff;color:#fff}
 .hero-eq{border:1px solid var(--asphalt-line);border-radius:14px;background:rgba(255,255,255,.03);margin-bottom:42px;overflow:hidden}
@@ -116,7 +118,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .hero-eq .v{font-weight:700;font-size:1rem;text-align:right;font-family:"IBM Plex Mono",monospace}
 .hero-eq .v em{font-style:normal;color:#FF8A50}
 .chalkline{height:3px;background:repeating-linear-gradient(90deg,var(--chalk) 0 26px,transparent 26px 34px);opacity:.85;margin:0 0 -1px}
-@media (prefers-color-scheme: dark){.chalkline{background:repeating-linear-gradient(90deg,#FF7A3C 0 26px,transparent 26px 34px)}}
+@media (min-width: 99999px){.chalkline{background:repeating-linear-gradient(90deg,#FF7A3C 0 26px,transparent 26px 34px)}}
 
 /* ---------- Tool layout ---------- */
 .tool{display:grid;grid-template-columns:400px 1fr;gap:22px;margin:30px 0 8px;align-items:start}
@@ -130,7 +132,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 fieldset{border:0;margin:0;padding:18px 0 2px;border-top:1px dashed var(--line2)}
 fieldset:first-of-type{border-top:0}
 legend{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk2);padding:0;margin-bottom:12px;float:left;width:100%}
-@media (prefers-color-scheme: dark){legend{color:var(--chalk)}}
+@media (min-width: 99999px){legend{color:var(--chalk)}}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:11px;clear:both}
 .field{margin-bottom:11px}
 .field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}
@@ -184,7 +186,7 @@ input:focus,select:focus{outline:none;border-color:var(--chalk);background:var(-
 section.block{padding:52px 0 6px}
 .sec-head{max-width:44rem;margin-bottom:26px}
 .sec-head .kick{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--chalk2);display:block;margin-bottom:10px}
-@media (prefers-color-scheme: dark){.sec-head .kick{color:var(--chalk)}}
+@media (min-width: 99999px){.sec-head .kick{color:var(--chalk)}}
 .sec-head p{color:var(--ink2);font-size:1.05rem;margin-top:12px}
 table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);font-size:.97rem}
 caption{text-align:left;font-weight:700;padding:0 0 12px;font-size:1.02rem}
@@ -197,14 +199,14 @@ tbody td:first-child{font-family:"Barlow",sans-serif;font-weight:700}
 .cat-inline{display:none}
 tbody tr.hl td{background:var(--chalk-soft)}
 tbody tr.hl td:first-child{color:var(--chalk2)}
-@media (prefers-color-scheme: dark){tbody tr.hl td:first-child{color:var(--chalk)}}
+@media (min-width: 99999px){tbody tr.hl td:first-child{color:var(--chalk)}}
 .table-scroll{overflow-x:auto;border-radius:var(--radius)}
 .table-scroll table{border-radius:0;box-shadow:none;border:0}
 .table-frame{border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);background:var(--surface)}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:24px}
 .card .num{font-family:"Barlow Condensed",sans-serif;font-size:2rem;font-weight:700;color:var(--chalk);line-height:1;display:block;margin-bottom:10px}
-@media (prefers-color-scheme: dark){.card .num{color:#FF7A3C}}
+@media (min-width: 99999px){.card .num{color:#FF7A3C}}
 .card p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
 .card p strong{color:var(--ink)}
 .formula-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -222,14 +224,14 @@ tbody tr.hl td:first-child{color:var(--chalk2)}
 .trap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm)}
 .trap h3{display:flex;gap:10px;align-items:baseline}
 .trap h3 .x{color:var(--chalk2);font-family:"IBM Plex Mono",monospace;font-weight:700}
-@media (prefers-color-scheme: dark){.trap h3 .x{color:var(--chalk)}}
+@media (min-width: 99999px){.trap h3 .x{color:var(--chalk)}}
 .trap p{color:var(--ink2);font-size:.95rem;margin:8px 0 0}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:10px;box-shadow:var(--shadow-sm)}
 details summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:16px 20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px}
 details summary::-webkit-details-marker{display:none}
 details summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--chalk2);flex:none}
 details[open ] summary::after{content:"–"}
-@media (prefers-color-scheme: dark){details summary::after{color:var(--chalk)}}
+@media (min-width: 99999px){details summary::after{color:var(--chalk)}}
 details .ans{padding:0 20px 18px;color:var(--ink2);font-size:.98rem}
 details .ans strong{color:var(--ink)}
 .fineprint{color:var(--ink3);font-size:.85rem;margin-top:14px}
@@ -290,50 +292,20 @@ footer ul a:hover{color:#fff}
   .diagram{padding:18px 14px 8px}
 }
 </style>
-</head>
-<body>
+<meta name="copyright" content="© 2026 BuildPriceCalc (buildpricecalc.us) — All calculators, code, tables and text are original work protected by copyright and DMCA. Copying without written permission is prohibited.">
 
-<header class="sitebar">
-  <div class="wrap">
-    <a class="brand" href="#" aria-label="BuildPriceCalc home">
-      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
-      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
-    </a>
-    <nav aria-label="Calculators">
-      <a href="#">Deck Cost</a>
-      <a href="#">Fence</a>
-      <a href="#">Deck Material</a>
-      <a href="#" aria-current="page">Roof Pitch</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
+<link rel="stylesheet" href="/rebuild.css">
+<link rel="stylesheet" href="/studio.css"><title>Roof Pitch Calculator for Degrees, Rise, Run &amp; Slope</title><meta name="description" content="Convert roof pitch to degrees and slope percentage. Compare the rise and sloped length for 4/12, 6/12 and 9/12 over the same run."><link rel="canonical" href="https://buildpricecalc.us/roof-pitch-calculator"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="/icon.svg"><meta property="og:type" content="website"><meta property="og:site_name" content="BuildPriceCalc"><meta property="og:title" content="Roof Pitch Calculator for Degrees, Rise, Run &amp; Slope"><meta property="og:description" content="Convert roof pitch to degrees and slope percentage. Compare the rise and sloped length for 4/12, 6/12 and 9/12 over the same run."><meta property="og:url" content="https://buildpricecalc.us/roof-pitch-calculator"><meta property="og:image" content="https://buildpricecalc.us/project-roof-pitch.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://buildpricecalc.us/#site", "url": "https://buildpricecalc.us/", "name": "BuildPriceCalc"}, {"@type": "WebPage", "name": "Roof Pitch Calculator for Degrees, Rise, Run & Slope", "url": "https://buildpricecalc.us/roof-pitch-calculator", "@id": "https://buildpricecalc.us/roof-pitch-calculator#page", "description": "Convert roof pitch to degrees and slope percentage. Compare the rise and sloped length for 4/12, 6/12 and 9/12 over the same run.", "isPartOf": {"@id": "https://buildpricecalc.us/#site"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildpricecalc.us/"}, {"@type": "ListItem", "position": 2, "name": "Building Calculators", "item": "https://buildpricecalc.us/building-calculators"}, {"@type": "ListItem", "position": 3, "name": "Roof Pitch Calculator", "item": "https://buildpricecalc.us/roof-pitch-calculator"}]}, {"@type": "WebApplication", "name": "Roof Pitch Calculator", "url": "https://buildpricecalc.us/roof-pitch-calculator", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><link rel="stylesheet" href="/visual.css"><link rel="stylesheet" href="/plan.css"><script defer src="/comparison.js"></script><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/lead-form.css"></head>
+<body class="studio">
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="tagrow"><span class="sq"><i></i></span> Pitch · Angle · Rafter — Updated 2026</span>
-        <h1>Roof Pitch Calculator</h1>
-        <p class="lede">Use this roof pitch calculator to turn rise and run into your pitch in <strong>x/12, degrees, slope % and slope factor</strong>, plus the common rafter length for your span — every format a roofer, framer or shingle warranty might ask for. Not the price, not the area — just the <strong>slope itself</strong>.</p>
-        <div class="hero-actions">
-          <a class="btn-chalk" href="#tool">Find my pitch
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
-          <a class="btn-line" href="#chart">See the pitch chart</a>
-        </div>
-      </div>
-      <div class="hero-eq" aria-label="The same roof, four ways of saying it">
-        <div class="row"><span class="k">One roof…</span><span class="v">9 in rise / 12 in run</span></div>
-        <div class="row"><span class="k">As pitch</span><span class="v"><em>9/12</em></span></div>
-        <div class="row"><span class="k">As angle</span><span class="v"><em>36.9°</em></span></div>
-        <div class="row"><span class="k">As slope</span><span class="v"><em>75%</em> · factor <em>×1.250</em></span></div>
-      </div>
-    </div>
-  </div>
-  <div class="chalkline" aria-hidden="true"></div>
-</section>
+<div class="bHead"><div class="bRow"><a class="bLogo" href="/"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" aria-hidden="true"><path d="M2 18 20 3l18 15M7 16v20h26V16" stroke="#ffb338" stroke-width="4" stroke-linejoin="round"/><path stroke="#ffb338" stroke-width="4" d="M14 30v-6m6 6V17m6 13v-9"/></svg><span>BuildPrice<b>Calc</b></span></a><div class="bNav"><details><summary>Calculators <svg width="14" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></summary><div><a href="/building-calculators">All calculators</a><a href="/building-calculators#concrete">Concrete</a><a href="/building-calculators#roofing">Roofing</a><a href="/building-calculators#decks-outdoor">Decks & outdoor</a><a href="/building-calculators#floors-walls">Floors & walls</a><a href="/building-calculators#remodels">Remodels</a></div></details><a class="bpNavLink" href="/contractor-bid-calculator">For pros</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/contact">Contact</a></div><button class="blueBtn" onclick="document.querySelector('#quickB').showModal()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="1" width="16" height="20" rx="3"/><path d="M5 6h10M5 11h2m2 0h2m2 0h2M5 16h2m2 0h2m2 0h2"/></svg>Quick estimate</button></div></div>
+<dialog id="quickB"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2>Quick estimate</h2><label>Project<select><option>Deck · pressure-treated</option><option>Roof · shingles, 8/12 pitch</option><option>Kitchen · midrange</option></select></label><div><label>Length (ft)<input type="number" min="1" max="500" step="any"></label><label>Width (ft)<input type="number" min="1" max="500" step="any"></label></div><output></output><p>Rough budget based on example costs per square foot. For roofing, use the home footprint. Enter your measurements in the full calculator for an itemized estimate.</p><a class="blueBtn">Open full calculator <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></dialog><script src="/quick.js" defer></script>
 
-<main class="wrap">
+
+
+<header class="vTool"><img width="762" height="506" class="vCover" src="/project-roof-pitch.webp" fetchpriority="high" alt=""><div class="vFrame"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/building-calculators">Calculators</a> / <span>Roofing</span></nav><h1>Roof Pitch <em>Calculator</em></h1><p>Convert rise and run to roof pitch, degrees, slope percentage and rafter length. Use the slope factor to check roof area calculations.</p><div class="vActions"><button type="button" id="measureHelp"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 16 16 2l6 6-14 14zM6 12l3 3m1-7 2 2m2-6 3 3"/></svg> How to measure</button><a href="#quick-comparison">Quick comparison</a><a href="#compare">Pros &amp; cons</a><a href="#estimate-guide">Project guide</a></div></div></header>
+<dialog id="measureModal" aria-labelledby="mHeading"><button type="button" aria-label="Close measurement guide" onclick="this.parentElement.close()">×</button><img src="/b1.webp" alt="" width="180" height="180"><h2 id="mHeading">How to measure</h2><p>Use a drawing showing the vertical rise and horizontal run. Keep both in the same units. A rise of 6 over a run of 12 is a 6/12 pitch.</p><button class="vDone" type="button" onclick="this.parentElement.close()">Got it <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog>
+<div class="vFrame vSummary"><div class="vLive"><i></i><span>Live estimate<small>Updates as you type</small></span></div><div><span>Roof pitch</span><strong data-result="bigPitch">—</strong></div><div><span>Angle</span><strong data-result="rAngle">—</strong></div><a href="#projectResults">View results <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><button type="button" data-quote>Draft a quote</button></div><main class="wrap">
 
   <div class="tool" id="tool">
     <!-- ================= FORM ================= -->
@@ -407,7 +379,7 @@ footer ul a:hover{color:#fff}
     </form>
 
     <!-- ================= STAGE ================= -->
-    <div class="stage">
+    <div class="stage" id="projectResults">
       <div class="panel diagram">
         <div class="diagram-head">
           <h3>Roof cross-section — drawn to your numbers</h3>
@@ -467,7 +439,47 @@ footer ul a:hover{color:#fff}
         </div>
       </div>
     </div>
+  </div><section id="quick-comparison" data-case="roof-pitch" aria-labelledby="bcQuestion">
+ <div><small>Worked example</small><h2 id="bcQuestion">What is a 6/12 pitch in degrees?</h2><p>A 6/12 pitch is 26.57° or a 50% grade. Over 12 horizontal feet the rise is 6 ft and the sloping line is about 13.42 ft, before any overhang.</p><h3>Why is a 50% slope different from 50 degrees?</h3><p>Grade is rise divided by run, expressed as a percentage. The angle is the arctangent of that ratio. For a symmetrical gable, use half the span as the run to the ridge. A rafter cut list requires additional measurements.</p></div>
+ <div class="bcInput"><label for="bcValue">Horizontal run (ft)</label><div><input id="bcValue" type="number" inputmode="decimal" min="0.01" max="1000000" step="any" required value="12" aria-describedby="bcHint bcError"><button type="button">Reset</button></div>
+ <p id="bcHint">Change this example without changing your main estimate.</p><p role="status" id="bcError"></p>
+ <div class="bcScroll"><table aria-label="Example comparison" aria-live="polite"><thead><tr><th scope="col">Pitch</th><th scope="col">Rise (ft)</th><th scope="col">Slope length (ft)</th></tr></thead><tbody><tr><th scope="row">4/12</th><td>4.00</td><td>12.65</td></tr><tr><th scope="row">6/12</th><td>6.00</td><td>13.42</td></tr><tr><th scope="row">9/12</th><td>9.00</td><td>15.00</td></tr></tbody></table></div></div>
+ <nav aria-label="Related estimates"><a href="/roof-area-calculator">Use the pitch to estimate roof area</a><a href="#project-plan">Shopping list</a><a href="#faq">More questions</a></nav></section><section id="project-plan" class="bpArea bpPlan" data-key="roof-pitch" data-name="Roof slope" aria-label="Project shopping and quotes">
+ <div class="bpPair"><div class="bpSheet"><div class="bpLine"><span class="bpTag">Roof slope</span><span id="kit-count">0 of 3 checked</span></div>
+ <h2>Shopping checklist</h2><p>Check off what you already have or what your installer supplies.</p><progress aria-label="Shopping checklist" max="3" value="0" id="kit-bar"></progress><div class="bpList"><label class="bpTick"><input type="checkbox"><span>Plan measurements<small>Record the rise and horizontal run from the same drawing and in matching units.</small></span></label><label class="bpTick"><input type="checkbox"><span>Slope changes<small>List extensions and dormers separately if their pitches differ.</small></span></label><label class="bpTick"><input type="checkbox"><span>Product selection<small>Ask the installer to check the specified roof system against each slope.</small></span></label></div>
+ <div class="bpActions"><button class="bpBtn bpLight" id="kit-save" type="button">Download my list</button><a data-offer="tools" data-partner="acme" target="_blank" rel="noopener noreferrer" href="https://www.acmetools.com/levels/">Shop levels at Acme Tools</a><p hidden data-disclose class="bpFine">We may earn a commission if you buy through this link.</p></div></div>
+ <div class="bpDark" id="local-pros"><span class="bpTag">From your estimate</span><h2>Compare contractor quotes</h2><dl class="bpFacts"><div><dt>Pitch</dt><dd data-ref="bigPitch">—</dd></div><div><dt>Angle</dt><dd data-ref="rAngle">—</dd></div><div><dt>Slope factor</dt><dd data-ref="rFactor">—</dd></div></dl>
+ <p>Ask each contractor to itemize pitch verification, roof geometry and access requirements. Use the same scope to compare bids.</p>
+ <div><a class="bpBtn" data-offer="quotes" data-partner="networx" target="_blank" hidden>Find contractors on Networx</a><p class="bpFine" hidden data-disclose>We may be paid for a qualified request. Enter your details on Networx to ask for quotes. Your estimate stays here.</p></div>
+ <div class="bpActions"><button class="bpBtn" type="button" data-quote>Draft an email</button><a class="bpBtn" href="#bpc-lead-form">Request local quotes</a></div>
+ <p class="bpFine">Review the draft and send it to a contractor you choose. Nothing is sent automatically.</p></div></div>
+ <aside hidden class="bpPaid"><span class="bpTag">Sponsored</span><a rel="sponsored noopener noreferrer" target="_blank"></a></aside><div class="bpFoot">Pricing this job for a client? <a href="/contractor-bid-calculator">Calculate your bid and profit margin</a> · <a href="/contact#contactForm">Sponsor this calculator</a></div></section>
+<section class="bCompare" id="compare"><h2>Rise and run vs. angle in degrees</h2><p>Pros and cons for your project</p><div><article><h3>Rise and run</h3><p><b>Pro</b>A ratio from a drawing is easy to check against a standard pitch.</p><p><b>Con</b>Confusing the full span with the run changes the result.</p></article><article><h3>Angle in degrees</h3><p><b>Pro</b>Useful when a plan already lists slope as an angle.</p><p><b>Con</b>Rounding the angle too early can change longer rafter estimates.</p></article></div></section>
+<div id="estimate-guide"><section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Pitch · Angle · Rafter — Updated 2026</span>
+        <h2 class="guideTitle">Project guide</h2>
+
+        <p class="lede">Use this roof pitch calculator to turn rise and run into your pitch in <strong>x/12, degrees, slope % and slope factor</strong>, plus the common rafter length for your span — every format a roofer, framer or shingle warranty might ask for. Not the price, not the area — just the <strong>slope itself</strong>.</p>
+        
+      </div>
+      <div class="hero-eq" aria-label="The same roof, four ways of saying it">
+        <div class="row"><span class="k">One roof…</span><span class="v">9 in rise / 12 in run</span></div>
+        <div class="row"><span class="k">As pitch</span><span class="v"><em>9/12</em></span></div>
+        <div class="row"><span class="k">As angle</span><span class="v"><em>36.9°</em></span></div>
+        <div class="row"><span class="k">As slope</span><span class="v"><em>75%</em> · factor <em>×1.250</em></span></div>
+      </div>
+    </div>
   </div>
+  <div class="chalkline" aria-hidden="true"></div>
+</section></div>
+<section class="bSource"><h2>Check your estimate</h2><p>Confirm dimensions and product coverage before ordering. Any preset prices are planning assumptions in US dollars. Local quotes may differ.</p><div><a href="https://www.owenscorning.com/en-us/roofing/blog/diy-roofing">Owens Corning · Roofing materials and bundles ↗</a><a href="/about#methodology">Our estimating method →</a><a href="/contact">Report an error →</a></div><h3>Related tools</h3><div><a href="/roof-area-calculator">Roof Area Calculator →</a><a href="/metal-roof-cost-calculator">Metal Roof Cost Calculator →</a></div></section>
+  <div id="bpc-lead-form"></div><script defer src="/lead-form.js"></script>
+  
+  
+
 
   <!-- ================= CHART ================= -->
   <section class="block" id="chart">
@@ -698,7 +710,7 @@ footer ul a:hover{color:#fff}
   </section>
 </main>
 
-<footer>
+<footer data-original>
   <div class="wrap">
     <div>
       <a class="brand" href="#">
@@ -726,22 +738,14 @@ footer ul a:hover{color:#fff}
   <div class="foot-base">
     <div class="wrap">
       <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>All calculators &amp; content © 2026 BuildPriceCalc — protected by copyright &amp; DMCA. <a href="/terms#original-content" style="color:inherit;text-decoration:underline">DMCA</a></span>
       <span>Pitch figures are exact conversions — verify your roof by measuring both slopes.</span>
     </div>
   </div>
+<div class="bpc-dmca-notice" style="max-width:1100px;margin:28px auto 0;padding:14px 18px;border:1px solid rgba(128,128,128,.35);border-radius:10px;font-size:.88rem;line-height:1.55"><strong>© 2026 BuildPriceCalc — Copyright &amp; DMCA Notice.</strong> This calculator, its code and design, formulas as written here, rate tables, worked examples and all text on this page are the original work of BuildPriceCalc (buildpricecalc.us) and are protected by copyright law. No person or website may copy, republish, mirror, scrape or reuse any part of this page or this tool — or use it to build a competing calculator — without prior written permission. Copies found elsewhere will be reported with DMCA takedown notices to the copying site’s host and to Google. See our <a href="/terms#original-content">Terms &amp; DMCA policy</a>.</div>
 </footer>
 
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What is a 9/12 pitch in degrees?","acceptedAnswer":{"@type":"Answer","text":"A 9/12 pitch is 36.87 degrees. The roof rises 9 inches for every 12 inches of horizontal run, and arctan(9/12) = 36.87°."}},
-{"@type":"Question","name":"What pitch is a 30-degree roof?","acceptedAnswer":{"@type":"Answer","text":"tan(30°) = 0.577, and 0.577 × 12 = 6.93, so a 30-degree roof is just under 7/12."}},
-{"@type":"Question","name":"What is the difference between pitch and slope?","acceptedAnswer":{"@type":"Answer","text":"They describe the same steepness in different units. Pitch is rise over a 12-unit run (9/12). Slope is the same ratio as a percentage (75%)."}},
-{"@type":"Question","name":"What is the minimum pitch for asphalt shingles?","acceptedAnswer":{"@type":"Answer","text":"2/12 is the absolute minimum under IRC R905.2. Between 2/12 and 4/12, R905.1.1 requires double underlayment; 4/12 and over is the standard single-underlayment application. Below 2/12 shingles are not permitted."}},
-{"@type":"Question","name":"What are the IRC R905 minimum pitches for other roof coverings?","acceptedAnswer":{"@type":"Answer","text":"Under IRC R905: slate 4/12 (R905.6), metal roof shingles 3/12 (R905.4), wood shingles and wood shakes 3/12 (R905.7 / R905.8), clay and concrete tile 2.5/12 (R905.3), mineral-surfaced roll roofing 1/12 (R905.5), and standing-seam metal, built-up, modified bitumen and single-ply systems down to 0.25/12 (R905.9-R905.13)."}},
-{"@type":"Question","name":"What is a slope factor (pitch multiplier) used for?","acceptedAnswer":{"@type":"Answer","text":"It converts a horizontal run into the true length measured along the slope, most often a rafter length. Multiply the run by the factor for your pitch: 14 ft of run x 1.250 (9/12) = 17.50 ft of common rafter. The same factor gives the rafter length for every foot of run: 15.00 inches at 9/12."}},
-{"@type":"Question","name":"What is the most common roof pitch for a house?","acceptedAnswer":{"@type":"Answer","text":"Most US homes sit between 4/12 and 9/12, with 6/12 the single most common pitch."}}
-]}
-</script>
+
 
 <script>
 (function(){
@@ -941,5 +945,5 @@ footer ul a:hover{color:#fff}
   render();
 })();
 </script>
-</body>
+<dialog id="requestPro" data-fields="bigPitch:Pitch,rAngle:Angle" data-project="Roof Pitch" data-scope="pitch verification, roof geometry and access requirements" aria-labelledby="quoteTitle"><button type="button" aria-label="Close quote request" id="closePro">×</button><h2 id="quoteTitle">Request a project quote</h2><p>Review your project details and send them to a contractor you choose. BuildPriceCalc doesn’t submit your information or match you with contractors.</p><label for="quoteBody">Project details</label><textarea id="quoteBody" rows="9"></textarea><div><button type="button" id="emailPro">Open email app</button><button type="button" id="copyPro">Copy request</button></div><p role="status" id="quoteMsg">Add a recipient and send from your email app.</p></dialog><script src="/pros.js" defer></script><script src="/visual.js"></script><script src="/partners.js" defer></script><script src="/plan.js" defer></script></body>
 </html>

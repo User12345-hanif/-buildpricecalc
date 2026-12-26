@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+
+<meta charset="utf-8" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5VE5HVKHD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V5VE5HVKHD');
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+:root{
+  --bg:#e9e7e2; --bg2:#dedbd3; --panel:#f4f2ec; --panel2:#fffefa;
+  --ink:#23211d; --ink2:#57534a; --line:#c9c4b8; --line2:#a8a294;
+  --rust:#c2480d; --rust-d:#9c3807; --pine:#7a5c22; --amber:#e8a33d;
+  --ticket:#fdf6df; --ticket-ink:#2a2118; --good:#3d6b35;
+  --shadow:0 18px 40px rgba(35,33,29,.16);
+}
+@media (min-width: 99999px){
+  :root{
+    --bg:#171613; --bg2:#100f0d; --panel:#22201c; --panel2:#2a2823;
+    --ink:#efeadf; --ink2:#b3ac9c; --line:#3d3a33; --line2:#575349;
+    --rust:#e86a2a; --rust-d:#ff8040; --pine:#c9a45c; --amber:#e8a33d;
+    --ticket:#f5ead0; --ticket-ink:#2a2118; --good:#8fc47e;
+    --shadow:0 18px 40px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+a{color:var(--rust)}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* ---------- brand bar ---------- */
+.brandbar{background:#23211d;color:#efeadf;border-bottom:4px solid var(--rust)}
+.brandbar-in{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:-.02em;font-size:1.15rem;color:#efeadf;text-decoration:none}
+.logo span{color:var(--amber)}
+.brandnav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.brandnav a{color:#cfc9ba;text-decoration:none;font-size:.82rem;font-weight:600;padding:.45rem .6rem;border-radius:4px}
+.brandnav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.brandnav a[aria-current]{color:var(--amber)}
+
+/* ---------- hero ---------- */
+.hero{background:
+  repeating-linear-gradient(0deg,transparent 0 27px,rgba(35,33,29,.055) 27px 28px),
+  repeating-linear-gradient(90deg,transparent 0 27px,rgba(35,33,29,.055) 27px 28px),
+  linear-gradient(160deg,var(--bg) 0%,var(--bg2) 100%);
+  border-bottom:1px solid var(--line)}
+@media (min-width: 99999px){.hero{background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(255,255,255,.04) 27px 28px),repeating-linear-gradient(90deg,transparent 0 27px,rgba(255,255,255,.04) 27px 28px),linear-gradient(160deg,var(--bg) 0%,var(--bg2) 100%)}}
+.hero-in{max-width:1180px;margin:0 auto;padding:2.4rem 1.1rem 2rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin:0 0 .6rem}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.02;font-weight:900;letter-spacing:-.025em;margin:0 0 .9rem}
+h1 em{font-style:normal;color:var(--rust)}
+.lede{font-size:1.06rem;color:var(--ink2);max-width:56ch;margin:0 0 1.1rem}
+.lede strong{color:var(--ink)}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace}
+.hero-stats div b{display:block;font-size:1.25rem;color:var(--ink)}
+.hero-stats div span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+/* cross-section */
+.xsec{background:var(--panel2);border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(35,33,29,.85);padding:1rem 1rem .6rem}
+@media (min-width: 99999px){.xsec{box-shadow:6px 6px 0 rgba(0,0,0,.7)}}
+.xsec h3{margin:0 0 .4rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.xsec svg{width:100%;height:auto;display:block}
+.xsec figcaption{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--ink2);padding:.45rem 0 .2rem}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:1.6rem 1.1rem 3rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.3rem}
+.panel h2{margin:0 0 .2rem;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.panel .sub{color:var(--ink2);font-size:.9rem;margin:0 0 1.1rem}
+fieldset{border:0;padding:0;margin:0 0 1.15rem}
+legend,.flabel{font-family:"IBM Plex Mono",monospace;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-bottom:.45rem;display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.field label{font-size:.85rem;font-weight:600;display:block;margin-bottom:.3rem}
+.field .unit-in{display:flex;align-items:stretch}
+.field input[type=number]{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font-family:"IBM Plex Mono",monospace;font-size:1rem;font-weight:600}
+.field .unit{display:flex;align-items:center;padding:0 .55rem;background:var(--bg2);border:1.5px solid var(--line2);border-left:0;border-radius:0 4px 4px 0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--ink2)}
+.field input[type=number]{border-radius:4px 0 0 4px}
+select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;padding:.5rem .6rem;font:inherit;font-size:.95rem;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--rust);min-height:2.25rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:999px;padding:.4rem .8rem;font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:600;cursor:pointer;min-height:2.25rem}
+.chip[aria-pressed="true"]{background:var(--rust);border-color:var(--rust);color:#fff}
+.seg{display:flex;border:1.5px solid var(--line2);border-radius:4px;overflow:hidden}
+.seg button{flex:1;border:0;background:var(--panel2);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .4rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
+details.adv{border-top:1px dashed var(--line2);padding-top:.8rem;margin-top:.2rem}
+details.adv summary{cursor:pointer;font-weight:700;font-size:.9rem;padding:.3rem 0}
+
+/* batch ticket */
+.ticket{background:var(--ticket);color:var(--ticket-ink);border-radius:4px;box-shadow:var(--shadow);position:relative;padding:1.4rem 1.4rem 1.2rem;transform:rotate(.4deg)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 8px 5px,transparent 5px,var(--bg) 5.5px);background-size:20px 10px}
+.ticket::before{top:-5px}.ticket::after{bottom:-5px;transform:scaleY(-1)}
+.ticket .t-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ticket-ink);padding-bottom:.5rem;margin-bottom:.8rem}
+.ticket .t-head b{font-family:"IBM Plex Mono",monospace;letter-spacing:.18em;font-size:.78rem}
+.ticket .t-head span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;opacity:.65}
+.big-yd{font-family:"IBM Plex Mono",monospace;font-size:2.6rem;font-weight:700;line-height:1;letter-spacing:-.02em}
+.big-yd small{font-size:1rem;font-weight:600;opacity:.7}
+.t-sub{font-size:.88rem;opacity:.8;margin:.3rem 0 1rem}
+.t-rows{border-top:1px dashed rgba(42,33,24,.45)}
+.t-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed rgba(42,33,24,.45);font-size:.92rem}
+.t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
+.t-row span{opacity:.85}
+.t-cost{margin-top:1rem;background:var(--ticket-ink);color:var(--ticket);padding:.85rem 1rem;border-radius:3px}
+.t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.t-cost .amt{font-family:"IBM Plex Mono",monospace;font-size:1.55rem;font-weight:700;line-height:1.15}
+.t-cost .per{font-size:.85rem;opacity:.85}
+.copybtn{margin-top:1rem;width:100%;background:var(--rust);color:#fff;border:0;border-radius:4px;font:inherit;font-weight:800;font-size:.95rem;padding:.7rem;cursor:pointer;min-height:2.75rem}
+.copybtn:hover{background:var(--rust-d)}
+.copybtn.done{background:var(--good)}
+.t-warn{margin:.9rem 0 0;background:rgba(232,163,61,.35);border:1.5px dashed rgba(42,33,24,.65);border-radius:3px;padding:.6rem .75rem;font-size:.85rem;line-height:1.45}
+.t-warn b{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.15rem}
+.planbox{margin-top:1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1rem 1.2rem}
+.planbox h3{margin:0 0 .5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)}
+.planbox svg{width:100%;height:auto;display:block}
+
+/* ---------- content sections ---------- */
+section.block{margin-top:3rem}
+section.block>h2{font-size:1.65rem;font-weight:900;letter-spacing:-.02em;margin:0 0 .6rem}
+section.block>p{color:var(--ink2);max-width:72ch}
+section.block>p strong{color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel2);border:1px solid var(--line);font-size:.93rem}
+th{background:var(--ink);color:var(--bg);text-align:left;padding:.65rem .8rem;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+td{padding:.6rem .8rem;border-top:1px solid var(--line)}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace}
+tr.hl td{background:rgba(232,163,61,.22);font-weight:700}
+.tablewrap{overflow-x:auto}
+.formula{background:var(--ink);color:var(--bg);border-radius:6px;padding:1.3rem 1.4rem;font-family:"IBM Plex Mono",monospace;font-size:.92rem;line-height:1.9;overflow-x:auto}
+.formula b{color:var(--amber)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--rust);border-radius:4px;padding:1.1rem 1.15rem}
+.card h3{margin:0 0 .4rem;font-size:1rem}
+.card p{margin:0;color:var(--ink2);font-size:.9rem}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:4px;margin-bottom:.6rem;padding:.4rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.55rem 0}
+.faq details p{color:var(--ink2);margin:.2rem 0 .8rem}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.links-grid a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.85rem 1rem;text-decoration:none;font-weight:700;color:var(--ink)}
+.links-grid a span{display:block;font-weight:400;font-size:.82rem;color:var(--ink2)}
+.links-grid a:hover{border-color:var(--rust);color:var(--rust)}
+footer.site{background:#23211d;color:#b3ac9c;margin-top:3.5rem}
+footer.site .fin{max-width:1180px;margin:0 auto;padding:2rem 1.1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.4rem}
+footer.site b{color:#efeadf;display:block;margin-bottom:.5rem}
+footer.site a{color:#b3ac9c;text-decoration:none;display:block;padding:.28rem 0;font-size:.9rem;min-height:2rem}
+footer.site a:hover{color:var(--amber)}
+footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-size:.8rem;color:#8a8474}
+@media (max-width:640px){
+  .thick-table th:nth-child(4),.thick-table td:nth-child(4){display:none}
+}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .calc-grid{grid-template-columns:1fr}
+  .ticket{transform:none}
+}
+</style>
+<meta name="copyright" content="© 2026 BuildPriceCalc (buildpricecalc.us) — All calculators, code, tables and text are original work protected by copyright and DMCA. Copying without written permission is prohibited.">
+
+<link rel="stylesheet" href="/rebuild.css">
+<link rel="stylesheet" href="/studio.css"><title>Concrete Calculator for Cubic Yards, Bags &amp; Cost</title><meta name="description" content="Calculate concrete volume for slabs, footings and post holes. Compare cubic yards at three depths and see how waste changes your order."><link rel="canonical" href="https://buildpricecalc.us/concrete-calculator"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="/icon.svg"><meta property="og:type" content="website"><meta property="og:site_name" content="BuildPriceCalc"><meta property="og:title" content="Concrete Calculator for Cubic Yards, Bags &amp; Cost"><meta property="og:description" content="Calculate concrete volume for slabs, footings and post holes. Compare cubic yards at three depths and see how waste changes your order."><meta property="og:url" content="https://buildpricecalc.us/concrete-calculator"><meta property="og:image" content="https://buildpricecalc.us/project-concrete.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://buildpricecalc.us/#site", "url": "https://buildpricecalc.us/", "name": "BuildPriceCalc"}, {"@type": "WebPage", "name": "Concrete Calculator for Cubic Yards, Bags & Cost", "url": "https://buildpricecalc.us/concrete-calculator", "@id": "https://buildpricecalc.us/concrete-calculator#page", "description": "Calculate concrete volume for slabs, footings and post holes. Compare cubic yards at three depths and see how waste changes your order.", "isPartOf": {"@id": "https://buildpricecalc.us/#site"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildpricecalc.us/"}, {"@type": "ListItem", "position": 2, "name": "Building Calculators", "item": "https://buildpricecalc.us/building-calculators"}, {"@type": "ListItem", "position": 3, "name": "Concrete Calculator", "item": "https://buildpricecalc.us/concrete-calculator"}]}, {"@type": "WebApplication", "name": "Concrete Calculator", "url": "https://buildpricecalc.us/concrete-calculator", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><link rel="stylesheet" href="/visual.css"><link rel="stylesheet" href="/plan.css"><script defer src="/comparison.js"></script><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/lead-form.css"></head>
+<body class="studio">
+<div class="bHead"><div class="bRow"><a class="bLogo" href="/"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" aria-hidden="true"><path d="M2 18 20 3l18 15M7 16v20h26V16" stroke="#ffb338" stroke-width="4" stroke-linejoin="round"/><path stroke="#ffb338" stroke-width="4" d="M14 30v-6m6 6V17m6 13v-9"/></svg><span>BuildPrice<b>Calc</b></span></a><div class="bNav"><details><summary>Calculators <svg width="14" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></summary><div><a href="/building-calculators">All calculators</a><a href="/building-calculators#concrete">Concrete</a><a href="/building-calculators#roofing">Roofing</a><a href="/building-calculators#decks-outdoor">Decks & outdoor</a><a href="/building-calculators#floors-walls">Floors & walls</a><a href="/building-calculators#remodels">Remodels</a></div></details><a class="bpNavLink" href="/contractor-bid-calculator">For pros</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/contact">Contact</a></div><button class="blueBtn" onclick="document.querySelector('#quickB').showModal()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="1" width="16" height="20" rx="3"/><path d="M5 6h10M5 11h2m2 0h2m2 0h2M5 16h2m2 0h2m2 0h2"/></svg>Quick estimate</button></div></div>
+<dialog id="quickB"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2>Quick estimate</h2><label>Project<select><option>Deck · pressure-treated</option><option>Roof · shingles, 8/12 pitch</option><option>Kitchen · midrange</option></select></label><div><label>Length (ft)<input type="number" min="1" max="500" step="any"></label><label>Width (ft)<input type="number" min="1" max="500" step="any"></label></div><output></output><p>Rough budget based on example costs per square foot. For roofing, use the home footprint. Enter your measurements in the full calculator for an itemized estimate.</p><a class="blueBtn">Open full calculator <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></dialog><script src="/quick.js" defer></script>
+
+<header class="vTool"><img width="762" height="506" class="vCover" src="/project-concrete.webp" fetchpriority="high" alt=""><div class="vFrame"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/building-calculators">Calculators</a> / <span>Concrete</span></nav><h1>Concrete <em>Calculator</em></h1><p>Calculate cubic yards and bag counts for slabs, footings or post holes. Compare ready-mix and bag costs with your own waste allowance.</p><div class="vActions"><button type="button" id="measureHelp"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 16 16 2l6 6-14 14zM6 12l3 3m1-7 2 2m2-6 3 3"/></svg> How to measure</button><a href="#quick-comparison">Quick comparison</a><a href="#compare">Pros &amp; cons</a><a href="#estimate-guide">Project guide</a></div></div></header>
+<dialog id="measureModal" aria-labelledby="mHeading"><button type="button" aria-label="Close measurement guide" onclick="this.parentElement.close()">×</button><img src="/c0.webp" alt="" width="180" height="180"><h2 id="mHeading">How to measure</h2><p>For a slab, enter length and width in feet and thickness in inches. For a round hole, use its full diameter.</p><button class="vDone" type="button" onclick="this.parentElement.close()">Got it <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog>
+<div class="vFrame vSummary"><div class="vLive"><i></i><span>Live estimate<small>Updates as you type</small></span></div><div><span>Cubic yards to order</span><strong data-result="r-order">—</strong></div><div><span>Exact volume</span><strong data-result="r-exact">—</strong></div><a href="#r-order">View results <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><button type="button" data-quote>Draft a quote</button></div><main class="wrap">
+
+  <div class="calc-grid">
+    <!-- INPUTS -->
+    <form class="panel" id="calc" autocomplete="off">
+      <h2>How Much Concrete Do I Need?</h2>
+      <p class="sub">Everything recalculates as you type. Prices are editable 2026 planning estimates — check them against your local yard before ordering.</p>
+
+      <fieldset>
+        <span class="flabel">Pour shape</span>
+        <div class="seg" role="group" aria-label="Pour shape">
+          <button type="button" id="segSlab" aria-pressed="true">Slab</button>
+          <button type="button" id="segFoot" aria-pressed="false">Footing</button>
+          <button type="button" id="segRound" aria-pressed="false">Round / post hole</button>
+        </div>
+        <p class="hint" id="shapeHint">A flat rectangular pour — patio, pad, shed base or driveway.</p>
+      </fieldset>
+
+      <fieldset id="rectFields">
+        <span class="flabel" id="rectLab">Slab dimensions</span>
+        <div class="row2">
+          <div class="field"><label for="len">Length</label><div class="unit-in"><input type="number" id="len" value="12" min="0.5" max="300" step="0.5"><span class="unit">ft</span></div></div>
+          <div class="field"><label for="wid">Width</label><div class="unit-in"><input type="number" id="wid" value="10" min="0.5" max="300" step="0.5"><span class="unit">ft</span></div></div>
+        </div>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="thick" id="thickFieldLab">Thickness</label><div class="unit-in"><input type="number" id="thick" value="4" min="1" max="48" step="0.5"><span class="unit">in</span></div></div>
+          <div class="field"><label for="qty" id="qtyLab">Number of slabs</label><div class="unit-in"><input type="number" id="qty" value="1" min="1" max="100" step="1"><span class="unit">×</span></div></div>
+        </div>
+      </fieldset>
+
+      <fieldset id="roundFields" hidden>
+        <span class="flabel">Round hole / column dimensions</span>
+        <div class="row2">
+          <div class="field"><label for="dia">Diameter</label><div class="unit-in"><input type="number" id="dia" value="12" min="4" max="72" step="1"><span class="unit">in</span></div></div>
+          <div class="field"><label for="dep">Depth / height</label><div class="unit-in"><input type="number" id="dep" value="24" min="4" max="240" step="1"><span class="unit">in</span></div></div>
+        </div>
+        <div class="row2" style="margin-top:.7rem">
+          <div class="field"><label for="qtyR">Number of holes / columns</label><div class="unit-in"><input type="number" id="qtyR" value="8" min="1" max="200" step="1"><span class="unit">×</span></div></div>
+          <div class="field"><label for="postSub">Post / tube displacement</label><div class="unit-in"><input type="number" id="postSub" value="0" min="0" max="90" step="5"><span class="unit">% off</span></div></div>
+        </div>
+        <p class="hint">Leave displacement at 0 for a solid column or tube. For fence posts, the post itself and any gravel bed take up part of the hole — the <a href="/concrete-bag-calculator">Concrete Bag Calculator</a> subtracts both properly.</p>
+      </fieldset>
+
+      <fieldset>
+        <span class="flabel">Waste allowance</span>
+        <div class="row2">
+          <div class="field"><label for="waste">Extra for spillage &amp; uneven ground</label><div class="unit-in"><input type="number" id="waste" value="10" min="0" max="30" step="1"><span class="unit">%</span></div></div>
+        </div>
+        <p class="hint">10% is the standard allowance. Never order the exact maths — running short mid-pour costs far more than a spare quarter yard or a spare bag.</p>
+      </fieldset>
+
+      <details class="adv">
+        <summary>Prices (editable)</summary>
+        <div style="margin-top:.9rem">
+          <div class="row2">
+            <div class="field"><label for="pYd">Ready-mix price</label><div class="unit-in"><input type="number" id="pYd" value="165" min="0" step="5"><span class="unit">$/yd³</span></div></div>
+            <div class="field"><label for="pDeliv">Delivery / short-load fee</label><div class="unit-in"><input type="number" id="pDeliv" value="95" min="0" step="5"><span class="unit">$</span></div></div>
+          </div>
+          <div class="row2" style="margin-top:.7rem">
+            <div class="field"><label for="pBag80">80 lb bag price</label><div class="unit-in"><input type="number" id="pBag80" value="5.60" min="0" step="0.1"><span class="unit">$</span></div></div>
+          </div>
+          <p class="hint">Bag counts for 40, 50 and 60 lb bags are shown on the ticket; the bag-route cost uses the 80 lb price above, the site benchmark. Enter your yard's prices to re-price the estimate.</p>
+        </div>
+      </details>
+    </form>
+
+    <!-- RESULTS -->
+    <div>
+      <div class="ticket" aria-live="polite">
+        <div class="t-head"><b>BATCH TICKET</b><span>2026 RATES</span></div>
+        <div class="big-yd"><span id="r-order">1.75</span> <small>cubic yards to order</small></div>
+        <p class="t-sub" id="r-sub">10 × 12 ft slab · 4 in thick · 1.48 yd³ exact + 10% waste, rounded up to the nearest ¼ yard.</p>
+        <div class="t-rows">
+          <div class="t-row"><span>Exact volume</span><b id="r-exact">1.48 yd³ (40.0 ft³)</b></div>
+          <div class="t-row"><span>Volume with waste</span><b id="r-waste">44.0 ft³ (1.63 yd³)</b></div>
+          <div class="t-row"><span>80 lb bags (0.60 ft³ each)</span><b id="r-b80">74 bags</b></div>
+          <div class="t-row"><span>60 lb bags (0.45 ft³ each)</span><b id="r-b60">98 bags</b></div>
+          <div class="t-row"><span>50 lb bags (0.375 ft³ each)</span><b id="r-b50">118 bags</b></div>
+          <div class="t-row"><span>40 lb bags (0.30 ft³ each)</span><b id="r-b40">147 bags</b></div>
+          <div class="t-row"><span>Mixer truck loads (9 yd³ drum)</span><b id="r-truck">1 load</b></div>
+        </div>
+        <p class="t-warn" id="r-warn"><b>Short-load warning</b><span id="r-warn-txt">1.75 yd³ is under a full 9 yd³ truck, so the plant may charge a short-load fee. The $95 delivery / short-load fee in the editable prices is included in this estimate — confirm the exact fee with your plant before ordering.</span></p>
+        <div class="t-cost">
+          <div class="lab">Estimated cost — concrete only</div>
+          <div class="amt" id="r-cost">$384 ready-mix · $414 in 80 lb bags</div>
+          <div class="per" id="r-per">Ready-mix: 1.75 yd³ × $165 + $95 fee · Bags: 74 × $5.60</div>
+        </div>
+        <button class="copybtn" id="copyBtn" type="button">Copy this estimate</button>
+      </div>
+
+      <div class="planbox">
+        <h3>Plan view — drawn to scale</h3>
+        <svg id="planSvg" viewBox="0 0 460 240" role="img" aria-label="Top-down plan of the pour with dimensions"></svg>
+      </div>
+    </div>
+  </div><section id="quick-comparison" data-case="concrete" aria-labelledby="bcQuestion">
+ <div><small>Worked example</small><h2 id="bcQuestion">How many cubic yards of concrete do I need?</h2><p>A 10 × 12 ft patio at 4 inches deep needs 1.48 cubic yards before waste. A 10% allowance brings that to 1.63 cubic yards, before any supplier rounding.</p><h3>Why does the order differ from the exact volume?</h3><p>Divide the depth in inches by 12, multiply by the area and divide by 27. Add waste once, then round to your supplier’s increment. If the yard sells quarter yards, 1.63 becomes 1.75. For separate pours, check minimums per delivery.</p></div>
+ <div class="bcInput"><label for="bcValue">Slab area (sq ft)</label><div><input id="bcValue" type="number" inputmode="decimal" min="0.01" max="1000000" step="any" required value="120" aria-describedby="bcHint bcError"><button type="button">Reset</button></div>
+ <p id="bcHint">Change this example without changing your main estimate.</p><p role="status" id="bcError"></p>
+ <div class="bcScroll"><table aria-label="Example comparison" aria-live="polite"><thead><tr><th scope="col">Depth</th><th scope="col">Net yd³</th><th scope="col">With 10% extra</th></tr></thead><tbody><tr><th scope="row">4 in</th><td>1.48</td><td>1.63</td></tr><tr><th scope="row">5 in</th><td>1.85</td><td>2.04</td></tr><tr><th scope="row">6 in</th><td>2.22</td><td>2.44</td></tr></tbody></table></div></div>
+ <nav aria-label="Related estimates"><a href="/concrete-bag-calculator">Estimate bag counts for a pour</a><a href="#project-plan">Shopping list</a><a href="#faq">More questions</a></nav></section><section id="project-plan" class="bpArea bpPlan" data-key="concrete" data-name="Concrete pour" aria-label="Project shopping and quotes">
+ <div class="bpPair"><div class="bpSheet"><div class="bpLine"><span class="bpTag">Concrete pour</span><span id="kit-count">0 of 3 checked</span></div>
+ <h2>Shopping checklist</h2><p>Check off what you already have or what your installer supplies.</p><progress aria-label="Shopping checklist" max="3" value="0" id="kit-bar"></progress><div class="bpList"><label class="bpTick"><input type="checkbox"><span>Concrete mix<small>Confirm the mix yield or delivery minimum. Compare the delivered total with the cost of bags and mixer rental.</small></span></label><label class="bpTick"><input type="checkbox"><span>Forms and layout<small>Allow for stakes, form boards and a way to check the finished level.</small></span></label><label class="bpTick"><input type="checkbox"><span>Finishing tools<small>Choose a float and edging tools for the specified finish.</small></span></label></div>
+ <div class="bpActions"><button class="bpBtn bpLight" id="kit-save" type="button">Download my list</button><a data-offer="tools" data-partner="acme" target="_blank" rel="noopener noreferrer" href="https://www.acmetools.com/concrete-hand-tools/">Shop concrete hand tools at Acme Tools</a><p hidden data-disclose class="bpFine">We may earn a commission if you buy through this link.</p></div></div>
+ <div class="bpDark" id="local-pros"><span class="bpTag">From your estimate</span><h2>Compare contractor quotes</h2><dl class="bpFacts"><div><dt>Cubic yards to order</dt><dd data-ref="r-order">—</dd></div><div><dt>Exact volume</dt><dd data-ref="r-exact">—</dd></div><div><dt>80 lb bags instead</dt><dd data-ref="r-b80">—</dd></div></dl>
+ <p>Ask each contractor to itemize delivery minimums, placement and cleanup. Use the same scope to compare bids.</p>
+ <div><a class="bpBtn" data-offer="quotes" data-partner="networx" target="_blank" hidden>Find contractors on Networx</a><p class="bpFine" hidden data-disclose>We may be paid for a qualified request. Enter your details on Networx to ask for quotes. Your estimate stays here.</p></div>
+ <div class="bpActions"><button class="bpBtn" type="button" data-quote>Draft an email</button><a class="bpBtn" href="#bpc-lead-form">Request local quotes</a></div>
+ <p class="bpFine">Review the draft and send it to a contractor you choose. Nothing is sent automatically.</p></div></div>
+ <aside hidden class="bpPaid"><span class="bpTag">Sponsored</span><a rel="sponsored noopener noreferrer" target="_blank"></a></aside><div class="bpFoot">Pricing this job for a client? <a href="/contractor-bid-calculator">Calculate your bid and profit margin</a> · <a href="/contact#contactForm">Sponsor this calculator</a></div></section>
+<section class="bCompare" id="compare"><h2>Ready-mix delivery vs. bagged concrete</h2><p>Pros and cons for your project</p><div><article><h3>Ready-mix delivery</h3><p><b>Pro</b>One delivery can cover a large pour without dozens of small batches.</p><p><b>Con</b>Short-load fees and limited truck access can outweigh savings on small jobs.</p></article><article><h3>Bagged concrete</h3><p><b>Pro</b>Buy in whole bags and mix only what the project needs.</p><p><b>Con</b>Allow for hauling, mixing time and different yields by product.</p></article></div></section>
+<div id="estimate-guide"><div class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Concrete · Cubic yards · Bags · Cost</p>
+      <h2 class="guideTitle">Project guide</h2>
+
+      <p class="lede">This <strong>concrete calculator</strong> works out how much concrete any common pour takes — a <strong>slab, a footing or round post holes</strong> — as <strong>cubic yards of ready-mix to order</strong> and as a <strong>bag count in all four sizes (40, 50, 60 and 80 lb)</strong>, with a waste allowance added and an editable 2026 cost estimate for both routes. Pick the shape, enter the size, and the batch ticket updates as you type. For a full slab priced with gravel base, rebar and form boards, use the <a href="/concrete-slab-calculator">Concrete Slab Calculator</a>; for fence posts with the post and gravel bed subtracted, use the <a href="/concrete-bag-calculator">Concrete Bag Calculator</a>.</p>
+      <div class="hero-stats">
+        <div><b class="mono" id="hs-yd">1.75 yd³</b><span>To order · default slab</span></div>
+        <div><b class="mono" id="hs-bags">74 bags</b><span>80 lb bags · same pour</span></div>
+        <div><b class="mono" id="hs-cost">$384</b><span>Ready-mix · incl. fee</span></div>
+      </div>
+    </div>
+    <figure class="xsec" style="margin:0">
+      <h3>Three shapes this calculator measures</h3>
+      <svg viewBox="0 0 420 190" role="img" aria-label="Diagram of the three pour shapes: a rectangular slab, a long footing trench and a round post hole">
+        <rect x="25" y="95" width="120" height="34" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <line x1="25" y1="112" x2="145" y2="112" stroke="var(--rust)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="85" y="85" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="var(--ink)">SLAB</text>
+        <text x="85" y="148" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="var(--ink2)">L × W × THICKNESS</text>
+        <rect x="165" y="95" width="110" height="34" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <rect x="165" y="129" width="110" height="18" fill="var(--amber)" opacity=".4"/>
+        <text x="220" y="85" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="var(--ink)">FOOTING</text>
+        <text x="220" y="165" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="var(--ink2)">LENGTH × WIDTH × DEPTH</text>
+        <ellipse cx="340" cy="100" rx="42" ry="12" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <path d="M298 100 v38 a42 12 0 0 0 84 0 v-38" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <text x="340" y="85" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="var(--ink)">ROUND</text>
+        <text x="340" y="165" text-anchor="middle" font-family="IBM Plex Mono" font-size="8" fill="var(--ink2)">π × (DIA ÷ 2)² × DEPTH</text>
+      </svg>
+      <figcaption>Rectangular pours (slabs and footings) are length × width × depth. Round pours — post holes, tubes and columns — are cylinders: π times the radius squared, times the depth.</figcaption>
+    </figure>
+  </div>
+</div></div>
+<section class="bSource"><h2>Check your estimate</h2><p>Confirm dimensions and product coverage before ordering. Any preset prices are planning assumptions in US dollars. Local quotes may differ.</p><div><a href="https://www.quikrete.com/construction-products-guide/-/assets/files/data_sheet-concrete%20mix%201101.pdf">QUIKRETE · Concrete Mix 1101 data sheet ↗</a><a href="/about#methodology">Our estimating method →</a><a href="/contact">Report an error →</a></div><h3>Related tools</h3><div><a href="/concrete-slab-calculator">Concrete Slab Calculator →</a><a href="/concrete-bag-calculator">Concrete Bag Calculator →</a></div></section>
+  <div id="bpc-lead-form"></div><script defer src="/lead-form.js"></script>
+  
+  
+
+
+  <!-- HOW IT WORKS -->
+  <section class="block">
+    <h2>How This Concrete Calculator Works</h2>
+    <p>Every pour on this page is one of three shapes. A <strong>slab</strong> and a <strong>footing</strong> are both boxes — length × width × thickness (or depth) — and a <strong>round hole or column</strong> is a cylinder — π × radius² × depth. The <strong>concrete calculator</strong> works out the exact volume in cubic feet, divides by 27 for cubic yards, adds your waste percentage, then rounds a ready-mix order up to the nearest quarter yard — the smallest step most plants will batch — and rounds every bag count up to whole bags, because you cannot buy 0.4 of a bag.</p>
+    <div class="formula">
+      <b>Slab / footing volume (ft³)</b> = length (ft) × width (ft) × thickness (in) ÷ 12 × quantity<br>
+      <b>Round volume (ft³)</b> = π × (diameter (in) ÷ 24)² × (depth (in) ÷ 12) × quantity<br>
+      <b>Cubic yards</b> = ft³ ÷ 27 &nbsp;·&nbsp; <b>Order yards</b> = exact yards × (1 + waste %) rounded ↑ to nearest 0.25<br>
+      <b>Bags needed</b> = ft³ × (1 + waste %) ÷ bag yield, rounded ↑ &nbsp;·&nbsp; <b>Truck loads</b> = order yards ÷ 9, rounded ↑
+    </div>
+    <p style="margin-top:1rem">Two judgement calls sit on top of the maths. <strong>Waste</strong> — 10% by default — covers spillage, pump priming, holes that bell out at the bottom and subgrades that dip; the excavated hole is never exactly the size on paper. <strong>Rounding</strong> always goes up, never to the nearest: a pour that runs short has to stop, and a second short load costs more than the spare quarter yard would have. The ticket also flags any order under one full 9 yd³ truck, because most plants add a short-load fee (commonly $50–$150) to part loads — the $95 delivery / short-load fee in the editable prices is included in the estimate, but confirm the exact fee with your plant.</p>
+  </section>
+
+  <!-- BAG YIELD TABLE -->
+  <section class="block">
+    <h2>Concrete Bag Yields: How Many Bags Make a Cubic Yard?</h2>
+    <p>Bag counts only work if the yield is right. These are the standard manufacturer yields for pre-mixed concrete bags — the same figures the <a href="/concrete-bag-calculator">Concrete Bag Calculator</a> uses. One cubic yard is 27 cubic feet, so bags per yard is 27 ÷ yield.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Bag size</th><th class="num">Yield per bag</th><th class="num">Bags per cubic yard</th><th class="num">With 10% waste</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr class="hl"><td>80 lb</td><td class="num">0.60 ft³</td><td class="num">45</td><td class="num">50</td><td>The standard bag; cheapest per cubic foot</td></tr>
+        <tr><td>60 lb</td><td class="num">0.45 ft³</td><td class="num">60</td><td class="num">66</td><td>Easier to lift; common middle ground</td></tr>
+        <tr><td>50 lb</td><td class="num">0.375 ft³</td><td class="num">72</td><td class="num">80</td><td>Fast-setting mixes often come in this size</td></tr>
+        <tr><td>40 lb</td><td class="num">0.30 ft³</td><td class="num">90</td><td class="num">99</td><td>Lightest to carry; most expensive per yard</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:.7rem">One exception worth knowing: Sakrete Maximizer 80 lb bags yield about 0.92 ft³, so a yard takes roughly 30 of those. If your bag prints a different yield, trust the bag — yields vary slightly by brand and mix.</p>
+  </section>
+
+  <!-- WORKED EXAMPLE -->
+  <section class="block">
+    <h2>Worked Example: a 10 × 12 ft Patio Slab, and 8 Fence Post Holes</h2>
+    <p><strong>The slab:</strong> 10 × 12 × (4 ÷ 12) = <strong>40 ft³</strong> of concrete, which is 40 ÷ 27 = <strong>1.48 yd³</strong> exact. Add 10% waste → 44 ft³ (1.63 yd³), rounded up to the nearest quarter yard: <strong>order 1.75 yd³</strong> of ready-mix. Hand-mixing the same pour takes 44 ÷ 0.60 = <strong>74 × 80 lb bags</strong> (44 ÷ 0.45 = 98 × 60 lb, 44 ÷ 0.375 = 118 × 50 lb, 44 ÷ 0.30 = 147 × 40 lb). At the editable 2026 benchmark prices that is <strong>$384 by truck</strong> (1.75 × $165 + $95 fee) or <strong>$414 in 80 lb bags</strong> (74 × $5.60) — and 74 bags is about 3 tons of dry mix to carry and mix, which is why most people order the truck. Set the calculator above to a 12 × 10 ft slab at 4 in and it returns exactly these figures.</p>
+    <p><strong>The post holes:</strong> each 12-inch-diameter hole, 24 inches deep, is π × 0.5² × 2 = <strong>1.57 ft³</strong>. Eight holes hold 12.6 ft³; with 10% waste, 13.8 ft³ — that is 13.8 ÷ 0.60 = <strong>24 × 80 lb bags</strong>, or 31 × 60 lb bags. Switch the calculator to Round / post hole with 8 holes at 12 × 24 in and it returns the same count. For a real fence run, the <a href="/concrete-bag-calculator">Concrete Bag Calculator</a> subtracts the post itself and the gravel bed at the bottom of each hole, which can save a bag or two per run.</p>
+    <p><strong>A footing, for scale:</strong> a 20 ft footing, 16 in wide and 12 in deep, is 20 × 1.33 × 1 = 26.7 ft³ — 0.99 yd³ exact, so <strong>order 1.25 yd³</strong> with waste. Anything over about 1 yd³ is normally cheaper and far faster by truck than by hand.</p>
+  </section>
+
+  <!-- LEAVES OUT -->
+  <section class="block">
+    <h2>What This Estimate Leaves Out</h2>
+    <p>This calculator prices the <strong>concrete itself</strong> — the yards or bags, plus the delivery / short-load fee on the truck route. A real pour usually needs more than concrete, and none of the following is in the number above:</p>
+    <div class="cards">
+      <div class="card"><h3>Delivery &amp; short-load fees</h3><p>The $95 fee in the editable prices is a benchmark. Plants charge extra for small part-loads, Saturday delivery, long waits and pump hire — confirm the all-in price when you order.</p></div>
+      <div class="card"><h3>Rebar, mesh &amp; forms</h3><p>Steel, wire mesh and form boards are counted and priced on the <a href="/concrete-slab-calculator">Concrete Slab Calculator</a>, not here. A driveway or garage slab should not be poured without them.</p></div>
+      <div class="card"><h3>Gravel base &amp; vapour retarder</h3><p>Slabs sit on a compacted gravel base, and indoor floor slabs need a 6-mil vapour retarder (IRC R506.2.3). Both are sized and priced on the slab page.</p></div>
+      <div class="card"><h3>Excavation &amp; disposal</h3><p>Digging out, carting away spoil, and breaking out an old slab are labour and disposal costs this page does not estimate. Permits, where your city requires them, are separate again.</p></div>
+      <div class="card"><h3>Finishes &amp; curing</h3><p>Colour, stamping, exposed aggregate, sealers and curing compounds are extras. So is pro labour: this page prices materials only — the slab page adds pour-and-finish labour at $4.25 per sq ft.</p></div>
+      <div class="card"><h3>Mixer hire (bag route)</h3><p>Hand-mixing more than a few bags really needs a rented mixer. The bag-route cost above is bags only; add the hire charge from your rental yard.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq" id="faq">
+    <h2>Concrete Calculator — Frequently Asked Questions</h2>
+    <details><summary>How much concrete do I need?</summary><p>Work out the volume of the pour first: length × width × thickness in feet gives cubic feet, and dividing by 27 converts to cubic yards. A 10 × 12 ft slab at 4 inches thick is 40 cubic feet — 1.48 cubic yards exact. Add 10% for waste and round up to the nearest quarter yard and you should order 1.75 cubic yards of ready-mix, or buy 74 × 80 lb bags if you are hand-mixing. This concrete calculator does that maths for slabs, footings and round holes, and counts bags in all four common sizes.</p></details>
+    <details><summary>How many bags of concrete do I need?</summary><p>Divide the volume with waste by the yield of the bag size: an 80 lb bag yields 0.60 cubic feet, a 60 lb bag 0.45, a 50 lb bag 0.375 and a 40 lb bag 0.30. For the 10 × 12 ft slab above, 44 cubic feet with waste needs 74 × 80 lb bags, 98 × 60 lb, 118 × 50 lb or 147 × 40 lb. Always round up — running one bag short mid-pour is worse than one bag left over.</p></details>
+    <details><summary>How many 80 lb bags of concrete make a cubic yard?</summary><p>45. One cubic yard is 27 cubic feet, and an 80 lb bag of pre-mixed concrete yields about 0.60 cubic feet, so 27 ÷ 0.60 = 45 bags per cubic yard before waste. With the usual 10% waste allowance, plan on about 50 bags per yard. In 60 lb bags it is 60 per yard (about 66 with waste); in 40 lb bags, 90 per yard.</p></details>
+    <details><summary>How do I calculate concrete for a footing?</summary><p>A footing is a long box: length × width × depth in feet, divided by 27 for cubic yards. A 20 ft footing, 16 inches wide and 12 inches deep, is 20 × 1.33 × 1 = 26.7 cubic feet — 0.99 cubic yards exact, so order 1.25 cubic yards with 10% waste. Select Footing in this calculator and enter the run length, width and depth; for a slab with rebar, gravel base and form boards priced line by line, use the Concrete Slab Calculator.</p></details>
+    <details><summary>How much concrete do I need for post holes?</summary><p>Each round hole is a cylinder: π × (diameter ÷ 2)² × depth, with the diameter and depth in feet. Eight holes at 12 inches diameter and 24 inches deep hold 1.57 cubic feet each — 12.6 cubic feet in total, or 13.8 with 10% waste. That is 24 × 80 lb bags (or 31 × 60 lb). The Concrete Bag Calculator goes further for fence work: it subtracts the post itself and the gravel bed from each hole.</p></details>
+    <details><summary>Is ready-mix or bagged concrete cheaper?</summary><p>Bags win on small jobs. Under about half a cubic yard, the delivery and short-load fee on a truck costs more than the concrete, so hand-mixing is cheaper. Above 1–2 cubic yards, ready-mix is normally cheaper per yard and far faster — it places in about an hour a pour that takes all day to mix by hand. This page prices both routes with editable 2026 benchmark prices: ready-mix at $165 per cubic yard plus a $95 delivery / short-load fee, and 80 lb bags at $5.60.</p></details>
+  </section>
+
+  <!-- RELATED -->
+  <section class="block">
+    <h2>Related Calculators</h2>
+    <div class="links-grid">
+      <a href="/concrete-slab-calculator">Concrete Slab Calculator<span>Yards, gravel base, rebar, forms and full slab cost</span></a>
+      <a href="/concrete-bag-calculator">Concrete Bag Calculator<span>Bag counts for posts, footings and small pours</span></a>
+      <a href="/deck-cost-calculator">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+      <a href="/fence-calculator">Fence Calculator<span>Posts, pickets, concrete footings and total fence cost</span></a>
+    </div>
+  </section>
+</main>
+
+<footer data-original class="site">
+  <div class="fin">
+    <div><b>BuildPriceCalc</b><a href="/">Home</a><a href="/deck-cost-calculator">Deck Cost Calculator</a><a href="/fence-calculator">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="/roofing-calculator">Roofing Calculator</a><a href="/roof-area-calculator">Roof Area Calculator</a><a href="/metal-roof-cost-calculator">Metal Roof Cost Calculator</a><a href="/roof-pitch-calculator">Roof Pitch Calculator</a></div>
+    <div><b>Concrete</b><a href="/concrete-calculator">Concrete Calculator</a><a href="/concrete-slab-calculator">Concrete Slab Calculator</a><a href="/concrete-bag-calculator">Concrete Bag Calculator</a><a href="/deck-material-calculator">Deck Material Calculator</a></div>
+  </div>
+  <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — concrete, gravel and labour rates vary by region and supplier. Always confirm your order quantity and price with your local ready-mix plant or yard before pouring.</p>
+  <div style="padding:14px 0 4px;font-size:.84rem;opacity:.85">© 2026 BuildPriceCalc — <span>All calculators &amp; content © 2026 BuildPriceCalc — protected by copyright &amp; DMCA. <a href="/terms#original-content" style="color:inherit;text-decoration:underline">DMCA</a></span></div>
+<div class="bpc-dmca-notice" style="max-width:1100px;margin:28px auto 0;padding:14px 18px;border:1px solid rgba(128,128,128,.35);border-radius:10px;font-size:.88rem;line-height:1.55"><strong>© 2026 BuildPriceCalc — Copyright &amp; DMCA Notice.</strong> This calculator, its code and design, formulas as written here, rate tables, worked examples and all text on this page are the original work of BuildPriceCalc (buildpricecalc.us) and are protected by copyright law. No person or website may copy, republish, mirror, scrape or reuse any part of this page or this tool — or use it to build a competing calculator — without prior written permission. Copies found elsewhere will be reported with DMCA takedown notices to the copying site’s host and to Google. See our <a href="/terms#original-content">Terms &amp; DMCA policy</a>.</div>
+</footer>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var shape='slab';
+  var fmt$=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+  var num=function(id,d){var v=parseFloat($(id).value);return isNaN(v)?d:v};
+  var hints={
+    slab:'A flat rectangular pour — patio, pad, shed base or driveway.',
+    footing:'A long trench pour — strip footings under walls and foundations.',
+    round:'Cylindrical pours — fence post holes, tubes and round columns.'
+  };
+  function setShape(s){
+    shape=s;
+    $('segSlab').setAttribute('aria-pressed',s==='slab'?'true':'false');
+    $('segFoot').setAttribute('aria-pressed',s==='footing'?'true':'false');
+    $('segRound').setAttribute('aria-pressed',s==='round'?'true':'false');
+    $('rectFields').hidden=(s==='round');
+    $('roundFields').hidden=(s!=='round');
+    $('rectLab').textContent=(s==='footing')?'Footing dimensions':'Slab dimensions';
+    $('thickFieldLab').textContent=(s==='footing')?'Depth':'Thickness';
+    $('qtyLab').textContent=(s==='footing')?'Number of footings':'Number of slabs';
+    $('shapeHint').textContent=hints[s];
+    calc();
+  }
+  $('segSlab').addEventListener('click',function(){setShape('slab')});
+  $('segFoot').addEventListener('click',function(){setShape('footing')});
+  $('segRound').addEventListener('click',function(){setShape('round')});
+
+  function drawPlan(){
+    var svg=$('planSvg'), ns='http://www.w3.org/2000/svg';
+    while(svg.firstChild)svg.removeChild(svg.firstChild);
+    function el(t,at,txt){var e=document.createElementNS(ns,t);for(var k in at)e.setAttribute(k,at[k]);if(txt)e.textContent=txt;svg.appendChild(e);return e;}
+    if(shape==='round'){
+      var d=Math.max(4,num('dia',12)), q=Math.max(1,Math.round(num('qtyR',8)));
+      var cols=Math.min(q,4), rows=Math.ceil(q/cols), r=34, gx=90, gy=70;
+      var x0=(460-(cols-1)*gx)/2, y0=(240-(rows-1)*gy)/2;
+      for(var i=0;i<q;i++){var cx=x0+(i%cols)*gx, cy=y0+Math.floor(i/cols)*gy;
+        el('circle',{cx:cx,cy:cy,r:r,fill:'var(--bg2)',stroke:'var(--ink)','stroke-width':2});
+        el('circle',{cx:cx,cy:cy,r:5,fill:'var(--rust)'});}
+      el('text',{x:230,y:222,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':12,fill:'var(--ink)'},q+' × '+d+' in diameter holes');
+    }else{
+      var L=Math.max(0.5,num('len',12)), W=Math.max(0.5,num('wid',10));
+      var maxW=360, maxH=150, s=Math.min(maxW/L,maxH/W), w=L*s, h=W*s, x=(460-w)/2, y=(240-h)/2-8;
+      el('rect',{x:x,y:y,width:w,height:h,fill:'var(--bg2)',stroke:'var(--ink)','stroke-width':2});
+      el('line',{x1:x,y1:y+h+22,x2:x+w,y2:y+h+22,stroke:'var(--ink2)','stroke-width':1});
+      el('text',{x:x+w/2,y:y+h+40,'text-anchor':'middle','font-family':'IBM Plex Mono','font-size':12,fill:'var(--ink)'},L+' ft');
+      el('text',{x:x+w+14,y:y+h/2,'font-family':'IBM Plex Mono','font-size':12,fill:'var(--ink)'},W+' ft');
+    }
+  }
+
+  function calc(){
+    var waste=Math.max(0,num('waste',10))/100;
+    var cuft=0, desc='';
+    if(shape==='round'){
+      var dia=Math.max(1,num('dia',12)), dep=Math.max(1,num('dep',24));
+      var q=Math.max(1,Math.round(num('qtyR',8))), sub=Math.min(90,Math.max(0,num('postSub',0)))/100;
+      cuft=Math.PI*Math.pow(dia/24,2)*(dep/12)*q*(1-sub);
+      desc=q+' round hole'+(q>1?'s':'')+' · '+dia+' in diameter · '+dep+' in deep'+(sub>0?' · '+Math.round(sub*100)+'% displacement taken off':'');
+    }else{
+      var L=Math.max(0.5,num('len',12)), W=Math.max(0.5,num('wid',10)), T=Math.max(0.5,num('thick',4));
+      var qty=Math.max(1,Math.round(num('qty',1)));
+      cuft=L*W*(T/12)*qty;
+      desc=L+' × '+W+' ft '+(shape==='footing'?'footing':'slab')+(qty>1?' × '+qty:'')+' · '+T+' in '+(shape==='footing'?'deep':'thick');
+    }
+    var exactYd=cuft/27, cuftW=cuft*(1+waste);
+    var orderYd=Math.ceil(exactYd*(1+waste)*4-1e-9)/4;
+    var b80=Math.ceil(cuftW/0.60-1e-9), b60=Math.ceil(cuftW/0.45-1e-9), b50=Math.ceil(cuftW/0.375-1e-9), b40=Math.ceil(cuftW/0.30-1e-9);
+    var trucks=Math.max(1,Math.ceil(orderYd/9-1e-9));
+    var pYd=num('pYd',165), pDeliv=num('pDeliv',95), pBag=num('pBag80',5.60);
+    var truckCost=orderYd*pYd+pDeliv*trucks, bagCost=b80*pBag;
+
+    $('r-order').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'');
+    $('r-sub').textContent=desc+' · '+exactYd.toFixed(2)+' yd³ exact + '+Math.round(waste*100)+'% waste, rounded up to the nearest ¼ yard.';
+    $('r-exact').textContent=exactYd.toFixed(2)+' yd³ ('+cuft.toFixed(1)+' ft³)';
+    $('r-waste').textContent=cuftW.toFixed(1)+' ft³ ('+(cuftW/27).toFixed(2)+' yd³)';
+    $('r-b80').textContent=b80.toLocaleString()+' bags';
+    $('r-b60').textContent=b60.toLocaleString()+' bags';
+    $('r-b50').textContent=b50.toLocaleString()+' bags';
+    $('r-b40').textContent=b40.toLocaleString()+' bags';
+    $('r-truck').textContent=trucks+(trucks===1?' load':' loads');
+    var shortLoad=orderYd<9;
+    $('r-warn').hidden=!shortLoad;
+    if(shortLoad)$('r-warn-txt').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'')+' yd³ is under a full 9 yd³ truck, so the plant may charge a short-load fee. The '+fmt$(pDeliv)+' delivery / short-load fee in the editable prices is included in this estimate — confirm the exact fee with your plant before ordering.';
+    $('r-cost').textContent=fmt$(truckCost)+' ready-mix · '+fmt$(bagCost)+' in 80 lb bags';
+    $('r-per').textContent='Ready-mix: '+orderYd.toFixed(2).replace(/\.?0+$/,'')+' yd³ × $'+pYd+' + '+fmt$(pDeliv*trucks)+' fee · Bags: '+b80.toLocaleString()+' × $'+pBag.toFixed(2);
+    $('hs-yd').textContent=orderYd.toFixed(2).replace(/\.?0+$/,'')+' yd³';
+    $('hs-bags').textContent=b80.toLocaleString()+' bags';
+    $('hs-cost').textContent=fmt$(truckCost);
+    drawPlan();
+    window._last={desc:desc,orderYd:orderYd,exactYd:exactYd,b80:b80,b60:b60,b50:b50,b40:b40,truckCost:truckCost,bagCost:bagCost,shortLoad:shortLoad};
+  }
+
+  ['len','wid','thick','qty','dia','dep','qtyR','postSub','waste','pYd','pDeliv','pBag80'].forEach(function(id){$(id).addEventListener('input',calc)});
+
+  $('copyBtn').addEventListener('click',function(){
+    var r=window._last; if(!r)return;
+    var txt='Concrete Estimate (BuildPriceCalc)\n'+
+      'Pour: '+r.desc+'\n'+
+      'Order: '+r.orderYd+' cubic yards ready-mix (exact '+r.exactYd.toFixed(2)+' yd³ + waste)\n'+
+      'Or bags: '+r.b80+' × 80 lb / '+r.b60+' × 60 lb / '+r.b50+' × 50 lb / '+r.b40+' × 40 lb\n'+
+      (r.shortLoad?('Short-load warning: order is under a full 9 yd³ truck — a short-load fee may apply; the delivery / short-load fee in the estimate is included, confirm with your plant.\n'):'')+
+      'Estimated concrete cost: '+fmt$(r.truckCost)+' ready-mix delivered, or '+fmt$(r.bagCost)+' in 80 lb bags (concrete only — excludes rebar, forms, base, excavation and labour).\n'+
+      '2026 benchmark prices — verify locally before ordering.';
+    var btn=$('copyBtn');
+    function done(){btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent='Copy this estimate';btn.classList.remove('done')},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done);}else{done();}
+  });
+
+  calc();
+})();
+</script>
+<dialog id="requestPro" data-fields="r-order:Cubic yards to order,r-exact:Exact volume" data-project="Concrete" data-scope="delivery minimums, placement and cleanup" aria-labelledby="quoteTitle"><button type="button" aria-label="Close quote request" id="closePro">×</button><h2 id="quoteTitle">Request a project quote</h2><p>Review your project details and send them to a contractor you choose. BuildPriceCalc doesn’t submit your information or match you with contractors.</p><label for="quoteBody">Project details</label><textarea id="quoteBody" rows="9"></textarea><div><button type="button" id="emailPro">Open email app</button><button type="button" id="copyPro">Copy request</button></div><p role="status" id="quoteMsg">Add a recipient and send from your email app.</p></dialog><script src="/pros.js" defer></script><script src="/visual.js"></script><script src="/partners.js" defer></script><script src="/plan.js" defer></script></body>
+</html>

@@ -1,0 +1,28 @@
+#quick-comparison,.bpExamples{font:16px/1.55 Arial,sans-serif;color:#1b344f;margin:28px auto;scroll-margin-top:88px;text-align:left;max-width:100%}
+#quick-comparison{background:#fff;border:1px solid #d3deea;border-radius:18px;padding:clamp(18px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:16px 4%;box-shadow:0 5px 24px #09244208}
+#quick-comparison h2,#quick-comparison h3,.bpExamples h2{font:700 clamp(24px,2.2vw,32px)/1.16 Arial,sans-serif;letter-spacing:-.025em;text-transform:none;color:#0c213d;margin:0 0 12px}
+#quick-comparison h3{font-size:19px;letter-spacing:0;margin:18px 0 6px}
+#quick-comparison p,.bpExamples p{font:16px/1.55 Arial,sans-serif;color:#37506b;margin:0}
+#quick-comparison small{font:700 13px Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;display:block;color:#1c568a;margin-bottom:10px}
+#quick-comparison .bcInput{background:#eff4fa;border-radius:12px;padding:clamp(12px,1.5vw,22px);align-self:start}
+#quick-comparison label{font:700 16px Arial,sans-serif;text-transform:none;letter-spacing:0;color:#102945;display:block;margin:0 0 8px}
+#quick-comparison .bcInput div{display:flex;gap:8px}
+#quick-comparison input,#quick-comparison button{box-sizing:border-box;font:700 16px Arial,sans-serif;min-height:44px;border-radius:7px;padding:10px 12px;margin:0;color:#0c213d;border:1px solid #95a9c0;background:#fff;width:100%;min-width:0}
+#quick-comparison button{background:#ffbe43;border:0;cursor:pointer;width:auto;flex:none}
+#quick-comparison .bcInput p{font-size:14px;line-height:1.4;margin-top:8px}
+#quick-comparison [role=status]{color:#a12917}
+#quick-comparison .bcScroll{display:block;overflow:auto;margin-top:14px}
+#quick-comparison table{border:0;border-collapse:collapse;width:100%;margin:0;display:table;min-width:0;color:#112943;background:white;font-variant-numeric:tabular-nums}
+#quick-comparison tr{display:table-row}
+#quick-comparison th,#quick-comparison td{display:table-cell;padding:10px 8px;white-space:normal;text-align:right;font:16px/1.25 Arial,sans-serif;letter-spacing:0;text-transform:none;color:inherit;border:0;border-bottom:1px solid #dbe3ee}
+#quick-comparison th{font-weight:bold;text-align:left}
+#quick-comparison thead th{background:#102945;color:white;font-size:14px}
+#quick-comparison thead th+th{text-align:right}
+#quick-comparison td:last-child{font-weight:bold;color:#0d5d57}
+#quick-comparison nav{display:flex;flex-wrap:wrap;gap:10px 24px;grid-column:1/-1;border-top:1px solid #d8e1ec;padding-top:14px}
+#quick-comparison a,.bpExamples a{font:700 16px/1.45 Arial,sans-serif;color:#135891;text-decoration:underline;text-underline-offset:3px}
+.bpExamples>div{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.bpExamples article{background:white;padding:20px;border:1px solid #d7e2ee;border-radius:14px}
+.bpExamples p{margin-top:6px}
+@media(max-width:850px){#quick-comparison,.bpExamples>div{grid-template-columns:minmax(0,1fr)}#quick-comparison th,#quick-comparison td{padding:9px 5px;font-size:14px}#quick-comparison .bcInput{margin:0 -8px}}
+#quick-comparison tbody th{background:#eff4fa!important;color:#102945!important}

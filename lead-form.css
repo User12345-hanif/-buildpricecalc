@@ -1,0 +1,142 @@
+/* BuildPriceCalc lead form — shared stylesheet (lead-form.css)
+   Loaded by lead-form.js on all 16 calculator pages.
+   EVERYTHING is scoped under #bpc-lead-form so these rules can never restyle
+   the rest of the page, and every class uses the bpc-lf- prefix so it can
+   never collide with the site's own CSS (.card, .field, .btn-primary etc.
+   already exist on the live site with different meanings). */
+#bpc-lead-form {
+  --bpc-navy: #1a365d;
+  --bpc-green: #1e7d4f;
+  --bpc-green-dark: #15603c;
+  --bpc-ink: #1f2937;
+  --bpc-muted: #6b7280;
+  --bpc-border: #d1d5db;
+  --bpc-error: #b91c1c;
+  --bpc-error-bg: #fef2f2;
+  --bpc-warn-bg: #fffbeb;
+  --bpc-warn-border: #f59e0b;
+  box-sizing: border-box;
+  max-width: 640px;
+  margin: 2rem auto 0;
+  padding: 0 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--bpc-ink);
+  line-height: 1.5;
+}
+#bpc-lead-form *, #bpc-lead-form *::before, #bpc-lead-form *::after { box-sizing: border-box; }
+
+#bpc-lead-form .bpc-lf-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+#bpc-lead-form h2 { font-size: 19px; margin: 0 0 4px; color: var(--bpc-navy); }
+#bpc-lead-form .bpc-lf-intro { font-size: 14px; color: var(--bpc-muted); margin: 0 0 18px; }
+
+#bpc-lead-form .bpc-lf-steps { display: flex; gap: 8px; margin-bottom: 18px; }
+#bpc-lead-form .bpc-lf-step-pill {
+  flex: 1; text-align: center; font-size: 12px; font-weight: 700;
+  padding: 7px 4px; border-radius: 999px;
+  background: #e5e7eb; color: var(--bpc-muted);
+}
+#bpc-lead-form .bpc-lf-step-pill.bpc-lf-active { background: var(--bpc-navy); color: #fff; }
+#bpc-lead-form .bpc-lf-step-pill.bpc-lf-done { background: var(--bpc-green); color: #fff; }
+
+#bpc-lead-form .bpc-lf-field { margin-bottom: 16px; }
+#bpc-lead-form label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+#bpc-lead-form label .bpc-lf-optional { font-weight: 400; color: var(--bpc-muted); font-size: 12px; }
+#bpc-lead-form input, #bpc-lead-form select, #bpc-lead-form textarea {
+  width: 100%; padding: 11px 12px; font-size: 16px;
+  border: 1px solid var(--bpc-border); border-radius: 8px;
+  background: #fff; color: var(--bpc-ink);
+  font-family: inherit;
+}
+#bpc-lead-form input:focus, #bpc-lead-form select:focus, #bpc-lead-form textarea:focus {
+  outline: 2px solid var(--bpc-navy); outline-offset: 1px; border-color: var(--bpc-navy);
+}
+#bpc-lead-form input.bpc-lf-invalid, #bpc-lead-form select.bpc-lf-invalid {
+  border-color: var(--bpc-error); background: var(--bpc-error-bg);
+}
+#bpc-lead-form .bpc-lf-hint { font-size: 12px; color: var(--bpc-muted); margin-top: 4px; }
+#bpc-lead-form .bpc-lf-error { display: none; font-size: 13px; color: var(--bpc-error); margin-top: 4px; font-weight: 600; }
+#bpc-lead-form .bpc-lf-error.bpc-lf-show { display: block; }
+#bpc-lead-form .bpc-lf-soft-warn {
+  display: none; font-size: 13px; background: var(--bpc-warn-bg);
+  border: 1px solid var(--bpc-warn-border); border-radius: 6px;
+  padding: 8px 10px; margin-top: 6px;
+}
+#bpc-lead-form .bpc-lf-soft-warn.bpc-lf-show { display: block; }
+
+/* Honeypot: invisible to humans, visible to bots */
+#bpc-lead-form .bpc-lf-hp { position: absolute; left: -9999px; top: -9999px; height: 1px; width: 1px; overflow: hidden; }
+
+#bpc-lead-form .bpc-lf-btn-row { display: flex; gap: 10px; margin-top: 20px; }
+#bpc-lead-form button {
+  flex: 1; padding: 13px 16px; font-size: 16px; font-weight: 700;
+  border: none; border-radius: 8px; cursor: pointer;
+}
+#bpc-lead-form .bpc-lf-btn-primary { background: var(--bpc-green); color: #fff; }
+#bpc-lead-form .bpc-lf-btn-primary:hover { background: var(--bpc-green-dark); }
+#bpc-lead-form .bpc-lf-btn-secondary { background: #e5e7eb; color: var(--bpc-ink); flex: 0 0 auto; padding: 13px 20px; }
+#bpc-lead-form .bpc-lf-btn-primary:disabled { background: #9ca3af; cursor: not-allowed; }
+#bpc-lead-form .bpc-lf-skip-link {
+  display: block; text-align: center; font-size: 13px; color: var(--bpc-muted);
+  margin-top: 14px; text-decoration: underline; cursor: pointer; background: none; border: none; width: 100%;
+}
+
+/* --- TCPA consent --- */
+#bpc-lead-form .bpc-lf-consent-box {
+  border: 2px solid var(--bpc-navy);
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 20px;
+  background: #f8fafc;
+}
+#bpc-lead-form .bpc-lf-consent-box label.bpc-lf-consent-label {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 13.5px; font-weight: 400; line-height: 1.55; margin: 0;
+  cursor: pointer;
+}
+#bpc-lead-form .bpc-lf-consent-box input[type="checkbox"] {
+  width: 20px; height: 20px; flex: 0 0 20px; margin-top: 2px; accent-color: var(--bpc-navy);
+}
+#bpc-lead-form .bpc-lf-consent-box .bpc-lf-error { margin-top: 8px; }
+
+#bpc-lead-form .bpc-lf-privacy-note { font-size: 12.5px; color: var(--bpc-muted); margin-top: 14px; text-align: center; }
+#bpc-lead-form .bpc-lf-privacy-note a { color: var(--bpc-navy); }
+
+/* --- Success screen --- */
+#bpc-lead-form .bpc-lf-success { display: none; }
+#bpc-lead-form .bpc-lf-success.bpc-lf-show { display: block; }
+#bpc-lead-form .bpc-lf-success h2 { color: var(--bpc-green); }
+#bpc-lead-form .bpc-lf-success .bpc-lf-check { font-size: 44px; text-align: center; }
+#bpc-lead-form .bpc-lf-record-box {
+  background: #111827; color: #d1fae5; border-radius: 8px;
+  padding: 14px; overflow-x: auto; margin-top: 14px;
+}
+#bpc-lead-form .bpc-lf-record-box pre { margin: 0; font-size: 12px; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+#bpc-lead-form .bpc-lf-record-note { font-size: 13px; color: var(--bpc-muted); margin-top: 10px; }
+#bpc-lead-form .bpc-lf-flags { margin-top: 12px; }
+#bpc-lead-form .bpc-lf-flag {
+  display: inline-block; font-size: 12px; font-weight: 700;
+  background: var(--bpc-warn-bg); border: 1px solid var(--bpc-warn-border);
+  color: #92400e; border-radius: 999px; padding: 4px 10px; margin: 2px 4px 2px 0;
+}
+#bpc-lead-form .bpc-lf-flag.bpc-lf-ok { background: #ecfdf5; border-color: var(--bpc-green); color: var(--bpc-green-dark); }
+#bpc-lead-form .bpc-lf-submit-error {
+  display: none; font-size: 13px; color: var(--bpc-error); font-weight: 600;
+  background: var(--bpc-error-bg); border: 1px solid var(--bpc-error);
+  border-radius: 6px; padding: 8px 10px; margin-top: 12px;
+}
+#bpc-lead-form .bpc-lf-submit-error.bpc-lf-show { display: block; }
+
+
+#bpc-lead-form{--bpc-navy:#10253b;--bpc-green:#153954;--bpc-green-dark:#0a1e31;--bpc-muted:#46596b;max-width:760px;scroll-margin-top:96px;margin:40px auto;padding:0 10px;font-family:inherit}
+#bpc-lead-form .bpc-lf-card{border-top:4px solid #edb648;box-shadow:0 8px 28px #132b4112;border-radius:16px;background:#fff}
+#bpc-lead-form .bpc-lf-card h2{font-size:clamp(22px,3vw,30px);line-height:1.15;letter-spacing:-.03em;color:#10253b;margin:0 0 12px}
+#bpc-lead-form .bpc-lf-card input,#bpc-lead-form .bpc-lf-card select,#bpc-lead-form .bpc-lf-card textarea{min-width:0;font-size:16px}
+#bpc-lead-form .bpc-lf-card button{min-height:44px;white-space:normal}
+#bpc-lead-form .bpc-lf-card a{color:#144f79;text-decoration:underline}
+@media(max-width:540px){#bpc-lead-form{padding:0}#bpc-lead-form .bpc-lf-card{padding:18px 14px}#bpc-lead-form .bpc-lf-btn-row{flex-wrap:wrap}}

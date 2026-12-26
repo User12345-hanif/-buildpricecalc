@@ -1,1 +1,28 @@
-{"redirects":[{"destination":"https://buildpricecalc.us/","has":[{"type":"host","value":"www.buildpricecalc.us"}],"permanent":true,"source":"/"},{"destination":"https://buildpricecalc.us/:path*","has":[{"type":"host","value":"www.buildpricecalc.us"}],"permanent":true,"source":"/:path*"}]}
+{
+  "redirects": [
+    {
+      "destination": "https://buildpricecalc.us/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buildpricecalc.us"
+        }
+      ],
+      "permanent": true,
+      "source": "/"
+    },
+    {
+      "destination": "https://buildpricecalc.us/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.buildpricecalc.us"
+        }
+      ],
+      "permanent": true,
+      "source": "/:path*"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

@@ -1,0 +1,66 @@
+:root{--navy:#112b50;--deep:#132f52;--deep2:#22466e;--slate:#112946;--slate2:#19395e;--mill:#112b50;--asphalt:#112b50;--asphalt2:#19395e;--asphalt3:#21436e;--ticket:white;--ticket-ink:#102441;--tag:#fff;--tag-ink:#102441;--chalk:#165fea;--chalk2:#104ab5;--chalk-soft:#eef5ff;--chalk-ring:#155fea20;--shadow:0 5px 24px #13376908;--shadow-lg:0 10px 32px #10294712}
+body.studio{background:#f5f8fd;color:#122746;font:16px/1.55 Arial,sans-serif;letter-spacing:normal}
+.studio .bHead,.studio .bHead *{font-family:Arial,sans-serif}
+.studioTop{background-color:#f4f8ff;background-image:linear-gradient(90deg,#dde9fa80 1px,transparent 1px),linear-gradient(#dde9fa80 1px,transparent 1px);background-size:34px 34px;border-bottom:1px solid #dbe6f6}
+.studioWidth,.studio main.wrap{width:min(88%,1200px);max-width:none;margin:auto;padding:0}
+.studioWidth{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:34px 0}
+.studioWidth>div{flex:1}
+.studioWidth nav{display:flex;align-items:center;gap:10px;font:500 14px Arial;color:#687c96}
+.studioWidth nav a,.jumpLinks a{color:#185bcc;text-decoration:none}
+.studioWidth h1{font:750 clamp(36px,4vw,58px)/1.06 Arial;letter-spacing:-.055em;margin:18px 0 14px;text-transform:none;color:#102341;max-width:none}
+.studioWidth h1 em{font:inherit;color:#165fea}
+.studioWidth p{color:#465e7b;font:17px/1.55 Arial;max-width:695px;margin:0}
+.studioWidth img{width:27%;height:228px;object-fit:contain;mix-blend-mode:multiply;margin-right:3%}
+.jumpLinks{display:flex;align-items:center;gap:22px;margin-top:20px;flex-wrap:wrap}
+.jumpLinks a,.jumpLinks button{font:600 14px Arial}
+.jumpLinks button,.bPro button,#requestPro div button{border:none;background:#165fea;color:white;padding:12px 18px;border-radius:9px;cursor:pointer;text-transform:none;letter-spacing:0}
+.jumpLinks button:hover,.bPro button:hover,#requestPro div button:hover{background:#104ebb}
+.studio main.wrap{padding:30px 0 40px}
+.studio main :is(.tool,.calc,.calc-grid){margin:0 0 22px;min-width:0}
+.studio main :is(.tool,.calc,.calc-grid)>*{min-width:0}
+.studio main :is(.panel,.ticket,.board,.carton,.tin,.door,.spec,.plabel,.tag:not(span),.calc,.stage>.results,.stackbox,.laybox,.planbox){border:1px solid #d6e2f1;border-radius:17px;box-shadow:0 5px 20px #15346708;transform:none}
+.studio main :is(.ticket,.tag,.board,.door,.spec,.plabel,.carton,.tin)::before,.studio main :is(.ticket,.tag,.board,.door,.spec,.plabel,.carton,.tin)::after{display:none}
+.studio main :is(h2,h3,h4,input,select,button,legend,label,.range,.big-cost,.big-yd,.big-bags,.big-gal,.big-tiles,.big-boxes,.big-buy){font-family:Arial,sans-serif}
+.studio main :is(h2,h3){letter-spacing:-.035em;text-transform:none;line-height:1.2}
+.studio main .calc-grid>.panel{padding:clamp(18px,2vw,30px);background:white}
+.studio main :is(.calc-form,.panel.form,.calc-grid>.panel) h2{font-size:24px;color:#122746}
+.studio main :is(input[type=number],input[type=text],select){border-radius:8px;color:#102744;font-weight:600}
+.studio main :is(input,select):focus-visible{outline:2px solid #1660ed;outline-offset:2px}
+.studio main :is(.ticket,.tag,.board,.door,.spec,.plabel,.carton,.tin){border-top:4px solid #165fea}
+.studio main :is(.ticket,.tag,.board,.door,.spec,.plabel,.carton,.tin) :is(.big-yd,.big-bags,.big-tiles,.big-gal,.big-boxes,.big-buy){color:#1558d1}
+.studio main>section:is(.section,.block),.bCompare,.bSource,.bPro{background:white;border:1px solid #dae4f0;padding:clamp(20px,3vw,40px);border-radius:18px;margin:26px 0;color:#112846}
+.bPro,.bCompare,.bSource,#requestPro{font:16px/1.55 Arial;text-transform:none;letter-spacing:normal}
+.studio main .bPro{display:flex;align-items:center;gap:28px;justify-content:space-between;background:#102c51;color:white}
+.studio main :is(.bPro,.bCompare,.bSource) h2,#requestPro h2,.studio .guideTitle{font:700 clamp(23px,2vw,30px)/1.2 Arial;letter-spacing:-.04em;color:inherit;margin:0;text-transform:none}
+.studio main :is(.bPro,.bCompare,.bSource) p,#requestPro p{margin:9px 0 0;color:#506581;font:16px/1.55 Arial}
+.studio main .bPro p{color:#dfebfc;max-width:710px}
+.bPro button,#requestPro div button{font:600 15px Arial;flex-shrink:0;padding:15px 20px}
+.bCompare>div{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.bCompare article{background:#f5f8fe;border-radius:12px;padding:22px}
+.bCompare h3,.bSource h3{font:700 20px Arial;margin:0 0 16px;color:#112846}
+.bCompare article p{display:flex;gap:10px}
+.bCompare article b{min-width:34px;color:#107455}
+.bCompare article p+p b{color:#9e4f16}
+.bSource div{display:flex;gap:14px 24px;flex-wrap:wrap;margin-top:18px}
+.bSource h3{margin-top:24px}
+.bSource a{color:#155acf;font-weight:600}
+#estimate-guide{border-radius:17px;overflow:hidden;background:white;border:1px solid #dbe6f3}
+#estimate-guide .hero{margin:0}
+#estimate-guide .hero:is(div):has(>.plan,.hero-top){padding:28px}
+#estimate-guide .hero .wrap{padding:28px}
+#requestPro{width:min(92vw,560px);border:0;border-radius:18px;padding:28px;margin:auto;color:#102544;background:white;max-height:90vh;overflow:auto}
+#requestPro::backdrop{background:#081a35a6}
+#closePro{float:right;background:none;border:0;font-size:26px;cursor:pointer;color:#102544}
+#requestPro label{display:block;font:bold 15px Arial;margin:18px 0 8px}
+#requestPro textarea{width:100%;font:15px/1.5 Arial;color:#112846;background:#f7faff;border:1px solid #bacde6;border-radius:10px;padding:14px;resize:vertical}
+#requestPro div{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+#requestPro #copyPro{background:#e8f1ff;color:#1652bd}
+#requestPro p{font-size:14px}
+@media(max-width:1100px){.studioWidth,.studio main.wrap{width:93%}.studioWidth img{margin:0}.studio main .tool{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+@media(max-width:900px){.studio main :is(.tool,.calc-grid,.calc){grid-template-columns:minmax(0,1fr)}.studio main .bPro{display:block}.bPro button{margin-top:18px}.studioWidth img{width:24%}.studioWidth h1{font-size:40px}}
+@media(max-width:650px){.studioWidth{display:block;position:relative;padding:24px 0}.studioWidth h1{font-size:clamp(29px,7.5vw,38px);width:70%;margin:20px 0}.studioWidth img{position:absolute;right:0;top:47px;width:28%;height:82px}.studioWidth nav{font-size:12px;gap:6px}.studioWidth p{font-size:15px}.jumpLinks{gap:12px}.jumpLinks button,.jumpLinks a{font-size:13px}.jumpLinks button{padding:11px}.bCompare>div{grid-template-columns:1fr}.studio main.wrap{padding-top:18px}.studio main .block,.studio main .section{padding:16px;overflow-wrap:anywhere}.studio main :is(.calc-out,.calc-form,.panel.form,.stage>.results){padding:18px}.studio main .bCompare article{padding:15px}.studio main :is(.tool,.calc,.calc-grid) input[type=number]{font-size:16px}}
+@media print{.jumpLinks,.bPro,#requestPro,.studioWidth img{display:none!important}}
+@media(max-width:650px){.studioWidth h1{min-height:78px;display:block;align-content:center;margin:14px 0 9px}.studioWidth img{top:48px;height:76px}.studioWidth nav{line-height:18px}}
+.studio .bHead .bNav summary{background:none;border:0;box-shadow:none}
+.studio main .bCompare h3,.studio main .bSource h3{font-weight:700;font-size:20px}
+.studio .jumpLinks button{width:auto}

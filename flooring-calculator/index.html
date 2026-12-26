@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+
+<meta charset="utf-8" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V5VE5HVKHD"></script>
 <script>
@@ -10,33 +13,23 @@
   gtag('config', 'G-V5VE5HVKHD');
 </script>
 
-<meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
-<title>Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)</title>
-<meta name="description" content="Flooring Calculator: square feet with waste, boxes to buy and installed cost for vinyl plank, laminate, hardwood and engineered wood." />
-<link rel="canonical" href="https://buildpricecalc.us/flooring-calculator/" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)" />
-<meta property="og:description" content="How much flooring do you need? Boxes, waste allowance by laying pattern, underlayment and DIY vs pro installed cost — calculated live." />
-<meta property="og:url" content="https://buildpricecalc.us/flooring-calculator/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Flooring Calculator | Boxes, Square Feet &amp; Installed Cost (2026)" />
-<meta name="twitter:description" content="Square feet with waste, boxes to buy and total installed cost for LVP, laminate, hardwood and engineered wood — multi-room, with excluded areas subtracted." />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How much flooring do I need for a room?","acceptedAnswer":{"@type":"Answer","text":"Multiply the room's length by its width to get the square footage, then add a waste allowance — 10% for a straight lay, 15% for diagonal and 20% for herringbone or chevron. A 20 × 15 ft room is 300 sq ft, so a straight lay needs 330 sq ft of flooring, which is 15 boxes of vinyl plank at 22 sq ft per box."}},
-{"@type":"Question","name":"How does a flooring calculator work out how many boxes to buy?","acceptedAnswer":{"@type":"Answer","text":"It takes the room area, adds your waste percentage, then divides by the coverage printed on the box and rounds up to whole boxes — you cannot buy part of a box. Leftover from the last box is not waste; it is your repair stock for future damage."}},
-{"@type":"Question","name":"How much extra flooring should I buy for waste?","acceptedAnswer":{"@type":"Answer","text":"Buy 10% extra for straight or staggered lays in a rectangular room, 15% for diagonal lays, and 20% for herringbone or chevron, where almost every border piece is cut. Rooms with alcoves, fireplaces or angled walls should use the next waste step up."}},
-{"@type":"Question","name":"How much does new flooring cost installed in 2026?","acceptedAnswer":{"@type":"Answer","text":"Installed cost runs about $5.50 per sq ft for laminate, $7.00 for luxury vinyl plank, $8.00 for bamboo, $8.50 for engineered wood and $10.00 for solid hardwood, including labour but before underlayment and trim. A 300 sq ft room in vinyl plank works out to roughly $2,310 fitted, or about $1,260 as a DIY job. Tile is priced separately on the Tile Calculator."}},
-{"@type":"Question","name":"How do I work out flooring for several rooms at once?","acceptedAnswer":{"@type":"Answer","text":"Add each room with the Add a room button, set the identical-rooms count for rooms that repeat — two matching bedrooms, for example — instead of typing them twice, and list excluded areas such as a kitchen island, fireplace hearth or built-in wardrobes so their square footage comes off before waste is added. Boxes are then worked out once on the combined net area. Example: a 20 × 15 ft living room (300 sq ft) plus two identical 12 × 10 ft bedrooms (240 sq ft) is 540 sq ft gross; minus a 24 sq ft island that is 516 sq ft net, which at 10% waste needs 26 boxes of vinyl plank."}},
-{"@type":"Question","name":"Do I need underlayment under vinyl plank and laminate?","acceptedAnswer":{"@type":"Answer","text":"Laminate always needs underlayment unless it has a pad attached. Most vinyl plank has an attached pad, but a separate moisture barrier is still recommended over concrete. Budget $0.35 per sq ft for standard foam or vapour barrier and $0.65 for premium acoustic cork."}},
-{"@type":"Question","name":"Should flooring run the length of the room or across it?","acceptedAnswer":{"@type":"Answer","text":"Run planks along the longest wall and toward the main light source — it makes the room feel longer and hides seams in daylight. In hallways, always run planks lengthwise down the hall, never across it."}}]}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<meta name="color-scheme" content="light" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
 :root{
   --bg:#ece5d8; --bg2:#ddd2bf; --panel:#fffdf7; --panel2:#f7f1e5;
@@ -45,7 +38,7 @@
   --clay:#b5502a; --clay-d:#96401f; --good:#3e6b34;
   --ticket:#fffdf7; --shadow:0 16px 36px rgba(33,24,16,.16);
 }
-@media (prefers-color-scheme: dark){
+@media (min-width: 99999px){
   :root{
     --bg:#17120d; --bg2:#100d09; --panel:#221a12; --panel2:#2a2015;
     --ink:#f2e9d8; --ink2:#bfae93; --line:#3d3122; --line2:#5d4c33;
@@ -112,7 +105,7 @@ select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
 .seg button{border:1.5px solid var(--line2);background:var(--panel2);color:var(--ink);border-radius:4px;font:inherit;font-weight:700;font-size:.9rem;padding:.55rem .2rem;cursor:pointer;min-height:2.75rem}
 .seg button[aria-pressed="true"]{background:var(--walnut);color:#f2e9d8;border-color:var(--walnut)}
-@media (prefers-color-scheme: dark){.seg button[aria-pressed="true"]{background:var(--oak);color:#211810;border-color:var(--oak)}}
+@media (min-width: 99999px){.seg button[aria-pressed="true"]{background:var(--oak);color:#211810;border-color:var(--oak)}}
 .hint{font-size:.8rem;color:var(--ink2);margin-top:.35rem}
 [hidden]{display:none !important}
 
@@ -144,7 +137,7 @@ select{width:100%;border:1.5px solid var(--line2);background:var(--panel2);color
 .t-row{display:flex;justify-content:space-between;gap:1rem;padding:.48rem 0;border-bottom:1.5px dashed var(--line2);font-size:.92rem}
 .t-row b{font-family:"IBM Plex Mono",monospace;font-weight:700;text-align:right}
 .t-cost{margin-top:1rem;background:var(--walnut);color:#f2e9d8;padding:.9rem 1rem;border-radius:6px}
-@media (prefers-color-scheme: dark){.t-cost{background:#0f0a06}}
+@media (min-width: 99999px){.t-cost{background:#0f0a06}}
 .t-cost .lab{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--oak-l)}
 .t-cost .amt{font-family:"IBM Plex Mono",monospace;font-size:1.55rem;font-weight:700;line-height:1.15}
 .t-cost .per{font-size:.85rem;color:#d8c9ac}
@@ -197,44 +190,20 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
   .calc-grid{grid-template-columns:1fr}
 }
 </style>
-</head>
-<body>
+<meta name="copyright" content="© 2026 BuildPriceCalc (buildpricecalc.us) — All calculators, code, tables and text are original work protected by copyright and DMCA. Copying without written permission is prohibited.">
 
-<header class="brandbar">
-  <div class="brandbar-in">
-    <a class="logo" href="https://buildpricecalc.us/">Build<span>Price</span>Calc</a>
-    <nav class="brandnav" aria-label="Calculators">
-      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
-      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
-      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing</a>
-      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab</a>
-      <a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag</a>
-      <a href="https://buildpricecalc.us/flooring-calculator/" aria-current="page">Flooring</a>
-    </nav>
-  </div>
-</header>
+<link rel="stylesheet" href="/rebuild.css">
+<link rel="stylesheet" href="/studio.css"><title>Flooring Calculator for Square Feet, Boxes &amp; Waste</title><meta name="description" content="Calculate flooring for multiple rooms. Compare vinyl plank box counts at different carton coverages and account for layout waste."><link rel="canonical" href="https://buildpricecalc.us/flooring-calculator"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="/icon.svg"><meta property="og:type" content="website"><meta property="og:site_name" content="BuildPriceCalc"><meta property="og:title" content="Flooring Calculator for Square Feet, Boxes &amp; Waste"><meta property="og:description" content="Calculate flooring for multiple rooms. Compare vinyl plank box counts at different carton coverages and account for layout waste."><meta property="og:url" content="https://buildpricecalc.us/flooring-calculator"><meta property="og:image" content="https://buildpricecalc.us/project-flooring.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://buildpricecalc.us/#site", "url": "https://buildpricecalc.us/", "name": "BuildPriceCalc"}, {"@type": "WebPage", "name": "Flooring Calculator for Square Feet, Boxes & Waste", "url": "https://buildpricecalc.us/flooring-calculator", "@id": "https://buildpricecalc.us/flooring-calculator#page", "description": "Calculate flooring for multiple rooms. Compare vinyl plank box counts at different carton coverages and account for layout waste.", "isPartOf": {"@id": "https://buildpricecalc.us/#site"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildpricecalc.us/"}, {"@type": "ListItem", "position": 2, "name": "Building Calculators", "item": "https://buildpricecalc.us/building-calculators"}, {"@type": "ListItem", "position": 3, "name": "Flooring Calculator", "item": "https://buildpricecalc.us/flooring-calculator"}]}, {"@type": "WebApplication", "name": "Flooring Calculator", "url": "https://buildpricecalc.us/flooring-calculator", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><link rel="stylesheet" href="/visual.css"><link rel="stylesheet" href="/plan.css"><script defer src="/comparison.js"></script><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/lead-form.css"></head>
+<body class="studio">
 
-<div class="hero">
-  <div class="hero-in">
-    <div>
-      <p class="kicker">Showroom board № 10 · Boxes, waste &amp; fitted cost</p>
-      <h1>Flooring <em>Calculator</em></h1>
-      <p class="lede">This <strong>flooring calculator</strong> works out how much flooring a home really takes — <strong>square feet with waste, whole boxes to buy, and the fitted cost</strong> — for vinyl plank, laminate, hardwood, engineered wood and bamboo. Add every room, multiply identical rooms, and subtract the islands and hearths that never get floored; the waste allowance follows your laying pattern, because a herringbone floor eats offcuts a straight lay never makes.</p>
-      <div class="hero-stats">
-        <div><b class="mono" id="hs-boxes">15 boxes</b><span>LVP · default room</span></div>
-        <div><b class="mono" id="hs-sqft">330 sq ft</b><span>To buy, incl. waste</span></div>
-        <div><b class="mono" id="hs-cost">$2,310</b><span>Fitted, pro install</span></div>
-      </div>
-    </div>
-    <figure class="plancard">
-      <h3>Room plan — plank lay, drawn to your room</h3>
-      <svg id="planSvg" viewBox="0 0 420 300" role="img" aria-label="Top-down room plan showing plank flooring rows and room dimensions"></svg>
-      <figcaption>Planks run along the longest wall. The plan redraws as you change the room — count the rows and you can see the cuts coming.</figcaption>
-    </figure>
-  </div>
-</div>
+<div class="bHead"><div class="bRow"><a class="bLogo" href="/"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" aria-hidden="true"><path d="M2 18 20 3l18 15M7 16v20h26V16" stroke="#ffb338" stroke-width="4" stroke-linejoin="round"/><path stroke="#ffb338" stroke-width="4" d="M14 30v-6m6 6V17m6 13v-9"/></svg><span>BuildPrice<b>Calc</b></span></a><div class="bNav"><details><summary>Calculators <svg width="14" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></summary><div><a href="/building-calculators">All calculators</a><a href="/building-calculators#concrete">Concrete</a><a href="/building-calculators#roofing">Roofing</a><a href="/building-calculators#decks-outdoor">Decks & outdoor</a><a href="/building-calculators#floors-walls">Floors & walls</a><a href="/building-calculators#remodels">Remodels</a></div></details><a class="bpNavLink" href="/contractor-bid-calculator">For pros</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/contact">Contact</a></div><button class="blueBtn" onclick="document.querySelector('#quickB').showModal()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="1" width="16" height="20" rx="3"/><path d="M5 6h10M5 11h2m2 0h2m2 0h2M5 16h2m2 0h2m2 0h2"/></svg>Quick estimate</button></div></div>
+<dialog id="quickB"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2>Quick estimate</h2><label>Project<select><option>Deck · pressure-treated</option><option>Roof · shingles, 8/12 pitch</option><option>Kitchen · midrange</option></select></label><div><label>Length (ft)<input type="number" min="1" max="500" step="any"></label><label>Width (ft)<input type="number" min="1" max="500" step="any"></label></div><output></output><p>Rough budget based on example costs per square foot. For roofing, use the home footprint. Enter your measurements in the full calculator for an itemized estimate.</p><a class="blueBtn">Open full calculator <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></dialog><script src="/quick.js" defer></script>
 
-<main class="wrap">
+
+
+<header class="vTool"><img width="762" height="506" class="vCover" src="/project-flooring.webp" fetchpriority="high" alt=""><div class="vFrame"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/building-calculators">Calculators</a> / <span>Floors &amp; walls</span></nav><h1>Flooring <em>Calculator</em></h1><p>Calculate flooring area, waste and boxes to buy for multiple rooms. Compare laying patterns, underlayment, material prices and labor.</p><div class="vActions"><button type="button" id="measureHelp"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 16 16 2l6 6-14 14zM6 12l3 3m1-7 2 2m2-6 3 3"/></svg> How to measure</button><a href="#quick-comparison">Quick comparison</a><a href="#compare">Pros &amp; cons</a><a href="#estimate-guide">Project guide</a></div></div></header>
+<dialog id="measureModal" aria-labelledby="mHeading"><button type="button" aria-label="Close measurement guide" onclick="this.parentElement.close()">×</button><img src="/c3.webp" alt="" width="180" height="180"><h2 id="mHeading">How to measure</h2><p>Measure each room at its widest points. Split irregular rooms into rectangles and subtract permanent exclusions only once.</p><button class="vDone" type="button" onclick="this.parentElement.close()">Got it <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog>
+<div class="vFrame vSummary"><div class="vLive"><i></i><span>Live estimate<small>Updates as you type</small></span></div><div><span>Boxes to buy</span><strong data-result="r-boxes">—</strong></div><div><span>Estimated cost</span><strong data-result="r-total">—</strong></div><a href="#b-pattern">View results <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><button type="button" data-quote>Draft a quote</button></div><main class="wrap">
 
   <div class="calc-grid">
     <!-- INPUTS -->
@@ -276,7 +245,7 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
           <option value="bamboo">Bamboo</option>
         </select>
         <p class="hint" id="typeHint">Waterproof, hard-wearing and the easiest click-fit DIY install. Typical life 20–25 years.</p>
-        <p class="hint">Fitting tile instead? Tile counts, grout and thin-set are not estimated on this page — they live on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>.</p>
+        <p class="hint">Fitting tile instead? Tile counts, grout and thin-set are not estimated on this page — they live on the <a href="/tile-calculator">Tile Calculator</a>.</p>
       </fieldset>
 
       <fieldset>
@@ -382,7 +351,47 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
         <p id="layNote">Straight lay: the offcut from one row starts the next, which is why 10% waste is enough in a plain rectangle.</p>
       </div>
     </div>
+  </div><section id="quick-comparison" data-case="flooring" aria-labelledby="bcQuestion">
+ <div><small>Worked example</small><h2 id="bcQuestion">How many boxes of vinyl plank flooring cover 500 sq ft?</h2><p>A 500 sq ft floor with 10% extra needs 550 sq ft. With 22 sq ft in each carton that is 25 boxes. At 20 sq ft per carton it takes 28 boxes.</p><h3>Can I combine two rooms before rounding?</h3><p>If both rooms use the same flooring and offcuts can be shared, combine their areas before rounding. Two 100 sq ft rooms at 10% extra take 11 boxes at 20 sq ft per box together, versus 12 when ordered separately. Keep different colors and products separate.</p></div>
+ <div class="bcInput"><label for="bcValue">Net floor area (sq ft)</label><div><input id="bcValue" type="number" inputmode="decimal" min="0.01" max="1000000" step="any" required value="500" aria-describedby="bcHint bcError"><button type="button">Reset</button></div>
+ <p id="bcHint">Change this example without changing your main estimate.</p><p role="status" id="bcError"></p>
+ <div class="bcScroll"><table aria-label="Example comparison" aria-live="polite"><thead><tr><th scope="col">Coverage per box</th><th scope="col">Boxes with 10% extra</th><th scope="col">Spare sq ft after waste</th></tr></thead><tbody><tr><th scope="row">20 sq ft</th><td>28</td><td>10.00</td></tr><tr><th scope="row">22 sq ft</th><td>25</td><td>0.00</td></tr><tr><th scope="row">24 sq ft</th><td>23</td><td>2.00</td></tr></tbody></table></div></div>
+ <nav aria-label="Related estimates"><a href="/tile-calculator">Compare tile counts and box sizes</a><a href="#project-plan">Shopping list</a><a href="#faq">More questions</a></nav></section><section id="project-plan" class="bpArea bpPlan" data-key="flooring" data-name="Flooring installation" aria-label="Project shopping and quotes">
+ <div class="bpPair"><div class="bpSheet"><div class="bpLine"><span class="bpTag">Flooring installation</span><span id="kit-count">0 of 3 checked</span></div>
+ <h2>Shopping checklist</h2><p>Check off what you already have or what your installer supplies.</p><progress aria-label="Shopping checklist" max="3" value="0" id="kit-bar"></progress><div class="bpList"><label class="bpTick"><input type="checkbox"><span>Flooring boxes<small>Check coverage per box and batch numbers. Verify that waste is included only once.</small></span></label><label class="bpTick"><input type="checkbox"><span>Underlayment and trim<small>Check for attached backing before buying separate underlayment. Count transitions by doorway.</small></span></label><label class="bpTick"><input type="checkbox"><span>Layout tools<small>Measure long runs and tight corners before planning the first row.</small></span></label></div>
+ <div class="bpActions"><button class="bpBtn bpLight" id="kit-save" type="button">Download my list</button><a data-offer="tools" data-partner="acme" target="_blank" rel="noopener noreferrer" href="https://www.acmetools.com/tape-measures/">Shop tape measures at Acme Tools</a><p hidden data-disclose class="bpFine">We may earn a commission if you buy through this link.</p></div></div>
+ <div class="bpDark" id="local-pros"><span class="bpTag">From your estimate</span><h2>Compare contractor quotes</h2><dl class="bpFacts"><div><dt>Net area</dt><dd data-ref="r-area">—</dd></div><div><dt>Box count</dt><dd data-ref="r-boxes">—</dd></div><div><dt>Area with waste</dt><dd data-ref="r-need">—</dd></div></dl>
+ <p>Ask each contractor to itemize subfloor preparation, transitions, trim and removal. Use the same scope to compare bids.</p>
+ <div><a class="bpBtn" data-offer="quotes" data-partner="networx" target="_blank" hidden>Find contractors on Networx</a><p class="bpFine" hidden data-disclose>We may be paid for a qualified request. Enter your details on Networx to ask for quotes. Your estimate stays here.</p></div>
+ <div class="bpActions"><button class="bpBtn" type="button" data-quote>Draft an email</button><a class="bpBtn" href="#bpc-lead-form">Request local quotes</a></div>
+ <p class="bpFine">Review the draft and send it to a contractor you choose. Nothing is sent automatically.</p></div></div>
+ <aside hidden class="bpPaid"><span class="bpTag">Sponsored</span><a rel="sponsored noopener noreferrer" target="_blank"></a></aside><div class="bpFoot">Pricing this job for a client? <a href="/contractor-bid-calculator">Calculate your bid and profit margin</a> · <a href="/contact#contactForm">Sponsor this calculator</a></div></section>
+<section class="bCompare" id="compare"><h2>Straight layout vs. herringbone layout</h2><p>Pros and cons for your project</p><div><article><h3>Straight layout</h3><p><b>Pro</b>Straight runs often mean fewer angled cuts and less waste.</p><p><b>Con</b>Long sightlines can highlight walls that are out of square.</p></article><article><h3>Herringbone layout</h3><p><b>Pro</b>Adds a distinctive pattern and can define an open space.</p><p><b>Con</b>More layout time, offcuts and compatible planks can increase the budget.</p></article></div></section>
+<div id="estimate-guide"><div class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="kicker">Showroom board № 10 · Boxes, waste &amp; fitted cost</p>
+      <h2 class="guideTitle">Project guide</h2>
+
+      <p class="lede">This <strong>flooring calculator</strong> works out how much flooring a home really takes — <strong>square feet with waste, whole boxes to buy, and the fitted cost</strong> — for vinyl plank, laminate, hardwood, engineered wood and bamboo. Add every room, multiply identical rooms, and subtract the islands and hearths that never get floored; the waste allowance follows your laying pattern, because a herringbone floor eats offcuts a straight lay never makes.</p>
+      <div class="hero-stats">
+        <div><b class="mono" id="hs-boxes">15 boxes</b><span>LVP · default room</span></div>
+        <div><b class="mono" id="hs-sqft">330 sq ft</b><span>To buy, incl. waste</span></div>
+        <div><b class="mono" id="hs-cost">$2,310</b><span>Fitted, pro install</span></div>
+      </div>
+    </div>
+    <figure class="plancard">
+      <h3>Room plan — plank lay, drawn to your room</h3>
+      <svg id="planSvg" viewBox="0 0 420 300" role="img" aria-label="Top-down room plan showing plank flooring rows and room dimensions"></svg>
+      <figcaption>Planks run along the longest wall. The plan redraws as you change the room — count the rows and you can see the cuts coming.</figcaption>
+    </figure>
   </div>
+</div></div>
+<section class="bSource"><h2>Check your estimate</h2><p>Confirm dimensions and product coverage before ordering. Any preset prices are planning assumptions in US dollars. Local quotes may differ.</p><div><a href="https://consumer.ftc.gov/system/files/consumer_ftc_gov/pdf/976A-PIO-HomeRepair-TearSheet-2022-508.pdf">FTC · Comparing written estimates ↗</a><a href="/about#methodology">Our estimating method →</a><a href="/contact">Report an error →</a></div><h3>Related tools</h3><div><a href="/tile-calculator">Tile Calculator →</a><a href="/paint-calculator">Paint Calculator →</a></div></section>
+  <div id="bpc-lead-form"></div><script defer src="/lead-form.js"></script>
+  
+  
+
 
   <!-- HOW IT WORKS -->
   <section class="block">
@@ -409,7 +418,7 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
         <tr data-type="laminate"><td>Laminate</td><td class="num">$2.50</td><td class="num">$3.00</td><td class="num">$5.50</td><td>15–25 yrs</td><td>Budget living rooms &amp; bedrooms</td></tr>
         <tr data-type="engineered"><td>Engineered wood</td><td class="num">$4.50</td><td class="num">$4.00</td><td class="num">$8.50</td><td>25–30 yrs</td><td>Real wood over concrete or heat</td></tr>
         <tr data-type="bamboo"><td>Bamboo</td><td class="num">$4.00</td><td class="num">$4.00</td><td class="num">$8.00</td><td>20–25 yrs</td><td>Hard, fast-growing alternative</td></tr>
-        <tr><td><a href="https://buildpricecalc.us/tile-calculator/">Porcelain / ceramic tile</a></td><td colspan="5">Tile is counted on its own page — tiles, boxes, grout &amp; thin-set: <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator →</a></td></tr>
+        <tr><td><a href="/tile-calculator">Porcelain / ceramic tile</a></td><td colspan="5">Tile is counted on its own page — tiles, boxes, grout &amp; thin-set: <a href="/tile-calculator">Tile Calculator →</a></td></tr>
         <tr data-type="hardwood"><td>Solid hardwood</td><td class="num">$5.50</td><td class="num">$4.50</td><td class="num">$10.00</td><td>50+ yrs</td><td>Forever floors, resale value</td></tr>
       </tbody>
     </table></div>
@@ -431,7 +440,13 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
   </section>
 
   <!-- WORKED EXAMPLE -->
-  <section class="block">
+    <section class="block">
+    <h2>Vinyl Plank Flooring Calculator: Boxes, Waste &amp; Cost</h2>
+    <p>Vinyl plank is the most-searched flooring on this page for a reason: it is waterproof, click-fits without glue, and at <strong>$3.50 per sq ft material + $3.50 labour = $7.00 per sq ft installed</strong> (2026 benchmarks, editable above) it undercuts hardwood by a wide margin. A <strong>vinyl plank flooring calculator</strong> has to get three things right that a tape measure alone does not: the <strong>waste allowance follows the laying pattern</strong> (10% straight, 15% diagonal, 20% herringbone), flooring is sold in <strong>whole boxes</strong> (22 sq ft per box for the LVP priced here), and areas that never get floored — islands, hearths, built-ins — come off <em>before</em> waste is added.</p>
+    <p>Worked through: a 20 × 15 ft living room is 300 sq ft; a straight lay at 10% waste needs 330 sq ft, which is <strong>15 boxes</strong> of vinyl plank — <strong>$2,310 fitted, or about $1,260 DIY</strong>, before underlayment and trim. Most vinyl plank has an attached pad, but over concrete a separate vapour barrier is still recommended ($0.35/sq ft standard, $0.65 premium acoustic cork). Select Luxury vinyl plank in the calculator above and the box count, waste and cost all follow these figures for your rooms.</p>
+  </section>
+
+<section class="block">
     <h2>Worked Example: A 20 × 15 ft Living Room in Vinyl Plank</h2>
     <p><strong>Area:</strong> 20 × 15 = <strong>300 sq ft</strong>. <strong>Waste:</strong> straight lay at 10% → 300 × 1.10 = <strong>330 sq ft</strong> to cover. <strong>Boxes:</strong> 330 ÷ 22 sq ft per box = exactly <strong>15 boxes</strong> (165 planks at 11 per box), so nothing is wasted to rounding. <strong>Material:</strong> 330 × $3.50 = <strong>$1,155</strong>. <strong>Underlayment:</strong> 300 × $0.35 = <strong>$105</strong>. <strong>Labour:</strong> 300 × $3.50 = <strong>$1,050</strong>. <strong>Total fitted: $2,310</strong> — $7.70 per sq ft. Laid DIY, the same room is <strong>$1,260</strong>: the boxes and underlayment cost exactly the same, only the labour line disappears. Switch the same room to herringbone and the waste step alone adds 2 more boxes and about $154 of material.</p>
     <p><strong>Same calculator, whole floor:</strong> add two identical 12 × 10 ft bedrooms using the ×2 identical-rooms count (240 sq ft) alongside the living room, and exclude an 8 × 3 ft kitchen island (24 sq ft). <strong>Gross area:</strong> 300 + 240 = <strong>540 sq ft</strong>; <strong>net area:</strong> 540 − 24 = <strong>516 sq ft</strong>. <strong>Waste:</strong> 516 × 1.10 = <strong>567.6 sq ft</strong> to cover. <strong>Boxes:</strong> 567.6 ÷ 22 = <strong>26 boxes</strong> (572 sq ft bought). <strong>Material:</strong> 572 × $3.50 = <strong>$2,002</strong>. <strong>Underlayment:</strong> 516 × $0.35 = <strong>$181</strong>. <strong>Labour:</strong> 516 × $3.50 = <strong>$1,806</strong>. <strong>Total fitted: $3,989</strong> — the whole job priced from one combined net area, with no boxes bought for the island that never gets floored.</p>
@@ -449,14 +464,16 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
   </section>
 
   <!-- FAQ -->
-  <section class="block faq">
+  <section class="block faq" id="faq">
     <h2>Flooring Calculator — Frequently Asked Questions</h2>
+    <details><summary>How do I use a vinyl plank flooring calculator?</summary><p>Enter each room's length and width, subtract any area that will not be floored, then let the laying pattern set the waste — 10% straight, 15% diagonal, 20% herringbone. The calculator converts the net area to whole boxes at 22 sq ft per box and prices material plus labour at $7.00 per sq ft installed. A 20 × 15 ft room comes to 15 boxes and about $2,310 fitted.</p></details>
+
     <details><summary>How much flooring do I need for a room?</summary><p>Length × width gives the square footage; then add waste — 10% straight, 15% diagonal, 20% herringbone or chevron. A 20 × 15 ft room is 300 sq ft, so a straight lay needs <strong>330 sq ft</strong>, which is 15 boxes of vinyl plank at 22 sq ft per box. The flooring calculator above does the rounding to whole boxes for you.</p></details>
     <details><summary>How does a flooring calculator work out how many boxes to buy?</summary><p>Room area plus waste, divided by the coverage printed on the box, rounded up to whole boxes. You cannot buy part of a box — and the part-box left over is worth keeping as repair stock, not counting as waste.</p></details>
     <details><summary>How much extra flooring should I buy for waste?</summary><p>10% for straight or staggered lays in a plain rectangle, 15% for diagonal, 20% for herringbone and chevron. Add another 5% for rooms with alcoves, fireplaces or angled walls. When in doubt, step up: returns of unopened boxes are easy, dye-lot matches are not.</p></details>
-    <details><summary>How much does new flooring cost installed in 2026?</summary><p>About $5.50/sq ft for laminate, $7.00 for vinyl plank, $8.00 for bamboo, $8.50 for engineered wood and $10.00 for solid hardwood, labour included. The 300 sq ft example room in vinyl plank totals <strong>$2,310 fitted</strong>, or $1,260 DIY. Rates here are 2026 national benchmarks — local quotes vary. Tile is priced separately on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>.</p></details>
+    <details><summary>How much does new flooring cost installed in 2026?</summary><p>About $5.50/sq ft for laminate, $7.00 for vinyl plank, $8.00 for bamboo, $8.50 for engineered wood and $10.00 for solid hardwood, labour included. The 300 sq ft example room in vinyl plank totals <strong>$2,310 fitted</strong>, or $1,260 DIY. Rates here are 2026 planning estimates — local quotes vary. Tile is priced separately on the <a href="/tile-calculator">Tile Calculator</a>.</p></details>
     <details><summary>How do I work out flooring for several rooms at once?</summary><p>Add each room with the <strong>Add another room</strong> button, set the identical-rooms count for rooms that repeat — two matching bedrooms, for example — instead of typing them twice, and list excluded areas such as a kitchen island, fireplace hearth or built-in wardrobes so their square footage comes off before waste is added. Boxes are then worked out once on the combined net area. In the worked example above, a 20 × 15 ft living room (300 sq ft) plus two identical 12 × 10 ft bedrooms (240 sq ft) is 540 sq ft gross; minus a 24 sq ft island that is 516 sq ft net, which at 10% waste needs <strong>26 boxes</strong> of vinyl plank.</p></details>
-    <details><summary>Do I need underlayment under vinyl plank and laminate?</summary><p>Laminate always needs it unless the pad is attached. Most vinyl plank has an attached pad, but over concrete you still want a vapour barrier. Budget $0.35/sq ft standard or $0.65 for premium acoustic cork. Tile floors are different — tile counts, grout and thin-set are worked out on the <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a>, not here.</p></details>
+    <details><summary>Do I need underlayment under vinyl plank and laminate?</summary><p>Laminate always needs it unless the pad is attached. Most vinyl plank has an attached pad, but over concrete you still want a vapour barrier. Budget $0.35/sq ft standard or $0.65 for premium acoustic cork. Tile floors are different — tile counts, grout and thin-set are worked out on the <a href="/tile-calculator">Tile Calculator</a>, not here.</p></details>
     <details><summary>Should flooring run the length of the room or across it?</summary><p>Along the longest wall and toward the main window — the room reads longer and daylight rakes along the planks instead of across every seam. In a hallway, always lengthwise down the hall.</p></details>
   </section>
 
@@ -464,22 +481,24 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
   <section class="block">
     <h2>Related Calculators</h2>
     <div class="links-grid">
-      <a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator<span>Tiles, boxes, grout and thin-set for tiled floors</span></a>
-      <a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator<span>Level base and subfloor pours under a new floor</span></a>
-      <a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator<span>Boards, joists and screws for outdoor decking</span></a>
-      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
-      <a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator<span>Squares, bundles and full roof replacement cost</span></a>
+      <a href="/tile-calculator">Tile Calculator<span>Tiles, boxes, grout and thin-set for tiled floors</span></a>
+      <a href="/concrete-slab-calculator">Concrete Slab Calculator<span>Level base and subfloor pours under a new floor</span></a>
+      <a href="/deck-material-calculator">Deck Material Calculator<span>Boards, joists and screws for outdoor decking</span></a>
+      <a href="/deck-cost-calculator">Deck Cost Calculator<span>Total installed cost of a deck, materials and labour</span></a>
+      <a href="/roofing-calculator">Roofing Calculator<span>Squares, bundles and full roof replacement cost</span></a>
     </div>
   </section>
 </main>
 
-<footer class="site">
+<footer data-original class="site">
   <div class="fin">
-    <div><b>BuildPriceCalc</b><a href="https://buildpricecalc.us/">Home</a><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></div>
-    <div><b>Roofing</b><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a><a href="https://buildpricecalc.us/roof-area-calculator/">Roof Area Calculator</a><a href="https://buildpricecalc.us/metal-roof-cost-calculator/">Metal Roof Cost Calculator</a><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></div>
-    <div><b>Concrete &amp; Floors</b><a href="https://buildpricecalc.us/concrete-slab-calculator/">Concrete Slab Calculator</a><a href="https://buildpricecalc.us/concrete-bag-calculator/">Concrete Bag Calculator</a><a href="https://buildpricecalc.us/flooring-calculator/">Flooring Calculator</a><a href="https://buildpricecalc.us/tile-calculator/">Tile Calculator</a><a href="https://buildpricecalc.us/deck-material-calculator/">Deck Material Calculator</a></div>
+    <div><b>BuildPriceCalc</b><a href="/">Home</a><a href="/deck-cost-calculator">Deck Cost Calculator</a><a href="/fence-calculator">Fence Calculator</a></div>
+    <div><b>Roofing</b><a href="/roofing-calculator">Roofing Calculator</a><a href="/roof-area-calculator">Roof Area Calculator</a><a href="/metal-roof-cost-calculator">Metal Roof Cost Calculator</a><a href="/roof-pitch-calculator">Roof Pitch Calculator</a></div>
+    <div><b>Concrete &amp; Floors</b><a href="/concrete-slab-calculator">Concrete Slab Calculator</a><a href="/concrete-bag-calculator">Concrete Bag Calculator</a><a href="/flooring-calculator">Flooring Calculator</a><a href="/tile-calculator">Tile Calculator</a><a href="/deck-material-calculator">Deck Material Calculator</a></div>
   </div>
   <p class="fine">Prices shown are 2026 national benchmark estimates for planning only — box coverage, material prices and labour rates vary by brand and region. Always confirm the coverage printed on the box before ordering.</p>
+  <div style="padding:14px 0 4px;font-size:.84rem;opacity:.85">© 2026 BuildPriceCalc — <span>All calculators &amp; content © 2026 BuildPriceCalc — protected by copyright &amp; DMCA. <a href="/terms#original-content" style="color:inherit;text-decoration:underline">DMCA</a></span></div>
+<div class="bpc-dmca-notice" style="max-width:1100px;margin:28px auto 0;padding:14px 18px;border:1px solid rgba(128,128,128,.35);border-radius:10px;font-size:.88rem;line-height:1.55"><strong>© 2026 BuildPriceCalc — Copyright &amp; DMCA Notice.</strong> This calculator, its code and design, formulas as written here, rate tables, worked examples and all text on this page are the original work of BuildPriceCalc (buildpricecalc.us) and are protected by copyright law. No person or website may copy, republish, mirror, scrape or reuse any part of this page or this tool — or use it to build a competing calculator — without prior written permission. Copies found elsewhere will be reported with DMCA takedown notices to the copying site’s host and to Google. See our <a href="/terms#original-content">Terms &amp; DMCA policy</a>.</div>
 </footer>
 
 <script>
@@ -747,5 +766,5 @@ footer.site .fine{max-width:1180px;margin:0 auto;padding:0 1.1rem 1.6rem;font-si
   calc();
 })();
 </script>
-</body>
+<dialog id="requestPro" data-fields="r-area:Net area,r-boxes:Box count" data-project="Flooring" data-scope="subfloor preparation, transitions, trim and removal" aria-labelledby="quoteTitle"><button type="button" aria-label="Close quote request" id="closePro">×</button><h2 id="quoteTitle">Request a project quote</h2><p>Review your project details and send them to a contractor you choose. BuildPriceCalc doesn’t submit your information or match you with contractors.</p><label for="quoteBody">Project details</label><textarea id="quoteBody" rows="9"></textarea><div><button type="button" id="emailPro">Open email app</button><button type="button" id="copyPro">Copy request</button></div><p role="status" id="quoteMsg">Add a recipient and send from your email app.</p></dialog><script src="/pros.js" defer></script><script src="/visual.js"></script><script src="/partners.js" defer></script><script src="/plan.js" defer></script></body>
 </html>

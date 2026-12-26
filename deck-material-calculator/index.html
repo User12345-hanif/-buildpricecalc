@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+
+<meta charset="utf-8" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V5VE5HVKHD"></script>
 <script>
@@ -10,112 +13,24 @@
   gtag('config', 'G-V5VE5HVKHD');
 </script>
 
-<meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
-<link rel="canonical" href="https://buildpricecalc.us/deck-material-calculator/" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="BuildPriceCalc" />
-<meta property="og:title" content="Deck Material Calculator | How Many Deck Boards Do I Need? (2026)" />
-<meta property="og:description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
-<meta property="og:url" content="https://buildpricecalc.us/deck-material-calculator/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Deck Material Calculator | How Many Deck Boards Do I Need? (2026)" />
-<meta name="twitter:description" content="Deck Material Calculator — count how many deck boards to buy, plus joists, fascia and screws. Live board layout, cut list and waste by pattern." />
-<link rel="icon" href="data:," />
-<title>Deck Material Calculator | How Many Deck Boards Do I Need? (2026)</title>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How many deck boards do I need for a 16 × 12 deck?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This deck material calculator counts it row by row. With standard 5/4 × 6 boards (5.5″ face) and a 3/16″ gap, a 16 × 12 ft deck needs 26 rows — one 16 ft board per row — so 26 boards on the deck, and 29 to buy once 10% waste is added. Change the board length and the count changes: 12 ft boards need two per row, so 58 to buy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why does the gap change the board count?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Because the gap is part of every row's coverage. A 5.5″ board with a 3/16″ gap covers 5.6875″ of deck width. Ignore the gap and you undercount by roughly one row for every 8 ft of width — the deck runs short before the last rows go down."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much extra decking does a diagonal layout need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "About 41% more decking before waste. At 45° each board covers only cos 45° — roughly 71% — of its face width across the deck, so the row pitch shrinks and the row count climbs: on a 16 × 12 deck, from 26 rows to 36. On top of that, plan about 15% cutting waste — every diagonal board is cut at 45° at both ends and the offcuts rarely fit anywhere else. Diagonal decks also need joists at 12″ on centre. Herringbone is worse again — plan on 20% waste."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are longer boards always the better buy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No — what matters is cut waste, not length. Longer boards mean fewer end joints when the length divides your run: a 16 ft board on a 16 ft run wastes nothing. But a 20 ft board on the same run throws away a 4 ft offcut from every row — 104 LF across 26 rows. Use the length comparison table above: it scores every stock length by its real offcut waste for your deck, so pick the length with the least waste."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many screws does a deck need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Two screws at every point a board crosses a joist. A 16 × 12 deck with 26 rows over 13 joists needs 26 × 13 × 2 = 676 screws — roughly 10 lb of #8 × 2½″ deck screws. Hidden-clip systems use one clip per crossing instead, plus starter clips on the first and last rows."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I check my joists are big enough for the span?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use the span check in the calculator — it applies IRC Table R507.5, the deck joist span table (40 psf live load). Pick your joist size, species and spacing and it compares your span with the code maximum and calls it PASS or FAIL. On the 16 × 12 example, 2 × 10 Southern Pine at 16″ on centre may span 14′-0″ against a 12′-0″ span — PASS. The same deck framed in 2 × 8 tops out at 11′-10″ — FAIL — so step up a size, tighten the spacing, or add a beam to shorten the span."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many footings does a deck need, and how much concrete?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One row of footings under each beam line, with posts no more than 8 ft apart — so a 16 ft beam line needs 3 posts and 3 footings. Each 12″ diameter × 36″ deep footing holds about 2.4 cu ft of concrete, which is 4 × 80 lb bags, so the 16 × 12 example deck needs 12 bags. Frost depth sets the footing depth where you live; change the diameter or depth in the frame section and the bag count follows."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does an L-shaped deck change the material count?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The calculator counts an L-shape as two bands: the full-length band, and the shorter band beside the notch, where boards only run as far as the notch allows. Enter the notch width and depth and the rows, joist lengths and screw crossings are counted band by band, instead of pretending the missing corner is deck. The perimeter — and so the fascia count — is the same as the full rectangle, because an L's edges add up to the same total."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much should I allow for deck hardware?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Budget a planning allowance of $180–$240 for connector hardware on a typical single-level deck: a joist hanger at the ledger for every joist (13 on the 16 × 12 example), a post base on every footing, ledger bolts or structural screws, and flashing. The takeoff above lists the hardware counts; the allowance covers the connectors themselves. Pricing the whole job — boards, framing, labour — is the Deck Cost Calculator's job, not this page's."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What's the difference between this and the Deck Cost Calculator?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This page counts material — how many boards, joists and screws to buy. The Deck Cost Calculator prices the whole job — total cost range, material vs labour, state pricing and 10-year cost. Count here first, then price it there."
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<meta name="color-scheme" content="light" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
 :root{
   --bg:#EFEDE8; --bg2:#E6E2D9;
@@ -131,7 +46,7 @@
   --shadow:0 2px 4px rgba(29,28,26,.05),0 16px 38px -12px rgba(29,28,26,.16);
   --shadow-lg:0 26px 60px -18px rgba(25,24,23,.34),0 4px 16px rgba(29,28,26,.08);
 }
-@media (prefers-color-scheme: dark){
+@media (min-width: 99999px){
   :root{
     --bg:#121110; --bg2:#171614;
     --surface:#1D1C1A; --surface2:#242220; --surface3:#2D2B27;
@@ -166,7 +81,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .brand-mark{width:38px;height:38px;border-radius:9px;background:var(--graphite);display:grid;place-items:center;flex:none}
-@media (prefers-color-scheme: dark){.brand-mark{background:var(--teal)}}
+@media (min-width: 99999px){.brand-mark{background:var(--teal)}}
 .brand b span{color:var(--teal)}
 .brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
 .sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
@@ -278,7 +193,7 @@ input:focus,select:focus{outline:none;border-color:var(--teal);background:var(--
 .pill{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:1rem;letter-spacing:.06em;padding:10px 20px;border-radius:999px;flex:none}
 .pill-pass{background:var(--good-soft);color:var(--good)}
 .pill-fail{background:#F7E3E0;color:#B3372B}
-@media (prefers-color-scheme: dark){.pill-fail{background:#2E1712;color:#F08A7A}}
+@media (min-width: 99999px){.pill-fail{background:#2E1712;color:#F08A7A}}
 
 /* ---------- Content sections ---------- */
 .section{padding:44px 0 6px}
@@ -302,7 +217,7 @@ td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;font-weight
 tr.hl td{background:var(--amber-soft);font-weight:700}
 tr.hl td:first-child{color:var(--amber2)}
 .example{background:var(--teal);color:#EAF5F2;border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow)}
-@media (prefers-color-scheme: dark){.example{background:#12302B}}
+@media (min-width: 99999px){.example{background:#12302B}}
 .example h2{color:#fff;margin-bottom:10px}
 .example p{color:#CDE6E0;max-width:46rem}
 .example .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
@@ -365,49 +280,20 @@ footer ul a:hover{color:#fff}
   .hero-actions{padding-bottom:30px}
 }
 </style>
-</head>
-<body>
+<meta name="copyright" content="© 2026 BuildPriceCalc (buildpricecalc.us) — All calculators, code, tables and text are original work protected by copyright and DMCA. Copying without written permission is prohibited.">
 
-<header class="sitebar">
-  <div class="wrap">
-    <a class="brand" href="https://buildpricecalc.us/" aria-label="BuildPriceCalc home">
-      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F2B84B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
-      <b>Build<span>Price</span>Calc<small>Building Calculators</small></b>
-    </a>
-    <nav aria-label="Calculators">
-      <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost</a>
-      <a href="https://buildpricecalc.us/fence-calculator/">Fence</a>
-      <a href="https://buildpricecalc.us/deck-material-calculator/" aria-current="page">Deck Material</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
-</header>
+<link rel="stylesheet" href="/rebuild.css">
+<link rel="stylesheet" href="/studio.css"><title>Deck Material Calculator for Boards, Joists &amp; Fasteners</title><meta name="description" content="Calculate deck board quantities, stock lengths, fasteners and cut waste. Check how board width and gaps change the number of rows."><link rel="canonical" href="https://buildpricecalc.us/deck-material-calculator"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="/icon.svg"><meta property="og:type" content="website"><meta property="og:site_name" content="BuildPriceCalc"><meta property="og:title" content="Deck Material Calculator for Boards, Joists &amp; Fasteners"><meta property="og:description" content="Calculate deck board quantities, stock lengths, fasteners and cut waste. Check how board width and gaps change the number of rows."><meta property="og:url" content="https://buildpricecalc.us/deck-material-calculator"><meta property="og:image" content="https://buildpricecalc.us/project-deck-material.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://buildpricecalc.us/#site", "url": "https://buildpricecalc.us/", "name": "BuildPriceCalc"}, {"@type": "WebPage", "name": "Deck Material Calculator for Boards, Joists & Fasteners", "url": "https://buildpricecalc.us/deck-material-calculator", "@id": "https://buildpricecalc.us/deck-material-calculator#page", "description": "Calculate deck board quantities, stock lengths, fasteners and cut waste. Check how board width and gaps change the number of rows.", "isPartOf": {"@id": "https://buildpricecalc.us/#site"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildpricecalc.us/"}, {"@type": "ListItem", "position": 2, "name": "Building Calculators", "item": "https://buildpricecalc.us/building-calculators"}, {"@type": "ListItem", "position": 3, "name": "Deck Material Calculator", "item": "https://buildpricecalc.us/deck-material-calculator"}]}, {"@type": "WebApplication", "name": "Deck Material Calculator", "url": "https://buildpricecalc.us/deck-material-calculator", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><link rel="stylesheet" href="/visual.css"><link rel="stylesheet" href="/plan.css"><script defer src="/comparison.js"></script><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/lead-form.css"></head>
+<body class="studio">
 
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="tagrow"><span class="sq"><i></i></span> Cut list · Updated 2026</span>
-        <h1>Deck Material <br />Calculator</h1>
-        <p class="lede">This deck material calculator counts <strong>every board, row by row</strong> — not the price, the <strong>shopping list</strong>. Enter your deck size and it adds the right waste for your layout pattern, so you buy once and don't run short mid-job.</p>
-        <div class="hero-actions">
-          <a class="btn-amber" href="#tool">Count my boards
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
-          <a class="btn-line" href="#example">See the 16 × 12 example</a>
-        </div>
-      </div>
-      <div class="hero-stats" aria-label="What this calculator counts">
-        <div class="row"><span class="k">Counts</span><span class="v">Boards · Joists · Beams · Footings</span></div>
-        <div class="row"><span class="k">Fasteners</span><span class="v">Screws <em>or</em> hidden clips</span></div>
-        <div class="row"><span class="k">Waste</span><span class="v">Set by <em>layout pattern</em></span></div>
-        <div class="row"><span class="k">Default deck</span><span class="v">16 × 12 ft → <em>29 boards</em></span></div>
-      </div>
-    </div>
-    <div class="boardstrips" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  </div>
-</section>
+<div class="bHead"><div class="bRow"><a class="bLogo" href="/"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" aria-hidden="true"><path d="M2 18 20 3l18 15M7 16v20h26V16" stroke="#ffb338" stroke-width="4" stroke-linejoin="round"/><path stroke="#ffb338" stroke-width="4" d="M14 30v-6m6 6V17m6 13v-9"/></svg><span>BuildPrice<b>Calc</b></span></a><div class="bNav"><details><summary>Calculators <svg width="14" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></summary><div><a href="/building-calculators">All calculators</a><a href="/building-calculators#concrete">Concrete</a><a href="/building-calculators#roofing">Roofing</a><a href="/building-calculators#decks-outdoor">Decks & outdoor</a><a href="/building-calculators#floors-walls">Floors & walls</a><a href="/building-calculators#remodels">Remodels</a></div></details><a class="bpNavLink" href="/contractor-bid-calculator">For pros</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/contact">Contact</a></div><button class="blueBtn" onclick="document.querySelector('#quickB').showModal()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="1" width="16" height="20" rx="3"/><path d="M5 6h10M5 11h2m2 0h2m2 0h2M5 16h2m2 0h2m2 0h2"/></svg>Quick estimate</button></div></div>
+<dialog id="quickB"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2>Quick estimate</h2><label>Project<select><option>Deck · pressure-treated</option><option>Roof · shingles, 8/12 pitch</option><option>Kitchen · midrange</option></select></label><div><label>Length (ft)<input type="number" min="1" max="500" step="any"></label><label>Width (ft)<input type="number" min="1" max="500" step="any"></label></div><output></output><p>Rough budget based on example costs per square foot. For roofing, use the home footprint. Enter your measurements in the full calculator for an itemized estimate.</p><a class="blueBtn">Open full calculator <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></dialog><script src="/quick.js" defer></script>
 
-<main class="wrap">
+
+
+<header class="vTool"><img width="762" height="506" class="vCover" src="/project-deck-material.webp" fetchpriority="high" alt=""><div class="vFrame"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/building-calculators">Calculators</a> / <span>Decks &amp; outdoor</span></nav><h1>Deck Material <em>Calculator</em></h1><p>Count boards, joists and fasteners for your deck layout. Compare stock lengths, board gaps, diagonal patterns and waste before ordering lumber.</p><div class="vActions"><button type="button" id="measureHelp"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 16 16 2l6 6-14 14zM6 12l3 3m1-7 2 2m2-6 3 3"/></svg> How to measure</button><a href="#quick-comparison">Quick comparison</a><a href="#compare">Pros &amp; cons</a><a href="#estimate-guide">Project guide</a></div></div></header>
+<dialog id="measureModal" aria-labelledby="mHeading"><button type="button" aria-label="Close measurement guide" onclick="this.parentElement.close()">×</button><img src="/b3.webp" alt="" width="180" height="180"><h2 id="mHeading">How to measure</h2><p>Enter the deck footprint in feet. Check the actual board width and gap against the product label before choosing a layout.</p><button class="vDone" type="button" onclick="this.parentElement.close()">Got it <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog>
+<div class="vFrame vSummary"><div class="vLive"><i></i><span>Live estimate<small>Updates as you type</small></span></div><div><span>Boards to buy</span><strong data-result="rBuy">—</strong></div><div><span>Deck area</span><strong data-result="mArea">—</strong></div><a href="#projectResults">View results <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><button type="button" data-quote>Draft a quote</button></div><main class="wrap">
 
   <div class="tool" id="tool">
     <!-- ================= FORM ================= -->
@@ -596,7 +482,7 @@ footer ul a:hover{color:#fff}
     </form>
 
     <!-- ================= RESULTS ================= -->
-    <div class="results">
+    <div class="results" id="projectResults">
       <section class="panel viz" aria-label="Board layout">
         <div class="viz-head">
           <div>
@@ -661,7 +547,47 @@ footer ul a:hover{color:#fff}
         </div>
       </section>
     </div>
+  </div><section id="quick-comparison" data-case="deck-material" aria-labelledby="bcQuestion">
+ <div><small>Worked example</small><h2 id="bcQuestion">How many rows of deck boards cover a 12 ft depth?</h2><p>With boards running the full width, a 12 ft depth needs 26 rows of 5½-inch boards with a ⅛-inch gap. That is 26 full-length boards before cuts, borders or spare stock.</p><h3>When is a row more than one board?</h3><p>Use the actual face width. Divide the deck depth in inches plus one gap by the face width plus the gap and round up. If boards are shorter than the run, plan each joint and offcut before buying. The gaps here illustrate the math. Follow the product instructions for actual spacing.</p></div>
+ <div class="bcInput"><label for="bcValue">Deck depth across boards (ft)</label><div><input id="bcValue" type="number" inputmode="decimal" min="0.01" max="1000000" step="any" required value="12" aria-describedby="bcHint bcError"><button type="button">Reset</button></div>
+ <p id="bcHint">Change this example without changing your main estimate.</p><p role="status" id="bcError"></p>
+ <div class="bcScroll"><table aria-label="Example comparison" aria-live="polite"><thead><tr><th scope="col">Board face</th><th scope="col">Gap</th><th scope="col">Rows needed</th></tr></thead><tbody><tr><th scope="row">3.5 in</th><td>⅛ in</td><td>40</td></tr><tr><th scope="row">5.5 in</th><td>⅛ in</td><td>26</td></tr><tr><th scope="row">5.5 in</th><td>¼ in</td><td>26</td></tr></tbody></table></div></div>
+ <nav aria-label="Related estimates"><a href="/deck-cost-calculator">Estimate the installed deck price</a><a href="#project-plan">Shopping list</a><a href="#faq">More questions</a></nav></section><section id="project-plan" class="bpArea bpPlan" data-key="deck-material" data-name="Deck materials" aria-label="Project shopping and quotes">
+ <div class="bpPair"><div class="bpSheet"><div class="bpLine"><span class="bpTag">Deck materials</span><span id="kit-count">0 of 3 checked</span></div>
+ <h2>Shopping checklist</h2><p>Check off what you already have or what your installer supplies.</p><progress aria-label="Shopping checklist" max="3" value="0" id="kit-bar"></progress><div class="bpList"><label class="bpTick"><input type="checkbox"><span>Boards and cuts<small>Compare stock lengths against the cut list. Keep a record of planned seams.</small></span></label><label class="bpTick"><input type="checkbox"><span>Clips and screws<small>Match fasteners to the board profile. Check pack quantities before ordering.</small></span></label><label class="bpTick"><input type="checkbox"><span>Framing and trim<small>Confirm framing quantities against approved plans and price matching fascia.</small></span></label></div>
+ <div class="bpActions"><button class="bpBtn bpLight" id="kit-save" type="button">Download my list</button><a data-offer="tools" data-partner="acme" target="_blank" rel="noopener noreferrer" href="https://www.acmetools.com/impact-drivers/">Shop impact drivers at Acme Tools</a><p hidden data-disclose class="bpFine">We may earn a commission if you buy through this link.</p></div></div>
+ <div class="bpDark" id="local-pros"><span class="bpTag">From your estimate</span><h2>Compare contractor quotes</h2><dl class="bpFacts"><div><dt>Dimensions</dt><dd data-ref="mSize">—</dd></div><div><dt>Area</dt><dd data-ref="mArea">—</dd></div><div><dt>Boards</dt><dd data-ref="rBuy">—</dd></div><div><dt>Fasteners</dt><dd data-ref="rFast">—</dd></div></dl>
+ <p>Ask each contractor to itemize board profile, fastening system, framing and delivery. Use the same scope to compare bids.</p>
+ <div><a class="bpBtn" data-offer="quotes" data-partner="networx" target="_blank" hidden>Find contractors on Networx</a><p class="bpFine" hidden data-disclose>We may be paid for a qualified request. Enter your details on Networx to ask for quotes. Your estimate stays here.</p></div>
+ <div class="bpActions"><button class="bpBtn" type="button" data-quote>Draft an email</button><a class="bpBtn" href="#bpc-lead-form">Request local quotes</a></div>
+ <p class="bpFine">Review the draft and send it to a contractor you choose. Nothing is sent automatically.</p></div></div>
+ <aside hidden class="bpPaid"><span class="bpTag">Sponsored</span><a rel="sponsored noopener noreferrer" target="_blank"></a></aside><div class="bpFoot">Pricing this job for a client? <a href="/contractor-bid-calculator">Calculate your bid and profit margin</a> · <a href="/contact#contactForm">Sponsor this calculator</a></div></section>
+<section class="bCompare" id="compare"><h2>Full-length boards vs. shorter stock</h2><p>Pros and cons for your project</p><div><article><h3>Full-length boards</h3><p><b>Pro</b>Fewer end joints can simplify the layout and reduce cuts.</p><p><b>Con</b>Long stock can cost more to deliver and handle.</p></article><article><h3>Shorter stock</h3><p><b>Pro</b>Short boards can be easier to transport and may suit irregular layouts.</p><p><b>Con</b>More end joints require careful support and a cut plan.</p></article></div></section>
+<div id="estimate-guide"><section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tagrow"><span class="sq"><i></i></span> Cut list · Updated 2026</span>
+        <h2 class="guideTitle">Project guide</h2>
+
+        <p class="lede">This deck material calculator counts <strong>every board, row by row</strong> — not the price, the <strong>shopping list</strong>. Enter your deck size and it adds the right waste for your layout pattern, so you buy once and don't run short mid-job.</p>
+        
+      </div>
+      <div class="hero-stats" aria-label="What this calculator counts">
+        <div class="row"><span class="k">Counts</span><span class="v">Boards · Joists · Beams · Footings</span></div>
+        <div class="row"><span class="k">Fasteners</span><span class="v">Screws <em>or</em> hidden clips</span></div>
+        <div class="row"><span class="k">Waste</span><span class="v">Set by <em>layout pattern</em></span></div>
+        <div class="row"><span class="k">Default deck</span><span class="v">16 × 12 ft → <em>29 boards</em></span></div>
+      </div>
+    </div>
+    <div class="boardstrips" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   </div>
+</section></div>
+<section class="bSource"><h2>Check your estimate</h2><p>Confirm dimensions and product coverage before ordering. Any preset prices are planning assumptions in US dollars. Local quotes may differ.</p><div><a href="https://awc.org/faq/in-the-dca6-you-specify-a-live-load-40-psf-i-thought-the-live-load-requirement-for-decks-and-balconies-was-100-psf/">American Wood Council · Deck design assumptions ↗</a><a href="/about#methodology">Our estimating method →</a><a href="/contact">Report an error →</a></div><h3>Related tools</h3><div><a href="/deck-cost-calculator">Deck Cost Calculator →</a><a href="/fence-calculator">Fence Calculator →</a></div></section>
+  <div id="bpc-lead-form"></div><script defer src="/lead-form.js"></script>
+  
+  
+
 
   <!-- ================= BOARD LENGTH COMPARISON ================= -->
   <section class="section" aria-label="Board length comparison">
@@ -795,6 +721,8 @@ footer ul a:hover{color:#fff}
     <div class="sec-head">
       <span class="k">Questions</span>
       <h2>Deck material questions, answered</h2>
+    <details><summary>How does a deck boards calculator count the boards?</summary><p>A deck boards calculator counts rows, not area. Deck width ÷ (board face width + gap) gives the rows — a 5.5″ board with a 3/16″ gap covers 5.6875″ per row — then each row is filled with stock boards end to end, and pattern waste goes on top: 10% straight, 15% diagonal, 20% herringbone. Dividing deck area by board area instead forgets the gap and undercounts every deck. The deck board calculator at the top of this page draws your layout to scale so you can check the count row by row.</p></details>
+
     </div>
     <div class="faq">
       <details><summary>How many deck boards do I need for a 16 × 12 deck?</summary><p>This deck material calculator counts it row by row. With standard 5/4 × 6 boards (5.5″ face) and a 3/16″ gap, a 16 × 12 ft deck needs 26 rows — one 16 ft board per row — so 26 boards on the deck, and 29 to buy once 10% waste is added. Change the board length and the count changes: 12 ft boards need two per row, so 58 to buy.</p></details>
@@ -817,16 +745,16 @@ footer ul a:hover{color:#fff}
       <h2>Counted it? Now price it</h2>
     </div>
     <div class="crosslinks">
-      <a class="cross" href="https://buildpricecalc.us/deck-cost-calculator/"><span class="k">Different job · Total price</span><h3>Deck Cost Calculator →</h3><p>Total cost range for the same deck, with material vs labour split, state pricing, DIY vs pro, and 10-year cost.</p></a>
-      <a class="cross" href="https://buildpricecalc.us/fence-calculator/"><span class="k">Different job · Fencing</span><h3>Fence Calculator →</h3><p>Posts, rails, pickets and concrete for a fence run, with cost per linear foot and a shopping list.</p></a>
+      <a class="cross" href="/deck-cost-calculator"><span class="k">Different job · Total price</span><h3>Deck Cost Calculator →</h3><p>Total cost range for the same deck, with material vs labour split, state pricing, DIY vs pro, and 10-year cost.</p></a>
+      <a class="cross" href="/fence-calculator"><span class="k">Different job · Fencing</span><h3>Fence Calculator →</h3><p>Posts, rails, pickets and concrete for a fence run, with cost per linear foot and a shopping list.</p></a>
     </div>
   </section>
 </main>
 
-<footer>
+<footer data-original>
   <div class="wrap">
     <div>
-      <a class="brand" href="https://buildpricecalc.us/">
+      <a class="brand" href="/">
         <span class="brand-mark" aria-hidden="true" style="background:var(--teal)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></span>
         <b>Build<span style="color:var(--amber)">Price</span>Calc<small>Building Calculators</small></b>
       </a>
@@ -835,25 +763,27 @@ footer ul a:hover{color:#fff}
     <div>
       <h4>Deck calculators</h4>
       <ul>
-        <li><a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a></li>
-        <li><a href="https://buildpricecalc.us/deck-material-calculator/" aria-current="page">Deck Material Calculator</a></li>
+        <li><a href="/deck-cost-calculator">Deck Cost Calculator</a></li>
+        <li><a href="/deck-material-calculator" aria-current="page">Deck Material Calculator</a></li>
       </ul>
     </div>
     <div>
       <h4>More calculators</h4>
       <ul>
-        <li><a href="https://buildpricecalc.us/fence-calculator/">Fence Calculator</a></li>
-        <li><a href="https://buildpricecalc.us/roof-pitch-calculator/">Roof Pitch Calculator</a></li>
-        <li><a href="https://buildpricecalc.us/roofing-calculator/">Roofing Calculator</a></li>
+        <li><a href="/fence-calculator">Fence Calculator</a></li>
+        <li><a href="/roof-pitch-calculator">Roof Pitch Calculator</a></li>
+        <li><a href="/roofing-calculator">Roofing Calculator</a></li>
       </ul>
     </div>
   </div>
   <div class="foot-base">
     <div class="wrap">
       <span>© 2026 BuildPriceCalc — buildpricecalc.us</span>
+      <span>All calculators &amp; content © 2026 BuildPriceCalc — protected by copyright &amp; DMCA. <a href="/terms#original-content" style="color:inherit;text-decoration:underline">DMCA</a></span>
       <span>Counts are planning estimates — measure your deck before ordering.</span>
     </div>
   </div>
+<div class="bpc-dmca-notice" style="max-width:1100px;margin:28px auto 0;padding:14px 18px;border:1px solid rgba(128,128,128,.35);border-radius:10px;font-size:.88rem;line-height:1.55"><strong>© 2026 BuildPriceCalc — Copyright &amp; DMCA Notice.</strong> This calculator, its code and design, formulas as written here, rate tables, worked examples and all text on this page are the original work of BuildPriceCalc (buildpricecalc.us) and are protected by copyright law. No person or website may copy, republish, mirror, scrape or reuse any part of this page or this tool — or use it to build a competing calculator — without prior written permission. Copies found elsewhere will be reported with DMCA takedown notices to the copying site’s host and to Google. See our <a href="/terms#original-content">Terms &amp; DMCA policy</a>.</div>
 </footer>
 
 <script>
@@ -1195,5 +1125,5 @@ footer ul a:hover{color:#fff}
   calc();
 })();
 </script>
-</body>
+<dialog id="requestPro" data-fields="mSize:Dimensions,mArea:Area,rBuy:Boards" data-project="Deck Material" data-scope="board profile, fastening system, framing and delivery" aria-labelledby="quoteTitle"><button type="button" aria-label="Close quote request" id="closePro">×</button><h2 id="quoteTitle">Request a project quote</h2><p>Review your project details and send them to a contractor you choose. BuildPriceCalc doesn’t submit your information or match you with contractors.</p><label for="quoteBody">Project details</label><textarea id="quoteBody" rows="9"></textarea><div><button type="button" id="emailPro">Open email app</button><button type="button" id="copyPro">Copy request</button></div><p role="status" id="quoteMsg">Add a recipient and send from your email app.</p></dialog><script src="/pros.js" defer></script><script src="/visual.js"></script><script src="/partners.js" defer></script><script src="/plan.js" defer></script></body>
 </html>

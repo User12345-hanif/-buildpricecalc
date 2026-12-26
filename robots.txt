@@ -1,7 +1,3 @@
-User-Agent: *
+User-agent: *
 Allow: /
-
-User-Agent: Mediapartners-Google
-Allow: /
-
 Sitemap: https://buildpricecalc.us/sitemap.xml

@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+
+
+<meta charset="utf-8" />
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V5VE5HVKHD"></script>
 <script>
@@ -10,119 +13,23 @@
   gtag('config', 'G-V5VE5HVKHD');
 </script>
 
-<meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
-<link rel="canonical" href="https://buildpricecalc.us/fence-calculator/" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)" />
-<meta property="og:description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
-<meta property="og:url" content="https://buildpricecalc.us/fence-calculator/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)" />
-<meta name="twitter:description" content="Fence calculator: estimate fence cost per linear foot with state pricing, DIY vs pro split, plus posts, rails, pickets and concrete shopping list." />
-<link rel="icon" href="data:," />
-<title>Fence Calculator | Estimate Fence Cost Per Linear Foot (2026)</title>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does a 100 ft fence cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This fence calculator puts a professionally built 100 ft fence at 6 ft tall, fence line only, at about $1,800 for chain-link, $2,900 for pressure-treated wood, $3,500 for cedar, $4,400 for vinyl, $5,100 for composite and $5,600 for aluminum — before gates and state differences. Add $275 for a single walk gate (4 ft) or $605 for a double drive gate (10 ft). On flat ground the worked example — 100 ft, 6 ft pressure-treated wood, one walk gate, pro build — totals $3,175 ($2,794–$3,747), or $31.75 per linear foot."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does the calculator handle multiple fence runs and shared corners?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Add each side as its own run and the calculator adds the lengths together. Posts are worked out per run — sections = ceil(run length ÷ spacing), posts per run = sections + 1 — then shared corner posts are counted once, not twice. Example: 40 ft + 30 ft + 30 ft at 8 ft spacing is 5 + 4 + 4 = 13 sections. Counted separately that is 6 + 5 + 5 = 16 posts; with 2 shared corners in a connected chain it is 16 − 2 = 14 posts, the same as a single 100 ft run. A closed loop subtracts one shared corner per run. The results show a per-run breakdown of length, sections, posts and cost share."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does slope or terrain change fence cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Terrain is a multiplier on the whole job before the state adjustment: flat / level ×1.00, gentle slope ×1.08, moderate slope (stepped panels) ×1.15, and steep slope, rocky soil or difficult access ×1.25. On the $3,175 worked example, gentle slope takes the total to $3,429, moderate slope to $3,651 and steep / rocky to $3,969. Sloped ground needs stepped or racked panels, longer posts on the low side and slower digging."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a fence gate cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Gates are priced by type: a single walk gate (4 ft, pedestrian) is $275 fitted, including its two posts, frame, hinges and latch; a double drive gate (10 ft, two leaves for vehicle access) is $605 fitted. Both prices are editable in the calculator. Gate width is subtracted from pickets and panels — a 100 ft run with one 4 ft walk gate has 96 ft of pickets (231 pickets); with one 10 ft drive gate it has 90 ft (217 pickets) — but not from rails or posts."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a fence cost per linear foot in 2026?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "This fence calculator uses installed rates at 6 ft of about $18 per linear foot for chain-link, $29 for pressure-treated pine, $35 for cedar, $44 for vinyl privacy, $51 for composite and $56 for aluminum. DIY roughly halves the wood figures because the labour comes out. Your state can move any of these by 10–30%."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many fence posts do I need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Divide your fence length by the post spacing and add one: a 100 ft fence at 8 ft spacing needs 14 posts; at 6 ft spacing, 18. Use 6 ft spacing on sloped ground, in high wind, or for 8 ft fences. Concrete is worked out from hole size, not a fixed bags-per-post rule: with the calculator defaults — 12 in diameter × 24 in deep holes — each post needs about 3.1 bags (60 lb) on average, so 14 posts need 44 bags in total."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many rails does a fence need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rails run horizontally between posts on the back of a wood fence: 2 per section for a 4 ft fence, 3 per section for a 6 ft privacy fence, and 4 per section for an 8 ft fence. A 100 ft fence at 8 ft spacing has 13 sections, so a 6 ft privacy fence needs 13 × 3 = 39 rails. Rails are counted on the full run — gate width is not subtracted — because the gate leaf itself is framed from rail stock and the part-section next to the gate still needs its rails."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is gate width subtracted from pickets and rails?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pickets and panels: yes. Rails: no. Pickets are counted on the fence line left after gate openings are taken out — a 100 ft run with one 4 ft walk gate has 96 ft of pickets, which is 231 pickets including 10% waste; with one 10 ft double drive gate it has 90 ft of pickets, which is 217 pickets. Rails are counted on the full run (all 13 sections), because the gate leaf is framed from rail stock and the part-section beside the gate still needs rails. Posts are also counted on the full run, because gate openings still need a post on each side."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How deep should fence posts be?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The rule of thumb: one third of the post underground — 2 ft for a 6 ft fence — and always below your local frost line, which can mean 3 ft or more in cold states. Gate posts go deeper and get more concrete, because they carry a swinging load. Shallow posts are the number one cause of leaning fences."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the cheapest fence to install?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Chain-link, by a wide margin — about $18 per linear foot installed and around $90 per year over its 20-year life. If you need privacy on a budget, pressure-treated wood is the cheapest solid fence at about $29/LF, but budget for staining every 2–3 years or it will grey, warp and rot early."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need a permit or a survey for a new fence?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Often, yes to one or both. Many cities require a permit above a certain height (commonly 6 ft) and most HOAs must approve material and style. A survey ($300–$600) is worth it whenever the property line isn't certain — a fence built over the line can have to be moved at your cost. And always call 811 for free utility marking before digging post holes."
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+<meta name="color-scheme" content="light" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
 :root{
   --bg:#EDF0F2; --bg2:#E3E8EB;
@@ -140,7 +47,7 @@
   --shadow:0 2px 4px rgba(19,28,37,.05),0 16px 38px -12px rgba(19,28,37,.16);
   --shadow-lg:0 26px 60px -18px rgba(19,28,37,.30),0 4px 16px rgba(19,28,37,.08);
 }
-@media (prefers-color-scheme: dark){
+@media (min-width: 99999px){
   :root{
     --bg:#0B1015; --bg2:#0E141B;
     --surface:#141D26; --surface2:#19242F; --surface3:#212F3C;
@@ -175,7 +82,7 @@ a{color:var(--accent2);text-underline-offset:3px;font-weight:600}
 .sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.14rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .brand-mark{width:38px;height:38px;border-radius:10px;background:var(--slate);display:grid;place-items:center;flex:none;box-shadow:var(--shadow-sm)}
-@media (prefers-color-scheme: dark){.brand-mark{background:var(--accent)}}
+@media (min-width: 99999px){.brand-mark{background:var(--accent)}}
 .brand b span{color:var(--accent)}
 .brand small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3);line-height:1;margin-top:1px}
 .sitebar nav{display:flex;gap:2px;flex-wrap:wrap}
@@ -369,7 +276,7 @@ td.num,th.num{font-family:"JetBrains Mono",monospace;font-size:.9rem}
 .bar-row:last-child{border-bottom:0}
 .bar-track{height:14px;background:var(--surface3);border-radius:999px;overflow:hidden;display:flex}
 .bar-init{background:#2A3947}
-@media (prefers-color-scheme: dark){.bar-init{background:#C7D2DB}}
+@media (min-width: 99999px){.bar-init{background:#C7D2DB}}
 .bar-maint{background:var(--accent)}
 .bar-val{font-family:"JetBrains Mono",monospace;font-weight:700;text-align:right;font-size:.9rem}
 .faq details{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:2px 20px;box-shadow:var(--shadow-sm);transition:border-color .15s}
@@ -437,117 +344,20 @@ footer a{color:#E9B954}
   body{background:#fff}
 }
 </style>
-</head>
-<body>
+<meta name="copyright" content="© 2026 BuildPriceCalc (buildpricecalc.us) — All calculators, code, tables and text are original work protected by copyright and DMCA. Copying without written permission is prohibited.">
 
-<header class="sitebar">
-  <div class="wrap">
-    <a class="brand" href="#calculator" aria-label="BuildPriceCalc — home">
-      <span class="brand-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E9B954" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3v-4Z"/><path d="m13 7 4 4"/><path d="M8 12l1.5 1.5M11 9l1.5 1.5M14 6l1.5 1.5"/></svg></span>
-      <span><b>Build<span>Price</span>Calc</b><small>Building calculators</small></span>
-    </a>
-    <nav aria-label="On this page">
-      <a href="#cost-by-material">Materials</a>
-      <a href="#cost-by-length">Cost by length</a>
-      <a href="#fifteen-year">15-year cost</a>
-      <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="#calculator">Use calculator</a>
-    </nav>
-  </div>
-</header>
+<link rel="stylesheet" href="/rebuild.css">
+<link rel="stylesheet" href="/studio.css"><title>Fence Calculator for Posts, Panels, Pickets &amp; Cost</title><meta name="description" content="Estimate fence posts, rails, gates, pickets and installed costs. Compare panel counts for one straight run and learn how corners change the count."><link rel="canonical" href="https://buildpricecalc.us/fence-calculator"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="icon" href="/icon.svg"><meta property="og:type" content="website"><meta property="og:site_name" content="BuildPriceCalc"><meta property="og:title" content="Fence Calculator for Posts, Panels, Pickets &amp; Cost"><meta property="og:description" content="Estimate fence posts, rails, gates, pickets and installed costs. Compare panel counts for one straight run and learn how corners change the count."><meta property="og:url" content="https://buildpricecalc.us/fence-calculator"><meta property="og:image" content="https://buildpricecalc.us/project-fence.webp"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://buildpricecalc.us/#site", "url": "https://buildpricecalc.us/", "name": "BuildPriceCalc"}, {"@type": "WebPage", "name": "Fence Calculator for Posts, Panels, Pickets & Cost", "url": "https://buildpricecalc.us/fence-calculator", "@id": "https://buildpricecalc.us/fence-calculator#page", "description": "Estimate fence posts, rails, gates, pickets and installed costs. Compare panel counts for one straight run and learn how corners change the count.", "isPartOf": {"@id": "https://buildpricecalc.us/#site"}, "inLanguage": "en-US"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildpricecalc.us/"}, {"@type": "ListItem", "position": 2, "name": "Building Calculators", "item": "https://buildpricecalc.us/building-calculators"}, {"@type": "ListItem", "position": 3, "name": "Fence Calculator", "item": "https://buildpricecalc.us/fence-calculator"}]}, {"@type": "WebApplication", "name": "Fence Calculator", "url": "https://buildpricecalc.us/fence-calculator", "operatingSystem": "Any", "applicationCategory": "UtilitiesApplication", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script><link rel="stylesheet" href="/visual.css"><link rel="stylesheet" href="/plan.css"><script defer src="/comparison.js"></script><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/lead-form.css"></head>
+<body class="studio">
 
-<main class="wrap">
+<div class="bHead"><div class="bRow"><a class="bLogo" href="/"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" aria-hidden="true"><path d="M2 18 20 3l18 15M7 16v20h26V16" stroke="#ffb338" stroke-width="4" stroke-linejoin="round"/><path stroke="#ffb338" stroke-width="4" d="M14 30v-6m6 6V17m6 13v-9"/></svg><span>BuildPrice<b>Calc</b></span></a><div class="bNav"><details><summary>Calculators <svg width="14" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></summary><div><a href="/building-calculators">All calculators</a><a href="/building-calculators#concrete">Concrete</a><a href="/building-calculators#roofing">Roofing</a><a href="/building-calculators#decks-outdoor">Decks & outdoor</a><a href="/building-calculators#floors-walls">Floors & walls</a><a href="/building-calculators#remodels">Remodels</a></div></details><a class="bpNavLink" href="/contractor-bid-calculator">For pros</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/contact">Contact</a></div><button class="blueBtn" onclick="document.querySelector('#quickB').showModal()"><svg width="18" height="20" viewBox="0 0 20 22" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="1" width="16" height="20" rx="3"/><path d="M5 6h10M5 11h2m2 0h2m2 0h2M5 16h2m2 0h2m2 0h2"/></svg>Quick estimate</button></div></div>
+<dialog id="quickB"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2>Quick estimate</h2><label>Project<select><option>Deck · pressure-treated</option><option>Roof · shingles, 8/12 pitch</option><option>Kitchen · midrange</option></select></label><div><label>Length (ft)<input type="number" min="1" max="500" step="any"></label><label>Width (ft)<input type="number" min="1" max="500" step="any"></label></div><output></output><p>Rough budget based on example costs per square foot. For roofing, use the home footprint. Enter your measurements in the full calculator for an itemized estimate.</p><a class="blueBtn">Open full calculator <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></dialog><script src="/quick.js" defer></script>
 
-  <div class="hero">
-    <div class="hero-top">
-      <div>
-        <div class="pill"><span class="dotlive"><i></i></span> 2026 US rates · Updated November 2026</div>
-        <h1>Fence <em>Calculator</em></h1>
-        <p class="lede">A fence quote is only useful if you can check it. Use this fence calculator to get a realistic total cost <strong>range</strong> and the <strong>cost per linear foot</strong> for your material and state — plus the full <strong>shopping list</strong>: posts, rails, pickets or panels, concrete bags and screws, so you can spot what a quote left out.</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#calculator">Calculate my fence <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
-          <a class="btn-ghost" href="#worked-example">See a worked example</a>
-        </div>
-        <div class="hero-meta">
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No signup</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Answer in under 10 seconds</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All 50 states</span>
-        </div>
-      </div>
-      <div class="specs" aria-label="What this calculator covers">
-        <div class="row"><span class="k">Materials covered</span><span class="v">6 <em>— wood to aluminum</em></span></div>
-        <div class="row"><span class="k">State pricing</span><span class="v">All 50 states</span></div>
-        <div class="row"><span class="k">You get</span><span class="v">Range + shopping list</span></div>
-        <div class="row"><span class="k">15-year cost</span><span class="v">Included</span></div>
-        <div class="row"><span class="k">Signup</span><span class="v">None</span></div>
-      </div>
-    </div>
+<header class="vTool"><img width="762" height="506" class="vCover" src="/project-fence.webp" fetchpriority="high" alt=""><div class="vFrame"><nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/building-calculators">Calculators</a> / <span>Decks &amp; outdoor</span></nav><h1>Fence <em>Calculator</em></h1><p>Estimate fence materials and installed costs by run length, height and gate count. Compare post spacing, pickets, rails and labor.</p><div class="vActions"><button type="button" id="measureHelp"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 16 16 2l6 6-14 14zM6 12l3 3m1-7 2 2m2-6 3 3"/></svg> How to measure</button><a href="#quick-comparison">Quick comparison</a><a href="#compare">Pros &amp; cons</a><a href="#estimate-guide">Project guide</a></div></div></header>
+<dialog id="measureModal" aria-labelledby="mHeading"><button type="button" aria-label="Close measurement guide" onclick="this.parentElement.close()">×</button><img src="/a2.webp" alt="" width="180" height="180"><h2 id="mHeading">How to measure</h2><p>Measure straight runs between corners. Add each run separately and check whether the gate opening is part of that length.</p><button class="vDone" type="button" onclick="this.parentElement.close()">Got it <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></dialog>
+<div class="vFrame vSummary"><div class="vLive"><i></i><span>Live estimate<small>Updates as you type</small></span></div><div><span>Fence estimate</span><strong data-result="outRange">—</strong></div><div><span>Fence length</span><strong data-result="outLen">—</strong></div><a href="#outContext">View results <svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a><button type="button" data-quote>Draft a quote</button></div><main class="wrap">
 
-    <div class="sheet" aria-hidden="true">
-      <div class="sheet-head">
-        <div class="t">Drawing <b>F-100</b> · Elevation A — wood privacy fence</div>
-        <div class="sheet-badge">14 POSTS · 231 PICKETS</div>
-      </div>
-      <div class="sheet-body">
-      <svg viewBox="0 0 660 282" role="img" aria-label="Elevation drawing of a 100 foot, 6 foot tall wood privacy fence with a single gate">
-        <defs>
-          <pattern id="boards" width="14" height="168" patternUnits="userSpaceOnUse">
-            <rect width="14" height="168" class="sv-board"/>
-            <line x1="13" y1="0" x2="13" y2="168" stroke="#7C4A2D" stroke-width="2"/>
-          </pattern>
-        </defs>
-        <circle cx="588" cy="34" r="15" class="sv-sun"/>
-        <!-- top dimension -->
-        <line x1="40" y1="26" x2="600" y2="26" class="sv-dim"/>
-        <line x1="40" y1="18" x2="40" y2="34" class="sv-dim"/>
-        <line x1="600" y1="18" x2="600" y2="34" class="sv-dim"/>
-        <polygon points="40,26 52,22 52,30" class="sv-dimfill"/>
-        <polygon points="600,26 588,22 588,30" class="sv-dimfill"/>
-        <text x="320" y="16" text-anchor="middle" font-size="13" class="sv-txt">100 FT — FULL RUN</text>
-        <!-- fence body -->
-        <rect x="40" y="64" width="560" height="168" fill="url(#boards)"/>
-        <rect x="120" y="64" width="42" height="168" class="sv-board-alt"/>
-        <rect x="300" y="64" width="28" height="168" class="sv-board-alt"/>
-        <rect x="500" y="64" width="56" height="168" class="sv-board-alt"/>
-        <!-- gate -->
-        <rect x="392" y="64" width="76" height="168" class="sv-gatefill"/>
-        <rect x="392" y="64" width="76" height="168" class="sv-gate"/>
-        <line x1="398" y1="226" x2="462" y2="72" class="sv-brace"/>
-        <circle cx="456" cy="150" r="4" fill="#26313A"/>
-        <!-- posts -->
-        <g>
-          <rect x="34" y="56" width="12" height="182" class="sv-post"/><polygon points="32,56 48,56 40,44" class="sv-cap"/>
-          <rect x="194" y="56" width="12" height="182" class="sv-post"/><polygon points="192,56 208,56 200,44" class="sv-cap"/>
-          <rect x="314" y="56" width="12" height="182" class="sv-post"/><polygon points="312,56 328,56 320,44" class="sv-cap"/>
-          <rect x="386" y="56" width="12" height="182" class="sv-post"/><polygon points="384,56 400,56 392,44" class="sv-cap"/>
-          <rect x="462" y="56" width="12" height="182" class="sv-post"/><polygon points="460,56 476,56 468,44" class="sv-cap"/>
-          <rect x="594" y="56" width="12" height="182" class="sv-post"/><polygon points="592,56 608,56 600,44" class="sv-cap"/>
-        </g>
-        <!-- side dimension -->
-        <line x1="628" y1="64" x2="628" y2="232" class="sv-dim"/>
-        <line x1="620" y1="64" x2="636" y2="64" class="sv-dim"/>
-        <line x1="620" y1="232" x2="636" y2="232" class="sv-dim"/>
-        <polygon points="628,64 624,76 632,76" class="sv-dimfill"/>
-        <polygon points="628,232 624,220 632,220" class="sv-dimfill"/>
-        <text x="646" y="148" font-size="13" class="sv-txt" transform="rotate(90 646 148)" text-anchor="middle">6 FT</text>
-        <!-- ground -->
-        <line x1="16" y1="238" x2="636" y2="238" class="sv-ground"/>
-        <g class="sv-hatch">
-          <line x1="30" y1="238" x2="22" y2="248"/><line x1="70" y1="238" x2="62" y2="248"/><line x1="110" y1="238" x2="102" y2="248"/><line x1="150" y1="238" x2="142" y2="248"/><line x1="190" y1="238" x2="182" y2="248"/><line x1="230" y1="238" x2="222" y2="248"/><line x1="270" y1="238" x2="262" y2="248"/><line x1="310" y1="238" x2="302" y2="248"/><line x1="350" y1="238" x2="342" y2="248"/><line x1="390" y1="238" x2="382" y2="248"/><line x1="430" y1="238" x2="422" y2="248"/><line x1="470" y1="238" x2="462" y2="248"/><line x1="510" y1="238" x2="502" y2="248"/><line x1="550" y1="238" x2="542" y2="248"/><line x1="590" y1="238" x2="582" y2="248"/>
-        </g>
-        <g class="sv-shrub"><circle cx="86" cy="228" r="11"/><circle cx="102" cy="232" r="8"/><circle cx="556" cy="229" r="10"/><circle cx="571" cy="233" r="7"/></g>
-        <text x="40" y="270" font-size="11" class="sv-txt">POSTS 8 FT ON CENTRE · SET IN CONCRETE</text>
-        <text x="430" y="270" font-size="11" text-anchor="middle" class="sv-txt-acc">SINGLE GATE · 4 FT</text>
-      </svg>
-      </div>
-      <div class="titleblock">
-        <div><div class="k">Worked example</div><div class="n">100 ft wood run</div></div>
-        <div><div class="k">Run length</div><div class="n">100 ft</div></div>
-        <div><div class="k">Midpoint</div><div class="n acc">$3,175</div></div>
-        <div><div class="k">Per linear ft</div><div class="n">$31.75</div></div>
-      </div>
-    </div>
-  </div>
+  
 
   <!-- ============ CALCULATOR ============ -->
   <div class="calc" id="calculator">
@@ -728,7 +538,115 @@ footer a{color:#E9B954}
       <button type="button" class="copy-btn" id="copyBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy this estimate</button>
       <div class="copy-msg" id="copyMsg" role="status"></div>
     </div>
-  </div>
+  </div><section id="quick-comparison" data-case="fence" aria-labelledby="bcQuestion">
+ <div><small>Worked example</small><h2 id="bcQuestion">How many posts do I need for 100 feet of fence?</h2><p>For one straight open run with panels up to 8 ft long, 100 ft needs 13 sections and 14 posts. One section may be shorter. This example excludes gates.</p><h3>What if the fence turns a corner?</h3><p>Round each straight run separately. Two connected 50 ft runs with 8 ft panels need seven sections each. They use 15 posts when the corner is shared, versus 14 for one 100 ft run. Check actual post centers and gate hardware before ordering.</p></div>
+ <div class="bcInput"><label for="bcValue">Straight run (ft)</label><div><input id="bcValue" type="number" inputmode="decimal" min="0.01" max="1000000" step="any" required value="100" aria-describedby="bcHint bcError"><button type="button">Reset</button></div>
+ <p id="bcHint">Change this example without changing your main estimate.</p><p role="status" id="bcError"></p>
+ <div class="bcScroll"><table aria-label="Example comparison" aria-live="polite"><thead><tr><th scope="col">Panel width</th><th scope="col">Sections</th><th scope="col">Posts</th></tr></thead><tbody><tr><th scope="row">6 ft</th><td>17</td><td>18</td></tr><tr><th scope="row">8 ft</th><td>13</td><td>14</td></tr><tr><th scope="row">10 ft</th><td>10</td><td>11</td></tr></tbody></table></div></div>
+ <nav aria-label="Related estimates"><a href="/concrete-bag-calculator">Estimate mix for post holes</a><a href="#project-plan">Shopping list</a><a href="#faq">More questions</a></nav></section><section id="project-plan" class="bpArea bpPlan" data-key="fence" data-name="Fence installation" aria-label="Project shopping and quotes">
+ <div class="bpPair"><div class="bpSheet"><div class="bpLine"><span class="bpTag">Fence installation</span><span id="kit-count">0 of 3 checked</span></div>
+ <h2>Shopping checklist</h2><p>Check off what you already have or what your installer supplies.</p><progress aria-label="Shopping checklist" max="3" value="0" id="kit-bar"></progress><div class="bpList"><label class="bpTick"><input type="checkbox"><span>Posts, rails and panels<small>Separate corner, end and gate posts from line posts when requesting prices.</small></span></label><label class="bpTick"><input type="checkbox"><span>Gates and hardware<small>Confirm opening widths, hinges and latch sets for each gate.</small></span></label><label class="bpTick"><input type="checkbox"><span>Layout tools<small>Check that you have a tape, string line and post level for the layout.</small></span></label></div>
+ <div class="bpActions"><button class="bpBtn bpLight" id="kit-save" type="button">Download my list</button><a data-offer="tools" data-partner="acme" target="_blank" rel="noopener noreferrer" href="https://www.acmetools.com/levels/">Shop levels at Acme Tools</a><p hidden data-disclose class="bpFine">We may earn a commission if you buy through this link.</p></div></div>
+ <div class="bpDark" id="local-pros"><span class="bpTag">From your estimate</span><h2>Compare contractor quotes</h2><dl class="bpFacts"><div><dt>Project</dt><dd data-ref="outContext">—</dd></div><div><dt>Fence length</dt><dd data-ref="outLen">—</dd></div><div><dt>Budget range</dt><dd data-ref="outRange">—</dd></div></dl>
+ <p>Ask each contractor to itemize gate hardware, property line checks, removal and site access. Use the same scope to compare bids.</p>
+ <div><a class="bpBtn" data-offer="quotes" data-partner="networx" target="_blank" hidden>Find contractors on Networx</a><p class="bpFine" hidden data-disclose>We may be paid for a qualified request. Enter your details on Networx to ask for quotes. Your estimate stays here.</p></div>
+ <div class="bpActions"><button class="bpBtn" type="button" data-quote>Draft an email</button><a class="bpBtn" href="#bpc-lead-form">Request local quotes</a></div>
+ <p class="bpFine">Review the draft and send it to a contractor you choose. Nothing is sent automatically.</p></div></div>
+ <aside hidden class="bpPaid"><span class="bpTag">Sponsored</span><a rel="sponsored noopener noreferrer" target="_blank"></a></aside><div class="bpFoot">Pricing this job for a client? <a href="/contractor-bid-calculator">Calculate your bid and profit margin</a> · <a href="/contact#contactForm">Sponsor this calculator</a></div></section>
+<section class="bCompare" id="compare"><h2>Wood fencing vs. vinyl fencing</h2><p>Pros and cons for your project</p><div><article><h3>Wood fencing</h3><p><b>Pro</b>Individual pickets are easy to customize and replace.</p><p><b>Con</b>Include finishing and future upkeep when comparing bids.</p></article><article><h3>Vinyl fencing</h3><p><b>Pro</b>Factory-finished panels reduce regular painting work.</p><p><b>Con</b>Fixed panel widths can complicate slopes and short runs.</p></article></div></section>
+<div id="estimate-guide"><div class="hero">
+    <div class="hero-top">
+      <div>
+        <div class="pill"><span class="dotlive"><i></i></span> 2026 US rates · Updated November 2026</div>
+        <h2 class="guideTitle">Project guide</h2>
+
+        <p class="lede">A fence quote is only useful if you can check it. Use this fence calculator to get a realistic total cost <strong>range</strong> and the <strong>cost per linear foot</strong> for your material and state — plus the full <strong>shopping list</strong>: posts, rails, pickets or panels, concrete bags and screws, so you can spot what a quote left out.</p>
+        
+        <div class="hero-meta">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No signup</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Answer in under 10 seconds</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All 50 states</span>
+        </div>
+      </div>
+      <div class="specs" aria-label="What this calculator covers">
+        <div class="row"><span class="k">Materials covered</span><span class="v">6 <em>— wood to aluminum</em></span></div>
+        <div class="row"><span class="k">State pricing</span><span class="v">All 50 states</span></div>
+        <div class="row"><span class="k">You get</span><span class="v">Range + shopping list</span></div>
+        <div class="row"><span class="k">15-year cost</span><span class="v">Included</span></div>
+        <div class="row"><span class="k">Signup</span><span class="v">None</span></div>
+      </div>
+    </div>
+
+    <div class="sheet" aria-hidden="true">
+      <div class="sheet-head">
+        <div class="t">Drawing <b>F-100</b> · Elevation A — wood privacy fence</div>
+        <div class="sheet-badge">14 POSTS · 231 PICKETS</div>
+      </div>
+      <div class="sheet-body">
+      <svg viewBox="0 0 660 282" role="img" aria-label="Elevation drawing of a 100 foot, 6 foot tall wood privacy fence with a single gate">
+        <defs>
+          <pattern id="boards" width="14" height="168" patternUnits="userSpaceOnUse">
+            <rect width="14" height="168" class="sv-board"/>
+            <line x1="13" y1="0" x2="13" y2="168" stroke="#7C4A2D" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <circle cx="588" cy="34" r="15" class="sv-sun"/>
+        <!-- top dimension -->
+        <line x1="40" y1="26" x2="600" y2="26" class="sv-dim"/>
+        <line x1="40" y1="18" x2="40" y2="34" class="sv-dim"/>
+        <line x1="600" y1="18" x2="600" y2="34" class="sv-dim"/>
+        <polygon points="40,26 52,22 52,30" class="sv-dimfill"/>
+        <polygon points="600,26 588,22 588,30" class="sv-dimfill"/>
+        <text x="320" y="16" text-anchor="middle" font-size="13" class="sv-txt">100 FT — FULL RUN</text>
+        <!-- fence body -->
+        <rect x="40" y="64" width="560" height="168" fill="url(#boards)"/>
+        <rect x="120" y="64" width="42" height="168" class="sv-board-alt"/>
+        <rect x="300" y="64" width="28" height="168" class="sv-board-alt"/>
+        <rect x="500" y="64" width="56" height="168" class="sv-board-alt"/>
+        <!-- gate -->
+        <rect x="392" y="64" width="76" height="168" class="sv-gatefill"/>
+        <rect x="392" y="64" width="76" height="168" class="sv-gate"/>
+        <line x1="398" y1="226" x2="462" y2="72" class="sv-brace"/>
+        <circle cx="456" cy="150" r="4" fill="#26313A"/>
+        <!-- posts -->
+        <g>
+          <rect x="34" y="56" width="12" height="182" class="sv-post"/><polygon points="32,56 48,56 40,44" class="sv-cap"/>
+          <rect x="194" y="56" width="12" height="182" class="sv-post"/><polygon points="192,56 208,56 200,44" class="sv-cap"/>
+          <rect x="314" y="56" width="12" height="182" class="sv-post"/><polygon points="312,56 328,56 320,44" class="sv-cap"/>
+          <rect x="386" y="56" width="12" height="182" class="sv-post"/><polygon points="384,56 400,56 392,44" class="sv-cap"/>
+          <rect x="462" y="56" width="12" height="182" class="sv-post"/><polygon points="460,56 476,56 468,44" class="sv-cap"/>
+          <rect x="594" y="56" width="12" height="182" class="sv-post"/><polygon points="592,56 608,56 600,44" class="sv-cap"/>
+        </g>
+        <!-- side dimension -->
+        <line x1="628" y1="64" x2="628" y2="232" class="sv-dim"/>
+        <line x1="620" y1="64" x2="636" y2="64" class="sv-dim"/>
+        <line x1="620" y1="232" x2="636" y2="232" class="sv-dim"/>
+        <polygon points="628,64 624,76 632,76" class="sv-dimfill"/>
+        <polygon points="628,232 624,220 632,220" class="sv-dimfill"/>
+        <text x="646" y="148" font-size="13" class="sv-txt" transform="rotate(90 646 148)" text-anchor="middle">6 FT</text>
+        <!-- ground -->
+        <line x1="16" y1="238" x2="636" y2="238" class="sv-ground"/>
+        <g class="sv-hatch">
+          <line x1="30" y1="238" x2="22" y2="248"/><line x1="70" y1="238" x2="62" y2="248"/><line x1="110" y1="238" x2="102" y2="248"/><line x1="150" y1="238" x2="142" y2="248"/><line x1="190" y1="238" x2="182" y2="248"/><line x1="230" y1="238" x2="222" y2="248"/><line x1="270" y1="238" x2="262" y2="248"/><line x1="310" y1="238" x2="302" y2="248"/><line x1="350" y1="238" x2="342" y2="248"/><line x1="390" y1="238" x2="382" y2="248"/><line x1="430" y1="238" x2="422" y2="248"/><line x1="470" y1="238" x2="462" y2="248"/><line x1="510" y1="238" x2="502" y2="248"/><line x1="550" y1="238" x2="542" y2="248"/><line x1="590" y1="238" x2="582" y2="248"/>
+        </g>
+        <g class="sv-shrub"><circle cx="86" cy="228" r="11"/><circle cx="102" cy="232" r="8"/><circle cx="556" cy="229" r="10"/><circle cx="571" cy="233" r="7"/></g>
+        <text x="40" y="270" font-size="11" class="sv-txt">POSTS 8 FT ON CENTRE · SET IN CONCRETE</text>
+        <text x="430" y="270" font-size="11" text-anchor="middle" class="sv-txt-acc">SINGLE GATE · 4 FT</text>
+      </svg>
+      </div>
+      <div class="titleblock">
+        <div><div class="k">Worked example</div><div class="n">100 ft wood run</div></div>
+        <div><div class="k">Run length</div><div class="n">100 ft</div></div>
+        <div><div class="k">Midpoint</div><div class="n acc">$3,175</div></div>
+        <div><div class="k">Per linear ft</div><div class="n">$31.75</div></div>
+      </div>
+    </div>
+  </div></div>
+<section class="bSource"><h2>Check your estimate</h2><p>Confirm dimensions and product coverage before ordering. Any preset prices are planning assumptions in US dollars. Local quotes may differ.</p><div><a href="https://consumer.ftc.gov/system/files/consumer_ftc_gov/pdf/976A-PIO-HomeRepair-TearSheet-2022-508.pdf">FTC · Comparing written estimates ↗</a><a href="/about#methodology">Our estimating method →</a><a href="/contact">Report an error →</a></div><h3>Related tools</h3><div><a href="/concrete-bag-calculator">Concrete Bag Calculator →</a><a href="/deck-cost-calculator">Deck Cost Calculator →</a></div></section>
+  <div id="bpc-lead-form"></div><script defer src="/lead-form.js"></script>
+  
+  
+
   <p class="note">Estimates use the 2026 benchmark rates in <a href="#how-it-works">How this calculator works</a>. They are planning numbers, not quotes — lumber prices move, and only a contractor who has walked your fence line can give you a firm price.</p>
 
   <!-- ============ WORKED EXAMPLE ============ -->
@@ -903,7 +821,7 @@ per-run cost = total × (run length ÷ total length)           <span class="c">#
         <caption>Assumptions used by this calculator — reviewed 26 November 2026</caption>
         <thead><tr><th>Item</th><th class="num">Value used</th><th>Source / basis</th><th class="num">Reviewed</th></tr></thead>
         <tbody>
-          <tr><td data-label="">Material rates (materials / labour, per LF at 6 ft)</td><td class="num" data-label="Value used">Chain-link $9 / $9 · PT pine $16 / $13 · Cedar $21 / $14 · Vinyl $28 / $16 · Composite $34 / $17 · Aluminum $38 / $18</td><td data-label="Source / basis">BuildPriceCalc 2026 US national benchmarks, cross-checked against published 2026 contractor and cost-guide fence pricing, rounded</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
+          <tr><td data-label="">Material rates (materials / labour, per LF at 6 ft)</td><td class="num" data-label="Value used">Chain-link $9 / $9 · PT pine $16 / $13 · Cedar $21 / $14 · Vinyl $28 / $16 · Composite $34 / $17 · Aluminum $38 / $18</td><td data-label="Source / basis">BuildPriceCalc 2026 US planning assumptions, cross-checked against published 2026 contractor and cost-guide fence pricing, rounded</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
           <tr><td data-label="">Height factors</td><td class="num" data-label="Value used">4 ft ×0.82 · 5 ft ×0.92 · 6 ft ×1.00 · 8 ft ×1.30</td><td data-label="Source / basis">Longer pickets / panels and posts, deeper holes and a 4th rail at 8 ft; 2 rails at 4 ft, 3 at 6 ft, 4 at 8 ft</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
           <tr><td data-label="">Walk gate (single, 4 ft)</td><td class="num" data-label="Value used">$275 each, fitted</td><td data-label="Source / basis">Gate leaf, 2 posts, hinges and latch at 2026 national pricing; editable in the calculator</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
           <tr><td data-label="">Double drive gate (10 ft)</td><td class="num" data-label="Value used">$605 each, fitted</td><td data-label="Source / basis">About 2.2× the walk gate — two leaves, heavier posts / hinges and a drop rod for vehicle access; editable</td><td class="num" data-label="Reviewed">26 Nov 2026</td></tr>
@@ -973,12 +891,14 @@ per-run cost = total × (run length ÷ total length)           <span class="c">#
 
 </main>
 
-<footer>
+<footer data-original>
   <div class="wrap">
     <div><strong>BuildPriceCalc</strong> — Fence Calculator · Phase 2</div>
-    <div>Estimates for planning only, based on 2026 US benchmark rates (November 2026). Always confirm with local quotes, your building department and your property survey before you buy materials or sign a contract.</div>
-    <div>Also on BuildPriceCalc: <a href="https://buildpricecalc.us/deck-cost-calculator/">Deck Cost Calculator</a> — total cost to build a deck, with a board and joist shopping list.</div>
+    <div>Estimates for planning only, based on 2026 US planning rates (November 2026). Always confirm with local quotes, your building department and your property survey before you buy materials or sign a contract.</div>
+    <div>Also on BuildPriceCalc: <a href="/deck-cost-calculator">Deck Cost Calculator</a> — total cost to build a deck, with a board and joist shopping list.</div>
   </div>
+  <div style="padding:14px 0 4px;font-size:.84rem;opacity:.85">© 2026 BuildPriceCalc — <span>All calculators &amp; content © 2026 BuildPriceCalc — protected by copyright &amp; DMCA. <a href="/terms#original-content" style="color:inherit;text-decoration:underline">DMCA</a></span></div>
+<div class="bpc-dmca-notice" style="max-width:1100px;margin:28px auto 0;padding:14px 18px;border:1px solid rgba(128,128,128,.35);border-radius:10px;font-size:.88rem;line-height:1.55"><strong>© 2026 BuildPriceCalc — Copyright &amp; DMCA Notice.</strong> This calculator, its code and design, formulas as written here, rate tables, worked examples and all text on this page are the original work of BuildPriceCalc (buildpricecalc.us) and are protected by copyright law. No person or website may copy, republish, mirror, scrape or reuse any part of this page or this tool — or use it to build a competing calculator — without prior written permission. Copies found elsewhere will be reported with DMCA takedown notices to the copying site’s host and to Google. See our <a href="/terms#original-content">Terms &amp; DMCA policy</a>.</div>
 </footer>
 <script>
 (function(){
@@ -1331,5 +1251,5 @@ per-run cost = total × (run length ÷ total length)           <span class="c">#
   render();
 })();
 </script>
-</body>
+<dialog id="requestPro" data-fields="outContext:Project,outLen:Fence length" data-project="Fence" data-scope="gate hardware, property line checks, removal and site access" aria-labelledby="quoteTitle"><button type="button" aria-label="Close quote request" id="closePro">×</button><h2 id="quoteTitle">Request a project quote</h2><p>Review your project details and send them to a contractor you choose. BuildPriceCalc doesn’t submit your information or match you with contractors.</p><label for="quoteBody">Project details</label><textarea id="quoteBody" rows="9"></textarea><div><button type="button" id="emailPro">Open email app</button><button type="button" id="copyPro">Copy request</button></div><p role="status" id="quoteMsg">Add a recipient and send from your email app.</p></dialog><script src="/pros.js" defer></script><script src="/visual.js"></script><script src="/partners.js" defer></script><script src="/plan.js" defer></script></body>
 </html>
